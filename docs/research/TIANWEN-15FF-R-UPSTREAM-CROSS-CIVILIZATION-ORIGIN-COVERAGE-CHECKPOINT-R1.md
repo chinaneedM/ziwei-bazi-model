@@ -2761,3 +2761,36 @@ HEAD `bd1ab56d399a2ed7386e487169f1f8549fc8bbbb`、tree `9ee6dea963639edce43749c6
 **3. 八卦游年不是简单八年循环。** 京都转录及NLC p108明列男子一岁离、二坤、三兑、四乾、五坎、六艮、七震，八岁巽不受而转离、九坤、十兑；遇个位一若至坤则退离；女子起坎逆向，艮不受八、乾不受一均归坎。保留原文明确起点与跳转，不由十个年龄项推广完整120岁规则。实际读取已登记陈于柱2008年论文[第一页](https://doc.xuehai.net/be5a00d03a638eb80bc6829b5.html) l47–124与[第二页](https://doc.xuehai.net/be5a00d03a638eb80bc6829b5-2.html) l47–96，研究者说明八卦游年非简单等差，诸敦煌写本基本沿用五行大义所述机制但有脱讹；P.2830等原卷无明确年代题记，五代抄写期为研究推断，并非馆方明确抄写年。P.2830离组转录含81、107及次序疑点，未见原卷，不修字。该文另论多种爻变分类与交往出行等用途，此轮仅核前两页，不声称全文已读。[数字藏经洞P.2830](https://cave17.e-dunhuang.com/item/FRA.BNF.Pel%402830%40WX.Chs.html)仅检索摘要，机器解释排除作为古文原字依据；未取得敦煌目标图像。隋代作品传文、近代排印物件、五代候选写本与现代研究必须分层，不用同一“游年”术语证明直接传承。
 
 **NEXT及限制。** 请求15FF-R9-wuxing-dayi-younian-six-xun-age-variant-20261129 blob `f599c2a1f1e3eb205c99c9bc8ad6195b377f5d6d`（24词）与检查点、prepare单一QUERY pin原子提交。下一轮领取精确HEAD查重，复用此前五行大义纳音研究相关物件；优先核P.2830/P.3066可达原叶或独立校勘、年龄跳宫及六甲年立的具体例证，再对照唐宋禄命与子平小运/紫微小限，继续广度框架。不无限重试P2482v、S5553等阻塞物件；女性加一/六及可/非通常用的底本异文未最终裁定。R8大台账正式发布仍受阻，不新增正式来源准入或图谱改写，transmission_impact=NONE，1499/279、59 OPEN五P0、core CLOSED、不终验。
+
+
+### 13cg. 隋代六旬年立候病起点与宋明小运：具体同构、争议及年龄复算（2026-11-29）
+
+基线HEAD `fd565138ef7e8ca730c089d0e54c873964ffc960`、tree `e38dd8763caaaed3ef00fb5a80fd65d399c3fef5`；同会话复用R1/R2政策，六绑定6/6、恢复视图5010字节、五P0全部复核。21 Actions初读20 success/1 in_progress；精确HEAD [连续性run46182654708](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46182654708) job141095475932成功，62遗漏+9 R2测试，R8 PASS_PREPARED_NOT_PUBLISHED（四门禁PASS、候选请求STALE_CHECKPOINT）。正式1.1587.0、1499/279、222/222、819/581、59 OPEN五P0、core CLOSED。
+
+**领取13cf全库查询**：
+```json
+{"query_id":"15FF-R9-wuxing-dayi-younian-six-xun-age-variant-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"f599c2a1f1e3eb205c99c9bc8ad6195b377f5d6d","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":7,"per_term_matching_files":{"25263":0,"五行大義":6,"五行大义":0,"NLC511-023031404016947-25263":0,"gogyo_gogyo_05_g":1,"7671030435409150003":0,"CADAL01025957":0,"1l3dfsii1g3s4":0,"CZBZZ173":0,"7471275350006169615":0,"女以實年加一算":0,"女以實年加六算":0,"孔子元辰經":0,"孔子元辰经":0,"人遊年年立":0,"人游年年立":0,"P.2830":0,"P2830":0,"P.3066":0,"P3066":0,"S.6164":0,"S6164":0,"推人遊年八卦圖":0,"推人游年八卦图":1},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["五行大義"]},{"path":"docs/research/TIANWEN-15CT-DUNHUANG-P3602-LUMING-SOURCE-SHARD-R1.json","blob_sha":"d32783dfe2a0d5b5c25145edc7cd27d2d0a2bbf4","terms":["推人游年八卦图"]},{"path":"docs/research/TIANWEN-15CU-WUXING-DAYI-YOUNIAN-SOURCE-SHARD-R1.json","blob_sha":"06ad0517fc9be40c786cd36ace7d4c14e1add404","terms":["五行大義","gogyo_gogyo_05_g"]},{"path":"docs/research/TIANWEN-15CV-JAPAN-WUXING-DAYI-SOURCE-SHARD-R1.json","blob_sha":"b3b3caae930255fc63d814b1469a41a1198f8a89","terms":["五行大義"]},{"path":"docs/research/TIANWEN-15FF-R-UPSTREAM-ASTRAL-SOURCE-SHARD-R1.json","blob_sha":"83308161f783b939d5d7e1192f9b98fd69bde1ad","terms":["五行大義"]},{"path":"docs/research/TIANWEN-15FF-R6-UPSTREAM-VERSION-AND-NAVAGRAHA-SOURCE-SHARD-R1.json","blob_sha":"50ebb9bac1d83c6fb8b10d8ae27670e81d6c58d3","terms":["五行大義"]},{"path":"docs/research/TIANWEN-15FF-R7-NAKAMURA-EDITION-STUDIES-SOURCE-SHARD-R1.json","blob_sha":"63e1d615b7cce13527079968ef3e4a55b390b4fb","terms":["五行大義"]}],"truncated":false}
+```
+七命中文件均实际解析及blob核对：根647条仅《五行大义》卷二干合，15CT陈于柱2008游年，15CU京都大学卷五/Wikisource卷五/1699刻本/1804本/盛氏诸目录与1989–90影印，15CV日本见在书目及文化财01330/和歌山1201/1932影印目录，15FF-R卷四七政，15FF-R6文化财01763及NDL第二册，15FF-R7中村1958/1960论文；全部复用既登记身份。未新增物件准入。P2830等零字面命中不等于语义无重；NLC25263目标页属于13cf后出图像候选。P2830/P3066本轮未取得原叶；复用已登记[陈于柱2008第一页](https://doc.xuehai.net/be5a00d03a638eb80bc6829b5.html) l76–124对两件定位、五代推断及无确切年代题记的说明，未把前轮同段重报为新证据。依广度优先转宋明小运。
+
+**1. 六旬规则的具体跨时代匹配与明代反对。** [识典《三命通会》卷二〈论小运〉](https://www.shidianguji.com/zh/book/NGJ89241199902970167139/chapter/1lvoreq7zrx9y) l350–357实际受读，并对照[四库本Wikisource卷02](https://zh.wikisource.org/zh-hant/三命通會_(四庫全書本)/卷02)及其[公开镜像目标段](https://wk.100ke.info/zh-hant/三命通會_(四庫全書本)/卷02)检索全文。两路电子受读明言某家将甲子旬以通常法起、另列甲申丙戌/壬辰、甲午丙申/壬寅、甲辰丙午/壬子、甲寅丙辰/壬戌，随后判其不合原立年运之义。以13cf《五行大义》六旬规则为比较：四组明确写出的非甲子旬8个起点8/8相符；甲子旬依上法2/2相符；**甲戌旬未见于本次两路收到的目标段**，不能冒称6/6全文直接吻合。可能漏文或版次差，待古叶，不补抄丙子/壬午。万氏拒绝此规则同时仍记载它，是历史争议证据，而非其本人采用；早期候病与明代小运语境不同，现阶段仅为具体技术连续候选，尚无中间传本链、作者直接引用或同一输入字段的完整证据。
+
+同段开头两路受读均作女起丙申，后文明确女起壬申，并以壬申说明生成数；这是一处段内不同读数（不是两独立古本异文）。保留丙申/壬申并标记前后矛盾，不能凭直觉判为作者错字。[NLC416-13jh000156-94145 PDF](https://upload.wikimedia.org/wikipedia/commons/2/23/NLC416-13jh000156-94145_%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83.pdf)实际可获取搜索索引，但find目标句未定位，截图index0试验失败400（18622972字节超限），无原叶目验、无古本读数裁决。电子文本非独立物理见证。
+
+**2. 宋代作品层小运的明确年龄例与固定循环。** 实读[《五行精纪》卷33〈论小运〉](https://zh.wikisource.org/zh-hant/五行精紀) l8246、8254–8264，及[另一电子转录](https://www.deeporacle.ai/dianji/wuxing-jingji/86-lun-xiao-yun) l9–11。所引阎东叟书、烛神经、三命提要叙固定男1丙寅顺、女1壬申逆，逐太岁交、61岁复始。所引鬼谷遗文另述年遁月建及甲子年实例，不以仅一个例子决定其余年干，更不等同于六旬候病。此处逐太岁交为文本边界提示，不自行判定立春/正月初一/出生周年。实际JS生成60干支，零基w(i)=cycle[((i mod60)+60)mod60]，男w(2+a−1)、女w(8−a+1)，测试：
+
+|年龄|男固定|女固定|原书控制|
+|---|---|---|---|
+|1|丙寅|壬申|2/2|
+|21|丙戌|壬子|男天罗例1/1|
+|22|丁亥|辛亥|男天罗例1/1|
+|28|癸巳|乙巳|女地网例1/1|
+|29|甲午|甲辰|女地网例1/1|
+|60|乙丑|癸酉|算术候选|
+|61|丙寅|壬申|2/2|
+
+4/4具年龄实例及起点/回环4/4符合；不是实际预测验证。[识典海虞瞿氏藏本卷33](https://www.shidianguji.com/zh/book/NGJ892411999013122114408/chapter/1lmyjarao38z7) l6–49、291–301实际转录止于大运段未见目标小运章；另一同卷识典条[异ID](https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvywdenv9cy)仅检索大运，不据未见章断言古本缺卷或今本伪补。CNTS-00047981911_6及_4四库影印仅搜索定位卷33卷题，未读取PDF正文或目标图页；后续可核卷次和底本，宋代作品层与后出受读层必须分开。古人所述天罗地网吉凶不作事实或效果验证。
+
+**3. 时柱起运与固定起点是同一汇编中的不同候选。** 万氏同章末另引醉醒子说，以生时干支为锚、方向按年，原例阳命阳年甲子时初运乙丑、2岁丙寅。JS计算w(0+a)：1/2/61岁乙丑/丙寅/乙丑，前两项2/2吻合；逆行候选w(0−a)为癸亥/壬戌/癸亥，未给出对应原例，不写成古文实证。固定男、女与按出生旬起点、按时柱起点共三种不同起点策略；今传四柱排盘的已验收候选不得据此替换。八卦游年跳宫、九曜模9、九宫生年、紫微小限的地支十二位另属不同对象。传承研究可增加候选边说明，不修改正式图谱。
+
+**NEXT及限制。** 请求15FF-R9-song-ming-xiaoyun-six-xun-transmission-20261129 blob `f19c5c6d2306777ae6f97cbc48e12a1a25183222`（24词）与本检查点、prepare单一QUERY pin原子提交。下一轮领取全库查重，复用已登记宋明命理书物件，优先寻找《三命通会》古刻〈论小运〉目标叶（甲戌缺项、丙申/壬申、醉醒子）及《五行精纪》目标小运原叶或可信底本；若不可达转至命宫起法的输入结构和时代演变，避免反复请求超限PDF。仍无P2830/P3066原叶、无明刻目标页、无六旬法中间传承链；R8大台账正式发布受阻。未新增正式来源准入、图谱改写或排盘变更，transmission_impact=NONE，1499/279、59 OPEN五P0、core CLOSED、不终验。
