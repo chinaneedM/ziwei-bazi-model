@@ -2561,3 +2561,39 @@ NEXT：优先取得可合法下载的下册PDF或独立馆方高分图（保持�
 **3. 明代同类资料存在内部数值批评线索。** [古今律历考卷58](https://ctext.org/wiki.pl?chapter=732672&if=gb)检索节录列辛巳为元、月孛至后策2384.1092与朝鲜相同，[卷66](https://ctext.org/wiki.pl?chapter=832093&if=gb)节录另批评大统以日行累算宿度的周积与周天不协，提出替代计算。两页实际打开403，仅按检索节录定位，不据此裁决不同候选数、作者意图或传承方向。[卷64](https://ctext.org/wiki.pl?chapter=648365&if=gb)节录的西域/天竺传入说也是后出叙述，不倒证早期四余全部来自印度。该线索在后续有可读全卷或原页时处理，不重复访问失败网页。
 
 **NEXT及限制。** 新查询15FF-R9-sillok-four-extra-ming-calendar-phase-20261129 blob `aa59b693361a2470a444ce32b31d2818933ec4de`（24词）与报告、prepare单一QUERY pin同原子提交。下一轮领取精确HEAD查询结果；先复用正德本旧扫描定位四余目标页及核《古今律历考》不同算法候选，若无直接可达材料，回到15FF跨文明整体广度缺口（特别是早期方盘与宫位/运限机制，而非无限重复四余参数）。R8大台账仍未正式发布，保留全部P0和来源断代未决；不改正式登记、权限、测试或排盘算法；transmission_impact=NONE（候选留检查点），不终验。
+
+
+### 13by. 邢云路四余周积修订与辛巳—甲子历元转换精确复算（2026-11-29）
+
+HEAD `bd1ab56d399a2ed7386e487169f1f8549fc8bbbb`、tree `9ee6dea963639edce43749c677c5ffa94831d2a7`，同会话复用已读R1/R2政策，六绑定6/6，视图5010字节，五P0保留。精确HEAD [连续性run46180824278](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46180824278) job141089724287成功，62遗漏+9 R2测试、R8 PASS_PREPARED_NOT_PUBLISHED，四门禁PASS、候选请求STALE_CHECKPOINT；21 Actions 20 success/1 in_progress。正式1.1587.0，1499/279、222/222、819/581、59 OPEN五P0、core CLOSED。
+
+**领取13bx查重**：
+```json
+{"query_id":"15FF-R9-sillok-four-extra-ming-calendar-phase-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"aa59b693361a2470a444ce32b31d2818933ec4de","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":7,"per_term_matching_files":{"629659":0,"648365":0,"732672":0,"832093":0,"wda_500330":0,"wda_50033001":0,"wda_50033002":0,"wda_50033003":0,"世宗實錄":1,"世宗实录":2,"七政算":1,"太白山":2,"步四餘":0,"步四馀":0,"明史稿":2,"古今律歷考":1,"古今律历考":2,"NCL-06265":1,"日行五分三七六六零二":0,"至後策":0,"至后策":0,"6793.4432":0,"1256.5224":0,"8194.9623":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["世宗實錄","七政算","明史稿","古今律历考","NCL-06265"]},{"path":"docs/research/MING-DATONG-YEHUOBIAN-12QE-EXTERNAL-SOURCE-REGISTRY-DELTA-R1.json","blob_sha":"498ec4b80bfd7eca14b98b5642d8547ca32038d6","terms":["明史稿"]},{"path":"docs/research/TIANWEN-13XS-JIANGSU2012-YANGZHOU02273-FIRSTPARTY-SOURCE-SHARD-R1.json","blob_sha":"dff6357df61a2f74bbd667156b94d7ba42d610f4","terms":["古今律历考"]},{"path":"docs/research/TIANWEN-13YZ-NLC511-1936-XING-J45-SOURCE-SHARD-R1.json","blob_sha":"ab2841b5c92634e21a7adbd6bc4b1390c953bd7d","terms":["古今律歷考"]},{"path":"docs/research/TIANWEN-13ZU-JOSEON-ZIWEI-BAZI-SOURCE-SHARD-R1.json","blob_sha":"2e2f1d364b2d3239f9fb2ebf98385ed14f0faea4","terms":["世宗实录"]},{"path":"docs/research/TIANWEN-14Z-SEJO-1466-INSTITUTION-SOURCE-SHARD-R1.json","blob_sha":"a7d16d7206ab2824de62dccc2292c68a46d4f519","terms":["太白山"]},{"path":"docs/research/TIANWEN-15BN-JOSEON-EXAM-FOLIOS-SOURCE-SHARD-R1.json","blob_sha":"e1e0acf12a22db3608dc7fefe8b47ed5f70edab4","terms":["世宗实录","太白山"]}],"truncated":false}
+```
+七命中文件均精确HEAD blob匹配、实际解析。根647条复用EXT-WIKISOURCE-GUJIN-LULIKAO-V49-DATONG、V50-SHOUSHI-PRECISION（不同卷）、EXT-KYUJANGGAK-CHILJEONGSAN-NAEPYEON-G894-1444（不同物理见证）、EXT-NIKH-SEJONG-SILLOK-V156-CHILJEONGSAN-TABLES、EXT-SILLOK-SEJONG158-HANYANG-DAYNIGHT（不同条目）、EXT-NCL-GEXIANG-NCL06265-ZHENGDE15-1520，以及明实录/明史稿既登记。其余六分片命中为12QE王鸿绪明史稿待核定位、13XS扬州徐安1599补配目录、13YZ1936排印卷45、13ZU朝鲜1430/1445考试训练、14Z1466官制、15BN太白山影印卷47；非本轮卷158四余条直接登记。保持原身份，不重复登记同一物件，不把未命中当语义无重。
+
+**1. 四余表三方复核与关键历元转换。** [《古今律历考》卷58四库受读](https://zh.wikisource.org/zh-hans/古今律历考_(四库全书本)/卷58) l177–201（oldid771724）实际全文可读，紫气、月孛、罗计周积与朝鲜官方[紫气](https://sillok.history.go.kr/id/wda_50033001)、[月孛](https://sillok.history.go.kr/id/wda_50033002)、[罗计](https://sillok.history.go.kr/id/wda_50033003) l135–157相同，辛巳为元四至后策1256.5224、2384.1092、1680.8602、5077.5818亦4/4相同；卷58月孛日行受读为0.1130136（少末一位），朝鲜及[《明史》卷36](https://zh.wikisource.org/wiki/明史/卷36) l848–879（oldid2594650）为0.11301361，不声称三方日行完全同精度，不擅改原字。《明史》与朝鲜9/9周期/度率/日行对应数仍成立，前轮四项至后策不同的事实不变，但现在可解释为历元平移：据[《明史》卷35](https://zh.wikisource.org/zh/明史/卷35)及[王鸿绪明史稿卷32](https://www.shidianguji.com/book/NA03560/chapter/1m8gn3pkdutyg)搜索受读，距算104（含起算年），中积376199775万分日=37619.9775日=103×365.2425日；辛巳1281至洪武甲子1384相隔103年，不将距算104误作104整年。依据卷36的中积加至后策、满周去之，实际JS整数复算：
+ 
+|对象|旧至后策万分日|周日万分日|整周商|余数万分日|《明史》万分日|差|
+|---|---:|---:|---:|---:|---:|---:|
+|紫气|12565224|102271792|3|81949623|81949623|0|
+|月孛|23841092|32319684|12|12204659|12204659|0|
+|罗睺|16808602|67934432|5|53336217|53336217|0|
+|计都|50775818|67934432|6|19369001|19369001|0|
+
+4/4完全吻合，无浮点误差；支持这两组常数同一历算框架下的历元转换，而非独立参数偶合。中积采用史载值，103×365.2425为等值算术控制，不据此判定授时/大统全部岁实政策一致；明史卷35及明史稿本次只用检索定位与节录，未核古叶；朝鲜条目为官方电子转录，不增加物理证据数。不能把四余历算承袭等同于紫微斗数的直接传承。
+
+**2. 明代算法批评与修正周期。** 实读[邢云路《古今律历考》卷66](https://zh.wikisource.org/zh-hant/古今律厯考_(四庫全書本)/卷66) l113–117（oldid620392），并与卷58 l201互证，同一作者同一传世作品两个段落，非独立作者见证。邢氏指出大统日行分舍入后逐宿累算不合周天365.2575古度，主张直接乘度率。实际JS复算：
+
+|对象|旧周积日|邢氏修正日|差日|差现代分钟|度率×365.2575日|乘积减修正日|
+|---|---:|---:|---:|---:|---:|---:|
+|紫气|10227.1792|10227.2100|0.0308|44.352|10227.21|0|
+|月孛|3231.9684|3231.9780|0.0096|13.824|3231.97806669|0.00006669|
+|罗计|6793.4432|6793.4636|0.0204|29.376|6793.4636026482|0.0000026482|
+
+修正均与乘法在万分日截位内相合。紫气旧周积/28=365.2564，差0.0011古度即古代百分位十一秒；对应旧周积差三刻零八分=0.0308日。箕9.59古度/0.03571429=268.51996778日，精确度率乘法9.59×28=268.52日。书中将误差归因于大统舍入累积，本轮未逐宿重演整表（电子图标未读全部原图），不能把差值全归于单次日行末位舍入，更不是观测精度或现代星历误差。这里天周古度365.2575与中积岁长365.2425是两个不同物理量，严禁混同。保留大统制度参数与邢氏学术修订为两条版本化候选，不代替排盘核心。
+
+**3. 正德本原叶访问边界。** 已登记[Commons NCL-06265](https://commons.wikimedia.org/wiki/File:NCL-06265_重刊革象新書.pdf) 78页、71251032字节，原PDF实际点击返回400大小超限，无法取得目标PDF截图，不能声称原叶目验；馆方[联合目录1214369](https://catalog.digitalarchives.tw/item/00/12/87/a1.html) 明正德十五年宣威公署刊本、平图011907-011908、两册、故宫管理，是目录线索，不自动与NCL-06265或识典NCL06265A合并。既有正德本刊记及百刻页证据不等于四余目标页。无必要再重复请求同一超限PDF，留待可合法获得的独立页图或本地原件。
+
+**NEXT及限制。** 请求15FF-R9-xing-yunlu-four-extra-epoch-replay-20261129 blob `80c0b3bb66dcb48f1ab352d4ed58c4729882966c`（24词）与本报告和prepare单一QUERY pin原子提交；下轮领取精确HEAD结果，优先回到跨文明整体覆盖：具年代的早期命盘、宫位及运限机制、印度与伊朗/中亚中介证据；不再无止境细化四余历算，保留正德目标原叶、逐宿表、早期来源、R8正式大台账发布等缺口。无新正式来源准入或图谱改写，transmission_impact=NONE，保持五P0、core CLOSED、不终验。
