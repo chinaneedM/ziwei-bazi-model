@@ -2658,3 +2658,30 @@ HEAD `bd1ab56d399a2ed7386e487169f1f8549fc8bbbb`、tree `9ee6dea963639edce43749c6
 **3. 训诂与九宫术语隔离。** [复旦古文字研究中心张小艳《敦煌数术文献字词辑考》](https://www.fdgwz.org.cn/Web/Show/11302) l122–140对P3779赤虚宫与P3838第一宫类似文句，提出窺徒/規徒当读窺圖/規圖；P3779消灾答福的答疑为益俗讹，而刘瑞明节录作达福。两位校勘者有异读，不把现代释读自动写为原字。复旦文亦指出P4071遁滞、闷遁宜读钝，区别术语训诂与计算参数。类似占辞与近义词支持进一步比较赤虚宫/第一宫候选，但不足以确定九宫全部映射、九曜和九宫同一、十二人事宫源头。并行[Verellen 2017论文公开转录](https://www.academia.edu/108285329/Green_Memorials_Daoist_Ritual_Prayers_in_the_Tang_Five_Dynasties_Transition) l175–177、[Kotyk 2017论文](https://www11.ihp.sinica.edu.tw/storage/w2_file/2754DfNUyFU.pdf)检索节录及[2005赵贞书目线索](https://nagoya.repo.nii.ac.jp/record/31104/files/k13377_thesis.pdf)检索节录均把九曜法置于中外星学与仪式语境；本轮未打开两PDF正文/原页、不将检索片段当完整文章，未读赵贞原文。Kotyk提出粟特语音译线索为待核来源，不据之断定每个术语的唯一路径。灾厄内容仅为历史信仰，不作医疗或预测事实。
 
 **NEXT及限制。** 新请求15FF-R9-dunhuang-p3779-p3838-nine-luminaries-palaces-20261129 blob `fdd2e76704f20d08c18dd7ea52ed5620a6c741a2`（24词）与检查点及prepare单一QUERY pin原子提交。领取全库查重后优先寻找P3838图像合法可达替身和P3779目标字（已有Gallica/目录失败不盲重试），核P3779与T1311、882历日九曜男女表的年序差异；若不可达则回归唐宋宫宿/行年机制的广度覆盖。此轮未取得两写卷目标原叶、比鲁尼数字仍待证、R8大型台账正式发布障碍未解除。不正式准入来源或修改图谱，transmission_impact=NONE，1499/279、59 OPEN五P0、core CLOSED、不终验。
+
+
+### 13cc. 敦煌历日男女生年九宫与行年、三元历元变体的独立控制（2026-11-29）
+
+基线HEAD `9837e4f35e6e66d52f4dde15f8a6e060d2f7f807`、tree `a6b95ed108e2c71ca49e80d6940891faf72bcbd3`；同会话复用R1/R2，六绑定6/6、视图5010字节、全部五P0复核。21 Actions初读12 success/9 in_progress，后实际领取精确HEAD [连续性run46181684320](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46181684320) job141092438689成功，62遗漏+9 R2测试，R8 PASS_PREPARED_NOT_PUBLISHED（四门禁PASS、候选请求STALE_CHECKPOINT）。正式1.1587.0、1499/279、222/222、819/581、59 OPEN五P0、core CLOSED。
+
+**领取13cb查询**：
+```json
+{"query_id":"15FF-R9-dunhuang-p3779-p3838-nine-luminaries-palaces-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"fdd2e76704f20d08c18dd7ea52ed5620a6c741a2","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":2,"per_term_matching_files":{"11302":2,"P.3779":0,"P3779":0,"P.3838":0,"P3838":0,"Pel@3779":0,"Pel@3838":0,"Pelliot chinois 3779":0,"Pelliot chinois 3838":0,"btv1b8300225b":0,"cc120485n":0,"eeeffb1ad574e9de2be6265a9494babd171252c2":0,"推九曜行年容厄法":0,"推九曜行年災厄法":0,"推九曜行年灾厄法":0,"推九宮行年法":0,"推九宫行年法":0,"趙貞":0,"赵贞":0,"劉瑞明":0,"刘瑞明":0,"張小豔":0,"张小艳":0,"2077-1444/17/11/1329":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["11302"]},{"path":"docs/research/TIANWEN-12ZP-GORYEOSA-ROYAL-ANNALS-SOURCE-SHARD-R1.json","blob_sha":"1ef5acd5d2917b5617d4f3eb0b1b643a6522a25e","terms":["11302"]}],"truncated":false}
+```
+两命中文件实际解析且blob匹配；根647条命中EXT-NLC-READ-DATA892-TONGHU-FID411999008600 / EXT-NLC-READ-DATA892-ZHUNZHAI-FID411999008601的bid113028/113029，12ZP分片4条中命中EXT-TIANWEN-12ZP-NIKH-SEONGJONG-1482-02-13-1448-DRAFT-NOT-1451-FINAL的kia_11302013_006，均非复旦文章11302。其余词零字面命中不等于语义无重，不正式准入。旧13bu、13cb及T1311资料复用。
+
+**1. 九曜年龄表与干支行年、男女生年九宫分离。** [Kotyk 2017论文公开替身](https://www.academia.edu/37502869/The_Sinicization_of_Indo_Iranian_Astrology_in_Medieval_China) l112–115、187复核九曜年龄表为1罗睺、2土、3水、4金、5日、6火、7计都、8月、9木，及882民历男女九曜图标题，未提供882完整男女表，不能宣布882男女方向/星序全部相同。[Verellen 2017论文公开替身](https://www.academia.edu/108285329/Green_Memorials_Daoist_Ritual_Prayers_in_the_Tang_Five_Dynasties_Transition) l172–177明确并述男丙寅顺/女壬申逆的干支行年与九曜九年周期；前者以六十干支进退，不能把此方向直接移植九曜表。论文关于一行作者身份属于学术叙述，保持此前T1311内纪年与署名分离。年龄边界尚无直接证据。新找到[识典PC3838](https://www.shidianguji.com/zh/book/PC3838/chapter/1m1zu6q05tgz7) l12–74仅一章电子转录且大量疑字/缺字，主要可见一、五、六、七、八宫段，未读出完整九曜年龄组或九宫图。识典页面题唐佚名不能替换BnF物件10世纪馆目。未实际取得目标原叶，不能把劣质转录作原字定本。
+
+**2. 敦煌历日纪年表与男女生年九宫的三锚复算。** 实读汪小虎2016《自然科学史研究》35(2):150–166[公开文章替身](https://www.academia.edu/143476002/%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8E%86%E4%B9%A6%E4%B9%8B%E7%BA%AA%E5%B9%B4%E8%A1%A8%E5%88%9D%E6%8E%A2) l1–2，作者据S.2404（924）男女5/7、S.1473+S.11427B（982）男女7/5、P.3403（986）男女3/9。《识典》[S02404](https://www.shidianguji.com/zh/book/S02404/chapter/1m48mhmurnf9l) l5独立电子受读同为5/7，并分列年/月/日起5/4/2；仅转录与学术引用两路，不计两个物理见证。982、986尚未核原叶或独立完整转录。按假设男每年减一、女每年加一，定义wrap9(x)=((x−1)mod9+9)mod9+1，实际JS对三锚重放：
+
+|年份|收到男/女|以924为锚推男/女|以982为锚推男/女|
+|---|---|---|---|
+|924|5/7|5/7|2/1|
+|982|7/5|1/2|7/5|
+|986|3/9|6/6|3/9|
+
+三组收到男女数和均同余3（12 mod9），支持相对配合约束；982→986四年位移2/2吻合，924→982的58年位移预测1/2而非7/5，924→986的62年位移预测6/6而非3/9。同一固定绝对锚的简单循环不能兼容三锚；不据此裁定古人错误，可能有历元、规则、抄读或其他解释。严禁凭后出三元法静默修订924。该表是出生年所属宫，不等同于按年龄的九宫行年或九曜行年，更不是紫微十二人事宫。文中877 S.P.6纪年表回推784–877共94年，附干支纳音；978 S.612纪年表列60年、闰月、纳音、年龄、相属等。94/60为资料覆盖跨度，不等同于术数周期。此为现代论文对物件的整理，不是本轮目验表图。 [BnF华澜介绍](https://heritage.bnf.fr/france-chine/zh-hans/dunhuangliri) l9–19独立馆方公开文章确认877印本、P.3403九方色与S.612生肖图等物件身份与本地编历差异；不单独确认上述男女数字。882原片及P3838图像仍未取得，不反复请求旧阻塞URL。
+
+**3. 清代受读明确有三元起点改正，说明历元差异是可检验问题而非臆测。** [《御定星历考原》男女九宫](https://www.shidianguji.com/book/SK1618/chapter/1jurstrbmiv5e)检索受读旧三元男7/1/4，女5/2/8，并指出男起点与三元九星名义不合；[《钦定协纪辨方书》男女九宫](https://www.shidianguji.com/book/SK1619/chapter/1l9lm1lgei3hf) l8–28实读男1/4/7、女5/2/8，男逆女顺，记康熙五十六年奉旨改正（1717）。两书后出编纂受读明确存在起算元次的争议及改正叙述；不能据此直接解释924差异或认为清代改法即敦煌原法，也未核1717原诏及表图。需区分数值三元锚、元名、五宫寄宫等规则，以及九方色年/月/日盘。保留清代旧表/改正表及唐宋地方历日为各自版本候选。
+
+**NEXT及限制。** 请求15FF-R9-dunhuang-calendar-nine-palace-epoch-candidates-20261129 blob `01eb40f09c30fbd4aeef0edd5364f2250a3b9248`（24词）与检查点、prepare单一QUERY pin原子提交。领取全库查重，寻找982/986独立原文或可达原页、三元九宫行年S.5553的具体输入与起宫；若不可达转回中国命宫、运限及传播整体框架，不无限重试。未取得P3779/P3838目标原叶、882男女九曜图完整表、982/986原叶、比鲁尼数字原页；R8正式发布仍受阻。无新正式准入、图谱改写、排盘算法变更，transmission_impact=NONE，1499/279、59 OPEN五P0、core CLOSED、不终验。
