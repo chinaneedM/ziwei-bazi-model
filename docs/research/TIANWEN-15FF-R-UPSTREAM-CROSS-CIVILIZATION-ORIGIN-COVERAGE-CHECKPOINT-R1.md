@@ -2387,3 +2387,40 @@ NEXT：优先取得可合法下载的下册PDF或独立馆方高分图（保持�
 **4. 《续道藏》独立作用域。** 实读[识典《续道藏》紫微斗数驱一](https://www.shidianguji.com/zh/book/NGJ892411999007380140073/chapter/1lr8vw1jd5e6n) l39–65，八字、格局、星宫等并列，l63出现十二宫长生。维基文库及识典find对长生阴性而实际页面l63阳性，不能拿find阴性当全文缺文。此次只确认该电子段的术语和程序语境，未找到对应起点、输入和顺逆完整条文；不能认定等同捷览长生环。14I及15AM原图作用域是起紫微等已核条目，本轮不冒充长生原叶。旧HPA-ZIWEI-019、HPA-BAZI-008均保持历史支持及排盘CLOSED，未发现真实实现缺陷。
 
 **NEXT及限制。** 新请求15FF-R9-ziwei-nayin-ring-vs-xingxue-20261129 blob `71c2840ee61cf066aee36eb284d2046f7ce1ec01`（24词）与本报告、prepare单一QUERY pin同原子提交。领取精确HEAD查重后，复核星学大成既登记物件及卷二篇章，优先五行局局数本身的历史明文与不同数术数值系统的区别；不在单个长生争论长期循环。全库查重未完成前不准入新正式来源，R8仍无已验证的大台账正式发布通道，不改权限、测试或准备机制；六权威不变，1499/279、59 OPEN五P0、core CLOSED、transmission_impact=NONE（比较证据存检查点，未准入图谱），不终验。
+
+
+### 13br. 五行局数的可证解释史：邱维屏的寅界计数、水火换数与陆斌兆—王亭之讲义的卦数解释和张开卷异说（2026-11-29）
+
+同对话基线HEAD `a816c254bfa949c46e7784abca401c0e3f9d0a04`、tree `99ba820c44e20cdd2fbc4c2dca0d22a1a17be9f5`，六权威真实路径/blob绑定6/6（工具第一次冗余比较表达式误用路径变量，已由同调用bindingsCorrect逐项核对，不是仓库绑定失效），近四提交及13bq断点复核，五P0保持原态；21 Actions初读20 success/1 in_progress。[精确HEAD连续性run46178225459](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46178225459) job141081670050实际读62遗漏测试、9项R2测试、R8 PASS_PREPARED_NOT_PUBLISHED（四门禁PASS、候选查询STALE_CHECKPOINT）。正式1.1587.0、1499/279、222/222、819/581、59 OPEN五P0、core CLOSED。
+
+**领取13bq查询**（验证程序blob3387254ce53ec0a1f1a3b779291e0c40997bf190，成功日志）：
+```json
+{"query_id":"15FF-R9-ziwei-nayin-ring-vs-xingxue-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"71c2840ee61cf066aee36eb284d2046f7ce1ec01","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":9,"per_term_matching_files":{"582571":0,"定五局長生例":0,"定五局长生例":0,"定五行長生例":0,"定五行长生例":0,"定納音長生十二位":0,"定纳音长生十二位":0,"論納音定子息歌":0,"论纳音定子息歌":0,"十二宮長生":0,"十二宫长生":0,"水土長生居申":0,"水土长生居申":0,"取納音尅我者":0,"取納音克我者":0,"取纳音克我者":0,"取我生者為兒孫":0,"1lr8vw1jd5e6n":0,"星學大成":7,"星学大成":0,"luckclub.cn/qizheng/001/009":0,"ziweidoushujielan":1,"BN04262897":2,"陽男陰女順行":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["星學大成","ziweidoushujielan"]},{"path":"docs/research/TIANWEN-15BZ-XINGXUE-GUJIN-NCL-SOURCE-SHARD-R1.json","blob_sha":"911ad8538d5d321d3f50373b672bb5bc2f5366b4","terms":["星學大成"]},{"path":"docs/research/TIANWEN-15CA-XINGXUE-SIKU-BIBLIOGRAPHY-SOURCE-SHARD-R1.json","blob_sha":"527cabc5762ccc2b9a82e0f501195c00694e7f1c","terms":["星學大成"]},{"path":"docs/research/TIANWEN-15CB-XINGXUE-RUSSIA-MINGQING-VARIANTS-SOURCE-SHARD-R1.json","blob_sha":"83fc135b83b50efe51e265826216e05e9e8f0a35","terms":["星學大成"]},{"path":"docs/research/TIANWEN-15CC-MINGSHI-YIWENZHI-NLC-SCAN-SOURCE-SHARD-R1.json","blob_sha":"187ac72d8392323dad26ba7ea04fafe7d2bfd5fe","terms":["星學大成"]},{"path":"docs/research/TIANWEN-15CD-MINGSHI-CRITICAL-NOTE-SOURCE-SHARD-R1.json","blob_sha":"a46627ee0080653d0596efa3872a878867b8f41e","terms":["星學大成"]},{"path":"docs/research/TIANWEN-15CE-XUWENXIANTONGKAO-182-WYG-SOURCE-SHARD-R1.json","blob_sha":"3d52b76ff1faa852d40de496b2016b0c090694ec","terms":["星學大成"]},{"path":"docs/research/TIANWEN-15CU-WUXING-DAYI-YOUNIAN-SOURCE-SHARD-R1.json","blob_sha":"06ad0517fc9be40c786cd36ace7d4c14e1add404","terms":["BN04262897"]},{"path":"docs/research/TIANWEN-15FF-R6-UPSTREAM-VERSION-AND-NAVAGRAHA-SOURCE-SHARD-R1.json","blob_sha":"50ebb9bac1d83c6fb8b10d8ae27670e81d6c58d3","terms":["BN04262897"]}],"truncated":false}
+```
+9/9命中文件实际解析，blob SHA与日志逐项相合：root647、15BZ/CA/CB/CC/CD/CE/CU及15FF-R6。复用root EXT-ZIWEI-JIELAN-SHIXINGJI-RECEIVED-RINGS（现代整理）和EXT-WIKISOURCE-XINGXUE-DACHENG-TIANCHU（卷一天厨规则）、15BZ四库卷一变曜和rb0010178清抄本目录、15CA十卷书目与1563序、15CB五/十八卷异本、15CC/CD艺文志与校勘归属、15CE续文献通考页图。卷二纳音长生是与卷一不同的段落，不增同作品物件；未完成同版原叶绑定，不宣称全库没有对应篇章。两BN04262897记录复用13bq。已回读14W、15BW、15AM及Bureau metadata workbench，不重复早期朝鲜盘例或清代初一初二坐标。
+
+**1. 用独立数值表排除“直接等于河图生成数”的说法。** [尚书洪范受读](https://zh.wikisource.org/wiki/尚書/洪範)l133列水1火2木3金4土5；[京都大学五行大义卷一研究转录](https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_01_g.html)l51明列生/壮/老三层，纳音论本命用终老数。复用13y及后续既有纳音考据的近现代排印图页，不作新古本。实际JS按水木金土火排列对照：
+|五行|紫微局数|生数|壮数|老数/此处纳音数|
+|---|---:|---:|---:|---:|
+|水|2|1|6|5|
+|木|3|3|8|9|
+|金|4|4|9|7|
+|土|5|5|10|1|
+|火|6|2|7|3|
+同一元素精确对应分别3/5、0/5、0/5，生成数任选其一仍仅3/5。水2属于通常火生数，火6属于通常水成数；不能直接把五局说成河图原配数或纳音五音奇数，需明确额外变换。这里只是数值比较，不认为古代不同数表都是互斥传统或同数即直传。
+
+**2. 清代有明确的解释，不必停在现代猜测。** [邱邦士文集卷二道光重刊系数字受读](https://www.shidianguji.com/zh/book/CADAL02116090/chapter/1lmoub3m820qa)l243–274明言以寅申为界，水金火向一侧、木土向另一侧，按距寅的含首计数定局；l284–290又解释水火相交及以六代一。该篇在15BW已有登记，之前重点在初一/初二坐标，本轮新增为**局数解释段的定位及复算**。天盘/地盘二舍、北斗指寅属于原作者理论，不把它当现代天文实证。以子0、寅2，p为初一落支索引、d为计数方向，N=((p-2)*d+12)mod12+1，JS实际复核：
+|局|初一位置|自寅含首计数|输出|
+|---|---|---|---:|
+|水|丑|寅丑|2|
+|木|辰|寅卯辰|3|
+|金|亥|寅丑子亥|4|
+|土|午|寅卯辰巳午|5|
+|火|酉|寅丑子亥戌酉|6|
+5/5。l330–373的倍局数减二与奇偶首位分析复用15BW，不作为本轮独立发现。该解释由已知起点反数也能成立，不能由此证明局数历史上最初由该方向计数推导。作者归属邱维屏1614–1679，所核是1837重刊系数字受读；1875重刊原目标叶此前受34MB限制，本轮未重试或宣称已目验。l249–253生时/时纳音的语义须结合全文古法另核，不先验等于现代出生时柱或命宫纳音。
+
+**3. 取得现代解释史的直接印页。** [陆斌兆编著、王亭之补注《紫微斗数讲义①安星法》公开PDF定位](https://vr-d.com/pdf-file/紫微斗数/紫微斗数讲义_安星法_王亭之.pdf)实际读PDF零基0封面（灼花丛书、编著/补注分列），36印页56–57、37印页58–59（两跨页目标图）；另35印55五行寅首，31–32印46–49五行长生。目标p57正文说明原五行生数水1火2木3金4土5，以南北斗为主，用先天南方乾、北方坤与后天洛书乾6坤2结合来解释火6水2，木3金4土5仍旧。p58补注明确记录张开卷先生采用水1火2木3金4土5，并由补注者反对。由此确立至少两套近现代局数解释/主张确曾在这份印页并列，而非凭网络传闻。张氏独立原书、具体刊年、是否同步改变30日安星表和起限规则未取得；不将王氏转述当作张氏原本，也不认定水一局火二局完整排盘候选已经可运行。p56命盘图乙丑命宫、癸丑年五月十七日巳时与p58–59金四局及十七卯宫相互印证；15AM原有金局生日函数不重复计证。p57–58解释与邱文均关注水火换数，但一个强调天盘寅界/水火交及奇偶，一个强调先天方向与后天卦数；并无已核引用证明邱→陆直传。旧15X已登记1986香港讲义书目；[Google Books 1990博益版](https://books.google.com/books/about/紫微斗數講義_安星法.html?id=bEXlngEACAAJ)仅为另版目录，灼花扫描版权页/印次尚未绑定到1986或1990任一版。截图已目验，但未取得原PDF/图像字节hash，不能当已完成全本版本校勘；不公开复制近现代书的全文或图像入库，只存定位及简述。
+
+**4. 区分局数和定局输入。** 14W韩国《玄藪》p58–59已核原影及乙亥字《紫微数》圆盘，生时纳音—木三局—生日初八取卯—太极巳、天库丑，和现代命宫纳音—木三局—初八紫微卯—天府丑中的紫微点可比较，但定局输入、双星规则不等同；该韩国物件精确年代及与1430取才、1441书目同题关系未证。15AM的捷览受读金四初三丑、初八卯及15BW俞樾明列命宫纳音定五局，均不升级为更早原刻证据。俞樾[游艺录卷五](https://www.shidianguji.com/book/CADAL01025514/chapter/1l47nq0uupv6u)l7仍见水三局电子异文，继续沿15BW保留，不宣布原作者误写。五局数值、纳音取用对象、生日安星函数、大限起岁、长生环分别审计。现阶段可建立清代与近现代解释谱系候选，而局数首次出现的物理定年证据、最早设计理由、邱/陆解释是否追溯同一更古文本仍OPEN。禁止以现代合理化解释反推明以前起源。
+
+**NEXT及限制。** 新请求15FF-R9-bureau-number-rationales-qiu-lu-zhang-20261129 blob `c339d43fd89081706dfab168a549cec334b6903b`（24词）与本报告、prepare单一QUERY pin同原子提交。领取精确HEAD全库结果后，优先复用张开卷及陆/王旧登记、查张氏可公开原书而非付费/登入；若无独立证据，转回14W韩国局数的物理定年及15FF跨文明早期主线。当前没有新古本目标叶、没有可证直传边；R8大台账正式写入仍无已验证通道，不改权限、测试或准备机制。六权威不变，1499/279、59 OPEN五P0、core CLOSED、transmission_impact=NONE（候选解释史留检查点，未正式准入），不终验。
