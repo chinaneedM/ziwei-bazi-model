@@ -2731,3 +2731,33 @@ HEAD `bd1ab56d399a2ed7386e487169f1f8549fc8bbbb`、tree `9ee6dea963639edce43749c6
 旧男+女锚对于982、986为4/4数字吻合；改正男在924为单项吻合，女仍不合，两套均不能解释全部三锚。仅为后出规则的机械回推对照，不证明敦煌采用清代三元体系、清代旧法源自某一敦煌底本或924为错字。前轮三锚差异保留；输入年界、元次、男女寄宫等需独立古文。现代网页另论翻卦配对，未核其明清通书原页，不据此编写正式规则或声称六十四对全部已证。
 
 **NEXT及限制。** 请求15FF-R9-p2482-birth-palace-lucai-authorship-qing-epoch-20261129 blob `092e777e5616eae2cff3ce10e4d6cd712ef12e39`（24词）与检查点和prepare单一QUERY pin原子提交。领取查重，P2482Ve/982/986及S5553原叶继续待证；避免反复低收益目录检索，下一工作单元转唐宋命理书中可公开核读的干支行年、游年八卦、命宫起法与后世子平/紫微之机制区别，优先复用15CT陈于柱研究及既登记古籍；不宣称已确定谱系。R8正式大台账仍受阻，无新正式来源准入或图谱/排盘变更，transmission_impact=NONE，1499/279、59 OPEN五P0、core CLOSED、不终验。
+
+
+### 13cf. 《五行大義》八卦遊年、六甲年立與六旬候病起點的區分（2026-11-29）
+
+基线HEAD `fe581607627ebbace7acc9cedbf69dc39d51ef77`、tree `94933fde4425d0f1c99c3687122713a53bf5db9c`。同会话复用R1/R2政策，六绑定6/6、恢复视图5010字节、五P0全部复核。21 Actions初读20 success/1 in_progress；[连续性run46182396438](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46182396438) job141094659604成功，62遗漏+9 R2测试，R8 PASS_PREPARED_NOT_PUBLISHED（四门禁PASS、候选请求STALE_CHECKPOINT）。正式1.1587.0、1499/279、222/222、819/581、59 OPEN五P0、core CLOSED。
+
+**领取13ce全库查询**：
+```json
+{"query_id":"15FF-R9-p2482-birth-palace-lucai-authorship-qing-epoch-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"092e777e5616eae2cff3ce10e4d6cd712ef12e39","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":7,"per_term_matching_files":{"909205":0,"P.2482":0,"P2482":0,"P2482Ve":0,"Pelliot chinois 2482":0,"Pel@2482":0,"推男女生宮法":0,"推男女生宫法":0,"關長龍":0,"关长龙":1,"敦煌本數術文獻輯校":0,"敦煌本数术文献辑校":1,"BN14427326":0,"廣濟陰陽百忌曆":0,"广济阴阳百忌历":0,"呂才":2,"吕才":0,"陳振孫":0,"陈振孙":0,"直齋書錄解題":3,"直斋书录解题":1,"1l9lm21xfewpb":0,"男女合婚大利月":0,"7460622642119589929":0},"hits":[{"path":"docs/research/TIANWEN-13ZM-WUXING-JINGJI-SOURCE-SHARD-R1.json","blob_sha":"19733047cc76707ec1c62fc2022006ac46ce73d1","terms":["直齋書錄解題"]},{"path":"docs/research/TIANWEN-13ZO-LUOLUZI-SOURCE-SHARD-R1.json","blob_sha":"d1b4e09b8d74517633b8517ba06bb4129aacb26f","terms":["直齋書錄解題"]},{"path":"docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-SOURCE-SHARD-R1.json","blob_sha":"dbbe350718fd8e704eb82c5f82781407a353e280","terms":["直斋书录解题"]},{"path":"docs/research/TIANWEN-14T-CHUOGENG-YUANHAI-SOURCE-SHARD-R1.json","blob_sha":"dd4bee57d7f5ef54f881d4e718aca6c30863bfaf","terms":["直齋書錄解題"]},{"path":"docs/research/TIANWEN-15CR-TANG-LUCAI-SONG-SHENKUO-SOURCE-SHARD-R1.json","blob_sha":"0ae169587dc52776f0254c3309e698e1f1e62596","terms":["呂才"]},{"path":"docs/research/TIANWEN-15CS-TANG-YINYANGSHU-JAPAN-SOURCE-SHARD-R1.json","blob_sha":"5f60f1fcdbcf86fe80b70fdc2b92e98eac5c37cc","terms":["呂才"]},{"path":"docs/research/TIANWEN-15CT-DUNHUANG-P3602-LUMING-SOURCE-SHARD-R1.json","blob_sha":"d32783dfe2a0d5b5c25145edc7cd27d2d0a2bbf4","terms":["关长龙","敦煌本数术文献辑校"]}],"truncated":false}
+```
+七命中分片均实际解析、blob核对；13ZM、13ZO、13ZX为《直斋书录解题》五行精纪、珞琭子、百中经条，14T为同卷后出印页，15CR为吕才旧新唐书传，15CS为李錚2020学位论文，15CT为关长龙禄命类目录。复用这些已登记对象，不把同一作品的新目标段或同目录另作新物件，未核P2482v原字。此次避免重复低收益P2482v访问，转有可读证据的游年规则。
+
+**1. 三名两别与女性算法转录异文。** 实读[京都大学人文科学研究所《五行大義》卷五转录](https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_05_g.html) l79–83，区分八卦游年与六甲行年（年立），通常六甲法男丙寅左行、女壬申右转；计算口诀男实年加二、女加一。实读[识典摘句](https://www.shidianguji.com/zh/mid-page/7671030435409150003) l8–13女性加六，不能无条件接受或推定六为古字。复用先前已检索的近现代排印物件[NLC511-023031404016947-25263《五行大義》二](https://commons.wikimedia.org/wiki/File:NLC511-023031404016947-25263_五行大義_二.pdf)，实际[PDF](https://upload.wikimedia.org/wikipedia/commons/9/9a/NLC511-023031404016947-25263_%E4%BA%94%E8%A1%8C%E5%A4%A7%E7%BE%A9_%E4%BA%8C.pdf)截图index46（印页108）直接见女以實年加一算、男加二算；index47（109）续文可读；index55（117）及48（110）为定位控制，不是目标字页。商務印書館排印页为后出物件，非隋代手稿；图像确认这一物件的“一”，不因多个电子转录同作一便视作独立古本多数票。[CADAL01025957转录](https://www.shidianguji.com/zh/book/CADAL01025957/chapter/1l3dfsii1g3s4) l114–120亦加一；该转录作“可通常用”，京都转录与NLC印页108则明确“非通常用”，语义相反，另列待核底本异文。CTEXT304056实际403，未读其全文；不声称已经完成古本校勘。若在完全相同的计数坐标下将加一替成加六，必相差5个计数槽；但原文实年定义、甲子旬始的算筹基准、左右计数含首规则仍需明确，不擅自把口诀形式化成项目小运规则。历史医疗与禳灾叙述不是实际诊疗依据。
+
+**2. 六旬条件起点的机械复算。** 同段引《孔子元辰經》，该引文明确为候病法，非通常用（上述异文另保留），不是作者署名孔子即可断为先秦的作品。JS生成60甲子数组，六旬首位索引0/10/20/30/40/50，男起=旬首+2、女起=旬首+8（零基索引）；各年龄若按前述男顺女逆作为比较候选，十岁=起点±9：
+
+|旬首|男起|女起|男十岁候选|女十岁候选|
+|---|---|---|---|---|
+|甲子|丙寅|壬申|乙亥|癸亥|
+|甲戌|丙子|壬午|乙酉|癸酉|
+|甲申|丙戌|壬辰|乙未|癸未|
+|甲午|丙申|壬寅|乙巳|癸巳|
+|甲辰|丙午|壬子|乙卯|癸卯|
+|甲寅|丙辰|壬戌|乙丑|癸丑|
+
+十二个起点12/12符合受读，后续十岁仅为条件化算术候选，不冒称十二个原书命例。固定丙寅/壬申仅与甲子旬两起点相符，其他五旬各不同。文中“若甲子旬”具体输入字段仍需医占语境的独立证据，不强认是出生年柱旬；亦不擅自替换现行BAZI小运候选。作为比较，[《五行精纪》论小运电子受读](https://asklingxi.com/books/wuxing-jingji/33-dayun/02-xiaoyun)与[《星学大成》卷三四库受读](https://zh.wikisource.org/zh-hans/星學大成_(四庫全書本)/卷03)检索见固定男一岁丙寅、女一岁壬申顺逆法；仅用于既有书目对照，未核本次目标古刻。不要将六旬条件法、固定起点法、时柱小运、紫微小限合并。
+
+**3. 八卦游年不是简单八年循环。** 京都转录及NLC p108明列男子一岁离、二坤、三兑、四乾、五坎、六艮、七震，八岁巽不受而转离、九坤、十兑；遇个位一若至坤则退离；女子起坎逆向，艮不受八、乾不受一均归坎。保留原文明确起点与跳转，不由十个年龄项推广完整120岁规则。实际读取已登记陈于柱2008年论文[第一页](https://doc.xuehai.net/be5a00d03a638eb80bc6829b5.html) l47–124与[第二页](https://doc.xuehai.net/be5a00d03a638eb80bc6829b5-2.html) l47–96，研究者说明八卦游年非简单等差，诸敦煌写本基本沿用五行大义所述机制但有脱讹；P.2830等原卷无明确年代题记，五代抄写期为研究推断，并非馆方明确抄写年。P.2830离组转录含81、107及次序疑点，未见原卷，不修字。该文另论多种爻变分类与交往出行等用途，此轮仅核前两页，不声称全文已读。[数字藏经洞P.2830](https://cave17.e-dunhuang.com/item/FRA.BNF.Pel%402830%40WX.Chs.html)仅检索摘要，机器解释排除作为古文原字依据；未取得敦煌目标图像。隋代作品传文、近代排印物件、五代候选写本与现代研究必须分层，不用同一“游年”术语证明直接传承。
+
+**NEXT及限制。** 请求15FF-R9-wuxing-dayi-younian-six-xun-age-variant-20261129 blob `f599c2a1f1e3eb205c99c9bc8ad6195b377f5d6d`（24词）与检查点、prepare单一QUERY pin原子提交。下一轮领取精确HEAD查重，复用此前五行大义纳音研究相关物件；优先核P.2830/P.3066可达原叶或独立校勘、年龄跳宫及六甲年立的具体例证，再对照唐宋禄命与子平小运/紫微小限，继续广度框架。不无限重试P2482v、S5553等阻塞物件；女性加一/六及可/非通常用的底本异文未最终裁定。R8大台账正式发布仍受阻，不新增正式来源准入或图谱改写，transmission_impact=NONE，1499/279、59 OPEN五P0、core CLOSED、不终验。
