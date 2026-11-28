@@ -2704,3 +2704,30 @@ HEAD `bd1ab56d399a2ed7386e487169f1f8549fc8bbbb`、tree `9ee6dea963639edce43749c6
 **3. 作品归属的竞争证据。** [《新唐书·艺文志》电子受读](https://keyalg.com/china-lishi/ls/xts/909.htm) 搜索节录为吕才名下广济阴阳百忌历一卷；[《容斋续笔》卷四识典](https://www.shidianguji.com/book/HY1565/chapter/1knzewc2gwiz3) 检索受读称吕才该书世多用之；宋史二卷目前由黄氏转引，非本轮宋史原叶。清代[《古今图书集成》经籍典460](https://zh.wikisource.org/zh-hans/钦定古今图书集成/理学汇编/经籍典/第460卷) 搜索节录转陈振孙质疑：吕才既曾批评世俗拘滞，何以又作此历。该条题二卷，不能把疑问当作证实伪书或从书名同一推卷本同一。此为后出转录的宋人异议，后续核《直斋书录解题》独立版及《通志》《崇文总目》卷数。作品身份、规则文字传承、特定实物、后人署名须分层。
 
 **NEXT及限制。** 请求15FF-R9-s5553-hyakki-reki-nine-palace-japan-transmission-20261129 blob `46a95ea68c7f706a187b62a64ce2fb83caf3a7e0`（24词）与检查点和prepare单一QUERY pin原子提交；下轮领取精确HEAD查询，优先查陈于柱对应59–73/178–182页、P.2482v物件与《直斋书录解题》收到文本；不重复请求已经失败的三个图片URL，若无免费可达原页转唐宋命宫/运限广度。此次无S.5553原叶、无1712日本抄本原页、无完整起宫公式、无924差异裁决；R8正式大台账发布仍受阻。无正式新来源准入、图谱改写或排盘变更，transmission_impact=NONE，1499/279、59 OPEN五P0、core CLOSED、不终验。
+
+
+### 13ce. P.2482v目录边界、吕才归属的宋清异议及三元起宫候选复算（2026-11-29）
+
+基线HEAD `29a2aeb59597f35842128465dbcaa52a3a65f1da`、tree `77318809428e130423dbf769baca00792422c3fe`。同会话复用R1/R2，六绑定6/6、视图5010字节、五P0全部复核。21 Actions初读15 success/6 in_progress；后实际领取精确HEAD [连续性run46182221165](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46182221165) job141094112433成功，62遗漏+9 R2测试，R8 PASS_PREPARED_NOT_PUBLISHED（四门禁PASS、候选请求STALE_CHECKPOINT）。正式1.1587.0、1499/279、222/222、819/581、59 OPEN五P0、core CLOSED。
+
+**领取13cd查询**：
+```json
+{"query_id":"15FF-R9-s5553-hyakki-reki-nine-palace-japan-transmission-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"46a95ea68c7f706a187b62a64ce2fb83caf3a7e0","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":1,"per_term_matching_files":{"1525718":1,"8637032":0,"100231680":0,"S.5553":0,"S5553":0,"Or.8210/S.5553":0,"F2F591253299423FBC52611D5C8CE676":0,"三元九宮行年":0,"三元九宫行年":0,"百忌暦":0,"百忌曆":0,"百忌历":0,"百忌歷":0,"土御門泰福":0,"1000307650000":0,"10.20730/100231680":0,"新雕陰陽廣濟百忌曆":0,"新雕阴阳广济百忌历":0,"推九宮鬼煞":0,"推九宫鬼煞":0,"陳于柱":0,"陈于柱":1,"黃正建":0,"黄正建":0},"hits":[{"path":"docs/research/TIANWEN-15CT-DUNHUANG-P3602-LUMING-SOURCE-SHARD-R1.json","blob_sha":"d32783dfe2a0d5b5c25145edc7cd27d2d0a2bbf4","terms":["陈于柱","1525718"]}],"truncated":false}
+```
+唯一命中分片15CT，blob实核d32783dfe2a0d5b5c25145edc7cd27d2d0a2bbf4、四条实际解析，EXT-TIANWEN-15CT-CHEN-2008-YOUNIAN及EXT-TIANWEN-15CT-CHEN-DUNHUANG-THESIS-TOC已登记同作者论文和学位论文目录；复用目录，不把新增目标页称为新独立来源，也不称已读论文全文。其余词零命中仅字面。
+
+**1. P.2482v身份及目标页边界。** [数字藏经洞P.2482](https://cave17.e-dunhuang.com/item/FRA.BNF.Pel%402482%40WX.Chs.html) l0–37实见编号与BnF藏地，页面年代待更新，正文标题为正面墓志及邈真赞，不是目标背面生宫法；排除l37以下机器生成文字作为古籍证据。[关长龙《敦煌本数术文献辑校》公开目录](https://www.dedao.cn/ebook/detail?id=ekM2z5Kexap9AKyJEz8DOYn6GNrV20KAay3dgbRXq1Qvlj7P5ZmoMkLB47y6ONAv)定位P2482Ve为九宫命类，与已登记陈于柱论文182–184页目录互证定位，未读取付费正文、未核背面目标原字。关氏分类还并列年命、支命、禽命、九宫命、星命等，不把现代编辑分类误作写本原篇名。[IDP P.2970目录](https://idp.bl.uk/references/PelliotChinois_II/?page=21)引用P.2482 recto1阴善雄墓志所记卒年937，仅是正面文书的事件年，不据此断定背面抄写年或两面同一手。[CiNii BN14427326](https://ci.nii.ac.jp/ncid/BN14427326)搜索目录另列P.2482正背活字本，未取得内容；仍留可达影印或排印候选，不冒称物理原卷。本轮没有可复算P2482Ve生宫公式，避免回填清代法。
+
+**2. 吕才书目署名争议的直接受读。** 实读[《直斋书录解题》四库传文卷12](https://zh.wikisource.org/zh-hans/直齋書錄解題_(四庫全書本)/卷12) l386–387，题《广济阴阳百忌历》二卷，陈振孙据吕才本人批评拘滞之论，判断假托及后加。区别宋人判断与四库夹注，未核宋刻原叶；[《新唐书》艺文志电子受读](https://keyalg.com/china-lishi/ls/xts/909.htm)一卷著录，卷数不一致不能直接证为同版增卷。13cd的黄氏日本《百忌历》与S.5553文字平行依然为候选；宋人怀疑署名不等于否定所有条文古老、否定实际传播或证明具体伪托时间。该卷l406–435也将五星书与三命书分别或合称著录，复用先前书目考据，不重新累计见证。
+
+**3. 清代辨论揭示术法移植的历史解释，与算术验证分开。** 实读[《协纪辨方书》卷36四库受读](https://zh.wikisource.org/zh-hans/欽定協紀辨方書_(四庫全書本)/全覽2) 检索所见男女合婚大利月条，及[识典目标条目](https://www.shidianguji.com/book/SK1619/chapter/1l9lm21xfewpb)搜索节录，编者将三元年九星入中宫、男女生年命宫及地理游年变卦合婚视为不同层的推衍，并质疑吕才署名、称合婚大利月有关法已奏准删除；属清代作者观点与政策记载，不当作唐宋真实发明过程，不评价实际婚配或占验。卷35[男女九宫](https://www.shidianguji.com/book/SK1619/chapter/1l9lm1lgei3hf) l8–28确认男新1/4/7逆，旧7/1/4逆，女5/2/8顺；1717改正说复用13cc。以现代[研究整理](https://lhttjdr.github.io/calendar/docs/folk/jiaqu) l436–444列1864甲子上元作比较锚，不作唐宋年代适用证据。JS对924、982、986重新计算，w(x)=((x−1)mod9+9)mod9+1；新男w(1−(y−1864))，旧男w(7−(y−1864))，女w(5+(y−1864))：
+
+|历日年|13cc收到男/女|清代改正候选回推|清代旧男候选回推|
+|---|---|---|---|
+|924|5/7|5/1|2/1|
+|982|7/5|1/5|7/5|
+|986|3/9|6/9|3/9|
+
+旧男+女锚对于982、986为4/4数字吻合；改正男在924为单项吻合，女仍不合，两套均不能解释全部三锚。仅为后出规则的机械回推对照，不证明敦煌采用清代三元体系、清代旧法源自某一敦煌底本或924为错字。前轮三锚差异保留；输入年界、元次、男女寄宫等需独立古文。现代网页另论翻卦配对，未核其明清通书原页，不据此编写正式规则或声称六十四对全部已证。
+
+**NEXT及限制。** 请求15FF-R9-p2482-birth-palace-lucai-authorship-qing-epoch-20261129 blob `092e777e5616eae2cff3ce10e4d6cd712ef12e39`（24词）与检查点和prepare单一QUERY pin原子提交。领取查重，P2482Ve/982/986及S5553原叶继续待证；避免反复低收益目录检索，下一工作单元转唐宋命理书中可公开核读的干支行年、游年八卦、命宫起法与后世子平/紫微之机制区别，优先复用15CT陈于柱研究及既登记古籍；不宣称已确定谱系。R8正式大台账仍受阻，无新正式来源准入或图谱/排盘变更，transmission_impact=NONE，1499/279、59 OPEN五P0、core CLOSED、不终验。
