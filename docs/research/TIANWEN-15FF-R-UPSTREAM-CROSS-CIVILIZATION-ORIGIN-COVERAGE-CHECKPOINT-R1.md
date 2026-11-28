@@ -2926,3 +2926,31 @@ HEAD `bd1ab56d399a2ed7386e487169f1f8549fc8bbbb`、tree `9ee6dea963639edce43749c6
 邱氏定局短句与14W生时干支取局存在可研究联系，但“取建寅之月”提示还可能有特殊配干或移位过程；不能直接译成现代时柱纳音，更不能当成现代命宫纳音。应另找其完整操作例、原图文字及上下文；[《捷览》定五行局诀现代转录](https://tianjihq.com/zh-CN/learn/books/ziwei-jielan/17) l33–39仅明言身命定后以命宫为主及遁甲纳音，未在这一个短段给出完整配干，勿据后世注解倒填古文。此回不推定邱氏与朝鲜本同源或谁传谁。
 
 **NEXT及边界。** 请求 `15FF-R9-qiu-harvard-witness-and-joseon-bureau-input-20261129` blob `235d048f52d7c91eabbf6376738d8152758748e8`（24词）与检查点、prepare单一QUERY pin原子提交。先领取完整查询，辨别HY5221/Harvard/CADAL是否既登记同物；若免费原页可达，核图及定局输入术语，否则保持未决，优先整体早期紫微五行局及安星、四柱由禄命到子平的缺口和南印度原图，不因近世注释滞留。未新增正式来源、未改图谱、产品不重开；transmission_impact=NONE；R8发布仍受阻，1.1587.0、1499/279、59 OPEN五P0、222/222、819/581、CLOSED不变，第一阶段不终验。
+
+
+### 13cl. 邱氏日局奇偶分組150格重放、星序自述及哈佛精抄本身份（2026-11-29）
+
+同会话基线 HEAD `594e29d65ac73463ea3e1f7e801abadabf1bea47`、tree `fc11963507273bbd1c47922f230da629d30896aa`，前轮R1/R2政策和六绑定不变；21 Actions中20 success、clean-training-system in_progress；[精确HEAD连续性run46184360411](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46184360411) job141100806500 success，62遗漏+9 R2测试；R8候选门禁仍PASS_PREPARED_NOT_PUBLISHED，query STALE_CHECKPOINT。五P0保留，正式1.1587.0、1499/279、222/222、819/581、59 OPEN、core CLOSED。
+
+**领取13ck全库查询**：精确日志JSON如下，五命中实际全部取回、JSON解析、blob SHA核对。
+```json
+{"query_id":"15FF-R9-qiu-harvard-witness-and-joseon-bureau-input-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"235d048f52d7c91eabbf6376738d8152758748e8","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":5,"per_term_matching_files":{"12202497":0,"TNC 5441 7227":0,"HY5221":0,"1l1cpr6nieuio":0,"271105":1,"GBZX0301013779":1,"邱邦士文集":1,"丘邦士文集":0,"邱維屏":1,"邱维屏":0,"五行日局解":1,"五行局數圖":0,"五行局数图":0,"得時納音":0,"得时纳音":0,"1lmoub3m820qa":1,"CADAL02116090":1,"KOL200200680":2,"古7300-10":1,"CNTS-00047968254":1,"KOL000000354":1,"癸卯":2,"定五行局訣":0,"定五行局诀":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["癸卯"]},{"path":"docs/research/TIANWEN-14U-NATAL-HISTORY-SOURCE-SHARD-R1.json","blob_sha":"fcf7a30bedafed3e485be2ab3618207f9f305313","terms":["KOL200200680","古7300-10"]},{"path":"docs/research/TIANWEN-14W-XUANSOU-FANG-SANCHE-SOURCE-SHARD-R1.json","blob_sha":"ffca6fec24176fb6f53b4e7d1f6d7036c91b133c","terms":["KOL200200680","CNTS-00047968254","KOL000000354"]},{"path":"docs/research/TIANWEN-15BW-QING-ZIWEI-TECHNICAL-WITNESSES-SOURCE-SHARD-R1.json","blob_sha":"b2699b45b7000ccd893faf06626d83298a916200","terms":["271105","GBZX0301013779","邱邦士文集","邱維屏","五行日局解","1lmoub3m820qa","CADAL02116090"]},{"path":"docs/research/TIANWEN-15CN-SONG-DONG-ZIPING-TAIYIN-SANMING-SOURCE-SHARD-R1.json","blob_sha":"b300d94c60032cfba9b9fdd6fce1e16d8c9e1d","terms":["癸卯"]}],"truncated":false}
+```
+根癸卯是明实录干支，15CN是叶德辉书目记录，均不是新紫微见证；14U/14W复用朝鲜物件，15BW复用1837 CADAL、1875 NLC，哈佛与HY编号无字面命中仍需版本/物件消歧。
+
+**1. 哈佛精抄本身份升级为具体书目候选，而非原叶核读。** 实读[Commons卷二杂著上具体文件页](https://commons.wikimedia.org/wiki/File:Harvard_drs_12202497_邱邦士文集_卷之二_雜著上.pdf) l122–157，转载馆目明确TNC 5441 7227、17卷12册、1736–1861估年、精抄本、九行二十字、潘安國印、2008缩微及2009电子复制，机构Alma ID 990081080000203941。文件41页30937164字节、页面记录SHA-1 051351a5b7f8de22673838e0142e8ac8e7430561（l239–257，**馆页声明值，非实际取回字节计算**）。这至少是精抄本线索，不能再用1837重刊身份代称；不是作者手稿或1736年确定抄本。机构[Alma](https://id.lib.harvard.edu/alma/990081080000203941/catalog)及[Curiosity](https://id.lib.harvard.edu/curiosity/chinese-rare-books/49-990081080000203941)均403，IIIF直开失败、container DNS失败，前轮PDF screenshot 400未核目标页，未取得新图像。馆目转述不是直接实物认定，保留与HY5221及CADAL底本关系未知；不重复试大PDF。
+
+**2. 五局生日函数可从邱氏正文奇偶分组重放，不止初一初二。** 实读[HY5221卷二](https://www.shidianguji.com/zh/book/HY5221/chapter/1l1cpr6nieuio) l329–381、398–414、432–441、465–475、493–508及[CADAL简体受读](https://www.shidianguji.com/book/CADAL02116090/chapter/1lmoub3m820qa) l330–390、408–424、441–451、475–520。两电子受读可能同一作品/相关底本，不计独立古物票。HY文字在水局奇偶段有脱落疑点，CADAL明列偶日起寅终丑再顺至辰。后续表格OCR混乱，未逐字校对150格原图。以两段文字的奇偶分组顺逆解释构造候选：
+|局|奇日首组|偶日首组|下一组位移|
+|---|---|---|---|
+|水2|丑|寅|+1|
+|木3|辰寅寅|丑巳卯|+2|
+|金4|亥丑子寅|辰寅巳卯|+2|
+|土5|午辰寅子寅|亥丑未巳卯|+2|
+|火6|酉亥丑戌子寅|午辰寅未巳卯|+2|
+
+子=0，d=1..30，i=floor((d−1)/2)，P为依局数及奇偶选择的首组，L=P长度，q=wrap(P[i mod L]+floor(i/L)*s)，s为上表位移。另一路独立算现代补数法 k=ceil(d/N),e=kN−d,z=wrap(1+k+(e为奇?−e:e))。实际JS比较五局全部30个生日，水30/30、木30/30、金30/30、土30/30、火30/30，共150/150零差异。首组与组移是依据传文规则作的解释性机械重建（不是150个原字核读），尤其金局/火局偶日分组须查图；未调用产品函数，亦不把与现代相合当作古本独立确认。与13ck联读：**给定局数后生日定位同构，定局对象不必同构，双星最终定位亦不必同构**。例如木三初八得卯这个中间点能与14W古盘相合，但古法再从卯顺三至巳太极，与现代直安卯不同。五局生日图的历史传承方向仍OPEN。
+
+**3. 邱氏对其他安星规则并非都有自述的理论解释。** CADAL受读l540–564在日局之后逐项讨论南北斗星序、禄存按年、文曲按时、辅弼按月，反复自述不知其理。可核三个局部位置关系的机械比较候选：现代紫微系天机−1、天同−5，相差−4（含首五位）；武曲−4、廉贞−8，相差−4；天府系天相+4、天梁+5（含首五/六），与其相邻表述相合。原文OCR“逆七”等方向和主体仍需核，不据此补全全部十四主星，也不称五局理论已解释其他安星。此为清代作者尝试解释既有排法而承认未知的技术史见证，不把解释动机定为创制源头。
+
+**NEXT及限制。** 新24词query `15FF-R9-qiu-manuscript-identity-and-parity-replay-20261129` blob `85d91762a3748713d204d76c0c648f868fa2ced2` 与检查点/prepare pin原子提交；领取结果并以具体书目ID查重，若无免费原图不再停留本专题，转明前紫微早期原叶、四柱禄命转子平及南印度区域证据。原图、取局语义、R8正式发布仍未完成；无正式新增登记、无新谱系边、未改核心，transmission_impact=NONE；1499/279、59 OPEN五P0、222/222、819/581、CLOSED及第一阶段未终验不变。
