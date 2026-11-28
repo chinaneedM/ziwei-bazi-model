@@ -2897,3 +2897,32 @@ HEAD `bd1ab56d399a2ed7386e487169f1f8549fc8bbbb`、tree `9ee6dea963639edce43749c6
 **3. 原图与版本边界。** [乾隆四年校刊《元史》卷54–58 SSID-12529814](https://upload.wikimedia.org/wikipedia/commons/f/f9/SSID-12529814_欽定元史_卷54-58.pdf) l574起可得有误OCR，find未精确定位；实际请求截图index20/21均400（38921591 bytes超限），索引为试探并非确认目标页，未核原叶。识典[NGJ卷54](https://www.shidianguji.com/zh/book/NGJ89241200000289314998/chapter/1lvwyc53zg5rm)搜索受读斗二度/秋误识与Wikisource斗三度有差；[另一NGJ](https://www.shidianguji.com/book/NGJ8924119990125431003/chapter/1lq09ztptlohe)检索为斗二，女二度六分二十八秒；[CADAL01027890](https://www.shidianguji.com/zh/book/CADAL01027890/chapter/1lb96fa738fmr)检索张十五度三十六分六秒。均为有OCR疑字的不同电子替身，未核各自原页，保留候选，不计独立物理见证票数。此轮表严格以Wikisource实际受读一组数字，未解决异文。若改斗三→二，仅相邻两宫宽各±1，不影响全周合计，故闭合不能证明每一入次字正确。[日本東方學會公开讲演稿](https://www.tohogakkai.com/22miya.honbun.pdf) l756–791列万氏两幅授时图为图14C，且讨论元历知识进入民间及书籍传播；截图index12实际Timeout，未目验图，不能把讲演稿中的图号当已获原图，也不能把万氏星命西来说当唐代实物证据。后出《古今图书集成》艺术典569[电子目录](https://wk.100ke.info/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第569卷)检索列校正授时过宫度图、命度图，作为可达原图候选；未核图或量天尺，避免继续低收益图像检索。未改变任何排盘数据。
 
 **NEXT及限制。** 请求15FF-R9-shoushi-mansion-width-closure-xingxue-charts-20261129 blob `8003fffe8a361ce03f2104ca2c33180cd690db87`（24词）与检查点和prepare单一QUERY pin原子提交。领取全库查重后若无可直接读取的免费目标图，结束本连续宫度专题，转回紫微/八字整体史纲、早期见证与跨语传承缺口（尤其紫微五行局、安星体系及南印度方图的早期实际物件）；不把外围天文专题替代两核心史纲，不无休止深挖同一数字。原叶、斗/女/张读数、卷二宫宽差、量天尺仍待证；R8大台账正式发布仍受阻，无新正式来源准入、图谱改写或排盘变更，transmission_impact=NONE，1499/279、59 OPEN五P0、core CLOSED、不终验。
+
+
+### 13ck. 朝鮮盤例定局入參重放與邱氏哈佛藏本補證入口（2026-11-29）
+
+新会话按R1/R2恢复基线 HEAD `b72dd9db6bc381cfb8a3671b8869a2137f2fa8ae`、tree `f4c8f1706022cf98eb3abf5652ce16c4b31f61ad`，六项恢复绑定6/6，视图5010字节，五P0全部复核；相关开放PR 0；21 Actions初核20 success/1 in_progress，精确HEAD[连续性run46183771484](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46183771484) job141098984872 success，62遗漏+9 R2测试；R8仍PASS_PREPARED_NOT_PUBLISHED，四项候选门禁PASS、候选query STALE_CHECKPOINT，不能计入正式语义状态。正式1.1587.0、1499来源/279片、Matrix222/222、图819/581、59 OPEN五P0、core CLOSED。启动中一次工具输出过宽且TextEncoder不可用导致一次投影重试，后按tree实际字节数及白名单复核，不将此当实际上下文容量测量。
+
+**1. 13cj查询回收，收束宫度专题。** 精确HEAD job上述日志实际返回：
+```json
+{"query_id":"15FF-R9-shoushi-mansion-width-closure-xingxue-charts-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"8003fffe8a361ce03f2104ca2c33180cd690db87","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":1,"per_term_matching_files":{"黃道十二次宿度":0,"黄道十二次宿度":0,"約二十八宿過宮度數歌":0,"約二十八宿過宫度數歌":0,"约二十八宿过宫度数歌":0,"1m1qptylc659u":0,"1kg7bbajotnhi":0,"303505":1,"216616":0,"SSID-12529814":0,"1lvwyc53zg5rm":0,"1lq09ztptlohe":0,"CADAL01027890":0,"1lb96fa738fmr":0,"欽天監校正授時過宮度圖":0,"钦天监校正授时过宫度图":0,"量天尺":0,"授時曆法黃道宿度過宮圖":0,"授時暦法黄道宿度過宮之圖":0,"22miya.honbun.pdf":0,"宮紀子":0,"宫纪子":0,"365.2575":0,"355.5":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["303505"]}],"truncated":false}
+```
+唯一命中根647条实际解析并核对：EXT-WIKISOURCE-YUANSHI-V54-SHOUSHI-QICE的related_urls指向CTEXT 303505，同卷气策旧受读证据，13cj扩目标不重复登记作品。零字面命中不等于语义缺席。卷二355.5、卷一约歌、授时全周365.2575之间的原图/异文仍未决；未获得足以提升原页等级的直接影像，依13cj NEXT暂收束该外围专题，不以未解决为理由无限延伸。
+
+**2. 同一真实旧盘按两体系完整入参比较（区别于此前固定局数的比较）。** 复读[14W](TIANWEN-14W-XUANSOU-ORIGINAL-AND-FANG-SANCHE-R1.md)已核玄藪p57–61、65与韩国国图乙亥字本古7300-10原盘[馆方影像](https://rm.nl.go.kr/imgs/images/000026/2021_dc_astro_math_28_i01.jpg)，本轮复用历史原页结论，并非新取原图。盘心壬子年七月初八己巳时。旧法以己巳纳音木、木三局初八取卯，含首顺三得巳太极、逆三得丑天库，旧图吻合。现代月时命宫法按盘面给定月7、时支巳=5（子=0），非闰月/换日历算：命=w(2+7−1−5)=卯；壬年五虎遁壬寅、顺一宫癸卯，癸卯金箔金=金四局；生日8，ceil(8/4)=2、补0，从寅含首数二至卯安紫微，天府w(4−3)=丑。JS实算得到癸卯、金、4、卯、丑，对比古法木、3、巳、丑。本轮未调用产品代码或现代日期转换，不称独立产品测试。
+
+| 输入/输出 | 14W已核旧盘 | 现行通行规则同一原始月时输入 |
+|---|---|---|
+| 定局纳音对象 | 生时己巳 | 命宫癸卯 |
+| 五行局 | 木三 | 金四 |
+| 生日 | 初八 | 初八 |
+| 紫微/太极 | 巳 | 卯 |
+| 天府/天库 | 丑 | 丑 |
+
+同一实例天府坐标巧合一致，不支持两法同一；固定木三局比较仍另有价值，但不等于完整同生日时排盘。该分离把“局数表相同”“取局输入相同”“安主星函数相同”作为三个待分别证成的历史问题。古盘实体印年及传承方向仍依14W、13br的限制，不上推1430，更不推定印度祖源。
+
+**3. 新数字替身候选与邱氏定局输入的训诂。** 先查既有检查点及紫微史纲，确认15BW/13br等早已登记CADAL02116090、1837/1875邱集及局数解释，不将重见旧文算新增。实读[识典HY5221卷二](https://www.shidianguji.com/zh/book/HY5221/chapter/1l1cpr6nieuio) l239–270、278–296、329–369，与[CADAL02116090卷二](https://www.shidianguji.com/book/CADAL02116090/chapter/1lmoub3m820qa) l243–274、284–304、330–381相合：先说建寅之月纳音及生时纳音，再说寅申为界与局数起点。HY电子读“木三”较CADAL OCR“木二”顺上下文，但未目验字形；不得将电子异文当底本异文。图像点击Timeout，两个书籍直入口404。新找到[Harvard drs 12202497卷二杂著上PDF](https://upload.wikimedia.org/wikipedia/commons/6/62/Harvard_drs_12202497_%E9%82%B1%E9%82%A6%E5%A3%AB%E6%96%87%E9%9B%86_%E5%8D%B7%E4%B9%8B%E4%BA%8C_%E9%9B%9C%E8%91%97%E4%B8%8A.pdf) l556–565提取同段，l568–585描述局数图；两次截图index9/10均400（30937164 bytes），不是目标页已核；实际目标页待定位。另[NLC271105卷二](https://upload.wikimedia.org/wikipedia/commons/4/42/NLC892-GBZX0301013779-271105_%E9%82%B1%E9%82%A6%E5%A3%AB%E6%96%87%E9%9B%86_%E5%8D%81%E5%85%AB%E5%8D%B7_%E7%AC%AC2%E5%86%8A.pdf) l232–236提取，index0/5截图400(34477577 bytes)，仍未目验。Harvard同系列[卷七至八Commons书目](https://commons.wikimedia.org/wiki/File:Harvard_drs_12202497_%E9%82%B1%E9%82%A6%E5%A3%AB%E6%96%87%E9%9B%86_%E5%8D%B7%E4%B9%8B%E4%B8%83%E8%87%B3%E5%85%AB_%E5%BA%8F.pdf)载17卷12册、TNC 5441 7227、1736–1861宽年代及[机构IIIF入口](https://iiif.lib.harvard.edu/manifests/view/drs:12202497)，不是该具体目标页的刊年，哈佛与HY5221是否同物、版本是否同1837重刊仍待核；不得独立计票或称清初原稿。仅为待查重候选定位。
+
+邱氏定局短句与14W生时干支取局存在可研究联系，但“取建寅之月”提示还可能有特殊配干或移位过程；不能直接译成现代时柱纳音，更不能当成现代命宫纳音。应另找其完整操作例、原图文字及上下文；[《捷览》定五行局诀现代转录](https://tianjihq.com/zh-CN/learn/books/ziwei-jielan/17) l33–39仅明言身命定后以命宫为主及遁甲纳音，未在这一个短段给出完整配干，勿据后世注解倒填古文。此回不推定邱氏与朝鲜本同源或谁传谁。
+
+**NEXT及边界。** 请求 `15FF-R9-qiu-harvard-witness-and-joseon-bureau-input-20261129` blob `235d048f52d7c91eabbf6376738d8152758748e8`（24词）与检查点、prepare单一QUERY pin原子提交。先领取完整查询，辨别HY5221/Harvard/CADAL是否既登记同物；若免费原页可达，核图及定局输入术语，否则保持未决，优先整体早期紫微五行局及安星、四柱由禄命到子平的缺口和南印度原图，不因近世注释滞留。未新增正式来源、未改图谱、产品不重开；transmission_impact=NONE；R8发布仍受阻，1.1587.0、1499/279、59 OPEN五P0、222/222、819/581、CLOSED不变，第一阶段不终验。
