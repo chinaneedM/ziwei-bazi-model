@@ -29,7 +29,7 @@ PINS = {
     SHARD: "9c11f0d0b4229ca899526b9e8b9dd9b21e6a5e9d",
     # The new literal query keeps the same pre-admission checkpoint and manifest.
     # Its evidence is not used to broaden the six-source R8 transaction.
-    QUERY: "ce64d88d238e6c54e58bc0a0f53b3018e592a748",
+    QUERY: "33cf6ea62614ff4a75a6a7ec3d5de3153d1409ca",
 }
 VERSION = "1.1588.0"
 CP = "TW-CHECKPOINT-15FF-R8-REGIONAL-CROSS-CIVILIZATION-ADMISSION-20261127"
