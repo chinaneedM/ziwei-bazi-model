@@ -19,3 +19,7 @@
 [固定九条候选分片](TIANWEN-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-SOURCE-SHARD-R1.json)：3条馆目、2条受读/近代印页文字、4条现代学术摘要/公开注释索引。实际1936印页已经目验但未独立保存页图哈希；所有physical_glyph_authority=false，独立古代证人增量0、谱系边增量0、术式裁决增量0。未获1555/1647/朝鲜目标叶及论文全文，保留未决。研究记录：[刘玉](TIANWEN-15FF-R10-LIU-YU-YINUEBIAN-DAY-MASTER-ATTRIBUTION-R1.md)、[朱弁及学术争论](TIANWEN-15FF-R10-ZHU-BIAN-LUOLUZI-AND-ZIPING-HISTORIOGRAPHY-R1.md)、[朝鲜格局证据](TIANWEN-15FF-R10-JOSEON-YUANYUAN-PATTERN-STRUCTURE-EVIDENCE-R1.md)。
 
 **PREPARED_NOT_PUBLISHED**：固定候选blob 7098d26c6f64b24cbb9e531905a1673ce0397285；预检在真实checkout重放四轮完整查重（包括预期命中路径及词项），比对历史台账、现行视图、旧G893门禁。成功后才能另行原子发布，目标1519来源/282片、1021检查点、1.1590.0，五P0/59项未决不变。后续不再扩充同题目录，转宋元命例实际机械证据（已有14U/15CG原图、1600明刊的〈继善篇〉与〈宝法〉），兼顾紫微早期规则独立研究。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R10: bounded admission of nine records after four full registry scans and identity review: three catalog records, two received/modern print readings, four modern scholarship indices. Existing Joseon catalog and translation reused. No ancient glyph authority, independent ancient witness, lineage edge or new algorithm ruling. 1519 sources/282 shards, 59 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no final breadth acceptance.

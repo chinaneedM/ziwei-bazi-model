@@ -890,3 +890,8 @@ CiNii BA61461510著录1955.8香港实学书店，另有大阪大学伊地智文�
 ### 15FF-R9｜朱思本星命分类的书目和受读证据
 
 [考据记录](research/TIANWEN-15FF-R9-ZHU-SIBEN-COPY-CATALOG-ACCESSION-ADDENDUM-R1.md)；五星与三命输入区分，原叶、日主机制及传承关系仍未定。四馆目一受读，非五份独立古代证言。
+
+
+### 15FF-R10｜早期子平归属与格局文献
+
+[有限准入记录](research/TIANWEN-15FF-R10-BOUNDED-ADMISSION-RECEIPT-R1.md)；刘玉、朱弁传本与现代史学争论分层，朝鲜目录复用，目标原叶和具体术法传承仍待证。

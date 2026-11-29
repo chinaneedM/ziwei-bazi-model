@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "61f2707d72b96be800c568725404763ab0039e00",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "88c60543d36a13918e819cb32592d0f6a75e6e78",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "98ecd00aec8d20aed5d0acf81b76eaf78127eb06",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "9e009d423994a18536e73168875224fa98e52191",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "40b95263cb4bf7d7e8d1ed1581eb744c8278ccb7",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "f61fe51d6f6beacf14d75482ffa691d90b84c570",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1589.0",
+  "state_version": "1.1590.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,29 +23,29 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 863,
-    "total_sources": 1510,
-    "shards": 281,
+    "extension_sources": 872,
+    "total_sources": 1519,
+    "shards": 282,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 59,
     "p0": 5
   },
   "phase": "BREADTH_FIRST_TWO_SYSTEM_HISTORICAL_FRAMEWORK_R1",
-  "next_deliverable": "15FF-R10：优先清理既有宋元禄命—子平候选，按年干/日干、年月日时及月令/运法独立取证；朱思本宛委与适园目标原叶及版本关系保留OPEN；不因电子受读推定直接传承。五P0及TW-OPEN-0059保留，不终验。",
+  "next_deliverable": "15FF-R11：优先宋元实际命例年干/日干参照、1600明刊月令与格局取用原文及早期紫微术式证据，不继续重复同题馆目；保留朱弁/刘玉/朝鲜未获原叶、五P0及TW-OPEN-0059，不终验。",
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R9-ZHU-SIBEN-ADMISSION-20261129",
+    "id": "TW-CHECKPOINT-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-ADMISSION-20261129",
     "evidence_refs": [
-      "docs/research/TIANWEN-15FF-R9-ZHU-SIBEN-COPY-CATALOG-ACCESSION-ADDENDUM-R1.md",
-      "docs/research/TIANWEN-15FF-R9-ZHU-SIBEN-SOURCE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R10-BOUNDED-ADMISSION-RECEIPT-R1.md",
+      "docs/research/TIANWEN-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-SOURCE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3284,
-    "text": "13CU CURRENT ACTION 15FF-R9: bounded Zhu Siben admission of four catalog records and one received text after two full-registry 24-term zero-hit scans and catalog/copy identity review. Five scoped records, no independent ancient witness increment, no original glyph adjudication or lineage edge. The ongoing 13CU research-family prefix remains unchanged to preserve G893 action compatibility. 1510 sources/281 shards, 59 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no final breadth acceptance.",
+    "index": 3285,
+    "text": "13CU CURRENT ACTION 15FF-R10: bounded admission of nine records after four full registry scans and identity review: three catalog records, two received/modern print readings, four modern scholarship indices. Existing Joseon catalog and translation reused. No ancient glyph authority, independent ancient witness, lineage edge or new algorithm ruling. 1519 sources/282 shards, 59 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no final breadth acceptance.",
     "truncated": false
   },
   "p0": [
