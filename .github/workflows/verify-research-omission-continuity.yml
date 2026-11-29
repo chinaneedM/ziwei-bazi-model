@@ -26,6 +26,7 @@ on:
       - scripts/prepare-tianwen-r8-admission.py
       - scripts/prepare-tianwen-r9-zhu-siben-admission.py
       - scripts/prepare-tianwen-r10-admission.py
+      - scripts/prepare-tianwen-r11-case-evidence-revision.py
       - docs/research/TIANWEN-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-SOURCE-SHARD-R1.json
       - docs/research/TIANWEN-15FF-R10-BOUNDED-ADMISSION-RECEIPT-R1.md
       - docs/research/TIANWEN-15FF-R9-ZHU-SIBEN-SOURCE-SHARD-R1.json
@@ -65,3 +66,6 @@ jobs:
           python scripts/project-context-r2.py verify
           python scripts/project-context-r2.py request
           python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
+
+      - name: Preflight pinned R11 case evidence scope revision (read only)
+        run: python scripts/prepare-tianwen-r11-case-evidence-revision.py
