@@ -842,3 +842,20 @@ CiNii BB26426235著录1979.7台南西北出版社及琉球大学馆藏，母丛�
 ### 15FF-R8｜跨文明上游候选的有限准入（2026-11-29）
 
 [检查点§11及13cu](research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md)及[六来源分片](research/TIANWEN-15FF-R8-REGIONAL-AND-CROSS-CIVILIZATION-SOURCE-SHARD-R1.json)：Iyer1885与EAP1294/2/33仅馆目；Thomann2008仅书目及反向假说归属；Greenbaum/Jones2017、Jones2026、Mak2013为现代研究。四装框同一纸草，非四独立物证；497图式年代及印度星占定年仍有争议。1505来源/280分片；无直传边，紫微/子平独立，59未决五P0、核心CLOSED，不终验。13cs/13ct朱思本候选尚未查重及正式准入。
+
+
+### 15FF-R11｜早期紫微三类技术传统的史纲收束（2026-11-29）
+
+在广度优先阶段，将已登记、已有原页支点的三类紫微技术传统按操作机制并置，不用书名或星曜名称强行建立直系传承：
+
+| 技术传统与见证 | 安命及局数控制 | 核心起星及运限 | 仍缺的证据 |
+|---|---|---|---|
+| 朝鲜乙亥字《紫微数》古7300-10／《玄藪》貴456 | 玄藪p57生时支阴阳配男女，疑注保留；p58时柱纳音定局 | p58–59生日查起点，太极与天库双向数；p61天数按局宫阴阳，地数反向 | 乙亥字本对应篇叶、印年、玄藪抄年、1430／1441短题实物链接 |
+| 1581《捷览》／南阳堂《全书》十四主星相关传统 | 南阳堂原页寅起正月顺数、逆时安命；命宫干支定局为相关受读及现代实现机制 | 捷览受读五行局加生日定位紫府；现行大限生年干阴阳配男女 | 1581目标安星诀及局图原刻、南阳堂确年及各书实际传承 |
+| 1607收录《续道藏》三卷十八飞星 | 子起正月逆数安天杖、以杖宫标时顺到卯安命；安身另用生日步距 | 未起子顺至出生年支安紫微；星群另成体系 | 1445题年作用域、早期照胆经实物、阴阳异文与运限详细裁决 |
+
+证据以[14W玄藪原页](research/TIANWEN-14W-XUANSOU-ORIGINAL-AND-FANG-SANCHE-R1.md)、[14I续道藏原页](research/TIANWEN-14I-XUDAOZANG-ZIWEI-ORIGINAL-LEAVES-R1.md)、[15AM紫微起星](research/TIANWEN-15AM-JIELAN-FIVE-BUREAU-BIRTHDAY-VS-XUDAOZANG-YEAR-BRANCH-ZIWEI-R1.md)、[15AT安命身四轴](research/TIANWEN-15AT-XUDAOZANG-VS-NANYANGTANG-MINGSHEN-POLARITY-AND-LIMIT-MECHANICAL-AXES-R1.md)、[15AU跨书安命](research/TIANWEN-15AU-YUANHAI1600-XUDAOZANG1607-CROSS-SYSTEM-ANMING-MECHANICAL-BRIDGE-R1.md)为基础；既有1600渊海与1607续道藏同形安命的144/144组合不是新增成果。R11的新机械证据导航：[双星动态轴146组](research/TIANWEN-15FF-R11-XUANSOU-DYNAMIC-REFLECTION-AXIS-R1.md)、[六类化曜与十曜循环](research/TIANWEN-15FF-R11-XUANSOU-SIX-LABELS-TEN-STEM-YAO-CROSSWALK-R1.md)、[命宫与大小运方向576组](research/TIANWEN-15FF-R11-XUANSOU-MING-TIAN-DI-DIRECTION-R1.md)。其中受传表的四个水局日期及凤、相等字形歧义仍未决；条件式数学重放不替代原字校勘，不推断术数效验、优劣或传承方向。
+
+**TW-OPEN-0012照胆经实物恢复的新候选入口。** 已读[14J既有战后馆藏分流记录](research/TIANWEN-14J-BEIJING-4757-POSTWAR-HOLDING-ROUTES-R1.md)与当前权威ledger该项完整history，2019中国科学报及傅斯年图书馆／中科院路径已研究，不能重复计作新发现。本次查得河野貴美子〈北京人文科學研究所における蔵書形成と中國古典學〉，[日本中国学会公开论文PDF](https://nippon-chugoku-gakkai.org/wp-content/uploads/2024/06/74015%E6%B2%B3%E9%87%8E%E6%B0%8F.pdf)，实际渲染PDF索引0的封面核作者、会报第74集、2022年10月8日发行为实见；提取层注14（l569）提及1932–1934年度拟购书目录及日本国立公文书馆亚洲历史资料中心档案「北京圖書館關係雑件第一巻」。提取层存在明显年代OCR错读与重复段，尝试截图索引17/18失败，注14仅作待核档案定位线索，不声称该档案含4757或完成档案检索。此候选尚未全库查重，不能正式准入，不能提高古籍原叶等级。下一步查旧目录中的4757号是否可与购书登记/旧藏印记或现代目录对接；目前不增加历史证人或传承边，TW-OPEN-0012保持OPEN。
+
+基线 02ea85dd97c08102104b2d2b4198ada200c13f88 / tree cf291fa7df7471d58b2a8091d81e76e240607f75，六权威绑定不变；20项Actions中19通过、主CI run46251232328运行。史纲前向增补，非新正式来源准入或权威语义状态裁决；1519来源/282片、59 OPEN五P0、222/222、819/581、core CLOSED，不终验。下一步优先明初独立可断代正文和早期版本实际原叶，若无免费可访问路径，转其他主要历史缺口，不重复已经完成的局部数学演算。
