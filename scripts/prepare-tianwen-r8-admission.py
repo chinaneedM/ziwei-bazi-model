@@ -46,13 +46,13 @@ BOUNDARY = (" R8: rounds 6-8 full 280-file/1499-record literal queries passed; s
             "sources admitted atomically. P.Berl.9825 four frames are one artifact; Jones pp35-36 rechecked, Mak HSSA received "
             "text only. No ancient square-chart glyph, original Sanskrit glyph or direct-lineage adjudication. "
             "13cs/13ct Zhu Siben candidate terms remain unqueried and unregistered.")
-NAV = ("\\n\\n### 15FF-R8｜跨文明上游候选的有限准入（2026-11-29）\\n\\n"
+NAV = ("\n\n### 15FF-R8｜跨文明上游候选的有限准入（2026-11-29）\n\n"
        "[检查点§11及13cu](research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md)及"
        "[六来源分片](research/TIANWEN-15FF-R8-REGIONAL-AND-CROSS-CIVILIZATION-SOURCE-SHARD-R1.json)："
        "Iyer1885与EAP1294/2/33仅馆目；Thomann2008仅书目及反向假说归属；"
        "Greenbaum/Jones2017、Jones2026、Mak2013为现代研究。四装框同一纸草，非四独立物证；"
        "497图式年代及印度星占定年仍有争议。1505来源/280分片；无直传边，紫微/子平独立，"
-       "59未决五P0、核心CLOSED，不终验。13cs/13ct朱思本候选尚未查重及正式准入。\\n")
+       "59未决五P0、核心CLOSED，不终验。13cs/13ct朱思本候选尚未查重及正式准入。\n")
 
 def need(ok, message):
     if not ok:
@@ -131,11 +131,11 @@ def prepare(root: Path):
     # This sentence appears only in prepared replacement files, never the live
     # checkpoint until the complete transaction is actually published.
     replacement[BATCH] = (root / BATCH).read_bytes() + (
-        "\\n\\n### 13cu. R8六来源原子准入与大型台账发布通道修复（2026-11-29）\\n\\n"
+        "\n\n### 13cu. R8六来源原子准入与大型台账发布通道修复（2026-11-29）\n\n"
         "R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280；state 1.1588.0。"
         "此前PENDING及连接器大对象传输失败记录全部保留为历史，不再把Contents API/单次create_blob作为发布通道。"
         "通过GitHub Actions受限发布任务在checkout内重放既有门禁，单一提交写入七个权威/派生文件；随后触发精确HEAD连续性复核。"
-        "Matrix222/222、图819/581、59未决五P0、CLOSED不变；transmission_impact=NONE，不终验。\\n"
+        "Matrix222/222、图819/581、59未决五P0、CLOSED不变；transmission_impact=NONE，不终验。\n"
     ).encode("utf-8")
     for p in (OUTLINE, ATLAS):
         replacement[p] = (root / p).read_bytes() + NAV.encode("utf-8")
