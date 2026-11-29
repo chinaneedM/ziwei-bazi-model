@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "9e009d423994a18536e73168875224fa98e52191",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "40b95263cb4bf7d7e8d1ed1581eb744c8278ccb7",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "9805aa60972ee04718d649f1ab28b04fafae5319",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "8bec432fcc96279784ec1815cef6de2b2319052a",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "f61fe51d6f6beacf14d75482ffa691d90b84c570",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1590.0",
+  "state_version": "1.1591.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -28,24 +28,23 @@
     "shards": 282,
     "graph_nodes": 819,
     "graph_edges": 581,
-    "open_issues": 59,
+    "open_issues": 60,
     "p0": 5
   },
   "phase": "BREADTH_FIRST_TWO_SYSTEM_HISTORICAL_FRAMEWORK_R1",
-  "next_deliverable": "15FF-R11：优先宋元实际命例年干/日干参照、1600明刊月令与格局取用原文及早期紫微术式证据，不继续重复同题馆目；保留朱弁/刘玉/朝鲜未获原叶、五P0及TW-OPEN-0059，不终验。",
+  "next_deliverable": "15FF-R11：优先核明刊〈论征太岁〉目标叶、保留乙丑与己丑校勘候选及木局未决；继续宋元命例与早期紫微术式、五P0和TW-OPEN-0059；不终验。",
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-ADMISSION-20261129",
+    "id": "TW-CHECKPOINT-15FF-R11-MING-CASE-RISK-20261129",
     "evidence_refs": [
-      "docs/research/TIANWEN-15FF-R10-BOUNDED-ADMISSION-RECEIPT-R1.md",
-      "docs/research/TIANWEN-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-SOURCE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-YUANHAI-MONTH-COMMAND-PATTERN-CONSTRAINTS-R1.md",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3285,
-    "text": "13CU CURRENT ACTION 15FF-R10: bounded admission of nine records after four full registry scans and identity review: three catalog records, two received/modern print readings, four modern scholarship indices. Existing Joseon catalog and translation reused. No ancient glyph authority, independent ancient witness, lineage edge or new algorithm ruling. 1519 sources/282 shards, 59 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no final breadth acceptance.",
+    "index": 3286,
+    "text": "13CU CURRENT ACTION 15FF-R11: register Ming annual-luck case textual and arithmetic discrepancy; retain Republican printed reading and unproved Ji-Chou emendation; 1519 sources/282 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no new rule or lineage, no final breadth acceptance.",
     "truncated": false
   },
   "p0": [
