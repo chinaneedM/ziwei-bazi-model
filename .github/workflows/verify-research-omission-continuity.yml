@@ -20,6 +20,7 @@ on:
       - docs/TIANWEN-ZIWEI-HISTORICAL-OUTLINE-R1.md
       - docs/TIANWEN-DUAL-HISTORY-COVERAGE-ATLAS-R1.md
       - docs/operations/TIANWEN-R8-PUBLISH-REQUEST-20261129.json
+      - docs/operations/TIANWEN-R8-PREFIX-REPAIR-REQUEST-20261129.json
       - tests/test_project_context_r2.py
       - scripts/verify-research-omission-risk-ledger-r1.py
       - tests/test_research_omission_risk_ledger_r1.py
@@ -48,22 +49,21 @@ jobs:
           python scripts/project-context-r2.py request
           python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
 
-  # One-shot publisher for the already-reviewed R8 transaction. The only
-  # write-enabled job requires an immutable request file, exact branch and
-  # exact commit message, and a successful read-only verify job.
-  publish-r8:
+  # Fixed, one-shot repair of the already-published R8 prefix mismatch.
+  # No new sources, historical decisions, or general-purpose write interface.
+  repair-r8-prefix:
     if: >-
       github.event_name == 'push' &&
       github.ref == 'refs/heads/agent/fusion-chart-core-r1-20260822' &&
-      github.event.head_commit.message == 'ops(tianwen): publish R8 admission'
+      github.event.head_commit.message == 'ops(tianwen): reconcile R8 P0 prefix'
     needs: verify
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
+    permissions:
+      contents: write
     concurrency:
       group: tianwen-r8-atomic-publication
       cancel-in-progress: false
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -72,85 +72,64 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validate immutable one-shot request and exact parent
+      - name: Reconcile only the existing G893 action prefix and derived view
         run: |
           set -euo pipefail
           python - <<'PY'
-          import json, os, subprocess
+          import copy, hashlib, json, os, runpy, subprocess
           from pathlib import Path
-          request_path = Path("docs/operations/TIANWEN-R8-PUBLISH-REQUEST-20261129.json")
-          request = json.loads(request_path.read_text(encoding="utf-8"))
+          path = "docs/operations/TIANWEN-R8-PREFIX-REPAIR-REQUEST-20261129.json"
+          request = json.loads(Path(path).read_text(encoding="utf-8"))
           head = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
           parent = subprocess.check_output(["git", "rev-parse", "HEAD^"], text=True).strip()
-          changed = subprocess.check_output(
-              ["git", "diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD"],
-              text=True).splitlines()
-          assert os.environ["GITHUB_SHA"] == head, "checkout is not the triggering commit"
-          assert request["schema"] == "TIANWEN-R8-ATOMIC-PUBLISH-REQUEST-R1"
-          assert request["transaction"] == "R8_SIX_SOURCE_ADMISSION_ONLY"
-          assert request["target_branch"] == "agent/fusion-chart-core-r1-20260822"
-          assert request["expected_parent_sha"] == parent, "request parent lease mismatch"
-          assert changed == [str(request_path)], f"unexpected request commit paths: {changed}"
-          assert request["expected_state_version"] == "1.1587.0"
-          assert request["state_blob_sha"] == "702e82b65ecf87c01b2d52363272ca64802c0783"
-          assert request["ledger_blob_sha"] == "5453fef89e6e3173337043381b9d5e35010fc1c1"
-          assert request["extensions_manifest_blob_sha"] == "46a75cadb4940cf265fb302f0e911fa646d50253"
-          assert request["external_registry_blob_sha"] == "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60"
-          assert request["matrix_blob_sha"] == "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17"
-          assert request["genealogy_graph_blob_sha"] == "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
-          assert request["r8_shard_blob_sha"] == "9c11f0d0b4229ca899526b9e8b9dd9b21e6a5e9d"
-          assert request["registry_query_blob_sha"] == "f222a3ec416d9871aed2b625125d86ea3905cd78"
-          print(json.dumps({"status": "REQUEST_VALIDATED", "head": head, "parent": parent}))
+          changed = subprocess.check_output(["git", "diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD"], text=True).splitlines()
+          assert head == os.environ["GITHUB_SHA"] and changed == [path]
+          assert request == {"schema":"TIANWEN-R8-PREFIX-REPAIR-R1","expected_parent_sha":parent,"issue":"TW-OPEN-0005","old_prefix":"13ZZ","new_prefix":"13CU"}
+          ctx = runpy.run_path("scripts/project-context-r2.py")
+          verifier = runpy.run_path("scripts/verify-research-omission-risk-ledger-r1.py")
+          pins = {
+              "state":"0941556eb2e9831152f827f18bc0a862b9e42778",
+              "ledger":"e5161b4b6186482ed97486cba68b3fc52fbb2a3b",
+              "manifest":"edb1a455670af504c42087d065743a28e3cbc7a9",
+              "root":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+              "matrix":"5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+              "graph":"5ef9ca3e5507df6ea4250453cf7f663b3d2137cc",
+          }
+          raw = {k:Path(p).read_bytes() for k,p in ctx["PATHS"].items()}
+          assert {k:ctx["blob_sha"](v) for k,v in raw.items()} == pins
+          data = {k:json.loads(v) for k,v in raw.items()}
+          old = copy.deepcopy(data["ledger"])
+          ledger = data["ledger"]
+          state = data["state"]
+          assert state["schema_version"] == ledger["binding"]["reviewed_state_version"] == "1.1588.0"
+          assert state["historical_audit"]["current_focus"][-1].split()[0] == ledger["binding"]["latest_research_focus_prefix"] == "13CU"
+          issue = next(x for x in ledger["issues"] if x["id"] == "TW-OPEN-0005")
+          assert issue["priority"] == "P0" and issue["status"] == "OPEN"
+          previous = issue["next_action"]
+          assert previous.startswith("13ZZ CURRENT ACTION:")
+          issue["next_action"] = "13CU" + previous[4:]
+          issue["history"].append({"event":"ISSUE_REVISION","revision_id":"TW-OPEN-0005-13CU-R8-PREFIX-COMPATIBILITY-20261129","date":"2026-11-29","changed_fields":["next_action"],"previous_next_action":previous,"reason":"R8 changed the global rolling prefix but omitted the G893 next-action compatibility update. Only the four-character prefix is corrected; all source, numerical, scope and OPEN/P0 semantics are unchanged.","evidence_refs":["docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",path]})
+          assert issue["next_action"][4:] == previous[4:]
+          verifier["check_forward_only"](old, ledger)
+          restored = copy.deepcopy(ledger)
+          r = next(x for x in restored["issues"] if x["id"] == "TW-OPEN-0005")
+          r["next_action"] = previous
+          r["history"].pop()
+          assert restored == old, "unexpected ledger alteration"
+          raw["ledger"] = json.dumps(ledger,ensure_ascii=False,separators=(",",":")).encode("utf-8")
+          bindings = {p:ctx["blob_sha"](raw[k]) for k,p in ctx["PATHS"].items()}
+          view = ctx["encode"](ctx["project"](data,bindings))
+          Path(ctx["PATHS"]["ledger"]).write_bytes(raw["ledger"])
+          Path(ctx["VIEW"]).write_bytes(view)
+          print(json.dumps({"status":"PREPARED_PREFIX_ONLY","ledger_sha":bindings[ctx["PATHS"]["ledger"]],"view_sha":ctx["blob_sha"](view),"issue_count":len(ledger["issues"]),"checkpoint_count":len(ledger["checkpoint_log"])}))
           PY
-      - name: Prepare exact R8 transaction outside the checkout
-        run: |
-          set -euo pipefail
-          python scripts/prepare-tianwen-r8-admission.py --output-dir "$RUNNER_TEMP/tianwen-r8-admission"
-      - name: Apply only the seven prepared replacements
-        run: |
-          set -euo pipefail
-          python - <<'PY'
-          from pathlib import Path
-          import shutil, hashlib, json
-          source = Path(__import__("os").environ["RUNNER_TEMP"]) / "tianwen-r8-admission"
-          paths = [
-              "docs/PROJECT-CURRENT-STATE-R1.json",
-              "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json",
-              "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json",
-              "docs/PROJECT-RECOVERY-VIEW-R2.json",
-              "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
-              "docs/TIANWEN-ZIWEI-HISTORICAL-OUTLINE-R1.md",
-              "docs/TIANWEN-DUAL-HISTORY-COVERAGE-ATLAS-R1.md",
-          ]
-          report = {}
-          for relative in paths:
-              src = source / relative
-              dst = Path(relative)
-              raw = src.read_bytes()
-              assert len(raw) <= 5_000_000, f"unexpected oversized replacement: {relative}"
-              dst.parent.mkdir(parents=True, exist_ok=True)
-              shutil.copyfile(src, dst)
-              report[relative] = {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
-          assert len(paths) == 7
-          print(json.dumps(report, ensure_ascii=False, separators=(",", ":")))
-          PY
-      - name: Commit the complete R8 transaction locally
-        run: |
-          set -euo pipefail
-          git add -- \
-            docs/PROJECT-CURRENT-STATE-R1.json \
-            docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json \
-            docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json \
-            docs/PROJECT-RECOVERY-VIEW-R2.json \
-            docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md \
-            docs/TIANWEN-ZIWEI-HISTORICAL-OUTLINE-R1.md \
-            docs/TIANWEN-DUAL-HISTORY-COVERAGE-ATLAS-R1.md
+          git add -- docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json docs/PROJECT-RECOVERY-VIEW-R2.json
           git diff --cached --check
-          git diff --cached --stat
+          test "$(git diff --cached --name-only | wc -l)" -eq 2
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "docs(tianwen): publish R8 six-source admission transaction"
-      - name: Verify the exact prepared commit before publication
+          git commit -m "fix(tianwen): reconcile G893 action prefix after R8 admission"
+      - name: Verify candidate and directly replay the failed historical gates
         run: |
           set -euo pipefail
           python scripts/verify-project-continuity-state-r1.py
@@ -160,25 +139,16 @@ jobs:
           python scripts/project-context-r2.py request
           python -m unittest discover -s tests -p 'test_research_omission_risk_ledger_r1.py' -v
           python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
+          python scripts/verify-ncl03130-solar-d4-d30-prefix-geometry-13eh.py
+          python scripts/verify-tianwen-13gh-ncl-faq.py
+          python scripts/verify-tianwen-13gg-ncl-form-scope.py
+          python scripts/verify-tianwen-13gi-ncl-catalog-gate.py
           test -z "$(git status --porcelain)"
-      - name: Push without force and verify remote branch head
+      - name: Publish verified prefix-only repair without force
         run: |
           set -euo pipefail
           git push origin "HEAD:${GITHUB_REF_NAME}"
           expected="$(git rev-parse HEAD)"
           actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
           test "$actual" = "$expected"
-          echo "PUBLISHED_R8_HEAD=$expected"
-      - name: Confirm remote branch equals the fully tested commit
-        run: |
-          set -euo pipefail
-          expected="$(git rev-parse HEAD)"
-          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
-          test "$actual" = "$expected"
-          echo "R8_PUBLISHED_AND_VERIFIED_HEAD=$expected"
-          python scripts/verify-project-continuity-state-r1.py
-          python scripts/verify-historical-source-registry-extensions-r1.py
-          python scripts/verify-research-omission-risk-ledger-r1.py --check-parent
-          python scripts/project-context-r2.py verify
-          python -m unittest discover -s tests -p 'test_research_omission_risk_ledger_r1.py' -v
-          python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
+          echo "R8_PREFIX_REPAIR_PUBLISHED_HEAD=$expected"
