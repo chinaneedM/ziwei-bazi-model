@@ -2995,3 +2995,34 @@ HEAD `bd1ab56d399a2ed7386e487169f1f8549fc8bbbb`、tree `9ee6dea963639edce43749c6
 [《后志》卷二SK1195](https://www.shidianguji.com/book/SK1195/chapter/1llo53u291nve)检索完整读段五命一卷，并加年月日时胎释义；[文獻通考卷220 SK1145](https://www.shidianguji.com/zh/book/SK1145/chapter/1l92zdfq8kw87)检索读段明署鼂氏曰，五命一卷和后志长释一致，故马端临不是独立证明林开书名/术式的原书；其与[郡斋读书志卷十四](https://ctext.org/wiki.pl?chapter=27348&if=gb)长释为相关目录传文链。后志影印原叶尚未获得，尚不能断定哪一个具体编者改字、脱释或校补。另[台灣联合馆目1204533](https://catalog.digitalarchives.tw/item/00/12/61/35.html)实际核故善003689–003693、排架72、五册、十行二十字及后代修补；[书格](https://www.shuge.org/view/jun_zhai_du_shu_zhi/)明确列南宋袁本731M彩色/45.1M黑白，未下载整本。故宫影像浏览[9441jaZezMp](https://rarebooks-maps.npm.edu.tw/index.php?act=Display%2Fimage%2F9441jaZezMp)为另一清阮元进呈影旧钞衢本故善004659–004666，卷十四所在第五册故善004663；不将这两件物品当同一袁本，目标卷页未目验。
 
 **结论与NEXT。** 将13cm仅电子标题差异推进为四部丛刊影印层目标字样已经直接看到，仍保留古刻原叶、前后志编纂关系、命书一/五卷及作者生平未决。书名异文不证明五命法首创时柱，也不证明林开与徐子平直接传承。新24词query `15FF-R9-lin-kai-yuan-facsimile-page34-and-dependent-title-20261129` blob `56dd83a346ea0776f5ede1e8585a366c399fbe41` 同checkpoint和prepare单一QUERY pin原子提交，领取并核影印页/馆目异名后再行有限准入，优先后志影印原叶与林开具名引用的实际规则；不在同一题名无限停留。R8约4MB ledger阻障沿13cm保留，不重复同一路径；无正式新增来源/图谱边、无核心变更，transmission_impact=NONE；1499/279、59 OPEN五P0、222/222、819/581、CLOSED及第一阶段未终验不变。
+
+
+### 13co. 林開十干祿與金書命訣分署、化氣財與正五行財的50格區別（2026-11-29）
+
+同会话基线 HEAD `97c32e9a06b0adc49f742ba7214ddeff0137ecfd`、tree `9b6a963529bad55a7743bfe1275750890878f47b`；R1/R2六权威绑定不变，五P0保留。21 Actions中20 success、clean-training-system in_progress；[精确HEAD连续性run46233764607](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46233764607) job141255130953 success，62遗漏+9 R2 tests；R8候选仍PASS_PREPARED_NOT_PUBLISHED，四门禁PASS，query STALE_CHECKPOINT。正式1.1587.0、1499/279、222/222、819/581、59 OPEN、core CLOSED。
+
+**1. 领取13cn全库查询。**
+```json
+{"query_id":"15FF-R9-lin-kai-yuan-facsimile-page34-and-dependent-title-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"56dd83a346ea0776f5ede1e8585a366c399fbe41","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":1,"per_term_matching_files":{"Sibu Congkan Sanbian200":0,"Sibu_Congkan_Sanbian200":0,"page34-1920px":0,"1251498":0,"12716388":0,"BA66575492":0,"SSID-11568979":0,"NLC892-411999025553-72932":0,"15335":0,"1204533":0,"00/12/61/35":0,"944984":0,"249418":0,"五行秘訣":0,"五行秘诀":0,"五命秘訣":0,"五命祕訣":0,"五命秘诀":0,"1l92zdfq8kw87":1,"1lwxq9f6e90dq":0,"260553":0,"686177":0,"故善003689":0,"郡齋讀書後志":0},"hits":[{"path":"docs/research/TIANWEN-13ZM-WUXING-JINGJI-SOURCE-SHARD-R1.json","blob_sha":"19733047cc76707ec1c62fc2022006ac46ce73d1","terms":["1l92zdfq8kw87"]}],"truncated":false}
+```
+唯一命中分片实际JSON解析3记录、blob核对，EXT-TIANWEN-13ZM-WENXIAN-J220-WUXING-JINGJI为同卷《五行精纪》书目条而非林开题名；复用卷220作品/入口，不重复登记。13cn影印保留，尚不宣告语义无重。复查此前13r–13t已细研林开主本、华盖、金舆、卷14天乙、卷19生成财，不重复计算。
+
+**2. 卷15引文归属必须区分。** 实读[维基五行精纪卷15](https://zh.wikisource.org/wiki/五行精紀) l4263–4303，十干禄表后署林开五命；随后分十干禄气列甲丑禄库、甲卯羊刃、甲申破禄及五种寅禄干，段末署《金书命诀》l4291；另名位禄段署林开五命l4299，维基受读例字“克寅”疑讹。[识典海虞瞿氏恬裕斋本](https://www.shidianguji.com/zh/book/7533808921945833506/chapter/1l9qoahbr9csq) l6–14把林开五命夹在十干禄与细分禄气之间，后者末尾不显示金书署名，名位禄例读丙寅；[识典NGJ8922621209348卷15](https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvyvk3lvrxw) l10–110同样明列各组及名位禄丙寅，但未显示相关两处署名。不能从电子段落换行把整张细分表归林开，暂按维基标署作为工作候选，待核原叶的行间/末尾小字。两个识典入口是否不同物件未判。实际看到的为电子传文，不是原字。林开两处标署的证据仅及十干禄、禄上带食神的名位禄候选；不能证明《金书命诀》内容为林开原作。
+
+**3. 同一甲见丙寅可以分别被解释成财与食神。** 细分禄气段明确甲土制丙水，以财释福星禄；同段戊寅火土相生，与甲己土、戊癸火相容。[五行精纪卷4](https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvyv1jjj20w) 检索有五合化气顺序；不能把这里按化气属性配属作计算的做法误说为现代命盘已满足合化条件。名位禄则以甲木生丙火的食神关系为候选解释，同一输入而参照异。另[三命通会四库本卷3](https://zh.wikisource.org/zh-hant/三命通會_(四庫全書本)/卷03)与[识典SK1610卷3](https://www.shidianguji.com/zh/book/SK1610/chapter/1kf5v6uzk41f6)搜索均保留甲土制丙水及戊寅火土句；前者精确find未复得目标整句，本轮仅搜索节录，不称直接明刊原页。宋代辑本与明代命书受读相似，不能凭短句认定直接抄传或独立证实年代。
+
+**4. 机械控制：固定禄支后比较两种五行参照。** 令十干按甲至癸排序，正五行为木木火火土土金金水水；化气固定配属为土金水木火土金水木火。禄支按寅卯巳午巳午申酉亥子，目标干须与该支阴阳同奇偶，故每个参照干恰有5个合法干支，10*5=50。按木火土金水循环的相对差0..4依次归同类、我生、我克、克我、生我。独立JS实际枚举50格（包括参照干与其禄支不同阴阳的丙丁壬癸等，不要求两干同阴阳），10格关系相同，40格不同。甲的5例如下：
+
+|甲见禄支干支|正五行关系|化气配属关系|
+|---|---|---|
+|甲寅|同类|同类|
+|丙寅|我生|我克|
+|戊寅|我克|生我|
+|庚寅|克我|我生|
+|壬寅|生我|克我|
+
+这只是两种元素映射的穷举差异，非50条古籍断语已复原，亦未假定参照干一定是日干、未测试正偏十神、未把化气实际成立条件或纳音纳入，不能作为改排盘或预测依据。由此分离禄支定位、禄支上天干、所取五行体系、参照柱及附加神煞。
+
+**5. 库名也不是单一规则。** 同卷l4273的甲丑禄库，与l4375署烛神经甲乙木库未异；l4362署三命铃段的甲丑禄九天按禄后一辰求得；l4364禄九地后二辰及戊己例外另立。甲丑、甲未两库不能无证合并，更不能套现代墓库。仅甲例及所见明确的源规则得到支持，不自行扩成十干完整历史表。三类含义均保留原词及作用域。
+
+**NEXT及边界。** 新24词query `15FF-R9-lin-kai-lu-and-gold-book-transformation-anchors-20261129` blob `7cd9b261f57170dd95930357ddb1dc9f813626d4` 同checkpoint和prepare单一QUERY pin原子提交。领取后优先卷15署名边界原叶（韩国本CNTS-00047981911_3为搜索候选、未获取该PDF目标图）与明代对应版；如原图受限，回到其他历史缺口，不继续扩同一神煞细枝。R8大型ledger发布阻障保留，不删风险；无正式新增登记、无新谱系边、无算法变更，transmission_impact=NONE；1499/279、59 OPEN五P0、222/222、819/581、CLOSED及第一阶段未终验不变。
