@@ -92,3 +92,9 @@ R9朱思本候选的全库字面查重结果已实际领取：精确HEAD `dd6ab1
 主 CI 基准取实际成功的 `780dc65fae49bcaff54bca033e2d2daf0b572b8c` run [46242168151](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46242168151) / job141281200282。作业约705秒，其中 Full unittest 6287项、526.127秒、3项skip。按真实日志的 unittest 名称、完整限定标识与结果逐项比对：全量阶段之前234次专项 discover 共报告1913项执行，解析覆盖1913/1913项、1895个唯一标识；全量阶段日志可解析6282条结果（其余5条不纳入逐行对比），覆盖全部1895个先前标识，已解析结果差异为0。该比较是特定成功提交的实证，不保证未来运行一定通过。
 
 当前同一主工作流中所有234条专项调用均为 `python -m unittest discover -s tests -p <pattern> -v`，无单独 env、工作目录或条件。去掉这些重复 discover 调用及仅含此类调用的10个空余步骤，保留末尾唯一全量 unittest、全部直接 verify/py_compile/其他命令及其相对顺序、原有触发范围、权限和超时；独立连续性及其他专项 Actions 不变。此次是受限性能整改，不改变测试代码、研究数据、规则、状态版本或失败标准。新 HEAD 主 CI 完整成功才可验收；若发现覆盖下降、状态依赖或结果异常，恢复对应隔离测试并调查，不以预估耗时代替验收。下一轮记录同口径实际耗时和测试总数。台账历史读取者/写入者兼容、正式分片迁移仍为待办。
+
+## 12. 主 CI 去重试验失败与原样恢复（2026-11-29，前向更正）
+
+第11节的实证重复覆盖统计仍有效，但删除234处专项调用的试验 **未通过验收**。精确HEAD `bb62e25a4efce37ca859f006d3f2b58fee07ea19` 的21项Actions中20成功、主CI失败。[失败run46243883473](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46243883473) / job141286546659 在第7步 Fusion Chart Product R1 machine gate 明确报错 `ci.yml: missing required R1 gate step 'Focused desktop acceptance tests'`，全量测试尚未运行。根因是优化前仅核对运行覆盖，未核对工作流文本/名称/路径/隔离执行合同；旧 `scripts/verify-fusion-chart-product-r1.py` 不仅要求该步骤名，还要求两个桌面测试文件名存在。不得以添加空步骤/注释、删除检查或改写产品闭合合同掩盖失败。
+
+本次前向恢复主CI整个已知旧blob `89fafeb3249fae0822a148cbdf9b6b60e54c6ca0`（来自 `f32bc800dff8133789eb0c31750f48d187e4e39e`），不回滚分片实验、风险验证、来源或历史状态，不重写失败提交。新HEAD完整CI仍须验收。暂缓大范围测试去重；后续先从实际Git checkout清点所有读取ci.yml的程序、测试、工作流与显式合同，核对隔离运行和独立验证依赖，再做最小改动，预检受影响门禁及完整回归；无充分收益时保留原方案，不制造多轮重复失败。不得把基准耗时比较当作优化验收。当前优先恢复绿色门禁，其后继续台账兼容/候选研究。
