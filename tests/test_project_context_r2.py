@@ -8,6 +8,21 @@ ROOT = Path(__file__).resolve().parents[1]
 mod = runpy.run_path(str(ROOT / "scripts/project-context-r2.py"))
 
 class ContextR2Tests(unittest.TestCase):
+    def test_consumed_state_writers_remain_read_only(self):
+        retired = (
+            "sync-batch12at-state-once.yml",
+            "sync-batch12au-state-once.yml",
+            "sync-batch12av-state-once.yml",
+            "sync-project-state-batch-12cp.yml",
+        )
+        for name in retired:
+            with self.subTest(workflow=name):
+                body = (ROOT / ".github/workflows" / name).read_text(encoding="utf-8")
+                self.assertIn("contents: read", body)
+                self.assertIn("No repository files are modified", body)
+                for forbidden in ("contents: write", "git push", "git commit", "write_text(", "write_bytes(", "push:"):
+                    self.assertNotIn(forbidden, body)
+
     def test_current_view_reproduces_canonical_inputs(self):
         result = mod["verify_view"](ROOT)
         self.assertEqual(result["status"], "PASS")
