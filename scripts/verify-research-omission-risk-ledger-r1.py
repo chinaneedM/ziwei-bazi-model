@@ -303,6 +303,11 @@ def validate(data,state,protocol,exists_fn=None):
  require(data["binding"]["reviewed_state_version"]==state["schema_version"],"state review missing")
  require(data["binding"]["source_focus_count"]==len(state["historical_audit"]["current_focus"]),"research focus changed without ledger review")
  require(data["binding"]["latest_research_focus_prefix"]==state["historical_audit"]["current_focus"][-1].split(" ")[0],"latest research family review missing")
+ # Legacy G893 evidence gates share this rolling action-prefix contract.
+ # Catch a stale action centrally before an atomic publication can reach them.
+ for issue in data["issues"]:
+  if issue["id"]=="TW-OPEN-0005" and issue["status"]=="OPEN":
+   require(issue["next_action"].startswith(data["binding"]["latest_research_focus_prefix"]+" CURRENT ACTION:"),"G893 rolling action prefix out of sync")
  require(data["binding"]["branch"]==state["development_branch"] and data["binding"]["repository"]==state["repository"],"repository scope")
  require(set(data["coverage_axes"])==REQUIRED_AXES and len(data["coverage_axes"])==len(REQUIRED_AXES),"coverage axes not exhaustive as method")
  require(data["resolution_policy"]["allowed_statuses"]==["OPEN","BLOCKED_SOURCE_ACCESS","RESOLVED_WITH_EVIDENCE"],"allowed statuses")

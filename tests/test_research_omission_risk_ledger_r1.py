@@ -25,6 +25,11 @@ class ResearchOmissionLedgerTests(unittest.TestCase):
    m.validate(self.d,self.state,self.protocol,lambda x:(ROOT/x).is_file())
  def test_latest_family_cannot_be_stale(self):
   self.d["binding"]["latest_research_focus_prefix"]="12XG";self.invalid("latest research family review missing")
+ def test_g893_action_prefix_cannot_lag(self):
+  issue=next(x for x in self.d["issues"] if x["id"]=="TW-OPEN-0005")
+  if issue["status"]!="OPEN":self.skipTest("G893 is no longer OPEN")
+  issue["next_action"]="STALE CURRENT ACTION:"+issue["next_action"].split(" CURRENT ACTION:",1)[-1]
+  self.invalid("G893 rolling action prefix out of sync")
  def test_guard_reviewed_version_cannot_lag(self):
   self.state["historical_audit"]["research_omission_guard"]["reviewed_state_version"]="1.599.0"
   self.invalid("state guard synchronization")
