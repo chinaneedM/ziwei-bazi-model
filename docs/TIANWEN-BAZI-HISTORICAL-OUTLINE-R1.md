@@ -885,3 +885,8 @@ CiNii BA61461510著录1955.8香港实学书店，另有大阪大学伊地智文�
 ## 15FF-R｜上游源流覆盖补审（2026-11-27，非终验）
 
 [15FF-R检查点](research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md) 将古代技术输入、共同知识背景与现代地域传播分轴，保留唐宋星命、禄命及各自独立规则。新增 TW-OPEN-0059 P1（印度含南印度、希腊化、伊朗/中亚及本土形成路径待证）；无新增历史来源、原页、图谱边或裁决，不将跨文明相似认定为抄传。全库字面查询待领取，保留15FF-Q原有11条不足项及五P0，第一阶段仍未终验。
+
+
+### 15FF-R9｜朱思本星命分类的书目和受读证据
+
+[考据记录](research/TIANWEN-15FF-R9-ZHU-SIBEN-COPY-CATALOG-ACCESSION-ADDENDUM-R1.md)；五星与三命输入区分，原叶、日主机制及传承关系仍未定。四馆目一受读，非五份独立古代证言。

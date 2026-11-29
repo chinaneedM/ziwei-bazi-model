@@ -26,3 +26,7 @@
 本轮再次实际打开四条CiNii书目及CADAL受读正文，核对书目、登记号、集次、年代依据以及〈星命者说〉l105–111。该篇把星宫/太阳/命纬/限与生年月日时/干支/节序/运分述，并记作者对术士夸大命中、隐去失败的批评。保留时代见闻与术法分层，不能当作现代实证试验，也不能据此认定紫微十四主星或完整子平日主体系已经形成。宛委、SSID和其他电子转录不另计来源，未核原叶仍OPEN。
 
 准入候选固定为[五条分片记录](TIANWEN-15FF-R9-ZHU-SIBEN-SOURCE-SHARD-R1.json)：四条馆目、一条电子受读。所有physical_glyph_authority=false；新增古代独立证人=0，transmission_impact=NONE。此刻分片尚未登记manifest，状态为 **PREPARED_NOT_PUBLISHED**，正式计数仍为1505/280。预检必须重放全库查重、中央连续性、风险forward-only、R2和代表性旧G893门禁；成功后才可通过范围固定的正常Git原子事务正式入库。保留R8/旧检查点及五P0。
+
+## 4. R9正式有限准入
+
+13CU CURRENT ACTION 15FF-R9: bounded Zhu Siben admission of four catalog records and one received text after two full-registry 24-term zero-hit scans and catalog/copy identity review. Five scoped records, no independent ancient witness increment, no original glyph adjudication or lineage edge. The ongoing 13CU research-family prefix remains unchanged to preserve G893 action compatibility. 1510 sources/281 shards, 59 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no final breadth acceptance.

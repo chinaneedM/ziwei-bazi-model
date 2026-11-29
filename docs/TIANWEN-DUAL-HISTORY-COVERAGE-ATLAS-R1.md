@@ -1752,3 +1752,8 @@ B：澳门大学1963-/1965-两馆目、Google Books 1963第二卷；C：现代�
 ### 15FF-R8｜跨文明上游候选的有限准入（2026-11-29）
 
 [检查点§11及13cu](research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md)及[六来源分片](research/TIANWEN-15FF-R8-REGIONAL-AND-CROSS-CIVILIZATION-SOURCE-SHARD-R1.json)：Iyer1885与EAP1294/2/33仅馆目；Thomann2008仅书目及反向假说归属；Greenbaum/Jones2017、Jones2026、Mak2013为现代研究。四装框同一纸草，非四独立物证；497图式年代及印度星占定年仍有争议。1505来源/280分片；无直传边，紫微/子平独立，59未决五P0、核心CLOSED，不终验。13cs/13ct朱思本候选尚未查重及正式准入。
+
+
+### 15FF-R9｜朱思本星命分类的书目和受读证据
+
+[考据记录](research/TIANWEN-15FF-R9-ZHU-SIBEN-COPY-CATALOG-ACCESSION-ADDENDUM-R1.md)；五星与三命输入区分，原叶、日主机制及传承关系仍未定。四馆目一受读，非五份独立古代证言。
