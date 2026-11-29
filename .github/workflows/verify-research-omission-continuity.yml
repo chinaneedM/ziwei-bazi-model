@@ -72,3 +72,86 @@ jobs:
           if [ "$(git rev-parse HEAD:docs/PROJECT-CURRENT-STATE-R1.json)" = "9e009d423994a18536e73168875224fa98e52191" ] && [ "$(git rev-parse HEAD:docs/PROJECT-REGISTRY-QUERY-R2.json)" = "ff689f577b1148d6c4ad2752382b8aacd556faa1" ]; then
             python scripts/prepare-tianwen-r11-case-risk.py
           fi
+
+  # One exact transaction; retire after publication.
+  publish-r11-case-risk:
+    if: >-
+      github.event_name == 'push' &&
+      github.ref == 'refs/heads/agent/fusion-chart-core-r1-20260822' &&
+      github.event.head_commit.message == 'ops(tianwen): publish pinned R11 case-risk registration'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: tianwen-r11-case-risk-publication
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install declared project dependencies
+        run: python -m pip install -e .
+      - name: Prepare and compare four exact preflight blobs
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib, os, runpy, subprocess
+          from pathlib import Path
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True).strip()
+          head = git("rev-parse", "HEAD")
+          assert head == os.environ["GITHUB_SHA"]
+          assert git("rev-parse", "HEAD^") == "74a5827440b0413bb7d09ee2cd0e5ad1a8953179"
+          assert git("diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD") == ".github/workflows/verify-research-omission-continuity.yml"
+          assert git("rev-parse", "HEAD:scripts/prepare-tianwen-r11-case-risk.py") == "232727b6a1bda76aa0c3a6027c4271b929a163a3"
+          assert git("ls-remote", "origin", "refs/heads/agent/fusion-chart-core-r1-20260822").split()[0] == head
+          expected = {"docs/PROJECT-CURRENT-STATE-R1.json":"9805aa60972ee04718d649f1ab28b04fafae5319","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json":"8bec432fcc96279784ec1815cef6de2b2319052a","docs/PROJECT-RECOVERY-VIEW-R2.json":"4a6064bd992a907e38a98ff0e4402074d489bf4c","docs/PROJECT-REGISTRY-QUERY-R2.json":"1d5c8f89f2b9c6a835732019d03199e058dd197a"}
+          prep = runpy.run_path("scripts/prepare-tianwen-r11-case-risk.py")
+          replacements = prep["prepare"](Path.cwd())
+          assert set(replacements) == set(expected)
+          for path, raw in replacements.items():
+              sha = hashlib.sha1(b"blob " + str(len(raw)).encode() + bytes([0]) + raw).hexdigest()
+              assert len(raw) <= 5000000 and sha == expected[path], path
+          for path, raw in replacements.items():
+              Path(path).write_bytes(raw)
+          subprocess.run(["git", "add", "--", *sorted(expected)], check=True)
+          assert set(git("diff", "--cached", "--name-only").splitlines()) == set(expected)
+          print("R11_CASE_RISK_EXACT_PREFLIGHT_BLOBS_MATCH=4")
+          PY
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs(tianwen): register TW-OPEN-0060 in atomic risk transaction"
+      - name: Verify exact local candidate and existing historical gates
+        run: |
+          set -euo pipefail
+          python scripts/verify-fusion-chart-product-r1.py
+          python scripts/verify-fusion-chart-capability-performance-r1.py
+          python scripts/verify-fusion-chart-historical-provenance-audit-r1.py
+          python scripts/verify-project-continuity-state-r1.py
+          python scripts/verify-historical-source-registry-extensions-r1.py
+          python scripts/verify-research-omission-risk-ledger-r1.py --check-parent
+          python scripts/project-context-r2.py verify
+          python scripts/project-context-r2.py request
+          python scripts/verify-g893-cross-ledger-live-stage-12xw.py
+          python scripts/verify-ncl03130-solar-d4-d30-prefix-geometry-13eh.py
+          python -m unittest discover -s tests -p 'test_research_omission_risk_ledger_r1.py' -v
+          python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
+          test -z "$(git status --porcelain)"
+      - name: Publish exact tested transaction without force
+        run: |
+          set -euo pipefail
+          parent="$(git rev-parse HEAD^)"
+          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
+          test "$actual" = "$parent"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          expected="$(git rev-parse HEAD)"
+          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
+          test "$actual" = "$expected"
+          echo "R11_CASE_RISK_PUBLISHED_AND_VERIFIED_HEAD=$expected"
