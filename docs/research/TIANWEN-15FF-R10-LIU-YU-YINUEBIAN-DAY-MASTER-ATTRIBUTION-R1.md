@@ -19,3 +19,13 @@
 明人刘玉作品层已经提供日主重要性与子平、五星分立的明确后世见证；既有传闻将五代、宋及宋末徐氏叙述分开，不能取其一作为确证。本文的叙事年代、成文年代、1647现藏印本、1939影印、电子受读/引文分别记录。此轮未核原叶、未证徐氏生平或宋代日主首创，未证四柱生成与格局起源同一年代。没有新增正式来源或传承边。
 
 24词请求锚定R9完成checkpoint及现行manifest；下一轮先领取查重（含旧来源清目和集成等别名命中），读命中文件，优先核1647目标叶/《稗乘》底本及宋元独立实际机制见证，不停留在明清传闻。正式状态不变；transmission_impact=NONE，core CLOSED，第一阶段未终验。
+
+## 4. 精确查重实证与交叉引用边界（2026-11-29）
+
+基线 808ca9f2ba438941feb663cbf548180b7ebd7e4c，连续性 [run46245685556](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46245685556) / job141292175548 success，63风险及12上下文测试通过。全库query结果原样：
+
+```json
+{"query_id":"15FF-R10-liu-yu-yinuebian-day-master-attribution-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R9-ZHU-SIBEN-ADMISSION-20261129","request_blob_sha":"41b85fc6330c701b0213098ccabc3b0304b9f9e3","registry_manifest_blob_sha":"98ecd00aec8d20aed5d0acf81b76eaf78127eb06","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":282,"records":1510,"matching_files":0,"per_term_matching_files":{"已瘧編":0,"己瘧編":0,"巳瘧編":0,"已疟编":0,"己疟编":0,"巳疟编":0,"HY5912":0,"1kuso97ilswf9":0,"15226-1449":0,"00/08/71/55":0,"BA63412764":0,"徐彦昇":0,"徐彥昇":0,"徐彥章":0,"徐彦章":0,"十二時皆生於日":0,"十二时皆生于日":0,"日干最為重":0,"日于最爲重":0,"歸重于日主":0,"歸重於日主":0,"第630卷":0,"藝術典630":0,"星命部雜錄":0},"hits":[],"truncated":false}
+```
+
+虽24词零字面命中，既登记13ZO徐题本提要实际全文仍含刘玉引文，故不得再把四库提要当新独立来源。复核[徐题提要](https://zh.wikisource.org/wiki/珞琭子三命消息賦註_(四庫全書本))明确自称无法考证刘玉传说来源；该段与刘玉本文为引述关系。电子受读[识典](https://www.shidianguji.com/book/HY5912/chapter/1kuso97ilswf9)与[集成630](https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第630卷)再次核对，保留“已/己”、“日于/日干”异文，未见原叶。候选限定为刘玉作品受读及两个版本书目，集成引文不增独立古代证人，后续与朱弁/现代争论批次一并处理；不立即改变manifest。新批见[朱弁及现代史学争论](TIANWEN-15FF-R10-ZHU-BIAN-LUOLUZI-AND-ZIPING-HISTORIOGRAPHY-R1.md)。
