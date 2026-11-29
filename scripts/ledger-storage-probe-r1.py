@@ -140,3 +140,18 @@ def reconstruct(destination: Path, expected_digest):
     raw = encode({k:values[k] for k in header["keys"]})
     need(len(raw) == manifest["source_bytes"] and digest(raw) == expected_digest, "reconstructed source mismatch")
     return raw
+
+
+def read_shadow_ledger(root: Path, destination: Path) -> bytes:
+    """Explicit compatibility test against the existing authoritative R1 file.
+
+    A shadow cannot be the authority, supply its own trusted digest, or hide
+    a missing/corrupt legacy file. No fallback and no writes.
+    """
+    canonical = root / "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json"
+    raw = canonical.read_bytes()
+    need(destination.is_dir() and not destination.is_symlink(),
+         "invalid shadow directory")
+    recovered = reconstruct(destination, digest(raw))
+    need(recovered == raw, "shadow differs from canonical bytes")
+    return recovered

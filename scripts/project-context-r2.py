@@ -70,8 +70,13 @@ def project(data, bindings):
         "p0": [{k: q[k] for k in ("id", "title", "status", "next_action")} for q in p0],
     }
 
-def make_view(root):
-    raw = {k: (root / p).read_bytes() for k, p in PATHS.items()}
+def make_view(root, *, ledger_shadow_parts=None):
+    # Explicit test-only shadow; the canonical R1 bytes remain authoritative.
+    raw = {k: (root / p).read_bytes() for k, p in PATHS.items()
+           if k != "ledger" or ledger_shadow_parts is None}
+    if ledger_shadow_parts is not None:
+        reader = runpy.run_path(str(Path(__file__).resolve().with_name("ledger-storage-probe-r1.py")))
+        raw["ledger"] = reader["read_shadow_ledger"](root, Path(ledger_shadow_parts))
     bindings = {p: blob_sha(raw[k]) for k, p in PATHS.items()}
     return project({k: json.loads(v) for k, v in raw.items()}, bindings)
 

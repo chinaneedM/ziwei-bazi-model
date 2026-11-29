@@ -148,3 +148,12 @@ R11先补[玄藪动态对称轴机械研究](research/TIANWEN-15FF-R11-XUANSOU-D
 复用同一精确HEAD TIANWEN_LEDGER_DEPENDENCY_INVENTORY（ALL_TRACKED_TEXT_STATIC_LITERAL_REFERENCES）实际JSON并分类：路径或schema433文件（docs证据11、workflow93、scripts299、tests30）；ledger字段445（docs7、scripts299、tests139）；verifier入口81（docs8、workflow66、scripts4、tests3）。三组交集不去重相加；这些是字面引用而非已证执行依赖，不能称422个活跃读取者。实际读取三个代表脚本：risk verifier第35–36行集中read，471–478行git show HEAD^:LEDGER；R2第73–76行按原始bytes计算真实Git blob绑定；probe以外部digest严格重建原字节。已有tests实际在临时片重建对象上调用前者validate/check_forward_only和R2 project，且原权威文件未改。当前无需再制造只读实验。
 
 正式迁移必须分开：A. 活跃中央读取/父提交读取及真实blob绑定；B. 历史检查脚本及隔离回放，保留旧commit语义；C. 工作流路径触发与bootstrap，不能将仓库内生成旧单体文件误作权威；D. 写入者（R8/R9/R10有界prepare/publish及未来事务）；E. 证据引用不作为执行依赖自动替换。下一工作单元优先基于现有全库清单按实际read/write/git show/路径触发角色分类，选中央读取者做向后兼容合同和历史父提交边界测试，再扩大范围；不按299个脚本一次全改、不新建双权威数据库、不删除旧单体、不允许未经外部摘要/原始字节验证的分片输入。实际生产切换须所有活跃消费者和历史门禁在同一原子提交通过并具备回退，当前仍以R1单体为唯一权威。此次只记录实际验收/查询/存储风险和分工，不改变测试或权威数据。保留五P0、59 OPEN、1519来源/282片、core CLOSED。下一步不空转等待CI，按现行研究任务和迁移兼容门槛并行推进。
+
+
+## 21. 台账中央入口显式shadow兼容合同（2026-11-29）
+
+基线 0709fa203844bd11274fefc4055e359994fa62c4 / tree 8eb432fa75c6d589d75ae8a957e3779b47ba7fc9；exact [run46259521247](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46259521247) success，21项中20通过、主CI run46259521366运行，六权威绑定6/6。复用§20既有19片/8故障/依赖统计，不再次建立分片工具。实施最小中央入口兼容层：在既有ledger-storage-probe-r1.py增加read_shadow_ledger，由当前R1单体取得独立摘要，重建指定临时分片且逐字节相等才返回。不存在、损坏或未授权的shadow无自动回退；单体缺失不能使用shadow代替。无持久分片、无新的权威文件、无CLI开关、无写入者或生产切换。
+
+risk.verify与R2 make_view各增仅关键字内部ledger_shadow_parts参数，缺省路径不变；显式测试才调用兼容读取器，父提交git show及check_forward_only原样保留，R2 blob绑定仍为原始单体字节的Git摘要。将既有read-only测试由纯函数直接投影升级为真实两个入口的单体/shadow结果等价验证；实际父提交可得时同时验证check_parent=True入口相等；保留原8个故障注入，另要求两入口分别拒绝坏片和缺目录（4项），不改变旧风险测试。兼容层需要真实CI验收，未声称当前已通过，也不代表历史分片独立读取或旧单体删除已可行。既有prepare脚本默认参数不变，未修改其隔离回放合同，仍须完整测试核验。
+
+下一步领取精确HEAD回执，确认两入口和历史父提交通过后，对已知299脚本/93工作流/30测试的字面路径命中按实际读取、写入、历史快照、触发及仅引用分类，优先活跃门禁，不能用全局替换；独立历史版本读取及单一权威迁移合同仍未完成。阶段内继续正常历史考据，不为存储实验反复制造提交。权威状态、五P0、59 OPEN、1519源/282片、222/222、819/581、core CLOSED均未改变。

@@ -476,8 +476,15 @@ def parent_revision():
   require(check.returncode==0 and any(s.startswith("A") for s in check.stdout.splitlines()),"cannot compare parent ledger; fetch at least 2 commits")
   return None
  return json.loads(p.stdout)
-def verify(check_parent=False):
- data=read(LEDGER)
+def verify(check_parent=False, *, ledger_shadow_parts=None):
+ # Shadow mode is an explicit internal compatibility test, not a CLI input
+ # or authority selector. Default reads and historical parent gate are unchanged.
+ if ledger_shadow_parts is None:
+  data=read(LEDGER)
+ else:
+  import runpy
+  reader=runpy.run_path(str(Path(__file__).resolve().with_name("ledger-storage-probe-r1.py")))
+  data=json.loads(reader["read_shadow_ledger"](ROOT, Path(ledger_shadow_parts)))
  result=validate(data,read(STATE),(ROOT/PROTOCOL).read_text(encoding="utf-8"),lambda x:(ROOT/x).is_file())
  if check_parent:
   previous=parent_revision()

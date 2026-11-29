@@ -97,25 +97,30 @@ class ContextR2Tests(unittest.TestCase):
             mp.write_bytes(original_manifest)
             faults.append("rehashed_checkpoint_reorder")
             self.assertEqual(rebuild(destination, sha), raw)
-            # Exercise existing consumers on the verified reconstructed bytes,
-            # without changing their production input paths or authoritative file.
+            # Exercise the real central entrypoints, not only their pure
+            # projection/validation functions. The default remains monolithic.
             import subprocess
-            reconstructed = rebuild(destination, sha)
-            recovered = json.loads(reconstructed)
+            recovered = json.loads(probe["read_shadow_ledger"](ROOT, destination))
             risk = runpy.run_path(str(ROOT / "scripts/verify-research-omission-risk-ledger-r1.py"))
-            state = json.loads((ROOT / mod["PATHS"]["state"]).read_bytes())
-            protocol = (ROOT / "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md").read_text(encoding="utf-8")
-            exists = lambda path: (ROOT / path).is_file()
-            baseline = risk["validate"](data, state, protocol, exists)
-            replay = risk["validate"](recovered, state, protocol, exists)
+            baseline = risk["verify"]()
+            replay = risk["verify"](ledger_shadow_parts=destination)
             self.assertEqual(baseline, replay)
             self.assertEqual(replay["result"], "PASS")
-            inputs = {k: (ROOT / p).read_bytes() for k, p in mod["PATHS"].items()}
-            inputs["ledger"] = reconstructed
-            bindings = {p: mod["blob_sha"](inputs[k]) for k, p in mod["PATHS"].items()}
-            view = mod["project"]({k: json.loads(v) for k, v in inputs.items()}, bindings)
+            view = mod["make_view"](ROOT, ledger_shadow_parts=destination)
             self.assertEqual(view, json.loads((ROOT / mod["VIEW"]).read_bytes()))
             self.assertEqual(view, mod["make_view"](ROOT))
+
+            # Both entrypoints must fail closed on missing or damaged shadows.
+            first.write_bytes(original_part + b" ")
+            try:
+                for shadow in (destination, Path(temp) / "missing"):
+                    with self.assertRaises((ValueError, OSError)):
+                        risk["verify"](ledger_shadow_parts=shadow)
+                    with self.assertRaises((ValueError, OSError)):
+                        mod["make_view"](ROOT, ledger_shadow_parts=shadow)
+            finally:
+                first.write_bytes(original_part)
+            self.assertEqual(probe["read_shadow_ledger"](ROOT, destination), raw)
 
             # Main CI has a shallow checkout; the continuity job fetches two
             # commits and independently requires the parent gate. Never treat
@@ -134,10 +139,14 @@ class ContextR2Tests(unittest.TestCase):
                 reconstructed_forward = risk["check_forward_only"](parent, recovered)
                 self.assertEqual(original_forward, reconstructed_forward)
                 self.assertEqual(reconstructed_forward["status"], "PASS")
+                self.assertEqual(risk["verify"](check_parent=True),
+                                 risk["verify"](check_parent=True, ledger_shadow_parts=destination))
                 parent_status = "PASS"
             self.assertEqual(canonical.read_bytes(), raw)
             print("TIANWEN_LEDGER_CONSUMER_PROBE " + json.dumps({
-                "status": "PASS_REPRESENTATIVE_READ_ONLY_NOT_MIGRATED",
+                "status": "PASS_CENTRAL_ENTRYPOINT_SHADOW_NOT_MIGRATED",
+                "central_entrypoints": 2,
+                "entrypoint_faults_rejected": 4,
                 "source_blob_sha": mod["blob_sha"](raw),
                 "risk_validation": replay["result"],
                 "recovery_view_equal": True,
