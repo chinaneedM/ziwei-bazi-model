@@ -169,3 +169,8 @@ risk.verify与R2 make_view各增仅关键字内部ledger_shadow_parts参数，�
 ## 23. G893第三读取入口真实验收（2026-11-29）
 
 基线 9e180b94ed5030ab5683bb977d049be9c4477147 / tree f3a391979fc37730c24ec50ffda665a1cf59cb3f，六权威绑定6/6，无目标分支开放PR。精确[连续性run46260452624](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46260452624) job141338669448成功，63风险及15上下文测试通过；21项Actions中20成功、主CI run46260452568仍运行。日志 TIANWEN_LEDGER_G893_CONSUMER_PROBE=PASS_READ_ONLY_NOT_MIGRATED：第三入口单体/显式shadow输出相等，缺目录及坏片两项拒绝，单体不变；original_day_pages=6、fully_collated_original_fields=3、missing_full_original_fields=3、cross_edition_numeric_decisions=0。两中央入口、父提交比较及4入口故障仍通过；当前ledger blob 40b95263cb4bf7d7e8d1ed1581eb744c8278ccb7，4088755字节，19片，59 issue/897 history/1021 checkpoint，字节和对象完全相等，8原故障全拒绝。此为三个消费者的只读兼容回执，不是独立历史分片读取或正式迁移。保持下一步为实际活跃读写者分类及历史读取合同；不重复运行已完成探针。未改六权威对象、未关闭历史风险，state1.1590.0、1519/282、222/222、819/581、59 OPEN五P0、core CLOSED。
+
+
+## 24. 五项活跃原页验证器的读者边界（2026-11-29）
+
+基线 d1beeca9f112b5ad4512e61783e6ee3ce7e64bc3，exact continuity run46260908111 success，20/21 Actions成功，主CI仍运行。实际读取 scripts/verify-tianwen-13gx-null-identity-erratum.py、13gy-header-numeric-overlap.py、13gz-native-segmentation.py、13ha-seasonal-day14-row-keys.py、13hb-photo4-day14-direct-glyph.py（均带同一前缀scripts/verify-tianwen-及.py）。各有精确HEAD成功workflow，run分别46260908347、46260908143、46260908190、46260908277、46260908236。五脚本没有直接LEDGER/RESEARCH-OMISSION路径字面、git show或本地项目模块导入；均通过证据JSON指明的file路径读原始快照/registry等并校验哈希，13GZ可写指定输出目录的派生tiles JSON，13HB另读本地影像并有明确获取路径。这是实际代码分类而不是全库依赖图：证据JSON的动态file路径仍须跟随实际输入核定，不能据零直接字面匹配宣布完全无间接依赖。暂不改这些现行原页验证器、不扩张shadow读取入口；优先真正直接读取权威ledger的活跃消费者，保留历史快照绑定及旧门禁。未实施生产迁移，无权威状态改变。
