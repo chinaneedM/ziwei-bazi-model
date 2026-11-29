@@ -384,5 +384,60 @@ class ContextR2Tests(unittest.TestCase):
                 "shards_after_candidate": 281
             }, ensure_ascii=False, separators=(",", ":")), flush=True)
 
+    def test_pending_r10_admission_preflight(self):
+        """Read-only real-checkout preflight; never publish from a test."""
+        import os
+        import subprocess
+        import tempfile
+        prep = runpy.run_path(str(ROOT / "scripts/prepare-tianwen-r10-admission.py"))
+        manifest = json.loads((ROOT / mod["PATHS"]["manifest"]).read_bytes())
+        if any(x["path"] == prep["SHARD"] for x in manifest["shards"]):
+            return
+        replacements = prep["prepare"](ROOT)
+        original = (ROOT / mod["PATHS"]["ledger"]).read_bytes()
+        tracked = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT,
+                                 capture_output=True, check=True).stdout.split(b"\0")
+        with tempfile.TemporaryDirectory(prefix="tianwen-r10-", dir=ROOT.parent) as temp:
+            candidate = Path(temp)
+            for entry in tracked:
+                if not entry:
+                    continue
+                path = os.fsdecode(entry)
+                source = ROOT / path
+                self.assertFalse(source.is_symlink())
+                target = candidate / path
+                target.parent.mkdir(parents=True, exist_ok=True)
+                os.link(source, target)
+            for path, raw in replacements.items():
+                target = candidate / path
+                target.unlink()
+                target.write_bytes(raw)
+            for script, args in [
+                ("scripts/verify-project-continuity-state-r1.py", []),
+                ("scripts/verify-historical-source-registry-extensions-r1.py", []),
+                ("scripts/verify-research-omission-risk-ledger-r1.py", []),
+                ("scripts/project-context-r2.py", ["verify"]),
+                ("scripts/project-context-r2.py", ["request"]),
+                ("scripts/verify-g893-cross-ledger-live-stage-12xw.py", []),
+                ("scripts/verify-ncl03130-solar-d4-d30-prefix-geometry-13eh.py", []),
+            ]:
+                proc = subprocess.run(["python", str(candidate / script), *args],
+                                      cwd=candidate, capture_output=True, text=True, timeout=60)
+                self.assertEqual(proc.returncode, 0, script + ": " + proc.stdout[-2000:] + proc.stderr[-2000:])
+                if args == ["request"]:
+                    self.assertEqual(json.loads(proc.stdout.strip().splitlines()[-1])["status"], "STALE_CHECKPOINT")
+            self.assertEqual((ROOT / mod["PATHS"]["ledger"]).read_bytes(), original)
+            result = json.loads((candidate / mod["PATHS"]["ledger"]).read_bytes())
+            self.assertEqual(len(result["issues"]), 59)
+            self.assertEqual(result["checkpoint_log"][:-1], json.loads(original)["checkpoint_log"])
+            self.assertEqual(len(result["checkpoint_log"]), 1021)
+            print("TIANWEN_R10_PREPARED_REPLAY " + json.dumps({
+                "status": "PASS_PREPARED_NOT_PUBLISHED",
+                "candidate_blob_sha": {p: mod["blob_sha"](raw) for p, raw in replacements.items()},
+                "replacement_bytes": {p: len(raw) for p, raw in replacements.items()},
+                "registered_sources_after_candidate": 1519,
+                "shards_after_candidate": 282
+            }, ensure_ascii=False, separators=(",", ":")), flush=True)
+
 if __name__ == "__main__":
     unittest.main()

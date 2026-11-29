@@ -110,3 +110,7 @@ R9朱思本候选的全库字面查重结果已实际领取：精确HEAD `dd6ab1
 [预检run46244949724](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46244949724) job141289874895：63风险、12上下文测试成功，TIANWEN_R9_PREPARED_REPLAY=PASS_PREPARED_NOT_PUBLISHED。触发提交45cfa410a156b1564edcc10da7ed08297385a777的[发布run46245169709](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46245169709)，verify及publish-r9均success，job141290691742报R9_EXACT_PREFLIGHT_BLOBS_MATCH=7，63+12测试通过，R9_PUBLISHED_AND_VERIFIED_HEAD=0e98672b141a5f04f83e0921618406cb8880afda。真实远端ref及7文件逐项与预检SHA一致，六权威绑定与tree a657a497fb158b3276a3a7b3c534a9e769cf772f 一致。bot原子提交本身没有独立Actions，不能冒充exact-HEAD独立CI success；此次移除整个publish-r9 job（仅保留read-only verify，保留R9候选变更paths），新HEAD需独立连续性与主CI验收。R9正式1.1589.0、1510来源/281片、1020检查点、59 OPEN五P0、222/222、819/581、CLOSED，未新增谱系边。既有大对象发布障碍连续两次经实际限定原子事务解决，正式分片迁移保留工程待办；禁止把每次科研写入器永久留在workflow。
 
 R10开始：[刘玉《已瘧編》日主及徐氏归属候选](research/TIANWEN-15FF-R10-LIU-YU-YINUEBIAN-DAY-MASTER-ATTRIBUTION-R1.md)，新24词query锚定R9现行checkpoint/manifest。既有清目/集成及候选须查重再分级；无新增正式来源、无算法或历史裁决变更。继续宋元机制研究，区别后世源流叙述、同期原证及具体术式。
+
+## 15. R10合批预检及主CI恢复（2026-11-29）
+
+恢复旧主CI run46244118162已完整success；不再做大范围去重。R10四轮真实全库回执（282文件/1510记录，0/0/1/3命中文件）及逐项身份消歧见[有限准入记录](research/TIANWEN-15FF-R10-BOUNDED-ADMISSION-RECEIPT-R1.md)。九候选固定分片，复用三条已登记馆目/韩译；预检不改六权威输入或正式计数，不新增古代证人或谱系边。下一轮读取真实预检receipt，再裁决原子发布。
