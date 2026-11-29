@@ -134,7 +134,7 @@ def prepare(root: Path):
         "\n\n### 13cu. R8六来源原子准入与大型台账发布通道修复（2026-11-29）\n\n"
         "R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280；state 1.1588.0。"
         "此前PENDING及连接器大对象传输失败记录全部保留为历史，不再把Contents API/单次create_blob作为发布通道。"
-        "通过GitHub Actions受限发布任务在checkout内重放既有门禁，单一提交写入七个权威/派生文件；随后触发精确HEAD连续性复核。"
+        "通过GitHub Actions受限发布任务在checkout内重放既有门禁，单一提交写入七个权威/派生文件；同一作业再对提交后的本地HEAD及远端ref复核连续性。"
         "Matrix222/222、图819/581、59未决五P0、CLOSED不变；transmission_impact=NONE，不终验。\n"
     ).encode("utf-8")
     for p in (OUTLINE, ATLAS):
