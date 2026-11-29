@@ -1,0 +1,49 @@
+{
+  "schema": "TIANWEN-R8-ATOMIC-PUBLISH-REQUEST-R1",
+  "request_id": "TW-R8-PUBLISH-20261129-01",
+  "transaction": "R8_SIX_SOURCE_ADMISSION_ONLY",
+  "target_branch": "agent/fusion-chart-core-r1-20260822",
+  "expected_parent_sha": "13e5b027545cfb6872cab6c95b77bcd5a60881cf",
+  "expected_state_version": "1.1587.0",
+  "state_blob_sha": "702e82b65ecf87c01b2d52363272ca64802c0783",
+  "ledger_blob_sha": "5453fef89e6e3173337043381b9d5e35010fc1c1",
+  "extensions_manifest_blob_sha": "46a75cadb4940cf265fb302f0e911fa646d50253",
+  "external_registry_blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+  "matrix_blob_sha": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+  "genealogy_graph_blob_sha": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc",
+  "r8_shard_blob_sha": "9c11f0d0b4229ca899526b9e8b9dd9b21e6a5e9d",
+  "registry_query_blob_sha": "f222a3ec416d9871aed2b625125d86ea3905cd78",
+  "expected_ledger_bytes": 4070463,
+  "max_replacement_bytes": 5000000,
+  "expected_post_admission": {
+    "schema_version": "1.1588.0",
+    "registered_sources": 1505,
+    "source_shards": 280,
+    "matrix_rows": 222,
+    "matrix_audited": 222,
+    "genealogy_nodes": 819,
+    "genealogy_edges": 581,
+    "open_issues": 59,
+    "p0": 5,
+    "chart_algorithm_defects": 0,
+    "chart_core": "CLOSED"
+  },
+  "replacement_paths": [
+    "docs/PROJECT-CURRENT-STATE-R1.json",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json",
+    "docs/PROJECT-RECOVERY-VIEW-R2.json",
+    "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
+    "docs/TIANWEN-ZIWEI-HISTORICAL-OUTLINE-R1.md",
+    "docs/TIANWEN-DUAL-HISTORY-COVERAGE-ATLAS-R1.md"
+  ],
+  "publication_policy": {
+    "single_atomic_git_commit": true,
+    "force_push": false,
+    "read_only_verification_before_publish": true,
+    "run_full_existing_gates_on_committed_candidate": true,
+    "verify_remote_ref_equals_tested_commit": true,
+    "no_generic_contents_api_write": true,
+    "no_history_deletion_or_rewrite": true
+  }
+}
