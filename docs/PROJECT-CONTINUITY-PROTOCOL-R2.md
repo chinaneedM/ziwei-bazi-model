@@ -179,3 +179,10 @@ risk.verify与R2 make_view各增仅关键字内部ledger_shadow_parts参数，�
 ## 25. R11命例风险原子登记及一次性执行退役（2026-11-29）
 
 实际发布run46265474827/job141354500068成功，四候选hash全同，远端 679a9b1627beddb5171a2ffc797e399be35a1553，state 1.1591.0，60 OPEN五P0；旧59项及1021 checkpoint完整保持。正式事项 TW-OPEN-0060 为明刊征太岁命例原字和机械一致性，非算法缺陷。详见[专题§8](research/TIANWEN-15FF-R11-YUANHAI-MONTH-COMMAND-PATTERN-CONSTRAINTS-R1.md)。恢复1a5ea2730ea803fca3a679142ff6f8ef065edd27的只读连续性workflow，退役一次性publish及preflight触发；prepare脚本保留用于历史回放而非活跃入口。未改变权威对象、P0、registry、graph、matrix及排盘输出。bot发布已通过本地候选门禁，独立新HEAD CI待验；正常Git checkout有限事务可行，连接器大对象写入和单体增长仍待治理。后续不针对已完成的同一风险重复构造发布器；通用受限事务和ledger兼容迁移须按实际读写消费者、父提交历史门禁与全回归实施。
+
+
+## 26. R11明刊命例证据修订已发布，临时写入退役（2026-11-29）
+
+实际远端 adee61bb768e373a5e8a00f4eaf140b6b216ce2e / tree 862ae76cbdc9402282582c14cb42203da1486921，父1bed4dce4db226ba8cc3e20be8f21cfcbb0cfd84。预检[run46268686491](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46268686491) job141364414888成功；限定发布[run46268841691](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46268841691) verify job141364899994及publish job141365077566均成功，逐步确认候选三blob完全匹配、既有全历史门禁通过、无force推送并核远端HEAD。实际树中state 03aab7097bebf63858f0067b5bef1af918cfefb8、ledger e9a7437c8d51961ed76f127c88a994e6791333c4、view b5656e7335b1ff3e542ecfdb98c2fe1f94911397，与预检完全一致；六权威绑定6/6。实际读取新ledger TW-OPEN-0060仍P1 OPEN，原登记事件和旧证据字段值保留，新增SCOPE_REVISION及专题§9–10固定blob，明刊有限原影、80单字条件穷举及未解木局均已同步，不冒称影像hash级登记。state1.1592.0，checkpoint TW-CHECKPOINT-15FF-R11-MING-CASE-EVIDENCE-REVISION-20261129，60 OPEN五P0，1519/282、222/222、819/581、core CLOSED。bot写入提交无独立push Actions可见，依据实际本地候选门禁及远端哈希核验，不冒称该HEAD单独CI通过。
+
+本次恢复46be22e1bdcec08788698ddc50c3e76bc2f74a6f的原只读workflow blob 220a7636d6bb88ba4af9047567b8583d2e92b305，移除临时发布器及固定预检触发，历史prepare保留但不作为活跃入口；退役提交将产生正常独立CI。已修复TW-OPEN-0060证据不同步这一工程事项，不等于关闭该历史研究风险或完成大型ledger迁移。既有请求1d5c8f89f2b9c6a835732019d03199e058dd197a在新checkpoint按设计STALE_CHECKPOINT，不是失败，不重复旧请求。后续优先采用一次合批证据修订和可审查的通用受限事务，停止重复为该已同步事项搭建临时发布器；正式分片迁移仍需实际消费者、历史父提交及全回归合同，不改生产算法，不终验。
