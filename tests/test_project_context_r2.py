@@ -448,5 +448,14 @@ class ContextR2Tests(unittest.TestCase):
         self.assertFalse(result["ancient_glyph_authority"])
         print("TIANWEN_XUANSOU_AXIS_REPLAY " + json.dumps(result, ensure_ascii=False), flush=True)
 
+
+    def test_xuansou_transformation_crosswalk_research_replay(self):
+        result = runpy.run_path(str(ROOT / "scripts/replay-tianwen-xuansou-transformation-crosswalk-r1.py"))["replay"]()
+        self.assertEqual(result["status"], "PASS_CONDITIONAL_RECEIVED_CROSSWALK")
+        self.assertEqual(result["yao_cells"], 100)
+        self.assertTrue(result["cyclic_permutation"])
+        self.assertFalse(result["ancient_glyph_authority"])
+        print("TIANWEN_XUANSOU_TRANSFORMATION_REPLAY " + json.dumps(result, ensure_ascii=False), flush=True)
+
 if __name__ == "__main__":
     unittest.main()

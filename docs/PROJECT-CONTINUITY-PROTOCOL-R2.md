@@ -124,3 +124,7 @@ R11先补[玄藪动态对称轴机械研究](research/TIANWEN-15FF-R11-XUANSOU-D
 ## 17. R11复算测试的依赖修复（2026-11-29）
 
 基线 f62004529c6cad33a7c4fe524c3a7cc4fdb62f72，exact [run46248009236](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46248009236) / job141299476717 failure：新增 `test_xuansou_reflection_axis_research_replay` 引用真实 MainStarGenerator，经 ziwei_chart/__init__.py → engine → calendar_foundation/astronomy.py，触发 ModuleNotFoundError: astronomy；63历史风险测试已通过，其余上下文测试未报错。不是已证机械结果错误。根因是本轮把运行时测试加入原先仅标准库的轻量workflow，未同步项目依赖。pyproject.toml已明确 astronomy-engine>=2.1.19,<3及其他运行时依赖，主CI使用项目安装且恢复原配置run46244118162实际success。此次只在既有只读workflow补充 `python -m pip install -e .`，不安装猜测的同名包、不伪造模块、不跳过测试、不修改生产算法；补齐复算脚本、main_stars.py、pyproject.toml触发路径。保持5分钟timeout及contents:read，待exact-HEAD验证安装与14项上下文测试，并观察耗时；若安装耗时影响轻量恢复，后续考虑将运行时复算分离到既有主CI测试组，但不为优化先破坏验收合同。当前不提升R11受读表原字证据、不新增来源或历史裁决。
+
+## 18. R11依賴修復驗收與變曜分層（2026-11-29）
+
+基線 1d3915393dfa6da09c00d1d7d35c996b2843ef02 exact [run46248205138](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46248205138) job141300095267 success，項目依賴安裝成功、63風險+14上下文通過，TIANWEN_XUANSOU_AXIS_REPLAY=PASS_RECEIVED_TEXT_CONDITIONAL_REPLAY，146項/5雙同/16單同/125皆異，水局26–29排除。原CI依賴故障閉合，主CI尚運行。新[六類化曜與十曜循環對照](research/TIANWEN-15FF-R11-XUANSOU-SIX-LABELS-TEN-STEM-YAO-CROSSWALK-R1.md)復用既有14W原頁定位與2015受讀；六欄暫讀，鳳/相未裁決，十干變曜100格循環另行保留。只讀腳本及觸發路徑已補，待exact CI；無正式來源/原字/傳承/運行時變更。保持五P0、59 OPEN、1519源、282片、CLOSED。
