@@ -32,27 +32,27 @@ PINS = {
     QUERY: "f222a3ec416d9871aed2b625125d86ea3905cd78",
 }
 VERSION = "1.1588.0"
-CP = "TW-CHECKPOINT-15FF-R8-REGIONAL-CROSS-CIVILIZATION-ADMISSION-20261127"
-FOCUS = ("13ZZ CURRENT ACTION 15FF-R8: exact rounds6–8 each 280 files/1499 records, zero literal hits, all archived. "
-         "Six bounded catalog/secondary sources admitted: Wellcome Iyer 1885, BL EAP1294/2/33, Thomann 2008 bibliography, "
-         "Greenbaum/Jones 2017, Jones 2026, Mak HSSA 2013. Current frame B photo (four frames same papyrus) and Jones pp35–36 "
-         "screenshots rechecked; Mak screenshot blocked, text only. No ancient glyph/lineage verdict. 1505 sources/280 shards, "
-         "graph819/581, Matrix222/222, 59 OPEN five P0, core CLOSED. NEXT retrieve dated South Indian original chart and "
-         "Iranian/Central Asian specific technical witnesses, then admit remaining qualified candidates; Tenri/Jingu juan4 "
-         "and 1959 base still open. No final breadth acceptance.")
-NEXT = ("15FF-R8续：优先南印度实际方盘图页（Iyer印页6、EAP1294/2/33；新增目录线索EAP1294/2/44待查重），"
-        "希腊抄本与敦煌原页、伊朗/中亚技术中介；Mak SCIAMVS及未准入候选继续身份复核；"
-        "天理/神宫卷四古叶与1959底本仍待证。59未决五P0及Q不足项保留，不终验。")
-BOUNDARY = (" R8: rounds 6–8 full 280-file/1499-record literal queries passed; six scoped bibliographic/secondary "
-            "sources admitted. P.Berl.9825 frame B photograph recovered (four frames one artifact), Jones pp35–36 "
-            "rechecked, Mak HSSA received text only. No ancient square chart, original Sanskrit glyph or direct "
-            "lineage adjudication.")
-NAV = ("\n\n### 15FF-R8｜跨文明上游候选的有限准入（2026-11-27）\n\n"
-       "[检查点§11](research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md)及"
+CP = "TW-CHECKPOINT-15FF-R8-REGIONAL-CROSS-CIVILIZATION-ADMISSION-20261129"
+FOCUS = ("13CU CURRENT ACTION 15FF-R8: the six-source bounded admission transaction is published atomically after exact R6-R8 "
+         "full-registry rounds (280 files/1499 records each, zero literal hits for the scoped terms) and all candidate gates pass. "
+         "Admitted sources: Wellcome Iyer 1885, BL EAP1294/2/33, Thomann 2008 bibliography, Greenbaum/Jones 2017, Jones 2026, "
+         "Mak HSSA 2013. P.Berl.9825 four frames are one papyrus; Jones pp35-36 rechecked; Mak remains received text only. "
+         "No ancient glyph or direct-lineage verdict. The later 13cs/13ct Zhu Siben lead is a separate unregistered candidate, "
+         "not included in 1505/280. Matrix222/222, graph819/581, 59 OPEN five P0, core CLOSED; no final breadth acceptance.")
+NEXT = ("15FF-R9续：先以新manifest重新绑定并全库查重13cs/13ct朱思本候选标识（朱思本、贞一斋诗文稿、星命者说、"
+        "SSID-12387888、CADAL02099906、BC09793882及馆藏物件号）；逐一消歧同底本数字替身与适园第7/第9集著录，"
+        "优先取得卷上18-20/卷一13-14目标原叶；再继续宋元禄命年干/日干锚点与子平机制形成。TW-OPEN-0059及五P0保留，不终验。")
+BOUNDARY = (" R8: rounds 6-8 full 280-file/1499-record literal queries passed; six scoped bibliographic/secondary "
+            "sources admitted atomically. P.Berl.9825 four frames are one artifact; Jones pp35-36 rechecked, Mak HSSA received "
+            "text only. No ancient square-chart glyph, original Sanskrit glyph or direct-lineage adjudication. "
+            "13cs/13ct Zhu Siben candidate terms remain unqueried and unregistered.")
+NAV = ("\\n\\n### 15FF-R8｜跨文明上游候选的有限准入（2026-11-29）\\n\\n"
+       "[检查点§11及13cu](research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md)及"
        "[六来源分片](research/TIANWEN-15FF-R8-REGIONAL-AND-CROSS-CIVILIZATION-SOURCE-SHARD-R1.json)："
        "Iyer1885与EAP1294/2/33仅馆目；Thomann2008仅书目及反向假说归属；"
        "Greenbaum/Jones2017、Jones2026、Mak2013为现代研究。四装框同一纸草，非四独立物证；"
-       "497图式年代及印度星占定年仍有争议。1505来源/280分片；无直传边，紫微/子平独立，59未决五P0、核心CLOSED，不终验。\n")
+       "497图式年代及印度星占定年仍有争议。1505来源/280分片；无直传边，紫微/子平独立，"
+       "59未决五P0、核心CLOSED，不终验。13cs/13ct朱思本候选尚未查重及正式准入。\\n")
 
 def need(ok, message):
     if not ok:
@@ -82,10 +82,12 @@ def prepare(root: Path):
          "source baseline")
     need(not any(x["path"] == SHARD for x in m["shards"]), "already admitted")
     need(all(x["physical_glyph_authority"] is False for x in shard["sources"]), "unexpected authority upgrade")
-    need("PENDING_ATOMIC_PUBLICATION" in (root / BATCH).read_text(encoding="utf-8"),
-         "missing pending checkpoint")
+    batch_text = (root / BATCH).read_text(encoding="utf-8")
+    need("PENDING_ATOMIC_PUBLICATION" in batch_text, "missing pending checkpoint")
+    need("### 13cs." in batch_text and "### 13ct." in batch_text,
+         "latest 13cs/13ct research checkpoint missing; refuse stale R8 handoff")
     m["schema_version"] = "1.260.0"
-    m["date"] = "2026-11-27"
+    m["date"] = "2026-11-29"
     m["shards"].append({"path": SHARD, "schema": shard["schema"], "blob_sha": PINS[SHARD], "source_count": 6})
     m["extension_source_count"] += 6
     m["combined_source_count"] += 6
@@ -93,7 +95,7 @@ def prepare(root: Path):
         "two first-party catalogs, Thomann bibliography, Greenbaum/Jones 2017 paper and Jones 2026 critical edition, "
         "Mak 2013 HSSA. Same papyrus four frames; no direct lineage or glyph authority. " + BATCH)
     s["schema_version"] = VERSION
-    s["updated_at"] = "2026-11-27"
+    s["updated_at"] = "2026-11-29"
     ha = s["historical_audit"]
     ha["external_source_registry_extension_count"] = m["extension_source_count"]
     ha["external_source_registry_total_unique_count"] = m["combined_source_count"]
@@ -102,9 +104,9 @@ def prepare(root: Path):
     rs = s["research_execution_strategy"]
     rs["next_deliverable"] = NEXT
     rs["breadth_first_progress"] += "\n" + FOCUS
-    l["updated_at"] = "2026-11-27"
+    l["updated_at"] = "2026-11-29"
     l["binding"].update(reviewed_state_version=VERSION, source_focus_count=len(ha["current_focus"]),
-                        latest_research_focus_prefix="13ZZ")
+                        latest_research_focus_prefix="13CU")
     issue = next(x for x in l["issues"] if x["id"] == "TW-OPEN-0059")
     previous = {k: issue[k] for k in ("evidence_boundary", "next_action")}
     issue["evidence_boundary"] += BOUNDARY
@@ -112,13 +114,13 @@ def prepare(root: Path):
     need(SHARD not in issue["source_refs"], "source already attached")
     issue["source_refs"].append(SHARD)
     issue["history"].append({
-        "event": "EVIDENCE_SCOPE_REVISION", "date": "2026-11-27",
+        "event": "EVIDENCE_SCOPE_REVISION", "date": "2026-11-29",
         "changed_fields": ["evidence_boundary", "next_action"], "previous_fields": previous,
         "reason": "Complete exact-HEAD registry rounds and bounded evidence admission, not historical closure.",
         "evidence_refs": [BATCH, SHARD],
     })
     l["checkpoint_log"].append({
-        **l["checkpoint_log"][-1], "id": CP, "date": "2026-11-27", "state_version": VERSION,
+        **l["checkpoint_log"][-1], "id": CP, "date": "2026-11-29", "state_version": VERSION,
         "result": FOCUS, "evidence_refs": [BATCH, OUTLINE, ATLAS, SHARD, QUERY],
         "unresolved_breadth_leads": [{"scope": "TW-OPEN-0059", "status": "OPEN", "next_evidence": NEXT}],
     })
@@ -129,10 +131,11 @@ def prepare(root: Path):
     # This sentence appears only in prepared replacement files, never the live
     # checkpoint until the complete transaction is actually published.
     replacement[BATCH] = (root / BATCH).read_bytes() + (
-        "\n\n### 11c. R8正式准入事务（以此整套权威文件提交为生效边界）\n\n"
-        "六项限定来源准入，1505总来源/280分片、state 1.1588.0。"
-        "此前PENDING及传输失败记录全部保留。旧query跨checkpoint，不能作为新manifest查询结果。"
-        "Matrix222/222、图819/581、59未决五P0、CLOSED不变；transmission_impact=NONE，不终验。\n"
+        "\\n\\n### 13cu. R8六来源原子准入与大型台账发布通道修复（2026-11-29）\\n\\n"
+        "R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280；state 1.1588.0。"
+        "此前PENDING及连接器大对象传输失败记录全部保留为历史，不再把Contents API/单次create_blob作为发布通道。"
+        "通过GitHub Actions受限发布任务在checkout内重放既有门禁，单一提交写入七个权威/派生文件；随后触发精确HEAD连续性复核。"
+        "Matrix222/222、图819/581、59未决五P0、CLOSED不变；transmission_impact=NONE，不终验。\\n"
     ).encode("utf-8")
     for p in (OUTLINE, ATLAS):
         replacement[p] = (root / p).read_bytes() + NAV.encode("utf-8")
