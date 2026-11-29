@@ -24,7 +24,6 @@ on:
       - scripts/verify-research-omission-risk-ledger-r1.py
       - tests/test_research_omission_risk_ledger_r1.py
       - .github/workflows/verify-research-omission-continuity.yml
-  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -65,7 +64,6 @@ jobs:
       cancel-in-progress: false
     permissions:
       contents: write
-      actions: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -171,10 +169,16 @@ jobs:
           actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
           test "$actual" = "$expected"
           echo "PUBLISHED_R8_HEAD=$expected"
-      - name: Dispatch exact-HEAD continuity verification
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Confirm remote branch equals the fully tested commit
         run: |
           set -euo pipefail
-          gh workflow run verify-research-omission-continuity.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
-          echo "Dispatched read-only continuity verification for the published R8 HEAD."
+          expected="$(git rev-parse HEAD)"
+          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
+          test "$actual" = "$expected"
+          echo "R8_PUBLISHED_AND_VERIFIED_HEAD=$expected"
+          python scripts/verify-project-continuity-state-r1.py
+          python scripts/verify-historical-source-registry-extensions-r1.py
+          python scripts/verify-research-omission-risk-ledger-r1.py --check-parent
+          python scripts/project-context-r2.py verify
+          python -m unittest discover -s tests -p 'test_research_omission_risk_ledger_r1.py' -v
+          python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
