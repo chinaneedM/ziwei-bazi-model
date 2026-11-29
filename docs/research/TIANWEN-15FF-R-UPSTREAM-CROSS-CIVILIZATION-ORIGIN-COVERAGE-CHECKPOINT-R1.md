@@ -3045,3 +3045,53 @@ HEAD `bd1ab56d399a2ed7386e487169f1f8549fc8bbbb`、tree `9ee6dea963639edce43749c6
 **4. 日藏传播与明目录作品年代分开。** 实读[CiNii BB03318153](https://ci.nii.ac.jp/ncid/BB03318153)著录1654京都刊、焦竑辑徐象橒校刊、东京大学A10:427十册，十行二十字，有南葵文库/阳春庐记等印及训点。 [BB12857250](https://ci.nii.ac.jp/ncid/BB12857250)著录粤雅堂丛书第五集、1853序、九州大学藏五册，九行二十一字；序年不是所阅NLC第52册确定印次。[日本国立公文书馆镜像297-0098](https://commons.wikimedia.org/wiki/File:NAJDA-297-0098_国史経籍志_巻4下.pdf) l121–144为江户写本、原档3745147、林罗山关联书目；与297-0102影像（同题不同档号）不合并为同物。 [297-0102卷4下](https://upload.wikimedia.org/wikipedia/commons/5/5e/NAJDA-297-0102_%E5%9B%BD%E5%8F%B2%E7%B6%93%E7%B1%8D%E5%BF%97_%E5%B7%BB4%E4%B8%8B.pdf) l2671–2709提取三命书目候选，截图index50/55/60全部400超限25093088 bytes；NLC粤雅堂PDF截图35/40超限56888236 bytes，试探页码未确定位。两套PDF无直接原字校勘结果，不立书目传本谱系边。后志另有[养和堂本卷一入口](https://www.shidianguji.com/zh/book/NGJ892411999005938100058/chapter/1lr8vaynvp4xe)和[NA05240卷二入口](https://www.shidianguji.com/zh/book/NA05240/chapter/1m76wgf15tvz8)搜索节录五命一卷、前者又有赵希弁参校三衢本的说明，直find未命中目标串，仍导航，不称新直接读字。以上为候选传本分层与书目缺口，不是扩大历史定论。
 
 **NEXT及边界。** 新24词query `15FF-R9-ming-jiaohong-bibliographic-life-method-catalog-20261129` blob `bdd2da8c556d38938ad2667841be69ca03760ae6` 同checkpoint和prepare单一QUERY pin原子提交。领取结果后优先辨清明目录书名、卷数、江户抄刊两路与原书存否，若直接页图不达即退出此小专题，转回双史纲尚缺重要时期及跨文明早期证据；不把重复受阻次数当成果。R8约4MB ledger发布仍受阻，本轮未重新尝试同一路径；无正式新增来源/图谱边、无算法变更，transmission_impact=NONE；1499/279、59 OPEN五P0、222/222、819/581、CLOSED及第一阶段未终验不变。
+
+
+### 13cq. 印度占星三层历史框架、Yavanajātaka新断代、Bṛhajjātaka希腊词校读与泰米尔实物群（2026-11-29）
+
+同会话恢复基线 HEAD `5361f0fcd63acbef56738c18174ab13398d672e4`、tree `ca997e31785c91c34c5b6b53e2702aa30028c3ec`；R1/R2协议、六权威绑定及五P0沿用。前一HEAD全部21 Actions现均success；[精确连续性run46235262722](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46235262722) job141259773849实际62遗漏+9 R2测试通过，R8四门禁PASS_PREPARED_NOT_PUBLISHED，request旧checkpoint STALE_CHECKPOINT。正式1.1587.0、1499来源/279片、222/222、819/581、59 OPEN五P0、core CLOSED。
+
+**1. 领取13cp全库查重。** 精确job日志：
+```json
+{"query_id":"15FF-R9-ming-jiaohong-bibliographic-life-method-catalog-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"bdd2da8c556d38938ad2667841be69ca03760ae6","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":1,"per_term_matching_files":{"國史經籍志":1,"国史经籍志":0,"国史経籍志":0,"焦竑":1,"BB03318153":0,"BB12857250":0,"297-0102":0,"297-0098":0,"3745147":0,"207425":0,"256768":0,"CADAL02053266":0,"1lal7qx52b7dz":0,"432505":0,"五命歌":0,"通元五命新格":0,"主本五行祕要":0,"主本五行秘要":0,"三命金書五行":0,"三命金书五行":0,"養和堂叢書":0,"NGJ892411999005938100058":0,"1lr8vaynvp4xe":0,"NA05240":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["國史經籍志","焦竑"]}],"truncated":false}
+```
+根registry唯一命中EXT:CTEXT-SMTHE-V3-TIANYUEDE，为同卷《三命通会》天月德章节，复用，不另增来源。明代书目题名没有其他字面命中，仍不能把字面零命中解释为语义无重。
+
+**2. 印度占星不应写成一条未经区分的“吠陀占星”单线。** Martin Gansten在《The Jewel of Annual Astrology》导论（2020，DOI 10.1163/9789004433717）提出三层历史结构：
+- **前希腊化星占底层**：至少晚期吠陀时期已有以日月周期、27/28宿（nakṣatra）为核心的择时和星占；后来部分元素被纳入horā，但不等于已经存在完整十二宫本命术。
+- **希腊化本命占星层**：公元纪元初期经西北方向传入的horoscopy，主要技术结构包括十二等分黄道、从上升点起算的十二宫、日月及五颗可见行星、行星相位/互视。印度随后加入或重构nakṣatra、tithi、karma、navāṃśa等元素。
+- **中古波斯—阿拉伯Tājika层**：约10—13世纪自西北再度输入，在Saurāṣṭra等地形成独立学校，非简单融为既有梵文horā；其显著专题包括varṣaphala（年度回归/年运），又带入阿拉伯语文献中的技术。
+该三层框架有助于分开“印度本土星宿择时”“希腊化本命占星”和“后来的波斯—阿拉伯年运术”，不再笼统称为一套Vedic astrology。见Gansten导论第2–4页（[Brill开放章节](https://brill.com/downloadpdf/display/book/9789004433717/BP000001.pdf)）。
+
+**3. Yavanajātaka断代需要更新，不能再把Pingree的149/150、269/270当作既定年代。** Bill M. Mak《Yavanajātaka》（2024，《Encyclopedia of Ancient History: Asia and Africa》，DOI 10.1002/9781119399919.eahaa00596）指出：
+- Pingree关于149/150年希腊散文原本、269/270年Sphujidhvaja韵文化的论证，依赖末章误读的bhūtasaṃkhyā日期；新尼泊尔写本与校读不支持该日期，也没有证据证明存在一部亚历山大希腊散文原本。
+- 文本提到Śaka纪元、Kushan纪元，YJ 79.15提及使用epoch 499年的Vasiṣṭha；现存直接见证包括Bhāskara 629年注《Āryabhaṭīya》及Utpala约966年《Jagaccandrikā》。
+- 六世纪《Bṛhajjātaka》未提Yavanajātaka或Sphujidhvaja；Mak据此主张YJ不太可能早于《Bṛhajjātaka》，其成书更可能在**550–600年**。这是一项当代学者的断代判断，仍需与Falk 2001、Brown 2018及其他材料并列，不冒称学界完全定论。
+- 《Vṛddhayavanajātaka》与YJ有约84首相同诗句，结构/格律可能表明前者更早；其年代仍未确证。YJ不应再被轻率称作“所有印度horā的唯一祖本”。
+- YJ是希腊化星占知识在印度环境中被改造的作品，不是已证实的逐字翻译；其印度元素包括karma、Ayurveda、印度神祇/种姓、nakṣatra、梵文字母占等。
+见[Mak 2024条目](https://www.academia.edu/118837690/_Yavanajataka_in_The_Encyclopedia_of_Ancient_History_Asia_and_Africa)，特别作者与断代段、内容段及YJ/VYJ/BJ关系段。Mak 2013的文本校勘研究见[SCIAMVS全文](https://www.sciamvs.org/files/SCIAMVS_14_059-148_Mak.pdf)。
+
+**4. 1885年《Bṛhajjātaka》英译的希腊词说明需按梵文底本重新校读。** 已将Internet Archive item `b2488442x` 与Wellcome实物标签绑定：PDF首页可见Wellcome Library印章、条码22501499401、架号AJA.23；书名页署N. Chidambaram Iyer，Madras Foster Press，1885（[原扫描OCR首页](https://upload.wikimedia.org/wikipedia/commons/a/a9/The_Brihat_jataka_of_Varaha_Mihira_%28IA_b2488442x%29.pdf)）。这是1885年印本的具体见证，不是Varāhamihira时代的原稿。
+- Iyer在第一章第8颂注释声称十二星座名中除Kulira、Antyabha外“其余显然都是希腊词”；但Bill Mak 2018《Bhaṭṭotpala and Scientific Learning in Tenth-Century Kashmir》对BJ 1.8的梵文、Utpala注释和希腊词源重新校读：诗句末尾的`antyabhaṃ`应理解为“最后一个”，星座名实际是`ittham`（字面“如此”）；Utpala另以`antyabhaṃ mīna iti`释“最后一宫为双鱼”，不能把注释词误塞回十二星座名。Kulira则是Cancer的格律替代形式；常见`karki`与希腊`karkinos`同源或借入。其余词如kriya/krios、tāvuri/tauros、jituma/didymoi、leya/leōn、pāthona/parthenos、jūka/zygon、kaurpi/skorpios、taukṣika/toxotēs、ākokera/aigokerōs、hṛdroga/hydrochoos均有希腊语对应。故Iyer的例外表至少在Antyabha处发生了词法层次混淆，Kulira也不是“与希腊传统无关”的简单反例。
+- Mak指出BJ中的许多希腊化词汇并不见于YJ和Vṛddhayavanajātaka，且Varāhamihira所引的Maya、Yavana、Maṇittha、Parāśara等线索并不支持把三书简单排成一条抄袭链。词汇接触是交流证据，不自动等于某书直接抄自另一书。
+见[Mak 2018论文](https://www.academia.edu/41294039/Bha%E1%B9%AD%E1%B9%ADotpala_and_Scientific_Learning_in_Tenth-Century_Kashmir)第51–54页，及Iyer扫描[第6–8页OCR](https://upload.wikimedia.org/wikipedia/commons/a/a9/The_Brihat_jataka_of_Varaha_Mihira_%28IA_b2488442x%29.pdf)。
+
+**5. Rāśi Chakra与Jaimini的关系：1885年南印度使用说明，不是古代创制证明。** Iyer在BJ第一章第6颂后注释写道：“南印度使用的图式是Jaimini所推荐”，并排出固定星座顺序的四边形Rāśi Chakra（上排Meena、Mesha、Vrishabha、Mithuna；其余星座固定在四周）。这是1885年译者的编辑注，不是BJ梵文第6颂本身，也没有在本轮找到Jaimini原典的直接图式证据。原书第4颂把Rāśi定义为黄道360度的十二等分，第15颂又将十二宫意义从上升点起算。因此必须分开：
+- 图格固定的是十二星座（每格30°），
+- Lagna标识出生地/时刻的上升星座，
+- 宫位从Lagna起算，不能把固定星座格直接当作固定宫位。
+这与紫微斗数十二宫虽都可能画成方形十二格，但其计算对象和语义不同；视觉相似不能证明传播关系。
+Iyer同一导论还记录1883年各地ayanāṃśa差异：Madras/Combaconum表列22°02′39″，Iyer自称估得20°24′15″。这只能作为19世纪末当地天文历表争议的史料，不能把他的“正确值”当现代校准基准。见[扫描第6页](https://upload.wikimedia.org/wikipedia/commons/a/a9/The_Brihat_jataka_of_Varaha_Mihira_%28IA_b2488442x%29.pdf)及[首页实物标识](https://archive.org/details/b2488442x)。
+
+**6. 泰米尔地区18世纪命理实物群：已从零散网络文章推进到多个有馆藏号的Palm-leaf对象。** 这些是区域实践/传播证据，不是印度horoscopy的起源，也不代表每件文本都已目验原叶。
+- **1754 Batticaloa**：[EAP1260/71/11《Cōtiṭa nūl—Jātaka Alaṅkāram》](https://searcharchives.bl.uk/catalog/040-004396842)，英国图书馆目录称作者V.V. Ganapathipillai、年代1754、120叶，内容涉及以数学计算进行占星。日期和作者目前是馆目著录，尚未核对卷末题记。
+- **1771 Batticaloa**：[EAP1260/71/9《Mukurtta cōtiṭam》](https://searcharchives.bl.uk/catalog/040-004396840)，S. Seenipodi所作，20叶；目录称有周/月运、建屋等事项择吉，并参考Irattiṉacēkaram、caracōtimālai。
+- 两者同属[Mooththathamby家族档案EAP1260/71](https://searcharchives.bl.uk/catalog/032-004396831)，23件、1701–1904，目录记载由Arayampathy/Batticaloa家族父系保存，祖父Kathirkamar曾使用部分手稿。故它们属于同一私人收藏背景，不能仅按两件对象就推导两个独立传承中心。
+- 同档案内[ EAP1260/71/19 Irattiṉacēkaram残本](https://searcharchives.bl.uk/catalog/040-004396850)有128叶，开头缺失；[EAP1260/71/21同名残本](https://searcharchives.bl.uk/catalog/040-004396852)有52叶，首尾缺失。两份目录都称有周/月运、择时、Chakra形式的图、betel-leaf占法及符号图像。它们可能是同书异本/残本，但未逐叶比对，暂不合并，也不把两件算作独立文本传统。
+- **Tamil University 18世纪群**：[EAP1217/1/1065 Kantar Cātaka Ārūṭam](https://searcharchives.bl.uk/catalog/040-004538853)为19叶、41数字图像，目录称101颂讨论行星位于十二Rāśi的吉凶；[EAP1217/1/513 Aṭṭaka Varkkam](https://searcharchives.bl.uk/catalog/040-004538301)为7叶，[EAP1217/1/1856同题另一件](https://searcharchives.bl.uk/catalog/040-004539644)为13叶，目录均解释为七曜加Lagna共八项、排除Rahu/Ketu，并按星体在特定Rāśi给予bindu。两件目录说明几乎相同但原机构号、长度不同，须按两件物品保留，未校验是否同文。
+- [EAP1217/1/332 Aṭṭavarkka-p-palaṉ](https://searcharchives.bl.uk/catalog/040-004538120)为49叶，目录署抄手Aiykudi Kanthaswami，涉及trikoṇa、ekādhipatya、rasimāna、grahamāna、sūryabala、candrāṣṭaka、sevvāyaṣṭaka、śukraṣṭakavarga等；[EAP1217/1/534 Cōtiṭa Ariccuvaṭi](https://searcharchives.bl.uk/catalog/040-004538322)为36叶，缺13、15、27、37、38叶，涉及星宿、Rāśi、星期的时间计算。馆目将这些对象定为18世纪，均属于同一Tamil University Palm-leaf collection；应视作一个区域档案群中的多个物件，而非多条互相独立的古代源流。
+- 其他待核线索：[Nallur EAP1056/14/6](https://searcharchives.bl.uk/catalog)为语言/词汇学估定18世纪、184叶；Jaffna的EAP1056/2/1为19世纪家族出生盘，目录提及Rāśi Chakra与Navāṃśa；[EAP1294/2/33](https://searcharchives.bl.uk/catalog/040-004311567)是复合束中的9叶Astrological charts子文本，图像编号10–33，抄手/地点不确定且有缺损。本轮没有取得这些EAP图像的原始高分辨率页，故不声称已目验其星盘布局或术文。
+
+**综合判断。** 现阶段最稳妥的总框架是：印度早期nakṣatra择时底层 → 希腊化horoscopy被印度化 → 中古Tājika第二波输入 → 南印度/斯里兰卡泰米尔地区的本地手稿与择时/本命实践 → 19世纪印刷、译注及ayanāṃśa争论。每一层的年代、地理、计算对象和文本传承必须分开。它不能支持“紫微斗数直接抄袭南印度吠陀占星”的单句结论；要证明任何影响，仍须找到可定年的中介文本、相同且非通用的技术结构、可追踪的传播路线。
+
+**NEXT与门禁。** 新24词全库请求 `15FF-R9-tamil-horoscopic-manuscripts-and-brihat-jataka-textual-layer-20261129` blob `f222a3ec416d9871aed2b625125d86ea3905cd78` 与R8 prepare脚本QUERY pin原子提交，领取后对EAP对象号、Wellcome条码/架号、Gansten/Mak DOI逐一消歧。原叶访问优先1754/1771、两份Irattiṉacēkaram及Ashtakavarga两件的页图；若图像服务仍有机器人验证/文件大小限制，不绕过、不把馆目转录冒充原叶。下一轮回到早期中文紫微史料和四柱禄命—子平分化，印度专题只作为有年代层次的比较背景。R8约4MB风险ledger发布阻障不重试同一路径；本轮不增加正式来源、不改图谱/算法/核心，transmission_impact=NONE；1499/279、59 OPEN五P0、222/222、819/581、core CLOSED、第一阶段未终验均保持不变。
