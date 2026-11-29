@@ -3095,3 +3095,14 @@ Iyer同一导论还记录1883年各地ayanāṃśa差异：Madras/Combaconum表�
 **综合判断。** 现阶段最稳妥的总框架是：印度早期nakṣatra择时底层 → 希腊化horoscopy被印度化 → 中古Tājika第二波输入 → 南印度/斯里兰卡泰米尔地区的本地手稿与择时/本命实践 → 19世纪印刷、译注及ayanāṃśa争论。每一层的年代、地理、计算对象和文本传承必须分开。它不能支持“紫微斗数直接抄袭南印度吠陀占星”的单句结论；要证明任何影响，仍须找到可定年的中介文本、相同且非通用的技术结构、可追踪的传播路线。
 
 **NEXT与门禁。** 新24词全库请求 `15FF-R9-tamil-horoscopic-manuscripts-and-brihat-jataka-textual-layer-20261129` blob `f222a3ec416d9871aed2b625125d86ea3905cd78` 与R8 prepare脚本QUERY pin原子提交，领取后对EAP对象号、Wellcome条码/架号、Gansten/Mak DOI逐一消歧。原叶访问优先1754/1771、两份Irattiṉacēkaram及Ashtakavarga两件的页图；若图像服务仍有机器人验证/文件大小限制，不绕过、不把馆目转录冒充原叶。下一轮回到早期中文紫微史料和四柱禄命—子平分化，印度专题只作为有年代层次的比较背景。R8约4MB风险ledger发布阻障不重试同一路径；本轮不增加正式来源、不改图谱/算法/核心，transmission_impact=NONE；1499/279、59 OPEN五P0、222/222、819/581、core CLOSED、第一阶段未终验均保持不变。
+
+
+### 13cr. 泰米尔手稿与Bṛhajjātaka跨文明批次的全库查重结果回收（2026-11-29）
+
+承接13cq，不增加第二轮研究主张。精确HEAD `fcec6ae324468bba8d316733c79fd59df42f416f` 的[连续性run46237331567](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46237331567) job141266150920 success，62项遗漏测试及9项R2测试均通过；同HEAD 20项其他研究workflow success，`clean-training-system`当时仍in_progress，故不写21/21。R8候选四项门禁PASS_PREPARED_NOT_PUBLISHED，R2 request为STALE_CHECKPOINT（当前请求沿用R7 checkpoint）。
+
+13cq请求实际日志：
+```json
+{"query_id":"15FF-R9-tamil-horoscopic-manuscripts-and-brihat-jataka-textual-layer-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127","request_blob_sha":"f222a3ec416d9871aed2b625125d86ea3905cd78","registry_manifest_blob_sha":"46a75cadb4940cf265fb302f0e911fa646d50253","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":280,"records":1499,"matching_files":0,"per_term_matching_files":{"EAP1260/71/11":0,"040-004396842":0,"Jātaka Alankāram":0,"V.V. Ganapathipillai":0,"EAP1260/71/9":0,"040-004396840":0,"S. Seenipodi":0,"EAP1260/71/19":0,"EAP1260/71/21":0,"Irattinasekaram":0,"EAP1217/1/1065":0,"040-004538853":0,"EAP1217/1/513":0,"EAP1217/1/1856":0,"EAP1217/1/332":0,"EAP1217/1/534":0,"EAP1056/14/6":0,"EAP1056/2/1":0,"EAP1294/2/33":0,"b2488442x":0,"22501499401":0,"AJA.23":0,"N. Chidambaram Iyer":0,"9789004433717":0},"hits":[],"truncated":false}
+```
+结果表示280个已登记文件中没有这些24个字面标识；不等于已经排除同题异名、目录异译或文本内容重复。当前不将上述候选转为正式source registry记录，因为R8待发布事务仍绑定旧manifest/状态；先保持候选证据与正式计数分离，待R8安全发布路径恢复后再统一准入。无正式来源数、分片数、图谱边或算法变化；仍为1499/279、222/222、819/581、59 OPEN五P0、core CLOSED，第一阶段不终验。
