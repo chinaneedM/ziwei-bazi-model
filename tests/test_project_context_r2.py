@@ -439,5 +439,14 @@ class ContextR2Tests(unittest.TestCase):
                 "shards_after_candidate": 282
             }, ensure_ascii=False, separators=(",", ":")), flush=True)
 
+
+    def test_xuansou_reflection_axis_research_replay(self):
+        result = runpy.run_path(str(ROOT / "scripts/replay-tianwen-xuansou-reflection-axis-r1.py"))["replay"]()
+        self.assertEqual(result["status"], "PASS_RECEIVED_TEXT_CONDITIONAL_REPLAY")
+        self.assertEqual(result["rows"], 146)
+        self.assertEqual(result["both_equal"], 5)
+        self.assertFalse(result["ancient_glyph_authority"])
+        print("TIANWEN_XUANSOU_AXIS_REPLAY " + json.dumps(result, ensure_ascii=False), flush=True)
+
 if __name__ == "__main__":
     unittest.main()

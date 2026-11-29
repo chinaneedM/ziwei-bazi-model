@@ -114,3 +114,9 @@ R10开始：[刘玉《已瘧編》日主及徐氏归属候选](research/TIANWEN-
 ## 15. R10合批预检及主CI恢复（2026-11-29）
 
 恢复旧主CI run46244118162已完整success；不再做大范围去重。R10四轮真实全库回执（282文件/1510记录，0/0/1/3命中文件）及逐项身份消歧见[有限准入记录](research/TIANWEN-15FF-R10-BOUNDED-ADMISSION-RECEIPT-R1.md)。九候选固定分片，复用三条已登记馆目/韩译；预检不改六权威输入或正式计数，不新增古代证人或谱系边。下一轮读取真实预检receipt，再裁决原子发布。
+
+## 16. R10正式原子发布与R11机械考据（2026-11-29）
+
+[预检run46247178145](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46247178145) job141296836380成功，七候选哈希固定。触发6e253611a6610acc799767b5f0d82508ada34d15的[发布run46247468277](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46247468277) verify/publish-r10均success，job141297859786报R10_EXACT_PREFLIGHT_BLOBS_MATCH=7、63风险+13上下文通过、R10_PUBLISHED_AND_VERIFIED_HEAD=8d007e19c08ea59fc7e728f1f84bfec729c2f34f。实际远端七文件与预检hash一致，六绑定与tree efdedf53a1418d116a608e31b9e5b58733b7e727一致。bot提交未独立触发Actions；本次退役publish-r10，仅保留只读验证并触发新HEAD校验。R10正式1.1590.0、1519来源/282片、1021检查点、59 OPEN五P0、222/222、819/581、CLOSED。第三次实际原子大对象发布成功；原连接器限制/正式分片迁移仍待办，不再重复探针。
+
+R11先补[玄藪动态对称轴机械研究](research/TIANWEN-15FF-R11-XUANSOU-DYNAMIC-REFLECTION-AXIS-R1.md)，复用14W原图及2015受读，146项条件对照工具侧已复算（5双星同，16仅一星同，125皆异），新独立Python重放待真实CI验收。四个水局歧义条件不补字，不把受传日表当原页已核；不增加来源、图谱或运行时规则。现行查询仍是已消费R10旧checkpoint，返回STALE_CHECKPOINT为预期；此次复用来源无需制造新查询。下轮领取重放结果后查变曜与四化技术区别，或回到宋元日干/月令取用。
