@@ -98,3 +98,9 @@ R9朱思本候选的全库字面查重结果已实际领取：精确HEAD `dd6ab1
 第11节的实证重复覆盖统计仍有效，但删除234处专项调用的试验 **未通过验收**。精确HEAD `bb62e25a4efce37ca859f006d3f2b58fee07ea19` 的21项Actions中20成功、主CI失败。[失败run46243883473](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46243883473) / job141286546659 在第7步 Fusion Chart Product R1 machine gate 明确报错 `ci.yml: missing required R1 gate step 'Focused desktop acceptance tests'`，全量测试尚未运行。根因是优化前仅核对运行覆盖，未核对工作流文本/名称/路径/隔离执行合同；旧 `scripts/verify-fusion-chart-product-r1.py` 不仅要求该步骤名，还要求两个桌面测试文件名存在。不得以添加空步骤/注释、删除检查或改写产品闭合合同掩盖失败。
 
 本次前向恢复主CI整个已知旧blob `89fafeb3249fae0822a148cbdf9b6b60e54c6ca0`（来自 `f32bc800dff8133789eb0c31750f48d187e4e39e`），不回滚分片实验、风险验证、来源或历史状态，不重写失败提交。新HEAD完整CI仍须验收。暂缓大范围测试去重；后续先从实际Git checkout清点所有读取ci.yml的程序、测试、工作流与显式合同，核对隔离运行和独立验证依赖，再做最小改动，预检受影响门禁及完整回归；无充分收益时保留原方案，不制造多轮重复失败。不得把基准耗时比较当作优化验收。当前优先恢复绿色门禁，其后继续台账兼容/候选研究。
+
+## 13. 大对象传输实证与恢复研究主线（2026-11-29）
+
+恢复基线 aa92f7f40e91ab9a0134c0dd33af7c7c8768c1ec。精确连续性run46244118092成功，原R1产品门禁在恢复后的主CI run46244118162第7步成功，主CI仍运行，不能声明全套验收。对现行精确Git blob作工具层读取：ledger `36b093fe46b718994b10790c93c4397a34f1519f` 完整JSON 3,744,134字符/4,077,382 UTF-8字节（59 issue、895 history、1019 checkpoint）；state `0941556eb2e9831152f827f18bc0a862b9e42778` 完整JSON 1,739,416字符（1.1588.0、3284 focus）。旧Contents读取为空不代表数据丢失。以同一原始ledger内容作幂等create_blob对照，连接器报h2 protocol error；213,839字节的既有JSON `cd3b63afaa5232e8332d2879a2de5136411a3a84` 同法返回完全相同SHA。未创建新树/提交或变更ref；不从两个观测点推断精确传输上限。当前容器直接git ls-remote仍DNS无法解析github.com。后续不再重复相同大对象写入探针。
+
+裁决：大对象读取已有可用fallback；直接大对象发布受传输限制，但R8已证明受限Git checkout事务可以完成正常原子发布。暂不迁移大量直接路径/历史父提交消费者，保留已验证分片实验；不因连接器传输故障误认Git数据已损坏。正式研究准入时复用最小、范围锁定、预检后原子Git事务，不开放通用远端写入器。优先清理既有候选而非持续制造工程试验。此次新增候选补证 [15FF-R9朱思本馆藏物件](research/TIANWEN-15FF-R9-ZHU-SIBEN-COPY-CATALOG-ACCESSION-ADDENDUM-R1.md) 与现行查询请求同一提交，未更改六权威输入、未准入来源；下一轮领取新24词查重，合并旧查询结果，裁决馆目/受读层，原叶仍待证。
