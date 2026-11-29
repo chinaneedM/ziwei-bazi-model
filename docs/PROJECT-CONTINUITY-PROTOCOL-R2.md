@@ -157,3 +157,10 @@ R11先补[玄藪动态对称轴机械研究](research/TIANWEN-15FF-R11-XUANSOU-D
 risk.verify与R2 make_view各增仅关键字内部ledger_shadow_parts参数，缺省路径不变；显式测试才调用兼容读取器，父提交git show及check_forward_only原样保留，R2 blob绑定仍为原始单体字节的Git摘要。将既有read-only测试由纯函数直接投影升级为真实两个入口的单体/shadow结果等价验证；实际父提交可得时同时验证check_parent=True入口相等；保留原8个故障注入，另要求两入口分别拒绝坏片和缺目录（4项），不改变旧风险测试。兼容层需要真实CI验收，未声称当前已通过，也不代表历史分片独立读取或旧单体删除已可行。既有prepare脚本默认参数不变，未修改其隔离回放合同，仍须完整测试核验。
 
 下一步领取精确HEAD回执，确认两入口和历史父提交通过后，对已知299脚本/93工作流/30测试的字面路径命中按实际读取、写入、历史快照、触发及仅引用分类，优先活跃门禁，不能用全局替换；独立历史版本读取及单一权威迁移合同仍未完成。阶段内继续正常历史考据，不为存储实验反复制造提交。权威状态、五P0、59 OPEN、1519源/282片、222/222、819/581、core CLOSED均未改变。
+
+
+## 22. 中央入口shadow实际验收及G893活跃消费者（2026-11-29）
+
+基线 610796687571bce965299bb27912c1cba1496044 / tree e7ed1cc5366cda334b31760e81a70205598b3026；exact [run46259897352](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46259897352) job141336953807 success，63风险+15上下文通过，20/21 Actions成功，主CI run46259897319运行，六权威绑定6/6。实际日志 TIANWEN_LEDGER_CONSUMER_PROBE=PASS_CENTRAL_ENTRYPOINT_SHADOW_NOT_MIGRATED，2中央入口、4入口故障拦截、父提交比较PASS、恢复视图相等、原文件未变；19片、8原故障注入亦仍通过。434路径或schema字面匹配非实际依赖数。
+
+本轮实际读取三个有界历史prepare脚本（R8/R9/R10，各固定历史ledger blob、check_forward_only及compact replacement），属于历史事务重放/写入准备层，保留原始快照和默认读写合同，不做全局替换。另实际读取12XW G893 live verifier：read_inputs直接读取当前ledger、state及5件既有研究证据，verify校验历史variant ledger hash、当前OPEN风险、已定位六目标、三字段原字及零跨版裁决、状态同步。将其作为第三个明确读取消费者，增加内部显式shadow参数，复用§21原单体摘要校验器；默认read_inputs、verify、main与实际规则不变。既有context测试中加入该真实入口单体/分片数据和完整verify结果等价、零裁决约束、缺目录/损坏片拒绝两项；待真实CI验收，不宣称第三入口已通过。未写正式分片、未改变父提交路径或权威输入。下一步按实际执行与历史快照分类扩展消费者，但不重复已验证的中央实验。历史研究恢复见续道藏刻数专题新增节，保持五P0、59 OPEN、1519来源/282片、222/222、819/581、core CLOSED。

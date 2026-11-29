@@ -122,6 +122,32 @@ class ContextR2Tests(unittest.TestCase):
                 first.write_bytes(original_part)
             self.assertEqual(probe["read_shadow_ledger"](ROOT, destination), raw)
 
+            # A live P0 evidence consumer must preserve its archival/current
+            # distinction, not merely read an equivalent Python dictionary.
+            g893 = runpy.run_path(str(ROOT / "scripts/verify-g893-cross-ledger-live-stage-12xw.py"))
+            original_inputs = g893["read_inputs"]()
+            shadow_inputs = g893["read_inputs"](ledger_shadow_parts=destination)
+            self.assertEqual(original_inputs, shadow_inputs)
+            original_g893 = g893["verify"](*original_inputs)
+            self.assertEqual(original_g893, g893["verify"](*shadow_inputs))
+            self.assertEqual(original_g893["status"], "PASS")
+            self.assertEqual(original_g893["cross_edition_numeric_decisions"], 0)
+            with self.assertRaises((ValueError, OSError)):
+                g893["read_inputs"](ledger_shadow_parts=Path(temp) / "missing")
+            first.write_bytes(original_part + b" ")
+            try:
+                with self.assertRaises((ValueError, OSError)):
+                    g893["read_inputs"](ledger_shadow_parts=destination)
+            finally:
+                first.write_bytes(original_part)
+            self.assertEqual(canonical.read_bytes(), raw)
+            print("TIANWEN_LEDGER_G893_CONSUMER_PROBE " + json.dumps({
+                "status": "PASS_READ_ONLY_NOT_MIGRATED",
+                "live_cross_ledger_result": original_g893,
+                "entrypoint_faults_rejected": 2,
+                "canonical_unchanged": True,
+            }, ensure_ascii=False, separators=(",", ":")), flush=True)
+
             # Main CI has a shallow checkout; the continuity job fetches two
             # commits and independently requires the parent gate. Never treat
             # an absent parent as a successful historical comparison.

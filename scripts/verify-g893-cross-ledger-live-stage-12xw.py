@@ -25,8 +25,15 @@ def blobsha(path):
     b=(ROOT/path).read_bytes()
     return hashlib.sha1(b"blob "+str(len(b)).encode()+bytes([0])+b).hexdigest()
 
-def read_inputs():
-    return tuple(get(x) for x in (OVERLAY,VARIANT,LEDGER,STATE,XR,XU,XS))
+def read_inputs(*, ledger_shadow_parts=None):
+    # Explicit internal shadow validation; the default still reads R1.
+    if ledger_shadow_parts is None:
+        return tuple(get(x) for x in (OVERLAY,VARIANT,LEDGER,STATE,XR,XU,XS))
+    import runpy
+    reader = runpy.run_path(str(Path(__file__).resolve().with_name("ledger-storage-probe-r1.py")))
+    return tuple(json.loads(reader["read_shadow_ledger"](ROOT, Path(ledger_shadow_parts)))
+                 if x == LEDGER else get(x)
+                 for x in (OVERLAY,VARIANT,LEDGER,STATE,XR,XU,XS))
 
 def verify(o,v,lg,s,xr,xu,xs):
     need(o["schema"]=="TIANWEN-12XW-G893-CROSS-EDITION-LIVE-STAGE-OVERLAY-R1","12XW evidence schema")
