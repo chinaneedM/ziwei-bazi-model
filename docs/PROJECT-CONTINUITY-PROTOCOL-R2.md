@@ -128,3 +128,12 @@ R11先补[玄藪动态对称轴机械研究](research/TIANWEN-15FF-R11-XUANSOU-D
 ## 18. R11依賴修復驗收與變曜分層（2026-11-29）
 
 基線 1d3915393dfa6da09c00d1d7d35c996b2843ef02 exact [run46248205138](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46248205138) job141300095267 success，項目依賴安裝成功、63風險+14上下文通過，TIANWEN_XUANSOU_AXIS_REPLAY=PASS_RECEIVED_TEXT_CONDITIONAL_REPLAY，146項/5雙同/16單同/125皆異，水局26–29排除。原CI依賴故障閉合，主CI尚運行。新[六類化曜與十曜循環對照](research/TIANWEN-15FF-R11-XUANSOU-SIX-LABELS-TEN-STEM-YAO-CROSSWALK-R1.md)復用既有14W原頁定位與2015受讀；六欄暫讀，鳳/相未裁決，十干變曜100格循環另行保留。只讀腳本及觸發路徑已補，待exact CI；無正式來源/原字/傳承/運行時變更。保持五P0、59 OPEN、1519源、282片、CLOSED。
+
+
+## 19. 研究文档路径触发覆盖修复（2026-11-29）
+
+基线 19d68dbfa942ea0aba83fa276c6aa34c5328fc11 / tree b3c81125ac8c11771785b12cb705127cee8b980f，20项Actions中19 success，主CI run46258832941运行，exact-HEAD连续性专项未触发。实际核既有workflow路径过滤：列举若干旧专题、紫微史纲及权威文件，但缺少一般docs/research增量和八字史纲；近期单独研究文档提交因此没有该检查，并非专项测试失败。上轮实际state/graph/ledger fetch_file空内容，当前tree分别为1806521/1243846/4088755字节，六权威哈希未变。本轮不宣称已重新全量解析、不借上轮成功替代exact-HEAD验收。
+
+最小修复：在现有只读verify-research-omission-continuity工作流的push路径过滤增加 `docs/research/**` 与 `docs/TIANWEN-BAZI-HISTORICAL-OUTLINE-R1.md`，保留原全部触发条件、权限、命令、依赖、超时、检查及其他CI。无新workflow、无额外语义状态、更不以停用原门禁优化成本。覆盖后研究文件提交可直接触发专项；并非所有仓库非研究提交均自动触发，其他情况继续按R1/R2处理。此变更会增加此前漏触发的每个研究提交的专项运行次数；因此合并同一研究工作单元内的相关证据与史纲，观察真实耗时，不为触发而制造空提交。准确HEAD成功及日志仍待实际核验；若工作流变更权限不足，不绕过授权。
+
+同一原子提交将已实见南阳堂5幅图的同件证据汇入紫微史纲，并按现有R2.1合同发送一次图像/物件身份查询，既有13ZZ源复用，不把同一馆藏多个镜像当作多件古物。未正式准入。专项若成功，将通过真实checkout重新验证权威状态、完整registry、ledger及派生视图，解决本类研究提交缺少快路径前提的问题；连接器直接读取大文件的容量问题并未消失，继续将ledger分片治理与CI路径修复分开。保持1519源、282片、59 OPEN五P0、222/222、819/581、core CLOSED及所有运行时不变。
