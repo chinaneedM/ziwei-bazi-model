@@ -27,3 +27,10 @@
 ## 4. 范围及后续
 
 此次直接确认七个数字印页（含两页对上一批归属的复核），核心新增为三注家对隐合、会禄及禄三会的解释区别。同一本的多个注家并非多个物理证人。尚未完成原印刊年、底本与更早版本鉴别或全库查重，正式来源、图谱、历史未决与运行时均不变。下一轮领取本次16词全库回执，将已有20674页证与已登记受读身份合并处理；优先把本组年本日主和三元/会禄实际机制收束到八字史纲，不重复枚举同一印本的其他章节。第一阶段不终验。
+
+
+## 5. 精确HEAD全库回执与候选消歧（2026-11-29）
+
+基线 c85c2920c18c590d6e9fac9b4091c35ea7f77ffe / tree 4e9d678e431c78ba2804d60bd5cd400cfea71a15，六权威绑定6/6。[连续性run46255235808](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46255235808) job141322241797 success；63风险及15上下文测试通过，主CI run46255235905仍运行，21项Actions中20 success。query_id=15FF-R11-luoluzi-commentaries-and-print-identity-20261129，request blob 696e18a9c60f4948dd59bb9fc3a9b9662f174680，checkpoint=TW-CHECKPOINT-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-ADMISSION-20261129，manifest f61fe51d6f6beacf14d75482ffa691d90b84c570。实际结果 PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY / 283文件1519记录 / matching_files=0 / truncated=false。16词各0：NLC416-06jh007403-20674、06jh007403、20674、CADAL08000351、CMHJH079、1l1tgs4hrh1cy、1kxqej43r400r、1l9qoaxg06l1m、1lmyjaqgpwvfe、1lmyjan5jp5p7、1l9qoav4zhjii、無合有合、无合有合、得一分三、祿有三會、禄有三会。此前宋目两轮回执保持原文。
+
+实际核总检查点13ae：CADAL08000351、CMHJH079已列为既有候选检索入口，尽管正式registry字面为0，不能宣称首次发现或语义全库零重复；同一电子对象的不同章节不计新物件。06857与瞿氏受读沿用既有物件层，章节号零命中不等于原件未登记。20674目前具有直接近代印页证据，刊年及版源未定；可作为后续有限准入候选，不与四库、守山阁、金刻注疏等不同编纂支系自动合并或认定独立。未完成全部候选身份和准入事务，此次不修改权威registry。八字史纲前向汇入本题及近几批格局、日纳音案例，见主史纲新增节；没有增加历史物证数或图谱边，不改规则。下一步转至已有金刻00693及早期传本实际技术缺口（先读13af及后续已有核读范围，避免重复），或者紫微主干独立证据；保留P0与59 OPEN，不终验。
