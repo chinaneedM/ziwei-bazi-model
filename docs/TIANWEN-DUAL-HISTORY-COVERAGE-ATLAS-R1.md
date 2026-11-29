@@ -1747,3 +1747,8 @@ B：澳门大学1963-/1965-两馆目、Google Books 1963第二卷；C：现代�
 ### 15FF-R 后续检查点导航｜双体系上游及子平规则语义（2026-11-28，候选未准入）
 
 [15FF-R后续检查点](research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md) 13x–13ac 纳音前史与敦煌汉藏；13ad–13ah 宋金元禄命、四家注、年日食神；13ai–13aj 月令分日与历法/命法；13ak–13am 清民国用神、相神、行运及版本异文。13an复盘正式覆盖及查重恢复，确认14B早已核读《耕寸集》前四页，13al只补版心读法而非新物件；13ZR命理约言书目亦复用。均为待查重、待准入的证据导航，不把后出印本当早期实物，不据八字纳音或格局证明紫微源头。紫微方盘地域、明前安星/五行局及中介传播仍是独立待补轴。新24词全库查询请求已提交待CI领取，R8/R9、Q不足项、59正式未决五P0保留；1499来源/279分片、图819/581、Matrix222/222及CLOSED均不变，第一阶段不终验。
+
+
+### 15FF-R8｜跨文明上游候选的有限准入（2026-11-29）
+
+[检查点§11及13cu](research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md)及[六来源分片](research/TIANWEN-15FF-R8-REGIONAL-AND-CROSS-CIVILIZATION-SOURCE-SHARD-R1.json)：Iyer1885与EAP1294/2/33仅馆目；Thomann2008仅书目及反向假说归属；Greenbaum/Jones2017、Jones2026、Mak2013为现代研究。四装框同一纸草，非四独立物证；497图式年代及印度星占定年仍有争议。1505来源/280分片；无直传边，紫微/子平独立，59未决五P0、核心CLOSED，不终验。13cs/13ct朱思本候选尚未查重及正式准入。

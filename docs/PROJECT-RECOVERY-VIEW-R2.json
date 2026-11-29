@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "702e82b65ecf87c01b2d52363272ca64802c0783",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "5453fef89e6e3173337043381b9d5e35010fc1c1",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "46a75cadb4940cf265fb302f0e911fa646d50253",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "0941556eb2e9831152f827f18bc0a862b9e42778",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "e5161b4b6186482ed97486cba68b3fc52fbb2a3b",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "edb1a455670af504c42087d065743a28e3cbc7a9",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1587.0",
+  "state_version": "1.1588.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,31 +23,31 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 852,
-    "total_sources": 1499,
-    "shards": 279,
+    "extension_sources": 858,
+    "total_sources": 1505,
+    "shards": 280,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 59,
     "p0": 5
   },
   "phase": "BREADTH_FIRST_TWO_SYSTEM_HISTORICAL_FRAMEWORK_R1",
-  "next_deliverable": "15FF-R7续：领取第六轮全库查重；核Iyer 1885马德拉斯英译本p6方盘原图及其版次、EAP1294/2/33南印度贝叶图像与地域，追更早可定年方盘及希腊化/伊朗中亚技术中介；天理/神宫卷四古叶、1959底本仍待证。保留59未决五P0及Q不足项，不终验。",
+  "next_deliverable": "15FF-R9续：先以新manifest重新绑定并全库查重13cs/13ct朱思本候选标识（朱思本、贞一斋诗文稿、星命者说、SSID-12387888、CADAL02099906、BC09793882及馆藏物件号）；逐一消歧同底本数字替身与适园第7/第9集著录，优先取得卷上18-20/卷一13-14目标原叶；再继续宋元禄命年干/日干锚点与子平机制形成。TW-OPEN-0059及五P0保留，不终验。",
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R7-NAKAMURA-REGIONAL-CHARTS-20261127",
+    "id": "TW-CHECKPOINT-15FF-R8-REGIONAL-CROSS-CIVILIZATION-ADMISSION-20261129",
     "evidence_refs": [
       "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
       "docs/TIANWEN-ZIWEI-HISTORICAL-OUTLINE-R1.md",
       "docs/TIANWEN-DUAL-HISTORY-COVERAGE-ATLAS-R1.md",
-      "docs/research/TIANWEN-15FF-R7-NAKAMURA-EDITION-STUDIES-SOURCE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R8-REGIONAL-AND-CROSS-CIVILIZATION-SOURCE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3282,
-    "text": "13ZZ CURRENT ACTION 15FF-R7: R6 exact continuity PASS 62+7; full query 279 files/1497 records/2 hits, both read, prior 1699/Sheng catalogs reused. Nakamura 1958 pp77–81,89–90 screenshots and 1960 pp31–32 screenshots rechecked, two distinct secondary publications admitted, same author not independent votes. 1958 p80–81 separates Genko, Genroku, Yicun and later China prints; pp89–90 mixed annotations and quotation-based candidate manuscript lanes. Iyer Madras 1885 translation p6 notes a fixed-sign South India square diagram (translator note, web extracted text only, screenshot blocked by PDF size/timeout); BL EAP1294/2/33 1750–1900 possibly horoscopes catalogue, no image. New query pending; 1499 sources/279 shards, graph819/581, Matrix222/222, 59 OPEN five P0, core CLOSED. NEXT regional dated diagrams, actual ancient folios and intermediate mechanisms.",
+    "index": 3283,
+    "text": "13CU CURRENT ACTION 15FF-R8: the six-source bounded admission transaction is published atomically after exact R6-R8 full-registry rounds (280 files/1499 records each, zero literal hits for the scoped terms) and all candidate gates pass. Admitted sources: Wellcome Iyer 1885, BL EAP1294/2/33, Thomann 2008 bibliography, Greenbaum/Jones 2017, Jones 2026, Mak HSSA 2013. P.Berl.9825 four frames are one papyrus; Jones pp35-36 rechecked; Mak remains received text only. No ancient glyph or direct-lineage verdict. The later 13cs/13ct Zhu Siben lead is a separate unregistered candidate, not included in 1505/280. Matrix222/222, graph819/581, 59 OPEN five P0, core CLOSED; no final breadth acceptance.",
     "truncated": false
   },
   "p0": [

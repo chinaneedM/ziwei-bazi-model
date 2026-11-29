@@ -837,3 +837,8 @@ CiNii BB26426235著录1979.7台南西北出版社及琉球大学馆藏，母丛�
 ### 15FF-R7｜版本学复核与地域方盘证据入口（2026-11-27）
 
 [检查点§10](research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md)：中村1958原刊pp77–81/89–90与1960 pp31–32实际截图，限现代版本学分析，同作者不独立投票；钞本批校、刊本再传不可简化为一条祖传链。1885 Iyer马德拉斯英译p6地域方盘译者注仅网页提取，截图失败；BL EAP1294/2/33仅可能命盘目录，未取得原叶。地域图式与安星、命宫算法、历史传播分开，待第六轮查重。1499来源/279分片，59未决五P0，紫微/子平独立、CLOSED，第一阶段不终验。
+
+
+### 15FF-R8｜跨文明上游候选的有限准入（2026-11-29）
+
+[检查点§11及13cu](research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md)及[六来源分片](research/TIANWEN-15FF-R8-REGIONAL-AND-CROSS-CIVILIZATION-SOURCE-SHARD-R1.json)：Iyer1885与EAP1294/2/33仅馆目；Thomann2008仅书目及反向假说归属；Greenbaum/Jones2017、Jones2026、Mak2013为现代研究。四装框同一纸草，非四独立物证；497图式年代及印度星占定年仍有争议。1505来源/280分片；无直传边，紫微/子平独立，59未决五P0、核心CLOSED，不终验。13cs/13ct朱思本候选尚未查重及正式准入。
