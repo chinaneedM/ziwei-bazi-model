@@ -65,3 +65,10 @@ jobs:
           python scripts/project-context-r2.py verify
           python scripts/project-context-r2.py request
           python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
+
+      - name: Preflight pinned R11 case-risk registration (no publication)
+        run: |
+          set -euo pipefail
+          if [ "$(git rev-parse HEAD:docs/PROJECT-CURRENT-STATE-R1.json)" = "9e009d423994a18536e73168875224fa98e52191" ] && [ "$(git rev-parse HEAD:docs/PROJECT-REGISTRY-QUERY-R2.json)" = "ff689f577b1148d6c4ad2752382b8aacd556faa1" ]; then
+            python scripts/prepare-tianwen-r11-case-risk.py
+          fi

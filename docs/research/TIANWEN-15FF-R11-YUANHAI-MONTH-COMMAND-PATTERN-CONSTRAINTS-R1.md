@@ -91,3 +91,7 @@
 ## 6. 候选原子登记的全库查询（2026-11-29）
 
 基线 82d9d9850e0fc3f3fbe93a73b48070d4252dc8d8，exact continuity run46264031974 success，六绑定6/6，20/21 Actions成功，主CI仍运行。请求 `15FF-R11-zhengtaisui-print-identity-20261129`，固定当前1519源、282片manifest及最新checkpoint；沿用R2原查询文件，不建立平行索引。待精确HEAD运行返回全283文件查重与身份消歧，才决定99036是既有物件的替身或可独立分级来源。本轮无新增源、图谱边或正式风险登记，§4–5的命例疑点仍为待入库候选；不将己丑机械假设升级为原字。正式风险登记应独立于史料准入，不因源候选身份未证而关闭。若大对象写入需要checkout事务，优先复用R10前向预检、有限文件清单、精确父提交及推送后验证方式，不开通任意写入。59 OPEN五P0、1519/282、222/222、819/581、core CLOSED不变。
+
+## 7. 全库查重实际回执及独立风险预检（2026-11-29）
+
+精确HEAD 1a5ea2730ea803fca3a679142ff6f8ef065edd27 [run46264990498](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46264990498) job141352883431 success；63风险、15上下文测试通过。request blob ff689f577b1148d6c4ad2752382b8aacd556faa1 / manifest f61fe51d6f6beacf14d75482ffa691d90b84c570；283文件1519记录、4命中文件、不截断。99036、15jh007754、完整对象号、三种命例字面及征太岁标题繁简均0。四个命中文件实际复核：根已有NTL9900014379；14D为《神峰通考》1926、1929两条（非本书）；14T为06593与CBM2206，14U匹配为非sources层。99036暂保留独立数字对象候选，未证不同物件或独立版本；本轮不新增来源。新增一次性只读预检脚本 `scripts/prepare-tianwen-r11-case-risk.py`，以六权威blob及query精确固定输入，候选TW-OPEN-0060 P1、版本1.1591.0、60 OPEN五P0；同步state、ledger、view、query，保留全部旧issue及checkpoint，复算并测试后恢复工作区，输出四个候选blob；未发布前计数仍59 OPEN。风险登记独立于物件准入；不提前将己丑改成原文，不重开算法。预检完成后以实际回执和精确HEAD裁决是否发布；不以准备成功冒称入库。
