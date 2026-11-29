@@ -86,3 +86,10 @@
 ## 6. 同件身份查询及连续性覆盖修复
 
 基线 19d68dbfa942ea0aba83fa276c6aa34c5328fc11。实际核13ZZ已登记EXT-TIANWEN-13ZZ-NAJ-NANYANGTANG-IIIF-CANVASES、EXT-TIANWEN-13ZZ-NANYANGTANG-OPENING-J3-VISUAL（13ZZ分片blob ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82），同馆藏旧证据为129+137幅清单及八幅限定影像，不能直接覆盖本题五个新核读页。新公开替身仍按同一物件候选复用，暂不声称图像字节一致。本次完整registry字面查询请求ID 15FF-R11-nanyangtang-natal-and-bureau-image-identity-20261129，16词、锚定TW-CHECKPOINT-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-ADMISSION-20261129及manifest f61fe51d6f6beacf14d75482ffa691d90b84c570；待精确HEAD专项日志，未提前裁决全库查重。此前珞琭子查询回执已经保存在三注家研究文档，替换请求不丢失旧回执。此前无馆方原图SHA、闰月/火铃目标页不可得等限制保持。此次不增加独立古物或正式来源；以史纲收束证据，下一步领取查询回执、处理同件与新页证候选，后续不重复同一图片入口。
+
+
+## 7. 全库身份查询精确HEAD回执（2026-11-29）
+
+基线 bd80a5353a940b000fa4781cb3eb4c12765d2874 / tree 47a0204bf3cc4fe539b79ae81a749a516ee16a08，六权威binding 6/6，21 Actions中20 success、主CI run46259186345运行。[连续性run46259186342](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46259186342) job141334698365 success，63风险+15上下文测试通过。query_id=15FF-R11-nanyangtang-natal-and-bureau-image-identity-20261129，request blob 95139ccef82c26f2f97f076f5af9104a4774ebac，checkpoint TW-CHECKPOINT-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-ADMISSION-20261129，manifest f61fe51d6f6beacf14d75482ffa691d90b84c570。实际 PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，283文件/1519记录、matching_files=2、truncated=false。1078787、子060-0001、15856各1；4468520为2；其余12词各0（nanyang-085.jpg、086/087/193/194同前缀、ziwei-nanyang-ming-20261112、nanyang-ming-selected-readings-20261112、4469314、lhttjdr.github.io/calendar/docs/folk/ziwei、孔仲尼、顏亞聖、颜亚圣）。
+
+实际读取两个命中文件：根 ea2ab50479450c39ce3fc7a00ea91cd713bf4a60 内 EXT-NAJ-ZWDSQS-MING-1078787（馆目）、EXT-NDL-NAIKAKU-KANSEKI-BUNRUI-MOKUROKU-1971（旧目录），13ZZ shard ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82 内 EXT-TIANWEN-13ZZ-NAJ-NANYANGTANG-IIIF-CANVASES、EXT-TIANWEN-13ZZ-NANYANGTANG-OPENING-J3-VISUAL（目录和此前有限页证）。4469314零字面命中并不意味着下册未登记（13ZZ同件说明已含129+137画幅）。五幅新图URL未在正式registry字面命中，但同馆藏候选已经登记；保留新页证及镜像路径作为原物补证，不能增加独立古物或把原有8幅限定页证说成已经覆盖本题。现代第三方复算报告在检查点已有提及，仍只作现代比较/定位线索，不冒充本轮独立实测。此次已完成限定身份查询和重复处置，未做正式新来源准入、未取得馆方图像SHA、未提高既有条目物理见证等级。待与其他R11新页证合并有限准入，保留根/shard及旧记录，避免为了一个馆藏多镜像重复登记。下一步转其他可得早期紫微、宋元命例与实质P0缺口；连续性覆盖整改详R2§20。

@@ -137,3 +137,14 @@ R11先补[玄藪动态对称轴机械研究](research/TIANWEN-15FF-R11-XUANSOU-D
 最小修复：在现有只读verify-research-omission-continuity工作流的push路径过滤增加 `docs/research/**` 与 `docs/TIANWEN-BAZI-HISTORICAL-OUTLINE-R1.md`，保留原全部触发条件、权限、命令、依赖、超时、检查及其他CI。无新workflow、无额外语义状态、更不以停用原门禁优化成本。覆盖后研究文件提交可直接触发专项；并非所有仓库非研究提交均自动触发，其他情况继续按R1/R2处理。此变更会增加此前漏触发的每个研究提交的专项运行次数；因此合并同一研究工作单元内的相关证据与史纲，观察真实耗时，不为触发而制造空提交。准确HEAD成功及日志仍待实际核验；若工作流变更权限不足，不绕过授权。
 
 同一原子提交将已实见南阳堂5幅图的同件证据汇入紫微史纲，并按现有R2.1合同发送一次图像/物件身份查询，既有13ZZ源复用，不把同一馆藏多个镜像当作多件古物。未正式准入。专项若成功，将通过真实checkout重新验证权威状态、完整registry、ledger及派生视图，解决本类研究提交缺少快路径前提的问题；连接器直接读取大文件的容量问题并未消失，继续将ledger分片治理与CI路径修复分开。保持1519源、282片、59 OPEN五P0、222/222、819/581、core CLOSED及所有运行时不变。
+
+
+## 20. 路径修复验收、台账迁移依赖现状（2026-11-29）
+
+精确基线 bd80a5353a940b000fa4781cb3eb4c12765d2874 / tree 47a0204bf3cc4fe539b79ae81a749a516ee16a08，六权威binding 6/6，[run46259186342](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46259186342) job141334698365 success，63风险+15上下文通过，主CI run46259186345仍运行。§19路径修复的专项验证已通过；后续仅研究文档触发是否真实覆盖仍应由下一次exact-HEAD运行观察，不能以本次同时变更workflow的推送单独证明glob已通过独立触发。大文件直接读取障碍未根治，但真实checkout验证和R2恢复前提已恢复，无需反复探测同一空内容。
+
+复用本次实际CI的 TIANWEN_LEDGER_SHARD_PROBE：正式ledger blob 40b95263cb4bf7d7e8d1ed1581eb744c8278ccb7，4088755字节，SHA256 4ce92033952feec28855233af840c6663bfb2777cb21ef26fcb1c4437b95138a；1 header/59 issues/897 history/1021 checkpoints，19片（1/2/9/7），最大262077字节，256KiB预算内，byte_equal/object_equal/canonical_unchanged=true，8故障注入全部拒绝。TIANWEN_LEDGER_CONSUMER_PROBE=PASS_REPRESENTATIVE_READ_ONLY_NOT_MIGRATED，risk_validation PASS、recovery_view_equal true、historical_parent_comparison PASS、canonical_unchanged true。已有实验足够，不重复开发分片工具或重做同测试。
+
+复用同一精确HEAD TIANWEN_LEDGER_DEPENDENCY_INVENTORY（ALL_TRACKED_TEXT_STATIC_LITERAL_REFERENCES）实际JSON并分类：路径或schema433文件（docs证据11、workflow93、scripts299、tests30）；ledger字段445（docs7、scripts299、tests139）；verifier入口81（docs8、workflow66、scripts4、tests3）。三组交集不去重相加；这些是字面引用而非已证执行依赖，不能称422个活跃读取者。实际读取三个代表脚本：risk verifier第35–36行集中read，471–478行git show HEAD^:LEDGER；R2第73–76行按原始bytes计算真实Git blob绑定；probe以外部digest严格重建原字节。已有tests实际在临时片重建对象上调用前者validate/check_forward_only和R2 project，且原权威文件未改。当前无需再制造只读实验。
+
+正式迁移必须分开：A. 活跃中央读取/父提交读取及真实blob绑定；B. 历史检查脚本及隔离回放，保留旧commit语义；C. 工作流路径触发与bootstrap，不能将仓库内生成旧单体文件误作权威；D. 写入者（R8/R9/R10有界prepare/publish及未来事务）；E. 证据引用不作为执行依赖自动替换。下一工作单元优先基于现有全库清单按实际read/write/git show/路径触发角色分类，选中央读取者做向后兼容合同和历史父提交边界测试，再扩大范围；不按299个脚本一次全改、不新建双权威数据库、不删除旧单体、不允许未经外部摘要/原始字节验证的分片输入。实际生产切换须所有活跃消费者和历史门禁在同一原子提交通过并具备回退，当前仍以R1单体为唯一权威。此次只记录实际验收/查询/存储风险和分工，不改变测试或权威数据。保留五P0、59 OPEN、1519来源/282片、core CLOSED。下一步不空转等待CI，按现行研究任务和迁移兼容门槛并行推进。
