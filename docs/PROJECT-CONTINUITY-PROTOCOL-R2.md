@@ -174,3 +174,8 @@ risk.verify与R2 make_view各增仅关键字内部ledger_shadow_parts参数，�
 ## 24. 五项活跃原页验证器的读者边界（2026-11-29）
 
 基线 d1beeca9f112b5ad4512e61783e6ee3ce7e64bc3，exact continuity run46260908111 success，20/21 Actions成功，主CI仍运行。实际读取 scripts/verify-tianwen-13gx-null-identity-erratum.py、13gy-header-numeric-overlap.py、13gz-native-segmentation.py、13ha-seasonal-day14-row-keys.py、13hb-photo4-day14-direct-glyph.py（均带同一前缀scripts/verify-tianwen-及.py）。各有精确HEAD成功workflow，run分别46260908347、46260908143、46260908190、46260908277、46260908236。五脚本没有直接LEDGER/RESEARCH-OMISSION路径字面、git show或本地项目模块导入；均通过证据JSON指明的file路径读原始快照/registry等并校验哈希，13GZ可写指定输出目录的派生tiles JSON，13HB另读本地影像并有明确获取路径。这是实际代码分类而不是全库依赖图：证据JSON的动态file路径仍须跟随实际输入核定，不能据零直接字面匹配宣布完全无间接依赖。暂不改这些现行原页验证器、不扩张shadow读取入口；优先真正直接读取权威ledger的活跃消费者，保留历史快照绑定及旧门禁。未实施生产迁移，无权威状态改变。
+
+
+## 25. R11命例风险原子登记及一次性执行退役（2026-11-29）
+
+实际发布run46265474827/job141354500068成功，四候选hash全同，远端 679a9b1627beddb5171a2ffc797e399be35a1553，state 1.1591.0，60 OPEN五P0；旧59项及1021 checkpoint完整保持。正式事项 TW-OPEN-0060 为明刊征太岁命例原字和机械一致性，非算法缺陷。详见[专题§8](research/TIANWEN-15FF-R11-YUANHAI-MONTH-COMMAND-PATTERN-CONSTRAINTS-R1.md)。恢复1a5ea2730ea803fca3a679142ff6f8ef065edd27的只读连续性workflow，退役一次性publish及preflight触发；prepare脚本保留用于历史回放而非活跃入口。未改变权威对象、P0、registry、graph、matrix及排盘输出。bot发布已通过本地候选门禁，独立新HEAD CI待验；正常Git checkout有限事务可行，连接器大对象写入和单体增长仍待治理。后续不针对已完成的同一风险重复构造发布器；通用受限事务和ledger兼容迁移须按实际读写消费者、父提交历史门禁与全回归实施。
