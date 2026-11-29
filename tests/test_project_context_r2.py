@@ -97,6 +97,53 @@ class ContextR2Tests(unittest.TestCase):
             mp.write_bytes(original_manifest)
             faults.append("rehashed_checkpoint_reorder")
             self.assertEqual(rebuild(destination, sha), raw)
+            # Exercise existing consumers on the verified reconstructed bytes,
+            # without changing their production input paths or authoritative file.
+            import subprocess
+            reconstructed = rebuild(destination, sha)
+            recovered = json.loads(reconstructed)
+            risk = runpy.run_path(str(ROOT / "scripts/verify-research-omission-risk-ledger-r1.py"))
+            state = json.loads((ROOT / mod["PATHS"]["state"]).read_bytes())
+            protocol = (ROOT / "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md").read_text(encoding="utf-8")
+            exists = lambda path: (ROOT / path).is_file()
+            baseline = risk["validate"](data, state, protocol, exists)
+            replay = risk["validate"](recovered, state, protocol, exists)
+            self.assertEqual(baseline, replay)
+            self.assertEqual(replay["result"], "PASS")
+            inputs = {k: (ROOT / p).read_bytes() for k, p in mod["PATHS"].items()}
+            inputs["ledger"] = reconstructed
+            bindings = {p: mod["blob_sha"](inputs[k]) for k, p in mod["PATHS"].items()}
+            view = mod["project"]({k: json.loads(v) for k, v in inputs.items()}, bindings)
+            self.assertEqual(view, json.loads((ROOT / mod["VIEW"]).read_bytes()))
+            self.assertEqual(view, mod["make_view"](ROOT))
+
+            # Main CI has a shallow checkout; the continuity job fetches two
+            # commits and independently requires the parent gate. Never treat
+            # an absent parent as a successful historical comparison.
+            parent_ref = subprocess.run(["git", "rev-parse", "--verify", "HEAD^"],
+                                        cwd=ROOT, capture_output=True, text=True)
+            parent_status = "NOT_AVAILABLE_IN_CHECKOUT"
+            if parent_ref.returncode == 0:
+                parent = risk["parent_revision"]()
+                self.assertIsNotNone(parent, "expected historical ledger in parent")
+                parent_bytes = subprocess.run(
+                    ["git", "show", "HEAD^:" + mod["PATHS"]["ledger"]],
+                    cwd=ROOT, capture_output=True, check=True).stdout
+                self.assertEqual(parent, json.loads(parent_bytes))
+                original_forward = risk["check_forward_only"](parent, data)
+                reconstructed_forward = risk["check_forward_only"](parent, recovered)
+                self.assertEqual(original_forward, reconstructed_forward)
+                self.assertEqual(reconstructed_forward["status"], "PASS")
+                parent_status = "PASS"
+            self.assertEqual(canonical.read_bytes(), raw)
+            print("TIANWEN_LEDGER_CONSUMER_PROBE " + json.dumps({
+                "status": "PASS_REPRESENTATIVE_READ_ONLY_NOT_MIGRATED",
+                "source_blob_sha": mod["blob_sha"](raw),
+                "risk_validation": replay["result"],
+                "recovery_view_equal": True,
+                "historical_parent_comparison": parent_status,
+                "canonical_unchanged": True,
+            }, ensure_ascii=False, separators=(",", ":")), flush=True)
             self.assertEqual(canonical.read_bytes(), raw)
             print("TIANWEN_LEDGER_SHARD_PROBE " + json.dumps({
                 "status":"PASS_READ_ONLY_NOT_MIGRATED",
