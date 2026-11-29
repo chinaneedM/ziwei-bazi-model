@@ -99,3 +99,19 @@
 ## 8. 正式风险登记回执（2026-11-29）
 
 [预检 run46265200262](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46265200262) job141353521813 success，63+15测试通过，输出四个固定候选blob。触发提交 d615e591435af602ae9999e6d0c6b6c124340024 的[发布 run46265474827](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46265474827) verify及publish-r11-case-risk均success，job141354500068 实际日志 R11_CASE_RISK_EXACT_PREFLIGHT_BLOBS_MATCH=4，63+15测试通过，旧59项保留，G893 cross-ledger probe PASS_READ_ONLY_NOT_MIGRATED，R11_CASE_RISK_PUBLISHED_AND_VERIFIED_HEAD=679a9b1627beddb5171a2ffc797e399be35a1553。远端tree 343b97629f2f923ebe354182a18aafaba76c4ccb 已逐项验证 state 9805aa60972ee04718d649f1ab28b04fafae5319、ledger 8bec432fcc96279784ec1815cef6de2b2319052a、view 4a6064bd992a907e38a98ff0e4402074d489bf4c、query 1d5c8f89f2b9c6a835732019d03199e058dd197a；六权威tree绑定6/6。实际解析ledger 60 issues/1022 checkpoints，TW-OPEN-0060 P1 OPEN，state 1.1591.0；己丑假设未获版本支持，正式源仍1519/282。bot提交没有独立Actions触发；发布任务内验收不等于该HEAD独立全CI。本次恢复原只读workflow，移除一次性写入与预检执行步骤，保留已消费prepare脚本作为历史复现材料，新增精确HEAD专项与主CI仍需真实验收。单体ledger容量债务尚未消除，不建立第二权威。至此风险已正式入库，停止反复登记，继续历史主线。
+
+## 9. 北京国图2642第二册明刊目标叶直接核读（2026-11-29）
+
+恢复基线 b76318122a2154d57fac5c4cb3fa5ce682515720 / tree 4b5dab979b82465d30ca9bbfc1939b7c5ad86c4c，六权威绑定6/6，[exact continuity run46266006141](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46266006141) success，20/21 Actions成功、主CI run46266005919仍运行，无目标分支开放PR。写入前发现远端推进至 0ab7c5eff260dd09cab12db164d1169f7ad98ede，实际compare仅变更另一紫微专题，当前八字专题blob仍为a266d91f6aea24a095044b4a37536b6df14d6f86，保留新HEAD成果，不覆盖他轮。五P0保持，正式TW-OPEN-0060 P1 OPEN不重复登记。
+
+### A. 复用既有物件，恢复目标原叶
+
+沿[14T](TIANWEN-14T-CHUOGENG-ANMING-YUANHAI-HOUR-STEM-R1.md)既有北京国图2642／CBM2206第一、四册，定位[第二册 NLC892-2642-210288](https://commons.wikimedia.org/wiki/File:NLC892-2642-210288_刻京臺增補淵海子平大全_第2冊.pdf)（30幅、8.57MB，2022-10-07上传）。实际打开PDF并检查零基1、23、24、28四幅：1为卷三卷端〈论正官〉，23左幅〈论太岁交征〉、右幅前节〈太岁吉凶〉，24承〈论造化气〉及〈十段锦〉，28有〈看命入式〉。
+
+[零基23／第24幅](https://upload.wikimedia.org/wikipedia/commons/e/e9/NLC892-2642-210288_刻京臺增補淵海子平大全_第2冊.pdf#page=24)左半题下正文直接目读乙丑、乙亥、壬申、乙巳，下一栏辛未、丙寅年，再左栏木局伤官，左侧又见其年甲午月。原例乙丑并非只见于民国印本或电子提取，未见己丑字证。图有磨损与水印；仅为可定位数字原影的限定字段目读，非全叶逐字校定、实物检验或本地SHA核验。14T所载1600喬山堂刊记来自同套第四册及06593，二数字对象有同底图迹象，不将各册、06593或电子入口自动计为独立见证。
+
+[识典同馆号卷三](https://www.shidianguji.com/zh/book/NGJ8922642210287/chapter/1lnh0qpidcm57) l1080–1094 可定位同段，l1088–1092提取乙丑乙亥壬申乙已、辛未丙寅及木局伤官等。电子层已/巳易误且l1094“其年”以后缺句，实际图仍见甲午月，不能以电子缺文判原书缺文。六次字面find未命中（征太、辛未運、乙丑乙亥、丙寅年、木局傷官、太歲），直接打开对应行却见目标，证明检索漏检不等于无段落。此入口和PDF同馆号关联仍待逐页绑定；不新增独立物证。
+
+### B. 风险续接与证据边界
+
+1600喬山堂系统的限定原影支持前节内部矛盾并非民国才出现；五虎遁、岁运序列、完整三合条件复算不变。己丑仅为同时消解年/月与岁运相容性矛盾的条件校勘候选，不能据算术改原刻。木局仍缺卯，半合、拱合、隐取、异本或其他术义未决。下一步转查1606宗文堂、1578《三命通会》等明确版次的目标原叶，按实际底图和物件判断独立性。优先将本幅纳入TW-OPEN-0060下一次权威ledger原子证据修订，旧民国页证及历史保持；本节是耐久的新增原页证据检查点，尚非正式ledger evidence revision。未取得本地hash及未审独立版本前不关闭。无需重复访问165MB整书或重做旧查重。无正式来源准入、权威状态/Matrix/graph变更、历史校勘定论或运行时变化，60 OPEN五P0、1519/282、222/222、819/581、state1.1591.0、core CLOSED，transmission_impact=NONE；第一阶段不终验。
