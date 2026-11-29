@@ -73,3 +73,14 @@ R9朱思本候选的全库字面查重结果已实际领取：精确HEAD `dd6ab1
 
 迁移顺序：先做只读分片与字节/对象等价重建的实验（历史checkpoint及issue history顺序完全保持，拒绝缺片/重复/篡改/错序）；再分类现有直接路径读者与历史快照验证器，确定统一兼容读取层及分支/工作流bootstrap，验证原始forward-only门禁和父提交比较仍有效；所有受影响消费者与完整CI通过后方可原子切换唯一权威存储。过渡期R1单文件为唯一权威，不提交第二份长期同步数据库、不宣称大对象存储债务已清除。不为统计重复触发新CI；优先复用已存在的精确HEAD日志。后续另行清点现行21个工作流触发范围及主CI重复步骤，按实际证据收窄触发或合并复用，不跳过有效的原页与数值门禁。
 
+
+
+## 10. 大型台账只读无损分片实证（2026-11-29）
+
+当前正式ledger blob `36b093fe46b718994b10790c93c4397a34f1519f`，4,077,382字节，SHA-256 `3557aeecfec7aaf4035fdcd879545d333b5a80ae73444de74ac11eff3b5b4d3e`。结构实测：issues 2,460,582字节，checkpoint_log 1,615,418字节；TW-OPEN-0005单项2,198,983字节、742条history，history字段2,021,001字节。59项issue共有895条history，最大单条history 52,618字节；去除history后最大单项177,971字节。单纯按issue分片不足以解除容量风险。
+
+实验代码提交 `5daa256dff4f6a89f5807329b9b5c4c768ee1787`，精确HEAD [连续性run46242997893](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46242997893)，job141283790007，日志标识 TIANWEN_LEDGER_SHARD_PROBE。63项risk tests、11项context tests通过。真实checkout内用临时目录按256KiB上限切分，header 1片、issue 2片、history 9片、checkpoint 7片，共19片；最大262,077字节。记录1 header/59 issue/895 history/1019 checkpoint完整，重建字节及JSON对象均与原文件相同，原权威文件未修改。独立外部源摘要绑定、分片摘要、顺序/偏移/计数、key顺序、ID唯一性均校验；8项故障注入全部拒绝：tampered_part, missing_part, unexpected_part, duplicate_descriptor, reordered_parts, wrong_offset, wrong_source_digest, rehashed_checkpoint_reorder。保持唯一权威R1原文件，试验分片仅临时文件，不提交第二份数据，不声称生产迁移完成。当前probe限定exact compact JSON，若未来格式改变或单记录超限则fail closed，需另行审计，而非自动改写原文。
+
+下一阶段不是立即删除ledger原路径，而是先建立兼容读取与历史父提交读取合同：区分直接Path.read_text/json.load、R1中央读取、脚本独立历史检查、git show HEAD^:ledger、恢复视图blob绑定、CI工作区读取及任何写入者；先从实际运行的主CI与19专项验证取代表性消费者，证明同一接口可在旧单体及临时分片重建输入上保持相同行为，再扩展完整静态清单。需要明确唯一权威、旧提交兼容、原子写入及回滚，任何门禁不可因新格式而变弱。19片为实测切分布局而非最终持久化格式裁决。
+
+旧主CI run46242168151、46242529383在本轮复核时仍处于Full unittest或运行中；新实验提交20项成功、主CI仍运行。主CI目前push/pull_request无路径过滤且无concurrency，timeout20分钟；不将长耗时直接认定为测试卡死，待读取完成结果与实际步骤耗时。19专项工作流均无文件路径过滤，已核验其触发配置；后续先做依赖/执行覆盖比对再收窄或合并，保留现有有效校验。不要连续制造无意义提交消耗主CI；每个后续工作单元需要实际修复或可验证产出。
