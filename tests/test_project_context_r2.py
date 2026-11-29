@@ -23,6 +23,95 @@ class ContextR2Tests(unittest.TestCase):
                 for forbidden in ("contents: write", "git push", "git commit", "write_text(", "write_bytes(", "push:"):
                     self.assertNotIn(forbidden, body)
 
+    def test_read_only_ledger_sharding_roundtrip_and_faults(self):
+        import copy
+        import tempfile
+        from collections import Counter
+        probe = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+        canonical = ROOT / mod["PATHS"]["ledger"]
+        raw = canonical.read_bytes()
+        data = json.loads(raw)
+        with tempfile.TemporaryDirectory(prefix="tianwen-ledger-probe-") as temp:
+            destination = Path(temp) / "parts"
+            manifest = probe["split"](raw, destination)
+            rebuild = probe["reconstruct"]
+            sha = probe["digest"](raw)
+            self.assertEqual(rebuild(destination, sha), raw)
+            self.assertEqual(json.loads(rebuild(destination, sha)), data)
+            self.assertEqual(manifest["counts"]["issues"], len(data["issues"]))
+            self.assertEqual(manifest["counts"]["history"], sum(len(x["history"]) for x in data["issues"]))
+            self.assertEqual(manifest["counts"]["checkpoints"], len(data["checkpoint_log"]))
+            self.assertLessEqual(max(x["bytes"] for x in manifest["parts"]), probe["MAX_PART"])
+            mp = destination / "manifest.json"
+            original_manifest = mp.read_bytes()
+            first = destination / manifest["parts"][0]["file"]
+            original_part = first.read_bytes()
+            faults = []
+            for name, payload in [("tampered_part", original_part+b" "), ("missing_part", None)]:
+                if payload is None:
+                    first.unlink()
+                else:
+                    first.write_bytes(payload)
+                with self.assertRaises(ValueError):
+                    rebuild(destination, sha)
+                first.write_bytes(original_part)
+                faults.append(name)
+            extra = destination / "unexpected.json"
+            extra.write_bytes(b"[]")
+            with self.assertRaises(ValueError):
+                rebuild(destination, sha)
+            extra.unlink()
+            faults.append("unexpected_part")
+            for name in ("duplicate_descriptor", "reordered_parts", "wrong_offset", "wrong_source_digest"):
+                bad = copy.deepcopy(manifest)
+                if name == "duplicate_descriptor":
+                    bad["parts"][1] = bad["parts"][0]
+                elif name == "reordered_parts":
+                    bad["parts"][0], bad["parts"][1] = bad["parts"][1], bad["parts"][0]
+                elif name == "wrong_offset":
+                    bad["parts"][1]["start"] += 1
+                else:
+                    bad["source_sha256"] = "0"*64
+                mp.write_bytes(probe["encode"](bad))
+                with self.assertRaises(ValueError):
+                    rebuild(destination, sha)
+                mp.write_bytes(original_manifest)
+                faults.append(name)
+            # Re-hash a changed checkpoint part and manifest to ensure the
+            # independent source digest still catches a coherent alteration.
+            spec = next(x for x in manifest["parts"] if x["kind"] == "checkpoints")
+            target = destination / spec["file"]
+            original = target.read_bytes()
+            values = json.loads(original)
+            self.assertGreaterEqual(len(values), 2)
+            values[0], values[1] = values[1], values[0]
+            altered = probe["encode"](values)
+            bad = copy.deepcopy(manifest)
+            replacement = next(x for x in bad["parts"] if x["file"] == spec["file"])
+            replacement.update(bytes=len(altered), sha256=probe["digest"](altered))
+            target.write_bytes(altered)
+            mp.write_bytes(probe["encode"](bad))
+            with self.assertRaisesRegex(ValueError, "reconstructed source mismatch"):
+                rebuild(destination, sha)
+            target.write_bytes(original)
+            mp.write_bytes(original_manifest)
+            faults.append("rehashed_checkpoint_reorder")
+            self.assertEqual(rebuild(destination, sha), raw)
+            self.assertEqual(canonical.read_bytes(), raw)
+            print("TIANWEN_LEDGER_SHARD_PROBE " + json.dumps({
+                "status":"PASS_READ_ONLY_NOT_MIGRATED",
+                "source_blob_sha":mod["blob_sha"](raw),
+                "source_bytes":len(raw),
+                "source_sha256":sha,
+                "counts":manifest["counts"],
+                "parts":len(manifest["parts"]),
+                "parts_by_kind":dict(Counter(x["kind"] for x in manifest["parts"])),
+                "max_part_bytes":max(x["bytes"] for x in manifest["parts"]),
+                "part_budget_bytes":probe["MAX_PART"],
+                "byte_equal":True, "object_equal":True, "canonical_unchanged":True,
+                "faults_rejected":faults,
+            },ensure_ascii=False,separators=(",",":")),flush=True)
+
     def test_current_view_reproduces_canonical_inputs(self):
         result = mod["verify_view"](ROOT)
         self.assertEqual(result["status"], "PASS")
