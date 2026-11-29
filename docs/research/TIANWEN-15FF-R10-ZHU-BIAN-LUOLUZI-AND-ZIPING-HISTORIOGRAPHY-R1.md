@@ -44,3 +44,13 @@
 [四库系维基卷8](https://zh.wikisource.org/zh-hant/曲洧舊聞_(四庫全書本)/卷08) 本次“珞”搜索无命中，l133–137确至卷末；[识典SK1856](https://www.shidianguji.com/zh/book/SK1856/chapter/1juriqz0kni9e)、[NA09561](https://www.shidianguji.com/book/NA09561/chapter/1m588tuy22xhm)、[国图NGJ89241199902262773258](https://www.shidianguji.com/zh/book/NGJ89241199902262773258/chapter/1lvi9b05yemne) 三条受读对“三命”均未命中，CText访问403。不能从OCR/页面检索缺项推出历史删文，须对目标前后段与真实叶面作逐一核对。另[上图GJ2303249](https://commons.wikimedia.org/wiki/File:Shanghai_曲洧舊聞十卷.pdf) l122–145为清抄本宽定1644–1911，111数字幅，未开目标图；仅保留后续校勘入口，不另计独立见证。
 
 本轮提高1936印本具体印页的目验等级，不授予古代physical_glyph_authority，不新增正式来源/谱系边。两轮R10查重已存证，新24词请求含具体印本ID、原字异文及替身ID，领取结果后做有限准入，避免无止境扩馆目。下一重点：朝鲜保存的子平早期作品中明确的日干/月令实际操作；若明刻原叶可用再完成朱弁版本比较。不重试被拒绝的大PDF传输。现有1510来源/281片、59 OPEN五P0、222/222、819/581、1.1589.0、core CLOSED不变，transmission_impact=NONE，不终验。
+
+## 五、第三轮全库查询回执（2026-11-29）
+
+精确HEAD ab1b205a7b45ad07350bf11b0903f93bd24a8c8f [run46246482008](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46246482008) / job141294667514 success；63风险、12上下文测试通过。原样回执：
+
+```json
+{"query_id":"15FF-R10-quwei-1936-printed-reading-and-surrogate-identity-20261129","checkpoint_id":"TW-CHECKPOINT-15FF-R9-ZHU-SIBEN-ADMISSION-20261129","request_blob_sha":"ed587e992bf87168d0ad168b75935ea4602e43a6","registry_manifest_blob_sha":"98ecd00aec8d20aed5d0acf81b76eaf78127eb06","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":282,"records":1510,"matching_files":1,"per_term_matching_files":{"96229":1,"712931":0,"3526132":0,"12518671":0,"NLC416-06jh008784-96229":0,"06jh008784":0,"珞琭三命賦":0,"珞琭三命赋":0,"懸壺化杖":0,"悬壶化杖":0,"世傳珞琭":0,"世传珞琭":0,"氣質卑弱":0,"气质卑弱":0,"辭語侵淺":0,"辞语侵浅":0,"GJ2303249":0,"NA09561":0,"1m588tuy22xhm":0,"SK1856":0,"1juriqz0kni9e":0,"NGJ89241199902262773258":0,"1lvi9b05yemne":0,"NLC892-411999013162-103501":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["96229"]}],"truncated":false}
+```
+
+唯一匹配96229已读取精确根registry blob ea2ab50479450c39ce3fc7a00ea91cd713bf4a60 并在来源记录内定位：[{"id":"EXT-KYUJANGGAK-SHOUSHI-LICHENG-G893","context":"NDSHAKE\",\"source_availability_inference\":\"NONE\"},{\"workflow_run_id\":33962291588,\"head_sha\":\"9bfb06a8cd4e3c789fa8e2aa9dc5302eb1fbd3db\",\"runner_family\":"}]。为G893记录的标识子串而非1936年《曲洧旧闻》来源，不能按数字子串合并物件；其完整标识、题名与其余候选词无命中。仍须保留13ZO所引朱弁原文的依赖关系，不增古代独立票。三轮R10回执已保存，刘玉/朱弁/现代争论的有限准入待与本轮朝鲜证据分类后合批。下一研究记录见[朝鲜藏本及格局研究](TIANWEN-15FF-R10-JOSEON-YUANYUAN-PATTERN-STRUCTURE-EVIDENCE-R1.md)；不继续重复大PDF访问。
