@@ -232,3 +232,10 @@ Chat 在工具层按同一规则，取精确 tree 中 blob 相同且正文当前
 已由[实际发布run46491579847](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46491579847) job142105546805成功发布 `5d85a03115caac78e6846f60618646e247b0e576` / tree ba645b401d95ef0475d753daf601ab09c3259b07；预检run46491343384/job142104454020成功，五候选文件blob完全匹配，远端ref实际核实，R2六权威绑定6/6，state1.1594.0、1526来源/284片（根647+扩展879）、60 OPEN五P0、222/222、819/581、core CLOSED。实际发布日志63风险+18上下文测试及现有历史/产品门禁通过；消费后的旧查询按设计STALE_CHECKPOINT，不是零命中或故障。两清刊馆目、1939印本限定传文共三条，均非古代原字裁决及独立传承证人；详见[三注家专题](research/TIANWEN-15FF-R11-LUOLUZI-THREE-COMMENTATORS-IMPLICIT-HE-AND-LU-R1.md)及[来源分片](research/TIANWEN-15FF-R11-LUOLUZI-EDITION-SOURCE-SHARD-R1.json)。
 
 本次删除已消费临时workflow `.github/workflows/preflight-tianwen-r11-luoluzi-admission.yml`，保留只读prepare脚本、既有query及原始Git历史。该变更不涉及六权威对象，独立新HEAD连续性验收另取实际结果。不得重新执行消费后的发布器。保留原叶、喬山堂己丑条件、0059/0060及五P0。下一工作单元转宋元实际术式或可用独立明刊原页，不继续单书重复查证；已登记南阳堂1078787及替身复用旧ID，不把不同镜像当新古本。工程改进候选：将重复的准入准备逻辑抽取为无远端写权限、固定输入及严格输出集合的可测通用组件，仍需先证明与R8/R9/R10/R11历史回放等价，不开放任意写入、脚本、URL或路径；当前尚未实现通用发布器，不宣称单体台账迁移完成。第一阶段不终验。
+
+
+### R11洪迈三条限域准入、通用准备器复用及临时权限退役（2026-12-01）
+
+实际[发布run46495435131](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46495435131) preflight job142118946335、publish job142119337025均成功。正式HEAD `79d053141faf0ea666a2b9b96860da00e868db9a` / tree `0a976377a1bed06bdc046aac777db053a410a434`，父 `2a08a9f4b1622ada153b4e2c97225b494b508a75`；逐项比对预检与正式树五blob完全一致，六权威binding 6/6，state1.1595.0，1529来源/285片（647+882），60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。实际日志63风险+18 R2测试通过、发布无force且远端HEAD一致；bot产生的正式HEAD独立Actions查询0条，依据发布job本地全套适用门禁，不冒称该HEAD独立CI成功。旧查询因checkpoint变化STALE_CHECKPOINT属设计预期。两件1212目录和334影印50–51限域证据已正式登记，均非宋原字裁决或独立传承票；保留目标原叶、0059/0060及五P0，详见[洪迈专题](research/TIANWEN-15CL-HONGMAI-SONG-ZIWEI-SANMING-RECEPTION-R1.md)。
+
+本次删除已消费的临时workflow，并在既有cases配置中为hongmai保存实际五blob预期值，使已消费案例仅可走historical-root只读回放分支；新配置的历史回放尚需实际执行，不能将珞琭子已通过的等价测试冒称洪迈新配置已跑。保留原始预检与发布Git历史、只读prepare脚本，不再增加同类一次性写权限。此次仅治理文件/配置及临时workflow，不改六权威文件。R11通用准备器已实证两案（珞琭子历史等价、洪迈实际准入），其他R8–R10未证明等价，不扩大为任意通用发布器；大型ledger迁移仍未完成。下一步按既有NEXT开展可复核宋元术式与独立早期紫微文献，先复用13ZX及15FF-R的已考《文献通考》卷220（林开五命、紫堂诀、曹东野等），不得把再次取得电子受读视为新的历史证人。第一阶段不终验。
