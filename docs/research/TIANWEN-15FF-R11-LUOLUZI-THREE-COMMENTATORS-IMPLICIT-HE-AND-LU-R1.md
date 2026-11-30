@@ -61,3 +61,7 @@
 本轮重新打开两清刊Commons文件说明（5568 l123–132、229952 l123–132），确认目录各卷、刻本及年代，后者119数字页；实际重开CiNii BA62779606 l118–124、219–240，确认1939.12、据墨海金壶排印、长沙。20674 PDF及Commons尝试重开未成功，不声称本轮取得原页，采用既存§1、§6及年本日主专题§8具体页证；本地Git checkout亦因DNS失败，不直接写大权威对象。两清刊仍仅馆藏描述等级，1939仅近代排印限域受读等级。
 
 暂存候选分片 `docs/research/TIANWEN-15FF-R11-LUOLUZI-EDITION-SOURCE-SHARD-R1.json`，两 BIBLIOGRAPHIC_METADATA_ONLY、一 RECEIVED_TEXT_VERIFIED，三者 physical_glyph_authority=false；三个对象不等于三个独立古本或三条直接谱系。通过记录必需字段与本批唯一ID静态检查后同一原子提交保存候选与回执。当前manifest、state、ledger、R2 view不改，正式来源仍1523/283；需在真实checkout重放全库查重与既有R1/R2门禁并完成限定原子准入，才可称1526/284。无新增图谱边、关闭风险或算法变更，不终验。下一步复用已验证有限发布路径，不为单一馆目单独建立工作流；后续转向可取得宋元引文、独立明刊原叶和紫微主干材料。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Luoluzi edition carriers (two Qing catalog records, one 1939 received print); 1526 sources/284 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient physical glyph or independent lineage claim, no final acceptance.
