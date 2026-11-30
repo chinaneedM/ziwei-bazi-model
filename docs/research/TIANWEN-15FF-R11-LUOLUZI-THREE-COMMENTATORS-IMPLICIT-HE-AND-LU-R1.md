@@ -46,3 +46,18 @@
 4. [台国图06580](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=e9a18d58e12744db9ac263855fce6c9dfDcyODA30.8qp6rMEEKiogz5s9l10I88eue3v18YFnDjfUK7Qni4s_&page=) 搜索索引见元刊四家注六卷及胡珽咸丰五年跋，尚未重新目验馆目全文/物件，不作新原字证据。三家二卷、四家六卷、徐注二卷及金刻注疏不得凭题名合并。
 
 本次同一原子提交更新现有查询请求，24词涵盖已核20674、两清刊、日馆目、四家本及近似标题，当前checkpoint和manifest绑定。旧16词实际回执在§5保存，新回执未领取前不宣称无重复。此次不增加正式来源、图谱边、关闭风险或更改排盘；transmission_impact=NONE。NEXT：领取精确HEAD查询日志，逐一消歧命中，按实际来源独立性合批准入；如近似书名命中过多则缩小至物件号。清刊目标叶访问有边界，未来优先合法单页入口或可用图像，未见原叶不裁决文字。第一阶段不终验。
+
+
+## 7. 当前全库查重回执与三条限域候选（2026-12-01）
+
+基线 `98fb64f8c8f2c24562fbe0e23e327b1ac3bd5202` / tree 79ec9e449e28c2c081ff08a180a04dc86d6180c1；六权威绑定6/6，精确[连续性run46490444257](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46490444257) job142101291947 success，63风险及18 R2测试实际通过。1.1593.0、1523来源/283片、222/222、819/581、60 OPEN五P0、core CLOSED，保留0059/0060。完整日志中的本次query原始JSON：
+
+```json
+{"query_id":"15FF-R11-luoluzi-qing-imprints-and-1939-identity-20261201","checkpoint_id":"TW-CHECKPOINT-15FF-R11-YUZHAO-BOUNDED-ADMISSION-20261129","request_blob_sha":"8483d9d1115df99e255c4c01b2993d0ebdef9c28","registry_manifest_blob_sha":"5b74f0f6e526e0ccadf36f0c1dcea20686d7c2ef","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":284,"records":1523,"matching_files":1,"per_term_matching_files":{"20674":0,"229952":0,"1462493317":0,"NLC416-06jh007403-20674":0,"06jh007403":0,"CADAL08000351":0,"CMHJH079":0,"NLC892-412000005065-5568":0,"412000005065":0,"NLC892-001913784-229952":0,"001913784":0,"BA62779606":0,"BA8697278X":0,"BA86908973":0,"1971712334764273963":0,"ErgFzgEACAAJ":0,"06580":0,"NGJ892411999013121121839":0,"NGJ892411999013119119929":0,"1lmyhwrfn0opf":0,"珞琭子賦註":0,"珞琭子赋注":0,"珞琭子賦注":1,"珞琭子賦註二卷":0},"hits":[{"path":"docs/research/TIANWEN-13ZO-LUOLUZI-SOURCE-SHARD-R1.json","blob_sha":"d1b4e09b8d74517633b8517ba06bb4129aacb26f","terms":["珞琭子賦注"]}],"truncated":false}
+```
+
+唯一命中分片13ZO（blob d1b4e09b8d74517633b8517ba06bb4129aacb26f）实际完整读取：EXT-TIANWEN-13ZO-LUOLUZI-TANYING-RECEIVED 为识典折除条王氏注电子受读，已登三日一年、四柱及节时换算范围；EXT-TIANWEN-13ZO-LUOLUZI-XU-RECEIVED 为徐题名二卷受读，EXT-TIANWEN-13ZO-ZHIZHAI-J12-LUOLUZI 为宋代书目传统后出文本。全部复用旧ID，未见同一20674、5568、229952对象的记录。不把字面零命中推成同本/异名语义绝对排除。两个守山阁/四库电子入口、1922馆目和1939多馆目录仅用于版源旁证，暂不登记额外来源；未重新目验06580不入本批。
+
+本轮重新打开两清刊Commons文件说明（5568 l123–132、229952 l123–132），确认目录各卷、刻本及年代，后者119数字页；实际重开CiNii BA62779606 l118–124、219–240，确认1939.12、据墨海金壶排印、长沙。20674 PDF及Commons尝试重开未成功，不声称本轮取得原页，采用既存§1、§6及年本日主专题§8具体页证；本地Git checkout亦因DNS失败，不直接写大权威对象。两清刊仍仅馆藏描述等级，1939仅近代排印限域受读等级。
+
+暂存候选分片 `docs/research/TIANWEN-15FF-R11-LUOLUZI-EDITION-SOURCE-SHARD-R1.json`，两 BIBLIOGRAPHIC_METADATA_ONLY、一 RECEIVED_TEXT_VERIFIED，三者 physical_glyph_authority=false；三个对象不等于三个独立古本或三条直接谱系。通过记录必需字段与本批唯一ID静态检查后同一原子提交保存候选与回执。当前manifest、state、ledger、R2 view不改，正式来源仍1523/283；需在真实checkout重放全库查重与既有R1/R2门禁并完成限定原子准入，才可称1526/284。无新增图谱边、关闭风险或算法变更，不终验。下一步复用已验证有限发布路径，不为单一馆目单独建立工作流；后续转向可取得宋元引文、独立明刊原叶和紫微主干材料。
