@@ -37,3 +37,24 @@
 ### 3. 准入边界
 
 此轮实质增量为官方名录印页68中1212双件坐标及可追索数字对象，**不是宋刊目标原叶校勘**。已登记§一两个受读入口继续复用；全库是否已有名录物件、同版替身待查。原珞琭子查询完整回执保存在对应专题§7且已消费，本次同一原子提交更新24词请求、锚定当前checkpoint及manifest，待实际完整查询。若名录整册已登记，复用原ID与新页码，不因条目多而重复登记同一目录。清代或近代影像、宋刊、1192自序及现代机械身份分层。无新增正式来源、传承边、风险关闭或算法变更；transmission_impact=NONE，不终验。NEXT：领取全库查重，优先获取国图00758或苏州00759卷八首叶的合法可复核图，或者日本1630本目标幅作为跨版对照；同一失败入口不反复请求。
+
+
+## 六、苏州藏本—四部丛刊续编具体册号与全库回执（2026-12-01）
+
+基线 `dea1684ae819e142174f97db1d9a8810697906b3` / tree 9c5c2538e5dcdd8cee35fa19ce6f6ab077f33035；[exact continuity run46492657781](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46492657781) job142109080176 success，63风险及18 R2测试实际通过；六权威绑定6/6，state1.1594.0、1526/284、222/222、819/581、60 OPEN五P0、core CLOSED。当前query真实日志：
+
+```json
+{"query_id":"15FF-R11-hongmai-song-reception-copy-identity-20261201","checkpoint_id":"TW-CHECKPOINT-15FF-R11-LUOLUZI-BOUNDED-ADMISSION-20261201","request_blob_sha":"bec3befdc9820df7bb3fe00c5852d0cbafab8037","registry_manifest_blob_sha":"9d2d0e2f8bb102cc26b2dec4f6f1796aad502a08","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":285,"records":1526,"matching_files":2,"per_term_matching_files":{"1013213":0,"54114467":0,"100354683":0,"00758":0,"00759":0,"DIG-SAIG-00086":0,"ＤＩＧ－ＳＡＩＧ－０００８６":0,"NTUT-9910016188":0,"CADAL06059863":0,"06059863":0,"SSID-12335510":1,"章貢郡齋":0,"章贡郡斋":0,"容齋續筆":1,"容斋续笔":0,"容齊續筆":0,"蓍龜卜筮":1,"蓍龟卜筮":0,"SBCK363":1,"1j74185rmqrlp_472":1,"NGJ89241199901937038680":1,"1lui0s91pdssp":1,"P020240123406888489282":0,"鐵琴銅劍樓":1},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["SSID-12335510","鐵琴銅劍樓"]},{"path":"docs/research/TIANWEN-15CL-HONGMAI-SONG-ZIWEI-SANMING-RECEPTION-SOURCE-SHARD-R1.json","blob_sha":"0d155473d3cddae803151590fce70ca178ada2a6","terms":["容齋續筆","蓍龜卜筮","SBCK363","1j74185rmqrlp_472","NGJ89241199901937038680","1lui0s91pdssp"]}],"truncated":false}
+```
+
+实际完整解析根647项及15CL分片6项。根SSID-12335510命中EXT-BEITU-1959-V4-TONGHU-ZHUNZHAI-3482-3483，为同册已登记的铜壶/準齋目录页，复用旧ID，本题667尚未目验；鐵琴銅劍樓另命中藏印/準齋目录五条相关记录，非洪迈同一物件。15CL命中为已登记EXT-TIANWEN-15CL-RONGZHAI-XU-PREFACE及两条卷八受读所在同一分片，其中SBCK363与NGJ两个入口明确复用，不以不同网站作古本投票。00758/00759等字面0不代表语义绝对无重复。
+
+### 1. 第一方目录与近代影印传递层
+
+实际打开[苏州市古籍保护中心首批名录](https://www.szlib.com/AncientProtection/Home/Details/929) l14–18，00759、1212章贡郡斋、缪荃孙跋、苏州图书馆一致；与§五官方名录同一实物记录，不再计另一本。[国家图书馆展览专题转载2021-03-19苏州日报](https://www.nlc.cn/pcab/ztzl/202202szgjbhcgz/mtbd/202112/t20211228_209329.htm) l22–35明确报告苏州藏本与张元济影印收入四部丛刊续编的关联及1920购入、翌年转张钧衡、后归苏州图书馆的概述。这是馆方站点转载的现代报道，非原影印具体册的底本认证。维基文库[四部丛刊本五笔跋](https://wk.100ke.info/zh/容齋隨筆_(四部叢刊本)/五筆跋)搜索受读明述首二笔宋刻，四笔有其他宋刻及元补刊，余配明弘治活字；不能将全书不同部分一概称1212。具体跋文原页、每册配补关系仍需核定。未确认00758与00759两本的目标叶是否同版同印。
+
+### 2. 缩小目标至第334册
+
+[中国哲学书电子化计划丛刊续编目录](https://ctext.org/library.pl?collection=11&if=gb&page=2&remap=gb) 搜索索引明确随笔329–332、续笔333–335、三笔336–337；[续笔资源195325](https://ctext.org/wiki.pl?if=gb&res=195325)索引标OCR来自对应影印，册六含卷六、七；[册六5656570](https://ctext.org/wiki.pl?chapter=5656570&if=gb)索引明确卷八首篇全文及洞微紫微相邻十术，故目标收录于丛刊第334册即全书第六册。实际打开目录、资源、册六均403；只据搜索索引定位，不冒称查了图文对照或校定OCR字形。[Commons题名集合](https://commons.wikimedia.org/wiki/Category:容齋隨筆) l337–357实际列329–340连续12册，334文件为 Sibu Congkan Xubian334-洪邁-容齋隨筆-12-06.djvu、147页9.69MB；实际打开文件详情失败，未获取可见图像及页号，不能将卷八首叶直接定为某数字页。相同文件名路径已失败，不再循环请求。另见同组SSID-12304894 148页33.3MB，未确认同版，不能因册号一致自动认同。此增量将查找范围缩小至147页的明确影印册，不称取得宋原叶、原影摘要或精确页码，不据检索受读提高证据等级。
+
+本轮保存全库回执并消歧，复用现有名录/受读和1959同册目录登记；新增334具体册与苏州第一方目录路径尚未参与本次24词（不可谎称其已全库查重）。后续如获得实际目标页或合批其他合格新候选时再以334、5656570、szlib Details/929等精确对象查重，不单为失败探针制造新工作流。无新增正式来源、传承边、风险关闭或运行时变动。NEXT：优先可复核334逐页入口或苏州00759卷八原叶，若不可得则收束为馆目候选，转实际宋元术式/独立明刊可得缺口。第一阶段不终验。
