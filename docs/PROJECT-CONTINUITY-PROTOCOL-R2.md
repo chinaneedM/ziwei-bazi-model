@@ -225,3 +225,10 @@ WORK 可在已取得分支最新 HEAD 的仓库运行 `python scripts/project-co
 Chat 在工具层按同一规则，取精确 tree 中 blob 相同且正文当前可调取的交集，其余路径读取必要原文。未列入清单的文件须依近期变更及当前任务判断，外部引文保留在视图内，按实际需要打开。没有当前 HEAD 的精确门禁、视图缺失或不一致时，运行 `python scripts/project-context-r2.py recover --head <完整SHA>` 或按 R1 工具层读取六权威 blob。若得到 `BLOB_UNAVAILABLE`，按回报的路径和 blob SHA 定点补取同一对象后重试。若得到 `SNAPSHOT_PATH_MISSING`，核对远端精确提交的树并查明文件为何缺失。未补齐时不得从其他提交代用，也不得把不完整结果当作快照。预算超限仍走分批恢复，完整 P0 优先。
 
 在真实基线 `95d564a2e4b6417b61f344e72cf8cb8e9ad1af49` 对照上一提交，冷启动列出 11 个规章/证据路径。同会话比较准确识别 R1、R2 两处变化和 9 个内容相同的路径，完整保留 5 项 P0。自动测试覆盖脏工作树、缺失上一提交、变动证据和陈旧视图。两条本地路线均保留独立的精确 HEAD CI 要求。
+
+
+### R11《珞琭子赋注》限域准入与临时发布退役（2026-12-01）
+
+已由[实际发布run46491579847](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46491579847) job142105546805成功发布 `5d85a03115caac78e6846f60618646e247b0e576` / tree ba645b401d95ef0475d753daf601ab09c3259b07；预检run46491343384/job142104454020成功，五候选文件blob完全匹配，远端ref实际核实，R2六权威绑定6/6，state1.1594.0、1526来源/284片（根647+扩展879）、60 OPEN五P0、222/222、819/581、core CLOSED。实际发布日志63风险+18上下文测试及现有历史/产品门禁通过；消费后的旧查询按设计STALE_CHECKPOINT，不是零命中或故障。两清刊馆目、1939印本限定传文共三条，均非古代原字裁决及独立传承证人；详见[三注家专题](research/TIANWEN-15FF-R11-LUOLUZI-THREE-COMMENTATORS-IMPLICIT-HE-AND-LU-R1.md)及[来源分片](research/TIANWEN-15FF-R11-LUOLUZI-EDITION-SOURCE-SHARD-R1.json)。
+
+本次删除已消费临时workflow `.github/workflows/preflight-tianwen-r11-luoluzi-admission.yml`，保留只读prepare脚本、既有query及原始Git历史。该变更不涉及六权威对象，独立新HEAD连续性验收另取实际结果。不得重新执行消费后的发布器。保留原叶、喬山堂己丑条件、0059/0060及五P0。下一工作单元转宋元实际术式或可用独立明刊原页，不继续单书重复查证；已登记南阳堂1078787及替身复用旧ID，不把不同镜像当新古本。工程改进候选：将重复的准入准备逻辑抽取为无远端写权限、固定输入及严格输出集合的可测通用组件，仍需先证明与R8/R9/R10/R11历史回放等价，不开放任意写入、脚本、URL或路径；当前尚未实现通用发布器，不宣称单体台账迁移完成。第一阶段不终验。
