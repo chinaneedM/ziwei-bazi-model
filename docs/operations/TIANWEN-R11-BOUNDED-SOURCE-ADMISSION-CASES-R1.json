@@ -1,0 +1,172 @@
+{
+  "schema": "TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1",
+  "cases": {
+    "luoluzi": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "08a7fb39069f961b4b5845cab0680c97d66b3b21",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "ad4d0821a90cec4896f31028cd0d27aa88f3d474",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "5b74f0f6e526e0ccadf36f0c1dcea20686d7c2ef",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-LUOLUZI-EDITION-SOURCE-SHARD-R1.json",
+      "shard_sha": "3b2e5d061cc3daaa42bd11835a158c05f259e408",
+      "doc": "docs/research/TIANWEN-15FF-R11-LUOLUZI-THREE-COMMENTATORS-IMPLICIT-HE-AND-LU-R1.md",
+      "doc_sha": "01a40ad26fe628b4739132d9c96161f5feba3386",
+      "query_sha": "8483d9d1115df99e255c4c01b2993d0ebdef9c28",
+      "receipt": {
+        "query_id": "15FF-R11-luoluzi-qing-imprints-and-1939-identity-20261201",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-YUZHAO-BOUNDED-ADMISSION-20261129",
+        "request_blob_sha": "8483d9d1115df99e255c4c01b2993d0ebdef9c28",
+        "registry_manifest_blob_sha": "5b74f0f6e526e0ccadf36f0c1dcea20686d7c2ef",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 284,
+        "records": 1523,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "20674": 0,
+          "229952": 0,
+          "1462493317": 0,
+          "NLC416-06jh007403-20674": 0,
+          "06jh007403": 0,
+          "CADAL08000351": 0,
+          "CMHJH079": 0,
+          "NLC892-412000005065-5568": 0,
+          "412000005065": 0,
+          "NLC892-001913784-229952": 0,
+          "001913784": 0,
+          "BA62779606": 0,
+          "BA8697278X": 0,
+          "BA86908973": 0,
+          "1971712334764273963": 0,
+          "ErgFzgEACAAJ": 0,
+          "06580": 0,
+          "NGJ892411999013121121839": 0,
+          "NGJ892411999013119119929": 0,
+          "1lmyhwrfn0opf": 0,
+          "珞琭子賦註": 0,
+          "珞琭子赋注": 0,
+          "珞琭子賦注": 1,
+          "珞琭子賦註二卷": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-13ZO-LUOLUZI-SOURCE-SHARD-R1.json",
+            "blob_sha": "d1b4e09b8d74517633b8517ba06bb4129aacb26f",
+            "terms": [
+              "珞琭子賦注"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1593.0",
+      "old_manifest_version": "1.263.0",
+      "old_sources": 1523,
+      "old_shards": 283,
+      "open_issues": 60,
+      "version": "1.1594.0",
+      "manifest_version": "1.264.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-LUOLUZI-BOUNDED-ADMISSION-20261201",
+      "date": "2026-12-01",
+      "focus": "13CU CURRENT ACTION 15FF-R11: three scoped Luoluzi edition carriers (two Qing catalog records, one 1939 received print); 1526 sources/284 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient physical glyph or independent lineage claim, no final acceptance.",
+      "next": "15FF-R11：转向可获取的宋元引文、独立明刊原叶及早期紫微主干证据；保留珞琭子两清刊目标叶未核、喬山堂己丑条件候选、TW-OPEN-0059/0060及五P0；不终验。",
+      "manifest_key": "additional_research_evidence_15ff_r11_luoluzi",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED"
+      ],
+      "expected_blobs": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "9de45c89df7ecbd227fd8efa8683fdda739ff345",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "eb2675f4f729bf257044b03e64f83ec75875e82b",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9d2d0e2f8bb102cc26b2dec4f6f1796aad502a08",
+        "docs/PROJECT-RECOVERY-VIEW-R2.json": "9e0531319d675e8b2560d1e38cdaf8ff4e28f7f4",
+        "docs/research/TIANWEN-15FF-R11-LUOLUZI-THREE-COMMENTATORS-IMPLICIT-HE-AND-LU-R1.md": "19af03ac1bdd02a64e9e80e034504170406687ab"
+      }
+    },
+    "hongmai": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "9de45c89df7ecbd227fd8efa8683fdda739ff345",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "eb2675f4f729bf257044b03e64f83ec75875e82b",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9d2d0e2f8bb102cc26b2dec4f6f1796aad502a08",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-HONGMAI-SONG-RECEPTION-SOURCE-SHARD-R1.json",
+      "shard_sha": "5fe93a66b184e84ac43b287c2d23ec474f6718bb",
+      "doc": "docs/research/TIANWEN-15CL-HONGMAI-SONG-ZIWEI-SANMING-RECEPTION-R1.md",
+      "doc_sha": "6eff49bffed201b4d5aefb4527e831d829570dfe",
+      "query_sha": "194319d5d373cd13bba4c90fe152d32a05d861e6",
+      "receipt": {
+        "query_id": "15FF-R11-hongmai-sibu334-direct-image-and-catalog-20261201",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LUOLUZI-BOUNDED-ADMISSION-20261201",
+        "request_blob_sha": "194319d5d373cd13bba4c90fe152d32a05d861e6",
+        "registry_manifest_blob_sha": "9d2d0e2f8bb102cc26b2dec4f6f1796aad502a08",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 285,
+        "records": 1526,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "195325": 0,
+          "1013213": 0,
+          "1181291": 0,
+          "1181292": 0,
+          "5656570": 0,
+          "100354683": 0,
+          "Sibu_Congkan_Xubian334": 0,
+          "Sibu Congkan Xubian334": 0,
+          "Xubian334": 0,
+          "容齋隨筆-12-06": 0,
+          "SSID-12304894": 0,
+          "Details/929": 0,
+          "t20211228_209329": 0,
+          "P020240123406888489282": 0,
+          "00758": 0,
+          "00759": 0,
+          "DIG-SAIG-00086": 0,
+          "NTUT-9910016188": 0,
+          "CADAL06059863": 0,
+          "章貢郡齋": 0,
+          "章贡郡斋": 0,
+          "容齋續筆": 1,
+          "蓍龜卜筮": 1,
+          "SBCK363": 1
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15CL-HONGMAI-SONG-ZIWEI-SANMING-RECEPTION-SOURCE-SHARD-R1.json",
+            "blob_sha": "0d155473d3cddae803151590fce70ca178ada2a6",
+            "terms": [
+              "容齋續筆",
+              "蓍龜卜筮",
+              "SBCK363"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1594.0",
+      "old_manifest_version": "1.264.0",
+      "old_sources": 1526,
+      "old_shards": 284,
+      "open_issues": 60,
+      "version": "1.1595.0",
+      "manifest_version": "1.265.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-HONGMAI-BOUNDED-ADMISSION-20261201",
+      "date": "2026-12-01",
+      "focus": "13CU CURRENT ACTION 15FF-R11: three scoped Hongmai carriers (two 1212 Song catalog objects and one later facsimile of the Song-attributed received text, Sibu334 pp50-51); 1529 sources/285 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient physical glyph or independent lineage claim, no final acceptance.",
+      "next": "15FF-R11：转向宋元实际术式及可获取的独立早期紫微文献；保留洪迈1212宋刊卷八目标原叶未绑定、珞琭子两清刊目标叶未核、喬山堂己丑条件候选、TW-OPEN-0059/0060及五P0；不终验。",
+      "manifest_key": "additional_research_evidence_15ff_r11_hongmai",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
+    }
+  }
+}

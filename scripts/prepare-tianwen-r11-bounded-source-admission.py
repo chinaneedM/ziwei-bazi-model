@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""R11 source-only bounded admission preparation. No remote writes.
+
+Cases are pinned data, not executable commands. Historical comparison is
+read-only. Only the current checkout's five prescribed files may be changed
+temporarily by preflight, and are restored even on gate failure.
+"""
+import argparse
+import json
+import re
+import runpy
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG = "docs/operations/TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1.json"
+QUERY = "docs/PROJECT-REGISTRY-QUERY-R2.json"
+CASE_FIELDS = {"pins", "shard", "shard_sha", "doc", "doc_sha", "query_sha",
+               "receipt", "old_version", "old_manifest_version", "old_sources",
+               "old_shards", "open_issues", "version", "manifest_version",
+               "checkpoint", "date", "focus", "next", "manifest_key", "grades"}
+GRADES = {"BIBLIOGRAPHIC_METADATA_ONLY", "RECEIVED_TEXT_VERIFIED"}
+
+def need(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+def load_case(case):
+    config=json.loads((ROOT/CONFIG).read_bytes())
+    need(set(config)=={"schema","cases"} and config["schema"]=="TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1","config schema")
+    sp=config["cases"][case]
+    need(set(sp) in (CASE_FIELDS, CASE_FIELDS|{"expected_blobs"}),"case fields")
+    return sp
+
+def prepare(root, sp):
+    helper=runpy.run_path(str(root/"scripts/prepare-tianwen-r11-case-risk.py"))
+    encode=helper["encode"]
+    ctx=runpy.run_path(str(root/"scripts/project-context-r2.py"))
+    risk=runpy.run_path(str(root/"scripts/verify-research-omission-risk-ledger-r1.py"))
+    paths,blob=ctx["PATHS"],ctx["blob_sha"]
+    pins=sp["pins"]
+    need(set(pins)==set(paths.values()) and len(pins)==6,"authority pin set")
+    shard,doc=sp["shard"],sp["doc"]
+    for p,ext in ((shard,"json"),(doc,"md")):
+        need(re.fullmatch(r"docs/research/TIANWEN-[A-Z0-9-]+-R1\."+ext,p) and (root/p).resolve().is_relative_to(root.resolve()),"candidate path")
+    need(re.fullmatch(r"additional_research_evidence_15ff_r11_[a-z0-9_]+",sp["manifest_key"]),"manifest key")
+    need(re.fullmatch(r"TW-CHECKPOINT-15FF-R11-[A-Z0-9-]+",sp["checkpoint"]),"checkpoint")
+    need(re.fullmatch(r"\d{4}-\d{2}-\d{2}",sp["date"]),"date")
+    need(sp["version"]!=sp["old_version"] and sp["manifest_version"]!=sp["old_manifest_version"],"version advance")
+    raw={p:(root/p).read_bytes() for p in pins}
+    need(all(blob(raw[p])==sha for p,sha in pins.items()),"stale authority")
+    need(blob((root/QUERY).read_bytes())==sp["query_sha"],"stale query")
+    need(blob((root/doc).read_bytes())==sp["doc_sha"],"stale evidence document")
+    data={k:json.loads(raw[p]) for k,p in paths.items()}
+    s,l,m=(data[k] for k in ("state","ledger","manifest"))
+    need(s["schema_version"]==sp["old_version"] and m["schema_version"]==sp["old_manifest_version"] and m["combined_source_count"]==sp["old_sources"] and len(m["shards"])==sp["old_shards"] and len(l["issues"])==sp["open_issues"],"baseline")
+    q=ctx["run_request"](root)
+    receipt=sp["receipt"]
+    need(receipt["status"]=="PASS" and receipt["scope"]=="ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY" and not receipt["truncated"] and receipt["records"]==sp["old_sources"] and receipt["files"]==sp["old_shards"]+1,"receipt scope")
+    for k in ("query_id","checkpoint_id","request_blob_sha","registry_manifest_blob_sha","status","scope","files","records","matching_files","per_term_matching_files","truncated"):
+        need(q[k]==receipt[k],"query replay "+k)
+    def identity(hits):
+        return sorted((x["path"],x["blob_sha"],tuple(sorted(x["terms"]))) for x in hits)
+    need(identity(q["hits"])==identity(receipt["hits"]),"hit identity")
+    sr=(root/shard).read_bytes()
+    need(blob(sr)==sp["shard_sha"],"candidate drift")
+    sh=json.loads(sr)
+    sources=sh["sources"]
+    count=len(sources)
+    grades=sp["grades"]
+    required={"source_id","title","provider","url","historical_period","source_role","quality_notes","physical_glyph_authority","access_date","evidence","verification_status"}
+    need(1<=count<=20 and len({x["source_id"] for x in sources})==count and all(required<=set(x) and x["physical_glyph_authority"] is False and x["evidence"]==doc for x in sources) and set(grades)<=GRADES and sorted(x["verification_status"] for x in sources)==sorted(grades),"candidate scope")
+    need(not any(x["path"]==shard for x in m["shards"]),"already admitted")
+    need(sp["manifest_key"] not in m and not any(x["id"]==sp["checkpoint"] for x in l["checkpoint_log"]),"already consumed")
+    m["schema_version"],m["date"]=sp["manifest_version"],sp["date"]
+    m["shards"].append({"path":shard,"schema":sh["schema"],"blob_sha":blob(sr),"source_count":count})
+    m["extension_source_count"]+=count
+    m["combined_source_count"]+=count
+    focus,nxt=sp["focus"],sp["next"]
+    m[sp["manifest_key"]]=focus+" "+doc
+    s["schema_version"],s["updated_at"]=sp["version"],sp["date"]
+    ha,rs=s["historical_audit"],s["research_execution_strategy"]
+    ha["external_source_registry_extension_count"]=m["extension_source_count"]
+    ha["external_source_registry_total_unique_count"]=m["combined_source_count"]
+    ha["current_focus"].append(focus)
+    ha["research_omission_guard"].update(reviewed_state_version=sp["version"],open_issues=sp["open_issues"])
+    rs["next_deliverable"]=nxt
+    rs["breadth_first_progress"]+="\n"+focus
+    l["updated_at"]=sp["date"]
+    l["binding"].update(reviewed_state_version=sp["version"],source_focus_count=len(ha["current_focus"]))
+    l["checkpoint_log"].append({**l["checkpoint_log"][-1],"id":sp["checkpoint"],"date":sp["date"],"state_version":sp["version"],"reviewed_issue_ids":[x["id"] for x in l["issues"]],"result":focus,"evidence_refs":[doc,shard,QUERY],"unresolved_breadth_leads":[{"scope":i,"status":"OPEN","next_evidence":nxt} for i in ("TW-OPEN-0059","TW-OPEN-0060")]})
+    old=json.loads(raw[paths["ledger"]])
+    need(l["issues"]==old["issues"],"issue drift")
+    risk["check_forward_only"](old,l)
+    repl={paths[k]:encode(data[k],compact=k=="ledger") for k in ("state","ledger","manifest")}
+    bindings={p:blob(repl.get(p,raw[p])) for p in paths.values()}
+    repl[ctx["VIEW"]]=ctx["encode"](ctx["project"](data,bindings))
+    repl[doc]=(root/doc).read_bytes()+("\n## 正式有限准入\n\n"+focus+"\n").encode()
+    need(set(repl)=={paths["state"],paths["ledger"],paths["manifest"],ctx["VIEW"],doc} and len(repl)==5 and all(len(v)<=5000000 for v in repl.values()),"bounded output")
+    return repl
+
+def candidate_blobs(root, repl):
+    ctx=runpy.run_path(str(root/"scripts/project-context-r2.py"))
+    return {p:ctx["blob_sha"](v) for p,v in repl.items()}
+
+def preflight(root, sp):
+    need(root.resolve()==ROOT.resolve(),"preflight only in current checkout")
+    repl=prepare(root,sp)
+    prior={p:(root/p).read_bytes() for p in repl}
+    try:
+        for p,raw in repl.items():
+            (root/p).write_bytes(raw)
+        for cmd in (["python","scripts/verify-project-continuity-state-r1.py"],["python","scripts/verify-historical-source-registry-extensions-r1.py"],["python","scripts/verify-research-omission-risk-ledger-r1.py","--check-parent"],["python","scripts/project-context-r2.py","verify"],["python","scripts/project-context-r2.py","request"],["python","-m","unittest","discover","-s","tests","-p","test_research_omission_risk_ledger_r1.py"],["python","-m","unittest","discover","-s","tests","-p","test_project_context_r2.py"]):
+            subprocess.run(cmd,cwd=root,check=True)
+        print("TIANWEN_R11_BOUNDED_PREFLIGHT="+json.dumps({"status":"PASS_PREPARED_NOT_PUBLISHED","version":sp["version"],"candidate_blobs":candidate_blobs(root,repl)},ensure_ascii=False,separators=(",",":")))
+    finally:
+        for p,raw in prior.items():
+            (root/p).write_bytes(raw)
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai"))
+    parser.add_argument("--historical-root",type=Path)
+    a=parser.parse_args()
+    sp=load_case(a.case)
+    if a.historical_root is not None:
+        need("expected_blobs" in sp,"historical expected blobs required")
+        root=a.historical_root.resolve()
+        actual=candidate_blobs(root,prepare(root,sp))
+        need(actual==sp["expected_blobs"],"historical equivalence mismatch")
+        print("TIANWEN_R11_BOUNDED_HISTORICAL_EQUIVALENCE="+json.dumps({"case":a.case,"status":"PASS","blobs":actual},separators=(",",":")))
+    else:
+        need("expected_blobs" not in sp,"consumed historical case")
+        preflight(ROOT,sp)
+
+if __name__=="__main__":
+    main()

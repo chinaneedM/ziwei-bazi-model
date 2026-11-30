@@ -1,0 +1,33 @@
+name: preflight-tianwen-r11-hongmai-admission
+on:
+  push:
+    branches: [agent/fusion-chart-core-r1-20260822]
+    paths:
+      - 'scripts/prepare-tianwen-r11-bounded-source-admission.py'
+      - 'docs/operations/TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1.json'
+      - '.github/workflows/preflight-tianwen-r11-hongmai-admission.yml'
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e .
+      - run: python scripts/prepare-tianwen-r11-bounded-source-admission.py --case hongmai
+      - run: test -z "$(git status --porcelain)"
+      - uses: actions/checkout@v4
+        with:
+          ref: d7de2ad3079f2a3e72f313df749ea6665fd90f0e
+          path: historical-luoluzi
+          fetch-depth: 1
+          persist-credentials: false
+      - run: python scripts/prepare-tianwen-r11-bounded-source-admission.py --case luoluzi --historical-root historical-luoluzi
+      - run: test -z "$(git -C historical-luoluzi status --porcelain)"
