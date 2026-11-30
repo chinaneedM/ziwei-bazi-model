@@ -221,6 +221,77 @@ class ContextR2Tests(unittest.TestCase):
             self.assertEqual(json.loads(result.stdout), json.loads((ROOT / mod["VIEW"]).read_bytes()))
             self.assertEqual(stored.read_bytes(), b"stale view")
 
+    def test_startup_plan_uses_pinned_git_objects_and_detects_changed_paths(self):
+        import subprocess
+        import sys
+        import tempfile
+
+        script = ROOT / "scripts/project-context-r2.py"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+
+            def git(*args):
+                return subprocess.check_output(
+                    ["git", "-C", temp, "-c", "user.name=Context Test",
+                     "-c", "user.email=context-test@example.invalid", *args],
+                ).decode().strip()
+
+            def commit(label):
+                git("add", ".")
+                git("commit", "--no-gpg-sign", "-qm", label)
+                return git("rev-parse", "HEAD")
+
+            def write(path, content):
+                target = root / path
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(content)
+
+            git("init", "-q")
+            view = json.loads((ROOT / mod["VIEW"]).read_bytes())
+            for path in mod["PATHS"].values():
+                write(path, (ROOT / path).read_bytes())
+            paths = (*mod["GOVERNING_PATHS"], view["latest_matrix_batch"],
+                     view["latest_breadth_batch"], "docs/research/continuity-test.md")
+            for path in paths:
+                write(path, b"tracked")
+            view["checkpoint"]["evidence_refs"] = [paths[-1] + "#source", "https://example.invalid/source"]
+            write(mod["VIEW"], mod["encode"](view))
+            before = commit("before")
+            changed = [paths[1], paths[-1]]
+            for path in changed:
+                write(path, b"new tracked content")
+            after = commit("after")
+            write(mod["VIEW"], b"uncommitted stale view")
+            write(mod["PATHS"]["ledger"], b"uncommitted stale ledger")
+
+            result = subprocess.check_output(
+                [sys.executable, str(script), "--root", temp, "startup",
+                 "--head", after, "--previous-head", before],
+            )
+            plan = json.loads(result)
+            self.assertEqual(plan["ci"], "VERIFY_EXACT_HEAD_ON_GITHUB")
+            self.assertEqual(plan["tree"], git("rev-parse", after + "^{tree}"))
+            self.assertEqual(plan["read_paths"], changed)
+            self.assertEqual(set(plan["unchanged_paths"]), set(paths) - set(changed))
+            self.assertEqual(plan["view"], view)
+
+            cold = mod["startup_plan"](root, after, "1" * 40)
+            self.assertEqual(cold["comparison"], "PREVIOUS_TREE_UNAVAILABLE")
+            self.assertEqual(cold["read_paths"], list(paths))
+            self.assertEqual(cold["unchanged_paths"], [])
+
+            recovered = subprocess.check_output(
+                [sys.executable, str(script), "--root", temp, "recover", "--head", after],
+            )
+            self.assertEqual(json.loads(recovered), json.loads((ROOT / mod["VIEW"]).read_bytes()))
+
+            view["bindings"][mod["PATHS"]["ledger"]] = "0" * 40
+            write(mod["VIEW"], mod["encode"](view))
+            write(mod["PATHS"]["ledger"], (ROOT / mod["PATHS"]["ledger"]).read_bytes())
+            stale = commit("stale bindings")
+            with self.assertRaisesRegex(ValueError, "stale recovery view bindings"):
+                mod["startup_plan"](root, stale, after)
+
     def test_literal_search_decoded_strings_and_keys(self):
         raw = r'{"sources":[{"\u7a2e":"\u7d2b\u5fae","title":"A B"}]}'
         self.assertEqual(mod["matching_terms"](raw, json.loads(raw), ["紫微", "種", "A B", "a b", "不存在"]), ["紫微", "種", "A B"])

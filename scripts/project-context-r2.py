@@ -5,7 +5,9 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import runpy
+import subprocess
 import sys
 from pathlib import Path
 
@@ -20,6 +22,15 @@ PATHS = {
 }
 VIEW = "docs/PROJECT-RECOVERY-VIEW-R2.json"
 MAX_VIEW_BYTES = 12000
+MAX_STARTUP_BYTES = 16000
+GOVERNING_PATHS = (
+    "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md",
+    "docs/PROJECT-CONTINUITY-PROTOCOL-R2.md",
+    "docs/FUSION-CHART-RESEARCH-AUTHORITY-POLICY-R1.md",
+    "docs/TIANWEN-SYSTEM-CHARTER-R1.md",
+    "docs/TRANSMISSION-GENEALOGY-PROTOCOL-R1.md",
+    "docs/TIANWEN-HISTORY-TRANSMISSION-BREADTH-FIRST-ROADMAP-R1.md",
+)
 
 def need(condition, message):
     if not condition:
@@ -70,6 +81,10 @@ def project(data, bindings):
         "p0": [{k: q[k] for k in ("id", "title", "status", "next_action")} for q in p0],
     }
 
+def project_bytes(raw):
+    bindings = {p: blob_sha(raw[k]) for k, p in PATHS.items()}
+    return project({k: json.loads(v) for k, v in raw.items()}, bindings)
+
 def make_view(root, *, ledger_shadow_parts=None):
     # Explicit test-only shadow; the canonical R1 bytes remain authoritative.
     raw = {k: (root / p).read_bytes() for k, p in PATHS.items()
@@ -77,8 +92,7 @@ def make_view(root, *, ledger_shadow_parts=None):
     if ledger_shadow_parts is not None:
         reader = runpy.run_path(str(Path(__file__).resolve().with_name("ledger-storage-probe-r1.py")))
         raw["ledger"] = reader["read_shadow_ledger"](root, Path(ledger_shadow_parts))
-    bindings = {p: blob_sha(raw[k]) for k, p in PATHS.items()}
-    return project({k: json.loads(v) for k, v in raw.items()}, bindings)
+    return project_bytes(raw)
 
 def encode(view):
     raw = (json.dumps(view, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
@@ -92,6 +106,80 @@ def verify_view(root):
     need(json.loads(actual) == expected, "stale or inaccurate recovery view")
     encode(expected)
     return {"status": "PASS", "bytes": len(actual), "state_version": expected["state_version"], "counts": expected["counts"]}
+
+def git(root, *args):
+    return subprocess.check_output(
+        ["git", "--no-replace-objects", "--literal-pathspecs", "-C", str(root), *args],
+        stderr=subprocess.PIPE,
+    )
+
+def commit_tree(root, commit):
+    need(re.fullmatch(r"[0-9a-f]{40}", commit), "expected a full commit SHA")
+    actual, tree = git(root, "rev-parse", f"{commit}^{{commit}}", f"{commit}^{{tree}}").decode("ascii").splitlines()
+    need(actual == commit, "expected a commit SHA, not a tag object")
+    return tree
+
+def tree_blobs(root, tree, paths):
+    if not paths:
+        return {}
+    records = git(root, "ls-tree", "-rz", tree, "--", *paths).split(b"\0")
+    blobs = {}
+    for row in filter(None, records):
+        metadata, path = row.decode("utf-8").split("\t", 1)
+        mode, kind, sha = metadata.split()
+        if kind == "blob" and mode in {"100644", "100755"}:
+            blobs[path] = sha
+    return blobs
+
+def recover_commit(root, commit):
+    tree = commit_tree(root, commit)
+    blobs = tree_blobs(root, tree, PATHS.values())
+    need(blobs.keys() == set(PATHS.values()), "canonical inputs missing from Git tree")
+    raw = {key: git(root, "cat-file", "blob", blobs[path]) for key, path in PATHS.items()}
+    view = project_bytes(raw)
+    need(view["bindings"] == blobs, "canonical bytes differ from Git tree")
+    return view
+
+def startup_plan(root, commit, previous=None):
+    tree = commit_tree(root, commit)
+    raw = git(root, "cat-file", "blob", f"{tree}:{VIEW}")
+    need(len(raw) <= MAX_VIEW_BYTES, "stored view exceeds budget")
+    view = json.loads(raw)
+    need(view["schema"] == "TIANWEN-CONTEXT-RECOVERY-VIEW-R2"
+         and view["authority"] == "DERIVED_ONLY", "invalid recovery view identity")
+    need(isinstance(view["p0"], list) and type(view["counts"]["p0"]) is int
+         and view["counts"]["p0"] == len(view["p0"]),
+         "incomplete P0 projection")
+    refs = view["checkpoint"]["evidence_refs"]
+    batches = (view["latest_matrix_batch"], view["latest_breadth_batch"])
+    need(isinstance(refs, list) and all(isinstance(p, str) for p in refs), "invalid checkpoint references")
+    need(all(isinstance(p, str) and p.startswith("docs/") for p in batches), "invalid batch paths")
+    evidence = (*batches, *(p.partition("#")[0] for p in refs if p.startswith("docs/")))
+    selected = tuple(dict.fromkeys((*GOVERNING_PATHS, *evidence)))
+    current = tree_blobs(root, tree, (*PATHS.values(), VIEW, *selected))
+    need(all(path in current for path in selected), "governing or evidence path missing from Git tree")
+    need(current.get(VIEW) == blob_sha(raw), "recovery view differs from Git tree")
+    need(view["bindings"] == {p: current[p] for p in PATHS.values()}, "stale recovery view bindings")
+
+    prior = {}
+    comparison = "NO_PREVIOUS_HEAD"
+    if previous is not None:
+        try:
+            prior = tree_blobs(root, commit_tree(root, previous), selected)
+            comparison = "EXACT_PREVIOUS_TREE"
+        except subprocess.CalledProcessError:
+            comparison = "PREVIOUS_TREE_UNAVAILABLE"
+    return {
+        "status": "LOCAL_BINDINGS_MATCH",
+        "head": commit,
+        "tree": tree,
+        "ci": "VERIFY_EXACT_HEAD_ON_GITHUB",
+        "previous_head": previous,
+        "comparison": comparison,
+        "read_paths": [p for p in selected if prior.get(p) != current[p]],
+        "unchanged_paths": [p for p in selected if prior.get(p) == current[p]],
+        "view": view,
+    }
 
 def strings(value):
     if isinstance(value, str):
@@ -174,7 +262,11 @@ def main():
     sub = parser.add_subparsers(dest="action", required=True)
     sub.add_parser("build")
     sub.add_parser("verify")
-    sub.add_parser("recover", help="project the canonical inputs to stdout without reading or updating the stored view")
+    recover = sub.add_parser("recover", help="project the canonical inputs without using the stored view")
+    recover.add_argument("--head", help="read canonical blobs at this full commit SHA")
+    startup = sub.add_parser("startup", help="check recovery bindings and plan reads against a pinned Git tree")
+    startup.add_argument("--head", required=True, help="full commit SHA freshly identified on GitHub")
+    startup.add_argument("--previous-head", help="full commit SHA already read in this conversation")
     sub.add_parser("request")
     scan = sub.add_parser("search")
     scan.add_argument("terms", nargs="+")
@@ -188,7 +280,14 @@ def main():
         elif args.action == "verify":
             result = verify_view(args.root)
         elif args.action == "recover":
-            sys.stdout.buffer.write(encode(make_view(args.root)))
+            view = make_view(args.root) if args.head is None else recover_commit(args.root, args.head)
+            sys.stdout.buffer.write(encode(view))
+            return 0
+        elif args.action == "startup":
+            plan = startup_plan(args.root, args.head, args.previous_head)
+            raw = (json.dumps(plan, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+            need(len(raw) <= MAX_STARTUP_BYTES, "startup plan exceeds budget; use paged canonical recovery")
+            sys.stdout.buffer.write(raw)
             return 0
         elif args.action == "request":
             result = run_request(args.root)
@@ -196,6 +295,9 @@ def main():
             result = scan_registry(args.root, args.terms, args.limit)
         print(json.dumps(result, ensure_ascii=False, separators=(",", ":")))
         return 0
+    except subprocess.CalledProcessError:
+        print(json.dumps({"status": "FAIL", "error": "pinned Git object unreadable; check the commit and local object availability"}))
+        return 1
     except (OSError, ValueError, KeyError, TypeError, IndexError) as err:
         print(json.dumps({"status": "FAIL", "error": str(err)}, ensure_ascii=False))
         return 1
