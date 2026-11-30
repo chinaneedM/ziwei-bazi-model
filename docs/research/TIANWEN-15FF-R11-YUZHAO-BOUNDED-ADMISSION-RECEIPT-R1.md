@@ -22,3 +22,7 @@
 ## 下一步
 
 按已存query在真实checkout重放，验证候选唯一ID、四条状态枚举、六权威旧blob及60项风险原样保留；先验后发布。无权重提升、无结项、无新增传承边。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Yuzhao records (one catalog, three received-text/facsimile carriers); 1523 sources/283 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient physical glyph or direct lineage claim, no final acceptance.
