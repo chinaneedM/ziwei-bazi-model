@@ -93,3 +93,7 @@
 ### 2. 合批候选与停止点
 
 暂存 `docs/research/TIANWEN-15FF-R11-HONGMAI-SONG-RECEPTION-SOURCE-SHARD-R1.json` 三条限域来源：00758国图目录、00759苏州第一方目录、334影印页50–51。前两条为BIBLIOGRAPHIC_METADATA_ONLY，后一条为RECEIVED_TEXT_VERIFIED，均physical_glyph_authority=false；两个目录物件并非已证独立文本见证。张/缪跋作为334版源旁证记录在本专题，不单独新增来源；既有§五、六未取得原图的明清候选暂不纳入。保留旧登记及旧回执，不增加图谱边或算法，未经真实checkout预检与原子发布不修改正式1526/284。第一阶段不终验。NEXT：完成合批准入，之后转实际宋元术式或可访问的独立早期紫微文献；同一影印册的反复入口探测暂停，原件出现时再定页比勘。保留0059/0060及五P0。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Hongmai carriers (two 1212 Song catalog objects and one later facsimile of the Song-attributed received text, Sibu334 pp50-51); 1529 sources/285 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient physical glyph or independent lineage claim, no final acceptance.
