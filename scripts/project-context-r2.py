@@ -32,6 +32,16 @@ GOVERNING_PATHS = (
     "docs/TIANWEN-HISTORY-TRANSMISSION-BREADTH-FIRST-ROADMAP-R1.md",
 )
 
+class SnapshotBlobError(ValueError):
+    def __init__(self, path, sha=None):
+        self.path = path
+        self.sha = sha
+        self.reason = "BLOB_UNAVAILABLE" if sha else "SNAPSHOT_PATH_MISSING"
+        super().__init__(
+            "pinned Git blob unreadable" if sha else
+            "required path missing or not a regular blob in the pinned tree"
+        )
+
 def need(condition, message):
     if not condition:
         raise ValueError(message)
@@ -131,18 +141,33 @@ def tree_blobs(root, tree, paths):
             blobs[path] = sha
     return blobs
 
+def snapshot_sha(blobs, path):
+    try:
+        return blobs[path]
+    except KeyError as err:
+        raise SnapshotBlobError(path) from err
+
+def read_git_blob(root, blobs, path):
+    sha = snapshot_sha(blobs, path)
+    try:
+        return git(root, "cat-file", "blob", sha)
+    except subprocess.CalledProcessError as err:
+        raise SnapshotBlobError(path, sha) from err
+
 def recover_commit(root, commit):
     tree = commit_tree(root, commit)
     blobs = tree_blobs(root, tree, PATHS.values())
-    need(blobs.keys() == set(PATHS.values()), "canonical inputs missing from Git tree")
-    raw = {key: git(root, "cat-file", "blob", blobs[path]) for key, path in PATHS.items()}
+    raw = {key: read_git_blob(root, blobs, path) for key, path in PATHS.items()}
     view = project_bytes(raw)
     need(view["bindings"] == blobs, "canonical bytes differ from Git tree")
     return view
 
-def startup_plan(root, commit, previous=None):
+def startup_plan(root, commit, previous=None, retained_paths=()):
+    retained = set(retained_paths)
+    need(previous is not None or not retained, "retained paths require a previous commit")
     tree = commit_tree(root, commit)
-    raw = git(root, "cat-file", "blob", f"{tree}:{VIEW}")
+    current = tree_blobs(root, tree, (*GOVERNING_PATHS, *PATHS.values(), VIEW))
+    raw = read_git_blob(root, current, VIEW)
     need(len(raw) <= MAX_VIEW_BYTES, "stored view exceeds budget")
     view = json.loads(raw)
     need(view["schema"] == "TIANWEN-CONTEXT-RECOVERY-VIEW-R2"
@@ -156,10 +181,11 @@ def startup_plan(root, commit, previous=None):
     need(all(isinstance(p, str) and p.startswith("docs/") for p in batches), "invalid batch paths")
     evidence = (*batches, *(p.partition("#")[0] for p in refs if p.startswith("docs/")))
     selected = tuple(dict.fromkeys((*GOVERNING_PATHS, *evidence)))
-    current = tree_blobs(root, tree, (*PATHS.values(), VIEW, *selected))
-    need(all(path in current for path in selected), "governing or evidence path missing from Git tree")
+    current.update(tree_blobs(root, tree, evidence))
+    selected_blobs = {p: snapshot_sha(current, p) for p in selected}
     need(current.get(VIEW) == blob_sha(raw), "recovery view differs from Git tree")
-    need(view["bindings"] == {p: current[p] for p in PATHS.values()}, "stale recovery view bindings")
+    need(view["bindings"] == {p: snapshot_sha(current, p) for p in PATHS.values()},
+         "stale recovery view bindings")
 
     prior = {}
     comparison = "NO_PREVIOUS_HEAD"
@@ -169,6 +195,8 @@ def startup_plan(root, commit, previous=None):
             comparison = "EXACT_PREVIOUS_TREE"
         except subprocess.CalledProcessError:
             comparison = "PREVIOUS_TREE_UNAVAILABLE"
+    unchanged = [p for p, sha in selected_blobs.items() if prior.get(p) == sha]
+    reusable = retained.intersection(unchanged)
     return {
         "status": "LOCAL_BINDINGS_MATCH",
         "head": commit,
@@ -176,8 +204,9 @@ def startup_plan(root, commit, previous=None):
         "ci": "VERIFY_EXACT_HEAD_ON_GITHUB",
         "previous_head": previous,
         "comparison": comparison,
-        "read_paths": [p for p in selected if prior.get(p) != current[p]],
-        "unchanged_paths": [p for p in selected if prior.get(p) == current[p]],
+        "read_paths": [p for p in selected if p not in reusable],
+        "unchanged_paths": unchanged,
+        "reusable_paths": [p for p in unchanged if p in reusable],
         "view": view,
     }
 
@@ -267,6 +296,8 @@ def main():
     startup = sub.add_parser("startup", help="check recovery bindings and plan reads against a pinned Git tree")
     startup.add_argument("--head", required=True, help="full commit SHA freshly identified on GitHub")
     startup.add_argument("--previous-head", help="full commit SHA already read in this conversation")
+    startup.add_argument("--retained-path", action="append", default=[],
+                         help="repeat for previous paths whose required content is still available")
     sub.add_parser("request")
     scan = sub.add_parser("search")
     scan.add_argument("terms", nargs="+")
@@ -284,7 +315,7 @@ def main():
             sys.stdout.buffer.write(encode(view))
             return 0
         elif args.action == "startup":
-            plan = startup_plan(args.root, args.head, args.previous_head)
+            plan = startup_plan(args.root, args.head, args.previous_head, args.retained_path)
             raw = (json.dumps(plan, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
             need(len(raw) <= MAX_STARTUP_BYTES, "startup plan exceeds budget; use paged canonical recovery")
             sys.stdout.buffer.write(raw)
@@ -295,6 +326,10 @@ def main():
             result = scan_registry(args.root, args.terms, args.limit)
         print(json.dumps(result, ensure_ascii=False, separators=(",", ":")))
         return 0
+    except SnapshotBlobError as err:
+        print(json.dumps({"status": "FAIL", "reason": err.reason, "error": str(err),
+                          "path": err.path, "blob_sha": err.sha}, ensure_ascii=False))
+        return 1
     except subprocess.CalledProcessError:
         print(json.dumps({"status": "FAIL", "error": "pinned Git object unreadable; check the commit and local object availability"}))
         return 1

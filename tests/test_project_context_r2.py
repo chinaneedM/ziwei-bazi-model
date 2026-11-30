@@ -266,16 +266,26 @@ class ContextR2Tests(unittest.TestCase):
 
             result = subprocess.check_output(
                 [sys.executable, str(script), "--root", temp, "startup",
-                 "--head", after, "--previous-head", before],
+                 "--head", after, "--previous-head", before,
+                 *(item for p in paths for item in ("--retained-path", p))],
             )
             plan = json.loads(result)
             self.assertEqual(plan["ci"], "VERIFY_EXACT_HEAD_ON_GITHUB")
             self.assertEqual(plan["tree"], git("rev-parse", after + "^{tree}"))
             self.assertEqual(plan["read_paths"], changed)
             self.assertEqual(set(plan["unchanged_paths"]), set(paths) - set(changed))
+            self.assertEqual(plan["unchanged_paths"], plan["reusable_paths"])
             self.assertEqual(plan["view"], view)
 
-            cold = mod["startup_plan"](root, after, "1" * 40)
+            partial = mod["startup_plan"](root, after, before, (paths[0], paths[1]))
+            self.assertEqual(partial["reusable_paths"], [paths[0]])
+            self.assertEqual(partial["read_paths"], list(paths[1:]))
+            lost = mod["startup_plan"](root, after, after)
+            self.assertEqual(lost["unchanged_paths"], list(paths))
+            self.assertEqual(lost["reusable_paths"], [])
+            self.assertEqual(lost["read_paths"], list(paths))
+
+            cold = mod["startup_plan"](root, after, "1" * 40, paths)
             self.assertEqual(cold["comparison"], "PREVIOUS_TREE_UNAVAILABLE")
             self.assertEqual(cold["read_paths"], list(paths))
             self.assertEqual(cold["unchanged_paths"], [])
@@ -291,6 +301,40 @@ class ContextR2Tests(unittest.TestCase):
             stale = commit("stale bindings")
             with self.assertRaisesRegex(ValueError, "stale recovery view bindings"):
                 mod["startup_plan"](root, stale, after)
+
+    def test_pinned_recovery_distinguishes_missing_paths_from_unavailable_blobs(self):
+        import subprocess
+        import sys
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            state = mod["PATHS"]["state"]
+            (root / state).parent.mkdir(parents=True)
+            (root / state).write_bytes(b"{}")
+            subprocess.run(["git", "init", "-q", temp], check=True)
+            subprocess.run(["git", "-C", temp, "add", state], check=True)
+            subprocess.run(["git", "-C", temp, "-c", "user.name=Context Test",
+                            "-c", "user.email=context-test@example.invalid",
+                            "commit", "--no-gpg-sign", "-qm", "partial snapshot"], check=True)
+            head = subprocess.check_output(["git", "-C", temp, "rev-parse", "HEAD"], text=True).strip()
+            command = [sys.executable, str(ROOT / "scripts/project-context-r2.py"),
+                       "--root", temp, "recover", "--head", head]
+            missing = subprocess.run(command, capture_output=True)
+            self.assertEqual(missing.returncode, 1)
+            result = json.loads(missing.stdout)
+            self.assertEqual(result["reason"], "SNAPSHOT_PATH_MISSING")
+            self.assertEqual(result["path"], mod["PATHS"]["ledger"])
+            self.assertIsNone(result["blob_sha"])
+
+            sha = mod["blob_sha"](b"{}")
+            (root / ".git" / "objects" / sha[:2] / sha[2:]).unlink()
+            unavailable = subprocess.run(command, capture_output=True)
+            self.assertEqual(unavailable.returncode, 1)
+            result = json.loads(unavailable.stdout)
+            self.assertEqual(result["reason"], "BLOB_UNAVAILABLE")
+            self.assertEqual(result["path"], state)
+            self.assertEqual(result["blob_sha"], sha)
 
     def test_literal_search_decoded_strings_and_keys(self):
         raw = r'{"sources":[{"\u7a2e":"\u7d2b\u5fae","title":"A B"}]}'
