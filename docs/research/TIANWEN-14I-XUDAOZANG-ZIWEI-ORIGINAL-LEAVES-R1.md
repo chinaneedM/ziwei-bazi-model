@@ -55,3 +55,16 @@
 **裁决边界：** 同一明初书目作品的后出编排有卷十五与卷三之别，缺存标记有显示与未显示之别。1937年印本保留标记，不意味着这些书在1937年才散佚；四库系统受读未列标记，不意味着其当时仍实存。提要关于藏书散失及旧本整理的说法只提供版本层背景。明初编目1441、原始清点、后来缺目注记、清代编辑及1937印本须分离；无目标书正文就不能判定它与1607十八飞星文本为同一书。TW-OPEN-0012仍OPEN。
 
 **查重：** 本轮新请求16词覆盖目标物件号、印本编号、四库受读及既有同题物件，以当前洪迈checkpoint和manifest固定；等待完整根及285分片查询，不以路径未出现或未回执当零命中。若1937物件已登记则只补新页坐标，若为新物件才进入后续有限准入。既有0059/0060及五P0不变，不改正式统计、图谱边或排盘。NEXT：确认四库原页和版本关系，或转可复核的宋元实际术式与独立明刊目标叶；不重复旧4757目录下载。第一阶段不终验。
+
+
+## 15FF-R11｜同件复用、刊记勘误及四库目标影像定位（2026-12-01）
+
+基线 `e90d549cd25cbf3f4d21dfa417b6eee84e03f0c3`，tree f366c057514418ce3fbfef5b5aa9ef67cfaad2b0；[连续性run46496398801](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46496398801) job142122359364成功，63风险及18 R2测试通过；[双案例历史回放run46496400089](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46496400089) 两job142122362891/142122363394均成功，实际日志两个案例各五候选blob与正式历史完全相等。没有新增写权限。21/22 Actions成功，主CI尚在运行。
+
+完整全库字面查重回执：query_id=15FF-R11-zhaodan-catalog-quebiao-edition-20261201，checkpoint=TW-CHECKPOINT-15FF-R11-HONGMAI-BOUNDED-ADMISSION-20261201，request blob 4aa36ed73732e5075518393eca9eac686686f14e，manifest 9bdcd10f9d4c7453b5bf8433ffae51d64c9fc741，PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY / 286文件1529记录 / 4命中文件 / 无截断。逐词命中：NLC511-023031404016761-25273=1、023031404016761=1、25273=1、00374=0、SK1200=0、1llo5h1uk2azm=0、文淵閣書目總目=1、文渊阁书目总目=0、KR2n0007=0、紫微照膽經=1、紫微照胆经=0、CADAL01036799=0、CADAL01026865=1、NLC892-GBZX0301010955-253419=0、NLC892-GBZX0301011631-283595=2、4757=2。实际完整读取四个命中对象，复用根 registry EXT-NLC-WENYUANGE-SHUMU-1937-BUSINESS-PRESS-ZHUNZHAI-JIULOU、13ZY SIKU-LIE/SHIDIAN-LIE/DUHUAZHAI-INDEX、13ZZ DUHUAZHAI-WENYUANGE-J15-FOLIOS、14I NLK-CNTS-47978965-ZHAODAN-P59。1937数字物件与12EW完全同URL，原登记的PDF SHA256为f8ff2c2bb82bd10fb3fb65e8f02f43d3eed76b609dfe6d821b6ebb2656e7924a；本轮未重新下载验证字节，不把旧hash冒充新取证。新189印页作为同物件补页，不新增史料ID或独立古本票。
+
+**前向勘误（针对旧根来源上述ID的edition字段）：** 旧字段为「中華民國二十六年二月初版」。本轮重新打开同一[PDF](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC511-023031404016761-25273_%E6%96%87%E6%B7%B5%E9%96%A3%E6%9B%B8%E7%9B%AE.pdf)，实际截图零基页2刊记清楚为「中華民國二十六年三月初版」及00374。1937-03才是该数字物件可见刊记，旧1937-02为误读；保留旧登记及12EW既有漏刻目标页结论，不默改旧证据对象。再次截图零基页198，印页189，确见三条紫微书名均标闕，铜板经标完全。原影的洞元经、变化赋与识典四库卷三l563–571的洞玄经、辩化赋存在受读差别；后者尚非原叶裁决。识典另列紫堂星数及紫微数，不把不同题名合成一书。以上仅为既存近代印本补页及日期勘误，非1441目标原件。
+
+新定位：[Commons书目影像集合](https://commons.wikimedia.org/wiki/Category:文淵閣書目)明确CADAL06049580卷三，[文件详情](https://commons.wikimedia.org/wiki/File:CADAL06049580_文淵閣書目·卷三.djvu)实际可读，103页，957×1359，描述四库全书史部目录类；目录页公开SHA1 03cea7b1da36656470e7b314c1a8744bca9a2853（平台值非本次自行验算）。另据[四库影印卷册总表](https://zh.wikisource.org/wiki/Wikisource:专题/影印书籍上传/四庫全書/文淵閣四庫全書)及[Commons集合](https://commons.wikimedia.org/wiki/Category:文淵閣書目)定位文渊阁四库全书0675册599页。两载体可能出同一影印系统，尚未取具体目标页，未确定底本/相互关系，不作独立见证。CTEXT res5372实际403，不反复尝试。另有CADAL09014458目录标1937-03，尚未比较物理副本。下一步优先定位CADAL06049580目标叶，并合批对照0675册或独立清代版本，当前只登记查重请求，不认定新增独立来源。
+
+维持state1.1595.0、1529/285、222/222、819/581、60 OPEN五P0、core CLOSED；0012及0059/0060未关闭。无传承边或算法变更；第一阶段不终验。
