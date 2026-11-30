@@ -198,6 +198,29 @@ class ContextR2Tests(unittest.TestCase):
         result = mod["verify_view"](ROOT)
         self.assertEqual(result["status"], "PASS")
 
+    def test_recover_uses_canonical_inputs_and_preserves_stale_view(self):
+        import shutil
+        import subprocess
+        import sys
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for path in mod["PATHS"].values():
+                target = root / path
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(ROOT / path, target)
+
+            stored = root / mod["VIEW"]
+            stored.write_bytes(b"stale view")
+            result = subprocess.run(
+                [sys.executable, str(ROOT / "scripts/project-context-r2.py"), "--root", str(root), "recover"],
+                check=True,
+                capture_output=True,
+            )
+            self.assertEqual(json.loads(result.stdout), json.loads((ROOT / mod["VIEW"]).read_bytes()))
+            self.assertEqual(stored.read_bytes(), b"stale view")
+
     def test_literal_search_decoded_strings_and_keys(self):
         raw = r'{"sources":[{"\u7a2e":"\u7d2b\u5fae","title":"A B"}]}'
         self.assertEqual(mod["matching_terms"](raw, json.loads(raw), ["紫微", "種", "A B", "a b", "不存在"]), ["紫微", "種", "A B"])

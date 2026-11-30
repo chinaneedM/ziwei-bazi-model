@@ -174,6 +174,7 @@ def main():
     sub = parser.add_subparsers(dest="action", required=True)
     sub.add_parser("build")
     sub.add_parser("verify")
+    sub.add_parser("recover", help="project the canonical inputs to stdout without reading or updating the stored view")
     sub.add_parser("request")
     scan = sub.add_parser("search")
     scan.add_argument("terms", nargs="+")
@@ -186,6 +187,9 @@ def main():
             result = verify_view(args.root)
         elif args.action == "verify":
             result = verify_view(args.root)
+        elif args.action == "recover":
+            sys.stdout.buffer.write(encode(make_view(args.root)))
+            return 0
         elif args.action == "request":
             result = run_request(args.root)
         else:
