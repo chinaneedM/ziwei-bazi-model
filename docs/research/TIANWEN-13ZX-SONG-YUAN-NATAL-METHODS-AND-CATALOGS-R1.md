@@ -716,3 +716,13 @@ NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体�
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: six scoped Wenwu Xing'an records (three secondary holding catalogs, one publisher, one modern scholarly page, one received catalog entry); 1578 sources/301 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, confirmed imprint/copy identity, direct lineage, algorithm or predictive validity; no final acceptance.
+
+### 15FF-R11 《文武星案》正式准入、同生辰异命之古代批评框架（2026-12-01）
+
+发布HEAD f8a393a6552cbbdeeb19a0d091d8bc47a6d3d111 / tree 7f029d48c7edacac98a4b2575fe5d88978fe9b09，run [46647660924](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46647660924) job142643738655 SUCCESS，日志五预检blob一致、63风险及18 R2测试通过，非force推送及远端HEAD核验成功。实际五blob 5/5、六权威绑定6/6，state1.1611.0，1578来源/301片、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。bot HEAD精确Actions 0条，不冒称独立CI通过。现撤除已消费临时预检/发布job，保存五输出预期blob，新增固定f826f2b1c83047d7e1900ee511698a6a2604087c的只读回放，18历史案例新CI待实证。
+
+**同生辰异命问题分层（候选，不重复入库）。** 实读[识典《梁溪漫志》卷九〈譚命〉](https://www.shidianguji.com/zh/book/CZBZZ013/chapter/1kxs2kss0zk0r) l13–15：南宋费衮以每日12时、每岁4320、甲子60年259200作约数，论证同一时辰出生者众多而境遇可能不同；作者明确自述不通命术、留待通五行者折衷。4320/12=360，按360日概算，不能当成准确历年或现代排盘空间。实读[识典宋濂〈禄命辨〉](https://www.shidianguji.com/zh/book/SBCK258/chapter/SBCK258_219) l5–6，年月720类、日时720类、乘积518400，属组合计数论证；不等于真实60年逐日历法枚举，也不证明其每一组合历史上均可实现。宋濂另将七政、四余、罗计交食用途与星占命问题区分，提出同一时刻星曜位置近同而人生差异的质疑，述聿斯经及婆罗门术影响是明代学术见解，非直接证明紫微斗数印度源流。对照既有苏伯衡518400组合材料，作者独立性、文字承袭及各自年代仍须核；不把相同数值当直接复制。两篇电子转录均未核古刊原叶。
+
+**边界案例与证据不足。** [维基文库夷坚支戊卷八〈黄戴二士〉](https://zh.wikisource.org/zh-hans/夷坚志/支戊08) l162–166，叙黄裳戴松绍兴乙卯某月某日寅时、同郡，术者先问家世平生，复认为黄寅、戴丑末；吕本多“正”字，非所有版本一致。实际月份及日期不详、无精确出生时刻，不能复盘或用结果证明时辰修正，更不能作已验证的同四柱案例；家世信息参与判断是叙事中明确的输入，不作现代有效性结论。此前黄戴已考，必须复用既有源ID。赵翼《陔余丛考》同年月日時生条索引汇集早期故事并转引费衮、洪迈，正文入口403；荷亭文集卷九读宋氏禄命辨索引、馆方入口502，暂不裁正文和数值。后出汇编不增加独立宋代事件票。后续比较古人概算、输入区分、案例选择及理论论辩，而不启动预测实验。
+
+全库新请求 15FF-R11-same-birth-critical-discourse-20261201，22词、上限20匹配文件，结果待精确HEAD，截断则分组。仍保留陆位卷六实际原叶、现代案例研究、早期紫微独立文献及五P0，暂不登记新候选、增加图谱关系或改动算法，不终验。
