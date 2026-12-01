@@ -1,0 +1,81 @@
+{
+  "schema": "TIANWEN-15FF-R11-P4071-COORDINATE-CONTROLS-SOURCE-SHARD-R1",
+  "sources": [
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-P4071-YANO-1994-LUNAR-MONTHS",
+      "title": "矢野道雄1994《Calendar and Related Subjects in the Nīlamatapurāṇa》纪月制度研究",
+      "provider": "京都产业大学作者公开论文PDF",
+      "url": "https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1994.pdf",
+      "historical_period": "MODERN_STUDY_OF_HISTORICAL_INDIAN_CALENDARS",
+      "source_role": "BOUNDED_MODERN_CALENDAR_CONVENTION_CONTROL",
+      "quality_notes": "零基0、7–9实见印229–231，amānta/pūrṇimānta黑白月次序与月名映射、967候选日期。仅现代研究，未核印度原跋；不能据月名转换将盈月变为亏月，不证P.4071采用特定历制。与既登Yano2016不同作品。",
+      "verification_status": "RECEIVED_TEXT_VERIFIED",
+      "physical_glyph_authority": false,
+      "access_date": "2026-12-01",
+      "evidence": "docs/research/TIANWEN-15FF-R11-P4071-COORDINATE-CONTROLS-BOUNDARY-ADMISSION-R1.md"
+    },
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-P4071-NASA-901-1000-PHASES",
+      "title": "NASA GSFC Fred Espenak 901–1000年月相表930年条",
+      "provider": "NASA Goddard Space Flight Center",
+      "url": "https://eclipse.gsfc.nasa.gov/phase/phases0901.html",
+      "historical_period": "MODERN_COMPUTED_HISTORICAL_EPHEMERIS",
+      "source_role": "BOUNDED_MODERN_LUNAR_PHASE_CROSSCHECK",
+      "quality_notes": "l11–23、547–562、1824–1828，1582前儒略历、UT及ΔT限制；930-09-25合朔、10-02上弦、10-10望。只对盈亏分类交叉验证，非古观测；不确认古历朔日、地方时或古宿度。",
+      "verification_status": "RECEIVED_TEXT_VERIFIED",
+      "physical_glyph_authority": false,
+      "access_date": "2026-12-01",
+      "evidence": "docs/research/TIANWEN-15FF-R11-P4071-COORDINATE-CONTROLS-BOUNDARY-ADMISSION-R1.md"
+    },
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-P4071-SWEPH-MOSHIER-METHOD",
+      "title": "Swiss Ephemeris官方Moshier模型范围及许可说明",
+      "provider": "Astrodienst",
+      "url": "https://www.astro.com/swisseph/swephinfo_e.htm",
+      "historical_period": "MODERN_EPHEMERIS_METHOD_DOCUMENTATION",
+      "source_role": "MODERN_METHOD_SCOPE_AND_LICENSE_BOUNDARY",
+      "quality_notes": "l176–199，Moshier模型基于DE404、适用时代及双许可；本项目独立实验请求FLG_MOSEPH，非直接调用原始JPL星历。只记录方法与范围，未集成库或依赖、未授权生产实现。",
+      "verification_status": "RECEIVED_TEXT_VERIFIED",
+      "physical_glyph_authority": false,
+      "access_date": "2026-12-01",
+      "evidence": "docs/research/TIANWEN-15FF-R11-P4071-COORDINATE-CONTROLS-BOUNDARY-ADMISSION-R1.md"
+    },
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-P4071-WENXIANTONGKAO-279-JUXING",
+      "title": "《文献通考》卷279距星及赤黄道宿度条",
+      "provider": "维基文库四库系电子受读",
+      "url": "https://zh.wikisource.org/zh/文獻通考_(四庫全書本)/卷279",
+      "historical_period": "YUAN_COMPILATION_LATER_RECEIVED_TEXT",
+      "source_role": "BOUNDED_HISTORICAL_COORDINATE_AND_STAR_SELECTION_PASSAGE",
+      "quality_notes": "l234，王奕、唐志一行距星选择及赤道黄道区别、沈括周天传统单位；与识典同系入口不算独立古本。未核原叶，非930年直接实用星表，不能确立P.4071古度。",
+      "verification_status": "RECEIVED_TEXT_VERIFIED",
+      "physical_glyph_authority": false,
+      "access_date": "2026-12-01",
+      "evidence": "docs/research/TIANWEN-15FF-R11-P4071-COORDINATE-CONTROLS-BOUNDARY-ADMISSION-R1.md"
+    },
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-P4071-LI-2015-JUXING-TABLE4",
+      "title": "李勇《两汉〈五行志〉中的日食记录研究》2015表4距星数表",
+      "provider": "中国科学院紫金山天文台《天文学报》公开PDF",
+      "url": "https://pmo.cas.cn/xscbw/twxb/xbll/2003_2018/2015_56/2015_56_5/201510/P020151016688105340459.pdf",
+      "historical_period": "MODERN_STUDY_OF_HISTORICAL_ASTRONOMY",
+      "source_role": "BOUNDED_MODERN_DETERMINATIVE_STAR_COORDINATE_CONTROL",
+      "quality_notes": "零基10印501表4及l303–339，1950.0牛女虚赤黄坐标及近似岁差式；本项目将其近似移至930年仅为敏感性实验，不是作者结论或唐宋实用星表，不忽略赤黄道区别而裁定历史宿度。",
+      "verification_status": "RECEIVED_TEXT_VERIFIED",
+      "physical_glyph_authority": false,
+      "access_date": "2026-12-01",
+      "evidence": "docs/research/TIANWEN-15FF-R11-P4071-COORDINATE-CONTROLS-BOUNDARY-ADMISSION-R1.md"
+    }
+  ],
+  "transmission_impact": {
+    "nodes_added_or_strengthened": [],
+    "edges_supported": [],
+    "edges_revised": [],
+    "edges_rejected": [],
+    "remaining_questions": [
+      "P.4071原写本及申时绝对坐标、历史距星身份、赤黄道古度与地方时",
+      "黑白月映射、古历表来源与术者实际取值，保留相位反例",
+      "独立早期紫微文献及原叶，不以十一曜或宿直术推出直接传承"
+    ]
+  }
+}
