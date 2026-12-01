@@ -466,3 +466,14 @@
 洪迈方面重新核实[Commons国图备份目录第11页](https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/NLC/數字古籍/11)，411999026583明确为20册连续物件群，末三册49576/49577/49637是实列册号，不是已确认戊集目标卷；全组目录统一题甲集不能推出戊集实际编排。原叶仍待定位。
 
 同事务更新现有PROJECT-REGISTRY-QUERY-R2.json，query_id=15FF-R11-yanfan-yijian-copy-locators-20261201，固定当前manifest及checkpoint，21个作品/异体/物件词，limit20。须领取精确HEAD实际连续性日志中的完整字面查重结果，核请求blob、manifest、checkpoint、295文件1553记录、每词命中和截断；不得把本次请求当已完成查重。原页下载失败后不再反复截图大型PDF；若仍不可取得，则以受读及馆目层推进费衮、程大昌、洪迈合批，候选原字保留待深研。无正式来源增量、六权威变更、graph边、风险关闭或算法改动，transmission_impact=NONE，不终验。
+
+
+### 15FF-R11 宋代小运、出生时界与同生异命接受史四条限定准入预检准备（2026-12-01）
+
+基线 `42dc3f85c21913be6671d389343625c0922e6c07` / tree `59e519d50bd1338808ed760ed403aa0a3dd336cb`；精确HEAD连续性[46625993355](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46625993355) job142567743622 success，20/21成功、主CI运行；R2六权威绑定6/6，五P0复核，1.1604.0、1553/294、222/222、819/581、60 OPEN五P0、core CLOSED。
+
+实际领取查重日志：query 15FF-R11-yanfan-yijian-copy-locators-20261201，request 2ad9c37a697c1c35a142fe8c9b86e1d8ed3486f9，manifest 2465efc717c5b27628597ddba1a7a390256548ed，checkpoint TW-CHECKPOINT-15FF-R11-SONG-TRANSMISSION-BOUNDED-ADMISSION-20261201，PASS/ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，295文件1553记录，21词一文件命中，无截断。实际读命中分片 0d155473d3cddae803151590fce70ca178ada2a6：汴岸术士两条不是黄戴篇。补核前精确HEAD e97d5cb6ba665aaef23f0334704fb7ce0e495dd4 [46623916024](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46623916024) job142560514049，query 15FF-R11-song-same-birth-time-reception-20261201，request e64201eb440a4fe039a72c1ed8f6eed04187ac5a，同manifest/checkpoint、295文件1553记录、20词零命中、无截断。后者未含书名夷堅志，故与本轮一命中不冲突；两次均只证字面范围。复用汴岸旧ID，四新篇不把数字转录或清代引用重复算作独立古本或宋代事件。
+
+本轮实读识典[演繁露](https://www.shidianguji.com/book/SK1796/chapter/1m11wi6gjafja) l6–8，[黄戴二士](https://zh.wikisource.org/zh-hans/夷堅志/支戊08) l162–166，[费衮谭命](https://www.shidianguji.com/book/CADAL01040957/chapter/1lk1mcc952l22) l31–37及[赵翼](https://zh.wikisource.org/zh/陔餘叢考/39) l193–196。程氏证南宋起支和自身起源疑问，非完整汉隋术式；洪迈例先得背景后解释时界、无月日；费氏为理想时格数量质疑；赵氏明确以子平家称述同生异境，转引黄戴时用正寅、仅引费氏4320数，不能将赵氏术名反投为宋代作者术名。四项均限作品受读RECEIVED_TEXT_VERIFIED，physical_glyph_authority=false。费氏上一批明本原页证据仍独立保留、另待物件级准入；不抹去证据增量，也不把明本证据移植到识典入口。原叶和独立版本未裁决事项保留。
+
+候选分片 `docs/research/TIANWEN-15FF-R11-SONG-NATAL-TIME-RECEPTION-SOURCE-SHARD-R1.json`；复用受限只读准备器，新case natalreception，精确固定六权威、当前查重请求及候选/文档blob；预期1557源/295片、1.1605.0，尚未正式准入。新增预检无远端写权限；实际预检及原子发布成功后才能更新权威计数。本轮不新增正式来源、图谱关系、Matrix、风险关闭或算法，不终验。
