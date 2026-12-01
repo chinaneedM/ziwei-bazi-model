@@ -581,3 +581,16 @@
 **日本重刊与流回台湾的物件线索。** 实读[联合目录1666028](https://catalog.digitalarchives.tw/item/00/19/6b/ec.html) l38–88：故宫故观004434-004437，排架569，四册，宽文九年（1669）仁兵卫刊，馆目记录杨守敬等藏印及刊末纪年；[联合目录519585](https://catalog.digitalarchives.tw/item/00/07/ed/a1.html) l40–68：台湾国家图书馆书号07371，四册，同年日本刊本，序跋著录叶子奇、黄衷、林大黼。两馆不同馆藏号，物件应分别验证，尚不能由同年和卷册数认定同版印次或不同版。国家图书馆原链接实际只到[古籍影像检索入口](https://rbook.ncl.edu.tw/NCLSearch/Search/Index/1)；未取图。故宫目录的藏印支持物件流传研究线索，不等同日本命理流派实际采用书中术式。旧本篇章、四库提要和正德刊本具体文字待并排核读。
 
 本次三个馆藏号均为待全库查重的目录候选，非正式新增来源；无原页、无传承边裁决、无Matrix/算法变化、无风险关闭，transmission_impact=NONE。复用现有草木子证据缺口，不设重复问题。查重请求绑定当前1560源manifest及最新checkpoint，收到真实全库结果后再判同本异名及准入。NEXT优先正德本卷二钩玄篇实际目标页与馆方公开定位，兼核1669两物件，不因未取影像阻断其他宋元明初历史骨架；先验收当前精确HEAD CI。未打开或分析PDF。
+
+
+### 15FF-R11 草木子正德本仓石文库独立物件与公开影像恢复（2026-12-01）
+
+基线 d67623d1c8556e73f5957f7fafcd55d955de2fcf / tree 27fe8134fca203577ade35b42ce24533613cc700；精确HEAD连续性[46632325311](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46632325311) job142589786726 success；21项中20成功，主CI仍运行，六权威binding6/6，五P0逐项复核。1.1606.0、1560来源/296片、Matrix222/222、graph819/581、60 OPEN五P0、core CLOSED。
+
+领取全库查重实际回执：query 15FF-R11-caomuzi-1516-1669-holdings-20261201，request b907736b9437795fb3cbe96420215e61fc290f33，manifest 9c0f22f10af9ab25e872d45213f67859f49e515a，checkpoint TW-CHECKPOINT-15FF-R11-CAOMUZI-YINGTIANGE-BOUNDED-ADMISSION-20261201，PASS/ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，297文件1560记录、22词、2命中文件、无截断。仅草木子、07371各命中一文件，余20词零命中。实际完整解析根registry blob ea2ab50479450c39ce3fc7a00ea91cd713bf4a60 的647来源，07371为高丽大学紫微全集ID EXT-KOREA-UNIVERSITY-JIANGZUO-ZIWEI-QUANJI-CAT737166 中CAT000000737166子串，非本书。实际解析草木子分片724cf4e2ebea73ec0680070db57c08e05b98f2a0，复用既有EXT-TIANWEN-15FF-R11-YEZIQI-CAOMUZI-V2及EXT-TIANWEN-15FF-R11-CAOMUZI-1875-MEIJI-CATALOG；与1516、1669三馆藏对象不相同。本批重新实读联合目录[6366601](https://catalog.digitalarchives.tw/item/00/61/25/89.html) l39–62、[1666028](https://catalog.digitalarchives.tw/item/00/19/6b/ec.html) l38–72、[519585](https://catalog.digitalarchives.tw/item/00/07/ed/a1.html) l40–68，前批三项馆藏号、刊年与物件身份得到复核；仍为待正式准入候选。
+
+**新增独立早刊物件。** 实读[东京大学东洋文化研究所第一方汉籍目录3023900](https://kanseki.ioc.u-tokyo.ac.jp/user/query_detail_im.php?nu=3023900) l0–14，索书号仓石文库30267，一帙四册，叶子奇撰，正德十一年叶溥刊本。与台北故宫平图004105-004106分别绑定不同物件，不因同版著录算作两个独立文本谱系，也不推断1516本为未经改编的1378原稿。
+
+**影像入口恢复，不等于目标页获取。** 实读[公开卷二影像文件说明](https://commons.wikimedia.org/wiki/File:IOC.UTokyo-000241_草木子四卷正德十一年葉溥刊本_卷二.pdf) l107–131、164–174、203–219，来源直接链接东京大学3023900，卷二30 PDF页、17,022,201字节，平台著录SHA-1 9d78260c8b9e40e20d3a51291960ecc638925703（未实际下载重算）；[分类目录](https://commons.wikimedia.org/wiki/Category:草木子) l155–175列卷首至卷尾六文件，均属同一仓石文库物件，非六本。打开实际PDF地址 https://upload.wikimedia.org/wikipedia/commons/a/af/IOC.UTokyo-000241_%E8%8D%89%E6%9C%A8%E5%AD%90%E5%9B%9B%E5%8D%B7%E6%AD%A3%E5%BE%B7%E5%8D%81%E4%B8%80%E5%B9%B4%E8%91%89%E6%BA%A5%E5%88%8A%E6%9C%AC_%E5%8D%B7%E4%BA%8C.pdf 及页锚均因17MB超过检索工具限制失败，截图无有效PDF引用，容器curl DNS失败。未目验原叶，未取得实际影像字节或SHA-256，不把平台摘要提升为原页证据。另实读[NCL-07371公开影像说明](https://commons.wikimedia.org/wiki/File:NCL-07371_草木子.pdf) l107–146，132页、36.56MB、索书号308 07371，版本与联合目录一致；此为前批同一物件的数字替身入口，不能另增独立实物；页面著录藏印、行款、1580跋及1632引均须待对应原页实读，不能据此定直接抄传。未打开该PDF正文。
+
+将新东京大学馆藏号、数字替身号和前两项物件的影像标识送现有全库查询，合并消歧后再准备受限准入，优先一条独立馆目而不重复登记同件多个PDF。NEXT：寻找可公开逐页读取的仓石本卷二原叶或小文件替代入口；若仍不能访问，保持目录级证据与明确技术障碍，先完成前三项及东京大学物件的限定准入，再转入明初命书／星命实务广度。无正式新增史料、图谱边、Matrix/算法变化、风险关闭；transmission_impact=NONE，不终验。
