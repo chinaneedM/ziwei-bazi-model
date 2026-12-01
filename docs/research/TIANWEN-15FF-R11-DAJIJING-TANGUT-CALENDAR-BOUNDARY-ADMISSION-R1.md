@@ -17,3 +17,7 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: three scoped Buddhist lunar-lodge and Tangut calendar records (one received scripture passage, one modern book metadata record, one modern journal abstract); 1597 sources/306 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no physical glyph or direct Ziwei lineage authority; no final acceptance.
+
+## 发布回执及回放退役（2026-12-01）
+
+正式发布工作流 [46673245848](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46673245848) 预检job142733949008及发布job142734852699成功；日志R11_DAJIJINGTANGUT_EXACT_PREFLIGHT_BLOBS_MATCH=5、63风险及18 R2测试通过、R11_DAJIJINGTANGUT_PUBLISHED_AND_VERIFIED_HEAD=e0f25096c2fcb0bc55e24c9cad4326564a763470。独立回读远端ref、tree 5fa3e0facce870421ca7420ed2de2eee125f86df，五产物SHA完全匹配，六权威绑定6/6，1597来源/306分片，state1.1616.0、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。机器人发布提交独立Actions查询返回0条，发布作业内测试不冒称独立精确HEAD CI。退役一次性写权限，dajijingtangut加入固定e991cc0bc3958dc38daa1c1652bdd866f59a1f1d历史只读回放，保存五预期哈希，不修改六权威文件。退役提交CI待验，旧查询已消费。下一步核P.4071出生九月初九与黑白月日期对应、8085及X37原页及独立早期紫微；不得从历表、宿直术或现代复算直接推出紫微源流，不终验。
