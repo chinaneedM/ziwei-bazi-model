@@ -653,3 +653,7 @@ NEXT先领取完整来源检索并消歧可能已登记果老星宗、郑氏星�
 本轮实际复读[温州府志](https://www.shidianguji.com/zh/book/NA02599/chapter/1kthc1f4kfcbr) l362–365及[重纂福建通志](https://www.shidianguji.com/zh/book/NA04189/chapter/1m80fidy3q0ib) l294；取得[孙诒让《温州经籍志》](https://www.shidianguji.com/mid-page/7555621020944072714) l8–14全文段落，突破前轮CTEXT实际open403障碍。明确纠正上轮拟称卷十四：孙氏所见为《果老星宗》卷十、郑氏星案40条；与府志72张占词不符，推测传术者辑录并保留作者疑问。孙氏引嘉庆瑞安县志卷九及《元妙经解》著录，尚未核其原页。实开[集成艺术典584](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第584卷) l119–125及[585](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第585卷) l119–125，目录题《张果星宗》十八郑氏星案一、十九郑氏星案二附杜氏星案；这是另一编排，未逐案计数及比勘，未证明同版或星案40条与72张对应。四库总目卷109页面检索张果星宗、郑希诚未命中，搜索摘要仅保留目录定位线索，不充当直接核读。未分析PDF。
 
 三项候选均限定RECEIVED_TEXT_VERIFIED：明府志郑氏传、清经籍志郑氏作者质疑、清通志詹氏传。其他集成、通志镜像不累加独立来源票，集成星案实际内容需另做作品/版本查重。郑氏八十/十八、旬月/旬日、庭训/廷训未裁；元明年代按后出证言分别记录，不以故事神效作验证。新case mingregional只读预检，预计1568来源/299片、1.1609.0；未正式入库。NEXT领取预检实际回执；核十卷明刊与集成十八十九卷结构、郑杜星案分界，另查明初福建更早方志。无Matrix/图谱/风险/算法变化，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped received texts for Zheng Xicheng regional practice, Sun Yirang authorship criticism and Zhan Yongda four-time input; 1568 sources/299 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, 72-to-40 identity, direct lineage, algorithm or predictive validity; no final acceptance.
