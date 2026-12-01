@@ -46,3 +46,12 @@
 [台北国图10004第二数字册目录](https://commons.wikimedia.org/wiki/File:NCL-10004_2_蘇魏公文集.pdf) 实读l107、123–128：清仁和赵氏小山堂钞本、72卷10册、朱校，载汪藻绍兴九年（1139）三月十五日序，295数字页。1139为所载序年，不能据此把清抄本当宋代物件。其[PDF](https://upload.wikimedia.org/wikipedia/commons/c/c9/NCL-10004_2_%E8%98%87%E9%AD%8F%E5%85%AC%E6%96%87%E9%9B%86.pdf)搜索结果定位数字p129目录附近，卷次分配尚需核清；实际find“喜推考”及“景陵府君”无命中，不作缺文证据；零基128截图因66,163,020 bytes超限失败，未取得目标原叶。NCL10005钞本分册另有镜像馆目，尚未定位目标册页，不作独立原文票。
 
 提交当前checkpoint绑定的字面查重请求，待真实回执后消歧；未新计正式史料、未变更权威对象或关闭风险。下一步优先领取全库回执并核10005分册或其他公开可读版本的实际目标叶，若已有登记则复用；不重复63MB失败截图，不从传文升级古本原字，不终验。
+
+
+### 15FF-R11 苏绎回执及有限准入准备（2026-12-01）
+
+基线 `60f1a54507a17ccc3f5781f4e57e1c0428cb3159` / tree `5ea3cfbefd037601aae26418a4ee400ed09a8ead`；[精确HEAD连续性46594731722](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46594731722) job142460930752 success，63风险+18 R2测试，20 success/1主CI in_progress，R2六绑定6/6、全部五P0已复核。真实请求 `425bb451045a3c926788dcf6159fc7c6907819f1`，manifest `3a65a5e683f830e36e4e5b60b2b133b7166daea9`，checkpoint `TW-CHECKPOINT-15FF-R11-WANGDOU-GEZHI-BOUNDED-ADMISSION-20261201`；PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY / 289文件1540记录 / 20词两命中文件 / 无截断。实际读取两分片：15I的赵江红2023论文摘要（source_id EXT-TIANWEN-15I-ZHAOJIANGHONG-2023-XINGPING-ACADEMIC-ABSTRACT）已登记，复用；15BN的10004为台大太白山本《世宗实录》对象编号子串，非苏魏公文集馆藏号，排除。本次不是全语义去重。
+
+实际打开[维基文库四库系卷62](https://zh.wikisource.org/wiki/蘇魏公文集_(四庫全書本)/卷62) l111–118，正文、题署、年款均可复核；墓志在卷首第一篇，l117原文明确用年月日時、五行星數，及熙寧十年卒、元豐七年葬。CTP卷62搜索结果有同一全文但本次直接访问403，不能当作另一次独立目验。另找到[CTP影印目录res242](https://ctext.org/library.pl?if=gb&remap=gb&res=242)检索摘要明确浙江大学图书馆来源、CADAL扫描72卷16册，目标卷62属于卷60–63合册；直接访问403，尚未取得IA对象及图像，不能声称核读四库原叶。四库提要传文可见苏携编集及乾隆四十六年六月校上，另分卷集成、馆臣编校、数字转录与北宋人物活动年代，不混层。
+
+本批拟只准入维基卷62传文一条，RECEIVED_TEXT_VERIFIED / physical_glyph_authority=false，不将CTP镜像、已登记赵论文、目录线索另算来源；文中生前事迹是北宋活动年代的证词而非完整算法，不据以定星平合参成书年或紫微源流。原叶继续待证，已知大PDF超限和CTP 403不重复探测。正式仍1.1598.0、1540/288，拟1.1599.0、1541/289，60 OPEN五P0、222/222、819/581、core CLOSED。只读预检待CI，不发布候选权威文件、不终验。

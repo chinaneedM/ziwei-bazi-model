@@ -402,6 +402,86 @@
         "docs/PROJECT-RECOVERY-VIEW-R2.json": "d08b2845cf8bde333ce548083e6edb0392dc28e8",
         "docs/research/TIANWEN-15FF-R11-XUANSOU-MING-TIAN-DI-DIRECTION-R1.md": "b4c0f7369b4a5a0de7e620c4ac17f5ba30380da1"
       }
+    },
+    "suyi": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "0fa0c0ed746b52373cf3a7287e019063144b6c15",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "b0ec87c96979be45fe356daeb258e054de91d50d",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "3a65a5e683f830e36e4e5b60b2b133b7166daea9",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-SUYI-NATAL-SOURCE-SHARD-R1.json",
+      "shard_sha": "824cb3ffeb1cafc964a9d2025f312d277c8518c6",
+      "doc": "docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md",
+      "doc_sha": "1fe9c61430140cad87459d852fa7fef18b783254",
+      "query_sha": "425bb451045a3c926788dcf6159fc7c6907819f1",
+      "receipt": {
+        "query_id": "15FF-R11-susong-suyi-natal-five-elements-star-numbers-20261201",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-WANGDOU-GEZHI-BOUNDED-ADMISSION-20261201",
+        "request_blob_sha": "425bb451045a3c926788dcf6159fc7c6907819f1",
+        "registry_manifest_blob_sha": "3a65a5e683f830e36e4e5b60b2b133b7166daea9",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 289,
+        "records": 1540,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "10004": 1,
+          "10005": 0,
+          "813013": 0,
+          "蘇頌": 0,
+          "苏颂": 0,
+          "蘇繹": 0,
+          "苏绎": 0,
+          "蘇魏公文集": 0,
+          "苏魏公文集": 0,
+          "景陵府君": 0,
+          "五行星數": 0,
+          "五行星数": 0,
+          "喜推考": 0,
+          "謀甫": 0,
+          "谋甫": 0,
+          "小山堂": 0,
+          "汪藻": 0,
+          "星平參合": 0,
+          "星平参合": 0,
+          "cb8db3223b6c46968e2b7fb97e23dcba": 1
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15I-SONG-BREADTH-SECONDARY-SCHOLARSHIP-SOURCE-SHARD-R1.json",
+            "blob_sha": "eb40a0d6fc9608b0e0bdd896d18d2f4170e67247",
+            "terms": [
+              "cb8db3223b6c46968e2b7fb97e23dcba"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15BN-JOSEON-EXAM-FOLIOS-SOURCE-SHARD-R1.json",
+            "blob_sha": "e1e0acf12a22db3608dc7fefe8b47ed5f70edab4",
+            "terms": [
+              "10004"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1598.0",
+      "old_manifest_version": "1.268.0",
+      "old_sources": 1540,
+      "old_shards": 288,
+      "open_issues": 60,
+      "version": "1.1599.0",
+      "manifest_version": "1.269.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-SUYI-NATAL-BOUNDED-ADMISSION-20261201",
+      "date": "2026-12-01",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one scoped Su Song biography received-text record for Su Yi's natal year/month/day/hour and five-elements star-number practice before 1077, burial 1084; 1541 sources/289 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no Song original glyph, complete chart algorithm, independent lineage or prediction claim, no final acceptance.",
+      "next": "15FF-R11：继续宋元实际星命术式与早期紫微源流；苏绎墓志原叶及五行星数具体算法、望斗确年与版本依赖、CBM1252争议字、CBM0565刊年、南圃1831原叶、乙亥字十二变曜、吴曾及蔡氏原叶、洪迈1212、珞琭子清刊、0012/0059/0060及五P0保留；不终验。",
+      "manifest_key": "additional_research_evidence_15ff_r11_suyi_natal",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
