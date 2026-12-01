@@ -645,3 +645,11 @@ NEXT领取全库字面查询，消歧徐进善、原性及苏氏文集版本，�
 **四柱地方应用。** 实读[《重纂福建通志》卷224](https://www.shidianguji.com/zh/book/NA04189/chapter/1m80fidy3q0ib) l294与[集成同卷](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第629卷) l391–395，詹永达南靖人、宣德间寓龙溪，以出生年月日时推个人及家庭情况；清志另记兼用占法、射覆等。仅后出地方志的明初术业证言，不证四组干支、日主十神、格局算法、神效或独立当代见证。不以兼用其他术数认定四柱和星命同一。另集成l367–377郭景夏、季董传仅短叙述，下一阶段核早期府志及刘基归属，暂不准入。 
 
 NEXT先领取完整来源检索并消歧可能已登记果老星宗、郑氏星案、地方志及集成记录，再选择限定新来源；保留郑氏三组异文及72/40关系，詹氏原始方志待证。继续明初至中期历史骨架，不提前封闭未决源流。无正式新增史料、图谱边、Matrix/算法变化、风险关闭；transmission_impact=NONE。
+
+### 15FF-R11 郑氏星案卷次纠偏与三条区域术业证据预检（2026-12-01）
+
+基线 0df6c056e186832e15a4827fc9570a370d491020 / tree 59e6d363de29d809aea182f02025a024e98882e2，精确HEAD连续性[46637399982](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46637399982) job142607408625 success，63 risk、18 context tests通过；22项21成功、主CI运行。六权威binding6/6，五P0复核，1.1608.0、1565来源/298片、Matrix222/222、graph819/581、60 OPEN五P0、core CLOSED。实际全库查询15FF-R11-zheng-xicheng-zhan-yongda-20261201，request 9161eb39c3eed5fa21af376d37a0f7122f2de149，manifest afd02ff43628baec8781fdef2675b0c28d014d5c，checkpoint TW-CHECKPOINT-15FF-R11-SU-BOHENG-BOUNDED-ADMISSION-20261201，PASS/ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，299文件1565记录、20词零命中，无截断。只证明字面检索范围内未见对应词，不证明所有同义记录均不存在。
+
+本轮实际复读[温州府志](https://www.shidianguji.com/zh/book/NA02599/chapter/1kthc1f4kfcbr) l362–365及[重纂福建通志](https://www.shidianguji.com/zh/book/NA04189/chapter/1m80fidy3q0ib) l294；取得[孙诒让《温州经籍志》](https://www.shidianguji.com/mid-page/7555621020944072714) l8–14全文段落，突破前轮CTEXT实际open403障碍。明确纠正上轮拟称卷十四：孙氏所见为《果老星宗》卷十、郑氏星案40条；与府志72张占词不符，推测传术者辑录并保留作者疑问。孙氏引嘉庆瑞安县志卷九及《元妙经解》著录，尚未核其原页。实开[集成艺术典584](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第584卷) l119–125及[585](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第585卷) l119–125，目录题《张果星宗》十八郑氏星案一、十九郑氏星案二附杜氏星案；这是另一编排，未逐案计数及比勘，未证明同版或星案40条与72张对应。四库总目卷109页面检索张果星宗、郑希诚未命中，搜索摘要仅保留目录定位线索，不充当直接核读。未分析PDF。
+
+三项候选均限定RECEIVED_TEXT_VERIFIED：明府志郑氏传、清经籍志郑氏作者质疑、清通志詹氏传。其他集成、通志镜像不累加独立来源票，集成星案实际内容需另做作品/版本查重。郑氏八十/十八、旬月/旬日、庭训/廷训未裁；元明年代按后出证言分别记录，不以故事神效作验证。新case mingregional只读预检，预计1568来源/299片、1.1609.0；未正式入库。NEXT领取预检实际回执；核十卷明刊与集成十八十九卷结构、郑杜星案分界，另查明初福建更早方志。无Matrix/图谱/风险/算法变化，不终验。
