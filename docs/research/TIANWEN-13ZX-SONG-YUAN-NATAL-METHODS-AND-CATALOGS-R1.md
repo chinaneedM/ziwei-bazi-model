@@ -606,3 +606,14 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: four scoped Caomuzi holding bibliography witnesses (1516 NPM and Kuraishi, 1669 NPM and NCL), 1564 sources/297 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; front matter and previews only, no target glyph, direct lineage or predictive validity; no final acceptance.
+
+
+### 15FF-R11 明初苏伯衡《书徐进善三命辩后》同四柱异命的讨论（2026-12-01）
+
+恢复基线 46ecec8acbf5255c11d6c611284ab2ed59f45415 / tree 9d5651fc1d27b2e3042a74531bde9548f31b71ec；前一精确发布[46634769703](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46634769703) job142598807731 success，五输出blob与预检完全一致，63 risk、18 context tests通过，实际push核验HEAD等于本基线。六权威binding6/6，1.1607.0、1564来源/297片、60 OPEN五P0、222/222、819/581、core CLOSED。该机器人HEAD自身Actions查询为0，不以发布前检查冒充全套新HEAD CI；本检查点恢复常规CI并撤销已消费的一次性写入权限。
+
+**明初思想史候选。** 本轮实际打开[识典《苏平仲文集》卷十](https://www.shidianguji.com/book/NGJ89241199901748585112/chapter/1lve4dg82syll) l99–103（目标篇题及全文），并对读[SimpleLits《苏平仲集》卷十](https://simplelits.com/books/classical/classical-02995-%E8%8B%8F%E5%B9%B3%E4%BB%B2%E9%9B%86/14) l72–73，搜索另见[四库系转录](https://zh.wikisource.org/zh-hans/蘇平仲集_(四庫全書本)/卷10) 及[另一识典馆目对象](https://www.shidianguji.com/book/NGJ892411999018367139309/chapter/1lvfap9s3nor3)。后两项未完成对应目标原叶核读；四部丛刊维基全文检索未定位，不作已对读。识典有OCR误字，按两受读文本共有意义提炼，不直接以机器文字校定明刊。苏伯衡为元明间作者，另参[明诗综人物条](https://www.shidianguji.com/book/HY1084/chapter/1kuzwzzasonck) 搜索结果；不将文集刊年或相邻跋文纪年直接当目标篇写作年。
+
+目标篇明确以518400个四柱组合讨论有限输入与人生差异，归源于李虚中是苏氏历史认识，不是唐代四柱算法的直接证据。按同四柱异贤愚、贵贱、寿夭、休咎分层，提出世运（时代社会环境）、地域（空间环境）、气候（时刻细分）、禀赋（胎初所得）四方面。气候条明确一时分八刻、每刻分初中末；这是历史计时与区分同四柱的观念见证，不自动等于现代真太阳时、分钟换日或可执行排盘公式。没有证实这些因素的预测效度。与宋濂〈禄命辨〉同为元明之际有限命式数量的讨论，但立场不完全相同；苏氏保留术数解释可能，宋氏提出质疑。两篇关系不据518400相同而断为抄传。徐进善《三命辩》在本篇标题明确，原作未获，徐进善不等同徐子平或徐大升，原性身份及所述讨论关系待查。候选只登记为一作品受读证据，待全库查重及原叶/版本区分后再决定准入，不把转录镜像算作独立见证；宋濂已有15CF登记不重复。
+
+NEXT领取全库字面查询，消歧徐进善、原性及苏氏文集版本，寻其原著或其他同时期记述；继续明初四柱与星命独立发展广度，草木子目标原叶与五P0照旧保留。无新正式史料、图谱边、Matrix/算法变化、风险关闭；transmission_impact=NONE，不终验。
