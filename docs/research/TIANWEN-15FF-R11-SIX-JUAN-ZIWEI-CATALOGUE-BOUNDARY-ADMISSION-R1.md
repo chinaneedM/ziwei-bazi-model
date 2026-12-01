@@ -14,3 +14,7 @@
 实读[2012黄家騁编《十八飛星策天紫微斗數全集精鈔本》公开书店目录](https://www.ncc.com.tw/books/goods.php?id=7346) l58–81、99–380，ISBN9789866171680，称主文六卷434页。目录卷一、二为十八星相关起例及断法，卷三l193–232转为五行局、紫府、南北斗、四化及流年斗君，卷四至六继续星垣及格局。卷一目录列财帛为第二、兄弟第三，卷三列兄弟第二、财帛第五（l121–132、243–250）。至少在2012整理本公开目录中存在不同宫序与两种起星机制的篇目分界；该分界不能直接定为清经国堂或明经阁原文。卷一有十八、十九星并列题名，不自行修正。只用公开目录定位，不购买、不获取付费正文；ISBN及URL未跑新全库查重，暂不登记为新增正式来源。[紫微研习导航](https://sndmp.com/library) l27–35给韩国馆藏105图入口，原馆viewer本次超时；不把导航算独立见证，也不冒称已获影像。与15J既有1607原页及1870馆目继续分层。
 
 本批两项限定来源均无原字权、无新增图谱边或算法变更，60未决五P0保留，不终验。下一步在只读预检通过后正式准入，再按卷二末/卷三首寻找独立清刻原叶、现存馆号及机械对照；现代目录新身份须另查重。 
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped six-juan Ziwei catalogue records (one received-text classification, one holding-catalogue locator); 1604 sources/308 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, independent edition or algorithm adjudication; no final acceptance.
