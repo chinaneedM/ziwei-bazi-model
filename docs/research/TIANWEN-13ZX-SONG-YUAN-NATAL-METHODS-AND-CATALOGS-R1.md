@@ -555,3 +555,14 @@
 **现存物件与访问边界。** 重新实读[奎章阁第一方检索记录](https://kyudb.snu.ac.kr/search/search.do?searchArea=0&totalSearchString=%E6%87%89%E5%A4%A9%E6%AD%8C) l216–231，奎中2062-v.1-2、1674年馆目、郭程生平未详、前册6卷后册5卷，合计11卷为目录算术，不等于11个独立版本。页面公开原文图像链接实际返回 https://kyudb.snu.ac.kr/images/old/btn_img.png 按钮图而非书页，未取得书身、目标原叶或底本文件；不枚举猜测书号或绕过权限。现代[整理者出版说明](https://publish.sunyata.hk/archives/tag/%E6%87%89%E5%A4%A9%E6%AD%8C/) 与馆目两册全题及6+5卷相符，文字大致相同为编辑陈述，不作独立原页或同本判据；不购买或使用付费全文。当前以目录级物件、志书受读和既有制度记录构建可追溯骨架，四卷与十一卷之关系、郭氏原序、战斗伏降具体文字及三命通会借用方向继续待证。
 
 同事务更新20词查重请求，核新志书URL标识、1741实录ID、奎中2062及草木子受读。待实际回执、逐个命中消歧后，以草木子作品层、应天歌物件馆目层为优先候选合批；已登记实录、志书如命中则复用而非重复准入。无正式来源增量、六权威变更、Matrix、graph、风险关闭或运行时算法，transmission_impact=NONE，不终验。NEXT：查重回执后尽量完成限域准入准备；原页无合格入口则保留后续深研，不阻滞双史纲。
+
+
+### 15FF-R11 草木子与应天歌三项限域准入预检准备（2026-12-01）
+
+基线 `7a7c3459d03af540513de8620d3c8fcb361f61d6` / tree `0e1f54d7ebcac916f145994bd8eff59f60f93d5b`，精确HEAD连续性[46630491154](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46630491154) job142583429623 success，20/21成功、主CI运行；六权威binding6/6、五P0逐项复核，1.1605.0、1557源/295片、Matrix222/222、graph819/581、60 OPEN五P0、core CLOSED。
+
+领取实际查询回执 15FF-R11-yingtiange-joseon-catalog-attribution-20261201，request 2c3f361ac556f72e1352f2cfbae94256b12ed628，manifest 75b19e9a3d9022f59b9a3e002cc45efeb35d305d，checkpoint TW-CHECKPOINT-15FF-R11-NATAL-TIME-RECEPTION-BOUNDED-ADMISSION-20261201；PASS/ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，296文件1557记录、20词三文件命中、无截断。逐一读三命中分片：13ZU 2e2f1d364b2d3239f9fb2ebf98385ed14f0faea4、13ZY ad14397e7c28fc3983e006ea5029d7f9acbbda35、14F f7be6405a22853e1a8708be18063e14035a0bf0c。复用 EXT-TIANWEN-13ZU-SILLOK-SEJONG-1430-EXAM、EXT-TIANWEN-13ZY-NIKH-SEOUNGWANJI-BOOKPLATES、EXT-TIANWEN-14F-NIKH-YEONGJO-1741-ZIPING-PRINT-ORDER；相关志书条目、刊令、取才书目仅在专题补充应天歌语境，非另立史录对象。EXT-TIANWEN-13ZY-KYU-BLOCK-REGISTER-GK07926的index_url虽与应天歌搜索页相同，主对象为1840奎7926板目，非奎中2062实物；新候选以第一方分类列表及明确索书号消歧，不重复登记同一搜索页面为另一实物。鏤板考两旧ID不扩张此前子平页核范围。
+
+本轮实际复读[草木子HY1772卷二](https://www.shidianguji.com/zh/book/HY1772/chapter/1knyyldchsizq) l327–348；固定八字、二运、十一曜、郭去非三命术证言仍成立于作品受读范围。SK1904搜索摘要与打开实际卷四不一致，不取作新增受读。另复核[CiNii BA65529059](https://ci.nii.ac.jp/ncid/BA65529059.amp) l8–15、185–205，1875重刊及明治大学两册物件号；[奎章阁分类列表](https://kyudb.snu.ac.kr/book/list.do?book_cate=SIC0107&mid=GDS) 明列奎中2062-v.1-2为木活字、1674著录，及[第一方题名检索](https://kyudb.snu.ac.kr/search/search.do?searchArea=0&totalSearchString=%E6%87%89%E5%A4%A9%E6%AD%8C) l216–231直接核6+5卷及两全题；l237–249另见板目索引，不把索引当原页。三项候选仅一条作品受读、两条目录，均physical_glyph_authority=false。未取得早刊目标原叶，未证杨恢原序、实际传承方向、四卷与合册关系。未打开任何PDF。
+
+候选分片 `docs/research/TIANWEN-15FF-R11-CAOMUZI-YINGTIANGE-SOURCE-SHARD-R1.json`；复用受限准备器，case caomuyingtian，固定六权威、现查询回执、候选与证据文档blob，新增只读预检。预期1560来源/296片、1.1606.0，尚未正式准入。1557+3=1560；风险、Matrix、graph和核心不变。下一步取得预检实际结果再限定原子发布，继而回到明初与元明实务的整体框架，不将局部原页阻滞全局。无正式来源增量、算法改动或风险关闭，不终验。
