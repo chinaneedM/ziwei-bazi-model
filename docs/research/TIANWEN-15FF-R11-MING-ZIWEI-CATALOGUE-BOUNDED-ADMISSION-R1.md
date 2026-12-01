@@ -11,3 +11,7 @@
 3. [万卷堂家藏艺文目NCL04978A](https://www.shidianguji.com/zh/book/NCL04978A/chapter/1lz8by8lk4vff) l20、3234–3250复读，确见“紫薇斗數八卷”，序署隆庆庚午。04978A与04979同异未绑定，不能把1570序当该条已证年代，更非所录紫微书正文。并见13ZX既有109216入口对读。
 
 本文件为准入准备，不声称已登记、原叶校勘、作者裁决、传承边成立或算法修订。五P0与全部60未决保留。准备程序重放精确查询、锁定六权威文件、验证五个预期产物并恢复工作区；通过后另行有界无强推发布。transmission_impact=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Ming Ziwei catalogue records (two received-text scopes and one first-party holding catalogue); 1590 sources/304 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; catalogue title and volume counts are not original glyphs, independent ancient copies, proven lineage or algorithm authority; no final acceptance.
