@@ -634,3 +634,14 @@ NEXT领取全库字面查询，消歧徐进善、原性及苏氏文集版本，�
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: one scoped received text for Su Boheng on Xu Jinshan, 518400 chart combinations and four context factors; 1565 sources/298 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, direct lineage, algorithm or predictive validity; no final acceptance.
+
+
+### 15FF-R11 明初地方术业：郑希诚七政四余、詹永达四时间输入（2026-12-01）
+
+恢复基线 af0b621dcbe3f87191396983a49c1ede2d78185d / tree f86a899552579dea3f1938b7da55a637f14d1bb1；正式发布[46636875939](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46636875939) job142606252143 success，五输出blob与预检一致，63 risk、18 context tests通过，实际push核验HEAD等于本基线。六权威binding6/6，1.1608.0、1565来源/298片、60 OPEN五P0、222/222、819/581、core CLOSED。机器人HEAD自身Actions为0，本检查点恢复例行CI并撤除已消费写入任务。
+
+**地方志星命实务。** 实读[识典《温州府志》卷十三](https://www.shidianguji.com/zh/book/NA02599/chapter/1kthc1f4kfcbr) l363、[四库系《浙江通志》卷197](https://zh.wikisource.org/wiki/浙江通志_(四庫全書本)/卷197) 与[同站转录镜像](https://wk.100ke.info/wiki/浙江通志_(四庫全書本)/卷197) l269、[《古今图书集成》艺术典629](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第629卷) l379–383。郑希诚瑞安人、果老五星书、出生时间、七政四余、干支化曜入盘及倒悬观察、永乐时汪氏效术为共同叙述范围；叙述来源相互关联，非三名独立目击者。府志转录年八十、旬月、汪庭训；浙江通志十八、旬月、庭训，另见千支疑OCR；集成不记年龄、旬日、廷训。均保留为转录/版本待核差异，不校定原字，不直接构造术者生年、完整星盘规则、现代紫微星曜或预测有效性。《温州经籍志》CTEXT chapter157396 搜索片段l43有七十二占词与果老星宗卷十四十星案的数量及归属质疑，实际open403；仅作为后续核读线索，不把搜索摘要当正式受读或裁定二者同一。识典府志书号NA02599具体版次及目标原叶尚待查。未打开或分析PDF。
+
+**四柱地方应用。** 实读[《重纂福建通志》卷224](https://www.shidianguji.com/zh/book/NA04189/chapter/1m80fidy3q0ib) l294与[集成同卷](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第629卷) l391–395，詹永达南靖人、宣德间寓龙溪，以出生年月日时推个人及家庭情况；清志另记兼用占法、射覆等。仅后出地方志的明初术业证言，不证四组干支、日主十神、格局算法、神效或独立当代见证。不以兼用其他术数认定四柱和星命同一。另集成l367–377郭景夏、季董传仅短叙述，下一阶段核早期府志及刘基归属，暂不准入。 
+
+NEXT先领取完整来源检索并消歧可能已登记果老星宗、郑氏星案、地方志及集成记录，再选择限定新来源；保留郑氏三组异文及72/40关系，詹氏原始方志待证。继续明初至中期历史骨架，不提前封闭未决源流。无正式新增史料、图谱边、Matrix/算法变化、风险关闭；transmission_impact=NONE。
