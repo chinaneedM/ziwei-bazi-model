@@ -104,3 +104,23 @@
 - [书格1911董康重刊介绍](https://www.shuge.org/view/xin_diao_huang_chao_lei_yuan/comment-page-1/) l148–155、204–208：78卷系统占相医药在48–49；四库63卷系统的卷50与此不可直接等号。卷48电子异文使1621卷44–49优先级提高，但尚未确定目标实际丁号。董康重刊与元和勅版是可能的传承路径，须原刊记及版本实证，不新增图谱边。
 
 **停止点：** 此为已有东轩未决目标的早期可恢复候选检查点；胎／若、临胎读法、引书归属及目标原页保持未决。上一轮22词查重只适用于当时词表与manifest；新增馆藏号/异文须再做完整字面与语义去重，未执行不报零命中，不增正式来源或状态计数。下一轮优先以1621卷48、明刊15340-0020及可直接原页的版本核验胎／若，合格前不裁决四/五输入，不改算法；有限定位仍不可读即保留缺口并转早期紫微独立实证，停止重复搜索已知大PDF。五P0与0012/0059/0060保留，无新图谱边，不终验。
+
+
+## 七、活字本目标叶实见：胎字的有限原页裁决（2026-12-01）
+
+基线 `0748219245893c1ea1d15fbd2068398faf7bd57c` / tree `ec976e496e6de0f3adcc7df152bc158c7f0e86ff`；[连续性46578670986](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46578670986) success；R2六权威绑定6/6，恢复视图4256 UTF-8字节，20 success / 1 in_progress。state1.1596.0、1534来源/286分片、Matrix222/222、819/581、60 OPEN五P0、CLOSED。
+
+### 7.1 从电子传文到具体原叶
+
+- [识典NA09672目录](https://www.shidianguji.com/book/NA09672/chapter/1m6d8bmuh106h) 实读l1223–1251，卷48占相医药，费孝先之后为章郇公；[同书卷48](https://www.shidianguji.com/zh/book/NA09672/chapter/1m6d8dgrmw4dy) 实读l33–46，l42明确作「生年月日時胎有三處合者」。初次find无命中系取数差异；随后正文实际打开到目标句，不将该载体直接认作已识别的独立古本。
+- [国图藏CBM0565第10册扫描](https://commons.wikimedia.org/wiki/File:NLC892-CBM0565-369171_新雕皇朝類苑_七十八卷目錄十四卷_第10冊.pdf) 著录活字本、13行20字、平馆藏书，卷44–49；68扫描页，17.14MB。Commons分卷链接标卷48在p45，但直接看p45、46仍为卷47；p47右半卷47末、左半题「新雕皇朝類苑卷第四十八」「占相醫藥」「陳希夷」，是实见的卷48起点。 p48王克正、异僧、王冀公；p49夏侯嘉正、僧化成；p50费孝先、章郇公；p51右侧续「如郇公之言」并入陈恭公。由实际影像而非电子索引坐实章节和目标页。
+- [目标扫描第50页](https://commons.wikimedia.org/w/index.php?page=50&title=File%3ANLC892-CBM0565-369171_%E6%96%B0%E9%9B%95%E7%9A%87%E6%9C%9D%E9%A1%9E%E8%8B%91_%E4%B8%83%E5%8D%81%E5%85%AB%E5%8D%B7%E7%9B%AE%E9%8C%84%E5%8D%81%E5%9B%9B%E5%8D%B7_%E7%AC%AC10%E5%86%8A.pdf) 的1280px派生预览实际目验，左半从左向右第4栏「生年月日時胎有三處合者不爲宰相亦爲樞密副」；胎字左月右台清楚。页51续文已读。标为DIRECT_RENDERED_FOLIO_PREVIEW_READING；不是原始像素下载或全书逐字校勘。卷48原始丁号、确切刊年、源书首末刊记、是否同一1621版及物件归属仍待核；不得将“活字本”自动改写为“1621年元和勅版”。PDF直接访问因17974253字节超限；screenshot未获有效PDF引用；容器取得目标缩略图字节失败，未获SHA-256，不虚构哈希。经Commons页间next链接再点击1280px预览可实际阅读，直接拼接未验证缩略图URL失败；优先遵循可重放点击路径，避免反复取大PDF。
+
+### 7.2 新定位与证据边界
+
+- [董氏宣统三年1911重刊，国图312002022677第4册](https://commons.wikimedia.org/wiki/File:NLC892-312002022677-387754_新雕皇朝類苑_七十八卷_第4冊.pdf)，170页，卷48的馆藏替身定位为p135；仅核目录和页链接，未读目标影像，175.65MB不下载。
+- [台北国图07558](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=c419f932b98546969be12fa1786ccff3fDczNzcx0.TeoJCTD2rFFphw98IUKu18R_5iqxsNEEZK4dFWNiF5g_&page=7&sourceWhereString=&whereString=IChEYXRlX0NyZWF0ZWQgbGlrZSAnJTE2MjElJyBvciBEb2N1bWVudF9ZZWFyIGxpa2UgJyUxNjIxJScgKSA1.0IY8xkdrUGd2SHFOrsGAaitrUovysy27OHjndHSuWtY_)、[07559](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=001ef9a7d6814d6b84170d59ccb9d5cafDczNzcy0.udEUyrooAp7aglRTxQidLlUJshcgSDWnxngOIKb07UI_&page=7&sourceWhereString=&whereString=IChEYXRlX0NyZWF0ZWQgbGlrZSAnJTE2MjElJyBvciBEb2N1bWVudF9ZZWFyIGxpa2UgJyUxNjIxJScgKSA1.0IY8xkdrUGd2SHFOrsGAaitrUovysy27OHjndHSuWtY_) 检索索引均著录1621年铜活字本，与日本NDL/近畿目录的木活字描述有别，暂不裁定材质；[英国图书馆ORB 30/138](https://searcharchives.bl.uk/catalog/032-003945264) 索引另列1621候选。上述三馆藏线索仅定位，不代替目标叶或独立版本证明。
+
+**结论：** 第六节电子异文警报保留；至少一件活字本的可读原页预览明确支持胎读，四库与NA09672电子胎读由此获得物件层补强。尚不能说“若”一定是误录，也不能证明所有宋代三命体系都采用现代胎元或从四柱转为五柱；三处合的算法仍未确定。章郇公所述是命理实践叙事，不是预测验证。陈希夷仅为相邻篇题，不构成其创紫微斗数的证据。无新图谱边、不改算法。
+
+**去重与下一步：** 同提交将全库字面查询扩展为专门版本/物件词表（保留第4节原查询回执），等实际CI回执再作语义去重；本次仅有限原页证据检查点，未取得原始字节、未核全部版本、不增加正式来源/状态计数。下一轮领取新查询回执，优先核CBM0565整本刊记及另一个独立物件目标页；若无可读路径，保留已有胎读证据，转早期紫微独立历史主干，不无限重复细枝。全部五P0与0012/0059/0060保持；不终验。
