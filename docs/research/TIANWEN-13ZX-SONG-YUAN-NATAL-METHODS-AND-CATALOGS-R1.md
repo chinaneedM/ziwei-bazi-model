@@ -329,3 +329,7 @@
 **秦氏原本获取边界。** [识典SK1553治历演纪](https://www.shidianguji.com/zh/book/SK1553/chapter/1l9mvoaklhctg) l7–54再次实读日法16900、朔率499067、岁率6172608、朔定骨29669、闰泛骨163771、朔积年7839000、答末积年7848108；保持前文草末7848180与复算所得的差异。[中国古籍善本书目子部2数字件SSID13990656](https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf#page=165) l6697–6703机器提取明万历四十四年赵琦美家抄本及明跋，同时列焦循抄本、王蕃斋抄本；零基164截图失败HTTP400/文件21737306字节，表格行号及书目数字可能错位，不能当作物理书号或原页核验。与[郑诚2024年版本研究](https://www.cssn.cn/skgz/bwyc/202401/t20240125_5730601.shtml) l109–115互证书目线索，未取得赵本目标叶。停止以通用大PDF重复截图代替查馆藏物件。
 
 **候选准备。** 现有两组及补充异名查重均已完成，将秦氏四库受读与张氏词集作品层受读各一条写入候选文件 `docs/research/TIANWEN-15FF-R11-QIN-ZHANG-BOUNDED-SOURCE-CANDIDATES-R1.json`，均RECEIVED_TEXT_VERIFIED、physical_glyph_authority=false。候选非正式registry shard；未修改manifest、state、ledger、graph、Matrix或view。预计有限准入若通过则1547来源/293片；必须再按既有通用prepare流程复放当前query、固定六权威/候选/evidence/query摘要、运行全部门禁并原子发布，未预检不冒称正式准入。保留历史版本、天象、时辰、校年及P0，下一步限定准入预检后转其他宋元术式与制度史，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two bounded received-text witnesses, Qin Jiushao Kaixi epoch inverse/mean syzygy and Zhang Zhu birthday lunar lodging/age testimony; 1547 sources/293 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no Song/Yuan original glyph, confirmed birth hour, absolute historical lunar coordinate, direct transmission or predictive validity; no final acceptance.
