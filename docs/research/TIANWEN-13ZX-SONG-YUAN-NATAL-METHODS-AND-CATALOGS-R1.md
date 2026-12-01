@@ -333,3 +333,10 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: two bounded received-text witnesses, Qin Jiushao Kaixi epoch inverse/mean syzygy and Zhang Zhu birthday lunar lodging/age testimony; 1547 sources/293 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no Song/Yuan original glyph, confirmed birth hour, absolute historical lunar coordinate, direct transmission or predictive validity; no final acceptance.
+
+
+### 15FF-R11 秦／张正式准入发布回执与权限退役（2026-12-01）
+
+正式远端 `9f4247392958cd68afeccc799a66bb3799e4a4d6` / tree `1c1c26c9f92f5b682c042ec32b5a7473a76c7146`，父575eac06ce32c73d3519941d2424e91dd0f6ccfe。[预检46615381511](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46615381511) job142531003120 success；[发布46615755181](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46615755181) 十一job全部success，publish job142532722163。实际日志R11_QINZHANG_EXACT_PREFLIGHT_BLOBS_MATCH=5、63风险+18 R2专项通过、非force发布且核远端HEAD。实际正式树五blob逐项与预检一致，六权威绑定6/6，五P0保持，1.1603.0、1547来源/293片（647根+900扩展）、222/222、819/581、60 OPEN五P0、core CLOSED。bot正式HEAD未产生独立Actions（实际0条），以发布job本地门禁和远端摘要为此批验收，不冒称该HEAD独立CI通过。旧查重STALE_CHECKPOINT为预期，不作当前零命中。
+
+本次同一原子提交移除已消费的publish-qinzhang及pending-qinzhang-preflight，配置保存五expected_blobs，固定82830c8de04690eb03bdeb27540828851b155445作为第十案只读历史回放。新历史回放与退役HEAD的独立CI尚待实际核验；不再运行旧发布权限。正式两来源均为作品层限定传文，不证宋元原字、张翥生时、文天祥月宿裁决、秦氏历元绝对坐标、紫微/四柱直接谱系或预测效验。下一步转宋元星命实际术式、制度传播与其他完整命例；保留已有未决事项、源流候选和五P0，不重开核心，不终验。
