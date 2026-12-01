@@ -85,3 +85,7 @@
 基线 `84023e079d54ee6ff689b20c309bd5ea3dd3baf4` / tree `d517a540d6894bc9405cc019363fcabf7d4b2287`；[精确HEAD连续性46597407764](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46597407764) job142469877582 success，63风险+18 R2测试；20 success/1主CI in_progress；R2六绑定6/6、五P0全复核。真实查询请求 `94efb1ae982d66748c64a4724ba675864857f6c4`，manifest `3259e9039fc64e6df7064bc2b150e5845cd78050`，checkpoint TW-CHECKPOINT-15FF-R11-SUYI-NATAL-BOUNDED-ADMISSION-20261201；PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY / 290文件1541记录 / 18词全部0命中文件 / 无截断。限定字面检查，不是全语义去重。
 
 仅拟登记24918/11459同一件嘉靖十年七政躔度，复用§7.2–7.3直接页读与有限复算记录；文件目录和PDF不分别计数，不把同批号其他历书、176973明台历、故宫清台历或百中经续修假说一并准入。历表本身保留年度1531与馆目嘉靖间刊印范围的区别。候选RECEIVED_TEXT_VERIFIED、physical_glyph_authority=false；没有原始文件字节SHA-256，不声称完整历法复算、天文精度评定、宋元表头同源或紫微星曜计算规则。已验证正月大月30日的干支衔接、13月大/小合384日、正月前五日女宿整数度连续；天体位置及过宫小字未完成全表校勘。现正式1.1599.0、1541/289，拟1.1600.0、1542/290；60 OPEN五P0、222/222、819/581、core CLOSED不变。只读预检先行，未经通过不发布、不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one scoped Jiajing 1531 Qizheng Chandu NLC11459/24918 carrier, rendered monthly visibility/motion and daily ephemeris fields with bounded sexagenary and month-length controls; 1542 sources/290 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no hash-bound glyph, complete ephemeris validation, Song-Yuan lineage or prediction claim, no final acceptance.
