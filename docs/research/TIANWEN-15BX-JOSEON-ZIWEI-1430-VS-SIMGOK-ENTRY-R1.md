@@ -56,3 +56,25 @@
 ### 4.3 修订历史框架的证据边界
 
 1430/1485为既核制度题名；16世纪人物故事为后出逸闻；1644实录家庭推数既已登记、本批仅复用论文脚注232不新增；1659南圃交谈已正式入库；1898抄书是已定位具体册和日的现代学术引用、目标叶未核。以上是分离的接受史节点，不是同书传承链。2018论文对17世纪特定明刊《全集》输入的窄命题仍未被这些短题否定；不能将故事写成“徐敬德创紫微斗数”或“1546已见现代十四星及四化”。没有新实际机械表或古本目标叶、未提高证据权限。此前南圃等22词旧查重已消费，STALE_CHECKPOINT是预期；本次24词新请求绑定1.1597.0实际checkpoint及manifest，待真实CI回执，不能提前报零命中。优先取得奎3654卷5及古4655-44第5册目标叶，若仍不可访问则转其他早期技术见证，不反复大文件探针。保留原P0及0012/0059/0060和其他已登记未决事项，无新正式来源、图谱边或算法变动，不终验。
+
+
+## 5. 24词真实查询回执、学术引文去重及《荷斋日记》册次纠偏（2026-12-01）
+
+基线 `bd681e42e42104f3f2fe23c8258b937cb0d5d4dc` / tree ad8847357bdcea141966a0146afe1be6ff3088d4；[精确HEAD连续性46586398795](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46586398795) job142433247390 success，63遗漏风险及18 R2专项通过，六权威binding 6/6、20 success/1 in_progress；state1.1597.0、1539来源/287片、222/222、819/581、60 OPEN五P0、CLOSED。
+
+### 5.1 实际全库查询及物件消歧
+
+query_id=15FF-R11-joseon-xujingde-hajae-reception-20261201，checkpoint=TW-CHECKPOINT-15FF-R11-DONGXUAN-NAMPO-BOUNDED-ADMISSION-20261201，request blob 3cae5869421431a9abb633e71e868af12ee105da，manifest 35593aa7f29cc05c3e8fa3cb310fbdaca9f93898。实际日志PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY / 288文件1539记录 / matching_files=2 / truncated=false；大東野乘、李洙銅各命中1文件，其余22词各0。词表按上述固定request重放。
+- 实际读命中[14F分片](TIANWEN-14F-JOSEON-ZIPING-ZIWEI-SOURCE-SHARD-R1.json) blob f7be6405a22853e1a8708be18063e14035a0bf0c，复用 EXT-TIANWEN-14F-WONKWANG-LEE-YINYANG-EXAMINATION（既核印页125、147–148、173及PDF SHA256 fc2a2c421a3893bc0bf43cbbc19ff1ae517b21a343cfed5650aaa3a0590be7d8）；前批新增的印页174属同一论文的扩展证据范围，本轮没有重下载文件或重算hash，不新计一份论文。旧hash不自动证明新读取替身字节一致。
+- 实际读取根登记 blob ea2ab50479450c39ce3fc7a00ea91cd713bf4a60，命中描述为“public transcription of 遣閑雜錄; primary text also transmitted in 大東野乘”。同总集不同篇目，旧电子传文不能当作《五山说林》目标页已验；新奎3654及1909卷5载体仍按候选物件区分。
+- 重新读取[实录百科紫微数条](https://dh.aks.ac.kr/sillokwiki/index.php/자미수_(紫微數)) 的原始入口 https://dh.aks.ac.kr/sillokwiki/index.php/%EC%9E%90%EB%AF%B8%EC%88%98%28%E7%B4%AB%E5%BE%AE%E6%95%B8%29 l19、59–63：撰稿人为이수동，参考2012圆光大学同名博士论文及荷斋日记。因此该百科与论文不能默认独立证言，百科亦未展示1898目标正文；保留15AV、15BX关于1870实物与1430同题的防火墙。作者同一性为同名同题论文及其参考关系的有力证据，不作身份数据库之外的推测。
+
+### 5.2 古抄本第五册与2008校译本第四卷不是编号矛盾
+
+[奎章阁GR33289](https://kyudb.snu.ac.kr/book/view.do?book_cd=GR33289_00&mid=GDS&target=master) 古4655-44第五册1896年九月—1898年十月的馆目范围已在上节保存；本轮检索再次见同件目录，不重复计物理来源。新取得[韩国国家记录院CM00030687](https://www.archives.go.kr/next/newsearch/showDetailPopup.do?rc_code=1310377&rc_rfile_no=200902496177&rc_ritem_no=&sitePage=) l113–132：首尔特别市2008政府出版物《国译荷斋日记(4)》，档案分类5161100000005350120081130，釜山分院保存、永久，公开原文按钮。另一档号[CM00055930](https://www.archives.go.kr/next/newsearch/showDetailPopup.do?rc_code=1310377&rc_rfile_no=201003413391&rc_ritem_no=&sitePage=) 检索结果明确同出版年及1896.9–1898.10；[首尔历史编纂院系列](https://history.seoul.go.kr/content.do?key=2210200005) 检索结果列2004–2009第10种全8卷，[首尔市销售目录](https://store.seoul.go.kr/cp/goods/goods_view.html?gpart=history&uid=14356) 第四卷范围亦为1896.9–1898.10。两档号为同题现代出版物的保管记录候选，不计两份古代证人，不以目录或书商年份替代书本刊记。
+
+实际点击CM00030687的公开原文链接进入[国家记录院阅览器](https://theme.archives.go.kr/viewer/common/archWebViewer.do?bsid=200902496177&gubun=search)，l25–37仅给书名、前后页控件和生成文件提示，没有实际目标页图或原文字。首尔历史编纂院[电子书分类页](https://history.seoul.go.kr/archive/ebook/list.do?codeId=EBK0009&key=2211220003) 实读l86–199及find荷斋日记无命中，仅当前第一页列表，不作全站无书结论。此次不绕阅览器、不下载无关第8卷、不购书，未取得1898七月三日汉文脱草或古抄原叶。**已解决的是现代校译本卷次及可追踪阅览路径，不是日记原字验证。** 引文脚注5可按古抄第五册定位，若取2008校译本应查第四卷，不能误查其第五卷。原记载月日的历法口径待校译凡例及连续日期验证，不写为公历7月3日或强定农历；此前不换算的处理保留。
+
+### 5.3 停止点
+
+两条传播史证言的原叶仍未取得；徐敬德逸闻不能证明本人排盘，1898条保持论文引文候选，不认为书名已确认实体。现有24词回执仅覆盖固定词表，新CM档号尚未纳入查询；若日后准入先合并候选查重，不重复同一论文、同一百科、同一总集不同替身。本次仅追加证据及纠偏，不改六权威文件、正式来源计数、图谱边、风险或排盘算法。按广度优先暂收束该接受史支线，下一轮转明前/明刊独立实际术式证据（优先具有明确星位、起数、局数的材料），避免反复查同一日记和无输出查看器；五P0及0012/0059/0060保留，不终验。
