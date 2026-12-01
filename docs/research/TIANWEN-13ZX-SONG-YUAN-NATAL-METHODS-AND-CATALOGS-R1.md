@@ -798,3 +798,15 @@ NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体�
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: four scoped Dongwei/Sanchen records (three received text scopes, one facsimile catalog); 1587 sources/303 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; preserve 100.5 versus 99 and age labels; no original glyph, independent physical witness, direct lineage, algorithm or predictive validity; no final acceptance.
+
+### 15FF-R11 洞微四项准入及卷30《西天聿斯经》正文对勘（2026-12-01）
+
+发布HEAD e5c9ad545e29365fced6260619a0d7db5697b659 / tree a3187035f8e4cc348e3bfb315a3dfeb1e23dbb6e，run [46653979176](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46653979176) job142666135045 SUCCESS，21/21 job成功，日志五预检blob完全一致、63风险及18 R2测试通过，非force推送及远端HEAD核验成功。正式五blob5/5、六权威binding6/6，state1.1613.0、1587来源/303片、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。bot HEAD精确Actions 0条，不冒称独立CI通过。本次撤除已消费临时预检及发布job，保存五输出预期blob，新增固定7f85a08c071235893afdd556bc3a87e4dbad6d13的只读回放；20历史案例新CI待实证。
+
+**卷30正文实取。** [识典三辰通载卷30](https://www.shidianguji.com/zh/book/7461522579262537769/chapter/1lomxj13kcjz7) l182–197，实际可读篇题、连续韵文及卷30结尾，不再仅依目录。l183日宿加时、东方地平定命位，十二位强弱分类；l183–185昼夜阴阳三方主日木土/月火金，水星随邻曜性质；l186旺度太阳白羊19、月金牛3、土秤21等；l194行年东方起、生日交界逐年移宫。这里昼夜三曜分组不等于已取得完整四个三方组及各组三主顺序。星位、黄道宫及地平参照系需要区分，不得仅因卯上命宫、三方、行年等词相似而套现代紫微规则。同一数字本已准入，扩充其卷30受读范围而不重复计新物件；原影、底本与2016影印未绑定。原文为传世歌诀，不称唐原译。卷30另有黄泉与急脚方向分异（l168–172），不与洞微飞限归一。
+
+**明代对应文本及异文。** 实读[星学大成〈西天聿斯经〉](https://www.shidianguji.com/book/SK1609/chapter/1m1qpugc4h9uj) l5–6及后续，开篇、阴阳三曜组及太阳月土旺度同类；三辰 l185 水星附阴的吉性字面与明汇编害病有实质不同；三辰l186 双女辰星三五、明汇编二五，星曜/宿名如鱼宫室及后半行亦异；三辰 l188–190有明显断裂，明汇编包含生后三日、相貌宫取法等较长段落，不能直接裁为某物件缺页、编者删增或数字转录漏行。四库系明汇编与三辰数字本的古籍物件独立性未证，保留逐行差异候选，不补改。
+
+**现代学术校勘升级路径（非古原件）。** 实读[Mak 2014 SCIAMVS 15 105–169](https://www.sciamvs.org/files/SCIAMVS_15_105-169_Mak.pdf)，PDF截图零基36、38（印页141、143）成功，实见作者校勘及注释，不另计已登记EXT-TIANWEN-13ZW-MAK-2014为新论文。印141列三方主歌并比对Dorotheus I.1及Tetrabiblos I.18，故该术语独自不足鉴别译本源头；印143 apparatus 对双女辰星三五（由二五校改）及奎（由室校改）明确标为作者emendation，注17据平行歌诀解释2×5=10与3×5=15。注意三辰l186传文作三五，增加比对材料，不因此证明古原字或Mak已用此三辰底本；明文鱼宫室与Mak奎校改依旧分列。作者英译火星磨蝎28度与汉文四与七异层，附注列平行汉文及不同坐标，不能用翻译数值覆盖原文。现代论文图片仅核印141、143的现代校勘，未核其敦煌影印附录，本轮不全篇升等。秦2025与赵2023已登记复用，不增加同论文票。
+
+**书目追加线索。** 《国史经籍志》卷四下检索摘要有34卷但正文find未命中，暂仅检索定位；《千顷堂书目》卷13四卷、唐宋书目聿斯系列多名仅搜索线索，不据摘要裁卷数或作品同一性。新查询 15FF-R11-yusi-v30-verse-variants-20261201 24词上限20匹配文件，宽词若截断须拆分；维持早期紫微独立文献、明刊原图、西夏原叶及五P0，未正式新增来源、谱系边或算法，不终验。
