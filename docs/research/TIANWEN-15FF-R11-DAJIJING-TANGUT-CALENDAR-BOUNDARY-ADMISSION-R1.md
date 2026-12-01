@@ -13,3 +13,7 @@
 3. [国图《文献》2022年第5期](https://www.nlc.cn/pcab/zx/xw/20220916_213107.shtml) l7–9：赵江红题录起页4，摘要明确X37及8085、八件星历、九曜（不含太阴、计都），提出与百中经/立见历同类的研究判断。题目网页有缺字而摘要明确编号；不复原作者原刊正文、不给古字权。九曜表列与十一曜术式的关系仍须直接核历表及派生规则。
 
 三项仅一佛经受读、一现代书目、一现代摘要；现代研究不计古本票，不改变任何谱系边及排盘算法。2019项目报告、靳2021等仅待查，后续如证据充足另行准入，不因本批关闭原叶或坐标争议。原文、现代释读、实际天象、历算机械规则及未来经验检验各自分层。待精确只读预检后另行限定发布。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Buddhist lunar-lodge and Tangut calendar records (one received scripture passage, one modern book metadata record, one modern journal abstract); 1597 sources/306 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no physical glyph or direct Ziwei lineage authority; no final acceptance.
