@@ -712,3 +712,7 @@ NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体�
 **案例分类及现代载体。** [心一堂第一方](https://publish.sunyata.hk/product/979.html) l64–91，2012、ISBN9789888058945、1155页两册，描述卷首入门、前五卷身份科第、末卷异同与命运类别；[转售页面](https://www.xinyi.hk/goods-5524.html) l169–224 同ISBN但初版字段2013，目次进一步列礼乐射御书数、八字同五星异，提要称以1620续补本重刊且卷五首四页底本缺失；出版方简介及转售同文不作独立古证，只登记第一方出版记录。清初馆目与转售提要所称明后未重刊之间有冲突，不用目录记录裁清初实刻；2003论文引本、2012第一方影印、2013转售日期的关系须实物版权页。千余图是现代简介量词，不作实数；所谓星平合参、断诀看法及陆继美师承均待原叶。六卷首一卷不等于所有刊本统一分卷，上海四卷重订仅搜索索引待馆方核对。
 
 六条限定候选：四馆目/出版元数据（含三第三方馆目及一第一方出版社），两受读证据（现代论文实看页、旧目录转录）；预期1578来源/301片、1.1611.0，实际仍未准入。新增候选不证明古代原字、实际效验、直接师承或图谱边；60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。不终验。NEXT只读预检，后续优先核明刊首/卷六原叶、明代星平分层及早期紫微独立文本，现代郑氏/张哲嘉候选仍待核读。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six scoped Wenwu Xing'an records (three secondary holding catalogs, one publisher, one modern scholarly page, one received catalog entry); 1578 sources/301 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, confirmed imprint/copy identity, direct lineage, algorithm or predictive validity; no final acceptance.
