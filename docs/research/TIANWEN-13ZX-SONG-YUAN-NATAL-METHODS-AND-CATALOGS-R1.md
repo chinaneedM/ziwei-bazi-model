@@ -684,3 +684,9 @@ NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体�
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: two scoped Guolao later holding catalogs and two Zheng/Du case compilation received texts; 1572 sources/300 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; reuse existing 1593/1594/Hirayama identities, no original glyph, 72-to-40 identity, direct lineage, algorithm or predictive validity; no final acceptance.
+
+### 15FF-R11 郑杜星案准入复核、案例史研究候选及写权限退役（2026-12-01）
+
+远端 016c1db754aefa82bf2c6ad58af3f3173499716e / tree d17944287e99d2ff0780252065c3555b59524988，发布 run [46644384771](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46644384771) 的 publish-guolaocases 成功，正式五输出blob与预检5/5相符；六权威绑定6/6，1.1610.0、1572来源/300片、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。机器人发布HEAD自身Actions精确查询0条，不能视作该HEAD独立CI通过。本次撤除已消费的pending与publish任务，保存guolaocases的五输出预期blob并追加只读历史回放固定父基线 badefd366e9d5abd792fc2826a6f944d3151a5ca。新HEAD精确连续性及17案回放须另取实际CI结果。
+
+**现代案例研究候选。** 实读[中研院史语所活动记录](https://w9.ihp.sinica.edu.tw/ihpmedicine/posts/1751) l26–36，张哲嘉于2000-12-20主讲《中国星命学中案例的运用——以〈古今图书集成〉所收书为中心》。这是学术活动日期/题名/主讲者的第一方元数据，不是正式刊发日期、原书年代或论证结论。中研院报告 PDF https://www.ihp.sinica.edu.tw/~medicine/active/years/astro.PDF 搜索索引指向第9–10、17、29页，实际打开超时，截图无法取得；仅索引定位，未完成正文核读，不采信其案例总数、重算、印度盘比较等论点，不把网页和PDF作为两个独立古代证人。另定位李光浦1998《郑氏星案新诠》及《文武星案》线索，均待实际来源核验。既有孙诒让及平山文库复用，不重复登记。新全库查询 15FF-R11-guolao-case-historiography-20261201 待精确HEAD结果并语义审查；若截断须分组重查。无新正式来源、图谱边、原叶裁决、风险关闭或算法变化。不终验。
