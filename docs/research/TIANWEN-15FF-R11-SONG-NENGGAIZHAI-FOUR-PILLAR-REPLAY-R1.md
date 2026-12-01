@@ -80,3 +80,32 @@ B. [NLC511-027032013020324-14397 第8卷PDF](https://upload.wikimedia.org/wikipe
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: five scoped Song natal case carriers (three received text/image records, two Ming catalog objects); 1534 sources/286 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient physical glyph, independent lineage or natal truth claim, no final acceptance.
+
+
+## 八、蔡京与郑氏子的「同年月日時」校以两朝正月朔（2026-12-01）
+
+基线 `7bf41c6d81c40215672a0f61a09347284d6c2e9a` / tree `797997503f28c2d0faa07ef093c40d14f881b38f`；[该提交连续性检查](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46620742449) success，六权威绑定6/6，state1.1604.0、1553来源/294分片、60项未决含五P0。复用已登记 `EXT-TIANWEN-15FF-R11-SONG-FOUR-PILLAR-CBM1218-JIAJING-P6`，承接[同生论与清代接受](TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md)；本节保存可复核的图像、历日约束和未决边界。
+
+### 8.1 两件实物的目标页
+
+| 物件及实际坐标 | PDF SHA-256 | 该页内嵌原始图像流 SHA-256 |
+| --- | --- | --- |
+| 台湾国图索书号 310.21 08316 [Commons 著录，钞本](https://commons.wikimedia.org/w/index.php?title=File:NCL-08316_鐵圍山叢談.pdf&oldid=803651678)，[卷三 PDF 第42页](https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-08316_%E9%90%B5%E5%9C%8D%E5%B1%B1%E5%8F%A2%E8%AB%87.pdf#page=42)（零基41，xref 122，1434×1098） | `0fa1bdd6502dcb3969699ccd17911444089b56e1615c539ee9790234d00c0b7d` | `7433321e74b0ef959964a7eaec9bf5df5d98d0df33e4ff22a521625aa48fa26e` |
+| 中国国图来源 [CBM1218-371030 第24册](https://commons.wikimedia.org/wiki/File:NLC892-CBM1218-371030_古今說海_一百四十二卷_第24冊.pdf)，[《古今说海》PDF 第6页](https://upload.wikimedia.org/wikipedia/commons/b/b9/NLC892-CBM1218-371030_%E5%8F%A4%E4%BB%8A%E8%AA%AA%E6%B5%B7_%E4%B8%80%E7%99%BE%E5%9B%9B%E5%8D%81%E4%BA%8C%E5%8D%B7_%E7%AC%AC24%E5%86%8A.pdf#page=6)（零基5，xref 20，1578×1321） | `3a926f38dbefddbafc9e0e628a98d195dfb710a44f501ac4c538fbe2d95a9abf` | `bb483aa50ca4b03834398ad105ad3286ccb5c8990b1f102953c5cb0525943654` |
+
+下载两份公开 PDF 并直接目验目标图。图像流以 PyMuPDF `xref_stream_raw` 从 PDF 取出再做 SHA-256，可与整份 PDF 分别复验。08316 页右半末接左半首，蔡京为庆历丁亥、壬寅月、壬辰日、辛亥时。左半继载郑氏子大观丁亥年正月五日亥时，正文年龄作「十七八」，夹注指出别本无「七」字。CBM1218 右半至左半同见四对干支和郑氏子的初五亥时，年龄读「十有八」。以上只是两个传本载体的页内读法，蔡絛叙述仍是同一作品的证言。台湾国图[第一方古籍目录 CSV](https://rbook.ncl.edu.tw/NCLSearch/rbook.csv) 按 CP950 完整解析，含表头第9278条精确匹配《鐵圍山叢談》、书号08316、索书号310.21 08316、蔡絛、钞本。文件 SHA-256 `d33512f060122a3ade8cdadd0c2195c3f1996983d83c3c0599e01e8a9c4a9c24`。同表08313为清张充之手钞本，08315为传钞明嘉靖间雁里草堂刊本，15266-0036另为1586刊本；这些年代不移填08316。CBM1218 保留其嘉靖范围著录。清赵翼保留干支与两个命例相同的说法，明确以「同八字」概括蔡、郑一事，省去郑氏子的初五日期；此处只计清代接受。[《陔余丛考》卷39〈同年月日時生〉](https://zh.wikisource.org/zh/陔餘叢考/39#同年月日時生)
+
+### 8.2 复算朔日及同生语义
+
+《宋史》卷11仁宗本纪记庆历七年正月丙子朔，卷20徽宗本纪记大观元年正月戊子朔。令六十甲子从甲子起索引0，初五等于朔日索引加4模60，壬辰索引28。实算如下。[卷11庆历七年](https://zh.wikisource.org/zh-hant/宋史/卷011#慶曆七年) · [卷20大观元年](https://zh.wikisource.org/zh-hant/宋史/卷020#大觀元年)
+
+| 宋历年 | 正月朔 | 正月初五 | 该正月壬辰日 |
+| --- | --- | --- | --- |
+| 庆历七年（1047） | 丙子（12） | 庚辰（16） | 十七（28 − 12 + 1） |
+| 大观元年（1107） | 戊子（24） | 壬辰（28） | 初五（28 − 24 + 1） |
+
+因此郑氏子初五的日干支与所述蔡京日柱相合。将郑氏子的农历日序转填蔡京会得到庚辰，与两个传本所载壬辰冲突。在另有独立证据确认蔡京所载壬辰属于该年农历正月的前提下，正月十七是该月条件候选。蔡絛直接给蔡京的是壬寅月、壬辰日，以及两人年月日時相合的叙述，月柱与农历月序的绑定仍待证。此复算只用本纪朔日的相对日序，未引入现代节气、公历换算、出生地、钟点、换日规则，也不作出生事实或术验裁决。既有起干兼容性仍见§三。
+
+### 8.3 查重、续接和证据状态
+
+当前请求 `15FF-R11-song-same-birth-time-reception-20261201` 在精确基线本地重放，request blob `e64201eb440a4fe039a72c1ed8f6eed04187ac5a`、manifest blob `2465efc717c5b27628597ddba1a7a390256548ed`，范围295文件/1553记录，20词各0且无截断。另用完整根与294分片查08316、郑粉家繁简、初五亥时繁简、两年号与朔干支，唯一命中是既有蔡京/《铁围山丛谈》分片 `97c3e6889eecc1fae067387c002d7011f306abcb`，复用其中CBM1218 ID。零命中只适用于检索字面。08316 已与第一方目录核对，保留为分片准入候选，待厘清抄本年代及与其他传本的关系。若追究蔡京实际生日，需独立出生日期材料，并复核月序与月柱；此前仅传述其四柱，并列初五的负例和十七的条件候选。两项待证保存在此检查点，后续继续费衮、黄戴与程大昌作品级证据复核。这次页读和复算没有改动正式来源、图谱或 Matrix。
