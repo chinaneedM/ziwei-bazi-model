@@ -630,3 +630,7 @@ NEXT领取全库字面查询，消歧徐进善、原性及苏氏文集版本，�
 版本新定位：[四部丛刊系卷十](https://zh.wikisource.org/wiki/蘇平仲文集_(四部叢刊本)/卷第十) l114–120直接著录景上元邓氏群碧楼藏明正统壬戌（1442）刊本、黎谅校正重刊；本轮全文find徐進善未命中，不据此判明刊无此篇。[CiNii BA90895285](https://ci.nii.ac.jp/ncid/BA90895285) l116–151为1936年12月上海商务缩印本，名古屋大学文学图书室082||Si 10299439，著录底本为邓氏群碧楼藏明正统刊本。仅证明版本定位，后续查重后再酌情登记；未取对应明刊目标原叶。CTEXT chapter596796搜索返回全文，但实际open/find403；识典SBCK261_201实际只有卷首14行，不能充当全文核读。新受读证据仅一条四库系作品，其他转录不另计。未分析PDF。
 
 复用受限准备器case suboheng，固定六权威、当前回执、候选及专题blob；预计1565来源/298片、1.1608.0，当前仅只读预检，尚未准入。NEXT领取预检结果后按限定事务发布；再查1442本目标叶、徐进善原作及原性身份，不能取得则保留后续深研并推进明初其他著作、星命实务及双体系广度。无正式来源增量、Matrix/graph/风险/算法变化，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one scoped received text for Su Boheng on Xu Jinshan, 518400 chart combinations and four context factors; 1565 sources/298 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, direct lineage, algorithm or predictive validity; no final acceptance.
