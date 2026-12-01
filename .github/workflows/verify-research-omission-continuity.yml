@@ -39,6 +39,9 @@ on:
       - tests/test_project_context_r2.py
       - scripts/verify-research-omission-risk-ledger-r1.py
       - tests/test_research_omission_risk_ledger_r1.py
+      - .github/workflows/verify-tianwen-r11-bounded-admission-replay.yml
+      - docs/operations/TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1.json
+      - scripts/prepare-tianwen-r11-bounded-source-admission.py
       - .github/workflows/verify-research-omission-continuity.yml
 permissions:
   contents: read
