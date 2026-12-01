@@ -477,3 +477,7 @@
 本轮实读识典[演繁露](https://www.shidianguji.com/book/SK1796/chapter/1m11wi6gjafja) l6–8，[黄戴二士](https://zh.wikisource.org/zh-hans/夷堅志/支戊08) l162–166，[费衮谭命](https://www.shidianguji.com/book/CADAL01040957/chapter/1lk1mcc952l22) l31–37及[赵翼](https://zh.wikisource.org/zh/陔餘叢考/39) l193–196。程氏证南宋起支和自身起源疑问，非完整汉隋术式；洪迈例先得背景后解释时界、无月日；费氏为理想时格数量质疑；赵氏明确以子平家称述同生异境，转引黄戴时用正寅、仅引费氏4320数，不能将赵氏术名反投为宋代作者术名。四项均限作品受读RECEIVED_TEXT_VERIFIED，physical_glyph_authority=false。费氏上一批明本原页证据仍独立保留、另待物件级准入；不抹去证据增量，也不把明本证据移植到识典入口。原叶和独立版本未裁决事项保留。
 
 候选分片 `docs/research/TIANWEN-15FF-R11-SONG-NATAL-TIME-RECEPTION-SOURCE-SHARD-R1.json`；复用受限只读准备器，新case natalreception，精确固定六权威、当前查重请求及候选/文档blob；预期1557源/295片、1.1605.0，尚未正式准入。新增预检无远端写权限；实际预检及原子发布成功后才能更新权威计数。本轮不新增正式来源、图谱关系、Matrix、风险关闭或算法，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped received-text witnesses for Cheng Dachang Xiaoyun start branches, Hong Mai Huang-Dai hour-boundary narrative, Fei Gun time-slot critique and Zhao Yi later reception; 1557 sources/295 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no new physical glyph ruling, full algorithm, exact chart, independent Song event from Qing quotation, direct lineage or predictive validity; no final acceptance.

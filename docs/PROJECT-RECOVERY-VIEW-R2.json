@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "d0fcf04cbd8a90037bbf0a478287a0795ff02e23",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "23dcbabe5e5e45d5a1af573fe7e1830c890b92e9",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "2465efc717c5b27628597ddba1a7a390256548ed",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "d8df3e912515213ad21a789da0d57d14892e9439",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "b40a5a18c8ab08942c48cac6eddc4b754d12b986",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "75b19e9a3d9022f59b9a3e002cc45efeb35d305d",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1604.0",
+  "state_version": "1.1605.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,29 +23,29 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 906,
-    "total_sources": 1553,
-    "shards": 294,
+    "extension_sources": 910,
+    "total_sources": 1557,
+    "shards": 295,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 60,
     "p0": 5
   },
   "phase": "BREADTH_FIRST_TWO_SYSTEM_HISTORICAL_FRAMEWORK_R1",
-  "next_deliverable": "15FF-R11：继续宋元星命实际术式、完整命例及制度传播广度；叶氏赠序原叶及别名、秦氏赵本原叶、张翥生时及校年、文天祥月宿矛盾、张之翰十二曜原字名目及金宫行限、王迈池师惠原影与历表、纪元历异文、明清七政台历、邹淮百中经亲/新、苏绎及望斗版本、CBM1252争议字、CBM0565刊年、南圃1831、乙亥字十二变曜、吴曾蔡氏、洪迈1212、珞琭子清刊、0012/0059/0060及五P0保留，不终验。",
+  "next_deliverable": "15FF-R11：继续宋元星命实际术式（费衮明本物件级证据、程大昌及黄戴原叶待核）、完整命例及制度传播广度；叶氏赠序原叶及别名、秦氏赵本原叶、张翥生时及校年、文天祥月宿矛盾、张之翰十二曜原字名目及金宫行限、王迈池师惠原影与历表、纪元历异文、明清七政台历、邹淮百中经亲/新、苏绎及望斗版本、CBM1252争议字、CBM0565刊年、南圃1831、乙亥字十二变曜、吴曾蔡氏、洪迈1212、珞琭子清刊、0012/0059/0060及五P0保留，不终验。",
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R11-SONG-TRANSMISSION-BOUNDED-ADMISSION-20261201",
+    "id": "TW-CHECKPOINT-15FF-R11-NATAL-TIME-RECEPTION-BOUNDED-ADMISSION-20261201",
     "evidence_refs": [
       "docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md",
-      "docs/research/TIANWEN-15FF-R11-SONG-ASTROLOGY-TRANSMISSION-SOURCE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-SONG-NATAL-TIME-RECEPTION-SOURCE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3299,
-    "text": "13CU CURRENT ACTION 15FF-R11: six scoped Southern Song received-text witnesses for court natal terminology, literati consultation, urban Five Planets and Sanming trade, and Ye astrologer exchanges; 1553 sources/294 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, duplicated Liu attribution, confirmed Ye aliases, complete chart, direct lineage or predictive validity; no final acceptance.",
+    "index": 3300,
+    "text": "13CU CURRENT ACTION 15FF-R11: four scoped received-text witnesses for Cheng Dachang Xiaoyun start branches, Hong Mai Huang-Dai hour-boundary narrative, Fei Gun time-slot critique and Zhao Yi later reception; 1557 sources/295 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no new physical glyph ruling, full algorithm, exact chart, independent Song event from Qing quotation, direct lineage or predictive validity; no final acceptance.",
     "truncated": false
   },
   "p0": [
