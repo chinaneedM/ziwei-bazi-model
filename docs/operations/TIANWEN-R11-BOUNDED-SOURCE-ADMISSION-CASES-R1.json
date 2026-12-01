@@ -174,6 +174,73 @@
         "docs/PROJECT-RECOVERY-VIEW-R2.json": "894c957c37e739d1cfdd60d4030dc17af1d9ebef",
         "docs/research/TIANWEN-15CL-HONGMAI-SONG-ZIWEI-SANMING-RECEPTION-R1.md": "e86f3388aa7455b10ddbf52b9137e8743ff0d024"
       }
+    },
+    "songcases": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "e7e59937fa49503bde2037d062e21dd3ce176ed7",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "510e27de8ea7064c9f0e60bbaa043871f22f781c",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9bdcd10f9d4c7453b5bf8433ffae51d64c9fc741",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-SONG-FOUR-PILLAR-SOURCE-SHARD-R1.json",
+      "shard_sha": "97c3e6889eecc1fae067387c002d7011f306abcb",
+      "doc": "docs/research/TIANWEN-15FF-R11-SONG-NENGGAIZHAI-FOUR-PILLAR-REPLAY-R1.md",
+      "doc_sha": "1c3f44531a681f0a286c1f42fedbbeec5fceae04",
+      "query_sha": "4115cbbd0b4847cc1b32dd34a323f4705776d172",
+      "receipt": {
+        "query_id": "15FF-R11-tieweishan-gujinshuohai-jiajing-images-20261201",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-HONGMAI-BOUNDED-ADMISSION-20261201",
+        "request_blob_sha": "4115cbbd0b4847cc1b32dd34a323f4705776d172",
+        "registry_manifest_blob_sha": "9bdcd10f9d4c7453b5bf8433ffae51d64c9fc741",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 286,
+        "records": 1529,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "14397": 0,
+          "371030": 0,
+          "1204898": 0,
+          "CBM1218": 0,
+          "NLC892-CBM1218-371030": 0,
+          "NLC511-027032013020324-14397": 0,
+          "027032013020324": 0,
+          "AS41 212 0017 01348": 0,
+          "1000154060024": 0,
+          "1000154060000": 0,
+          "211・182": 0,
+          "古今說海": 0,
+          "古今说海": 0,
+          "CSSG081": 0,
+          "1kxrd557pixpv": 0,
+          "Shanghai_鐵圍山叢談六卷": 0,
+          "BA83108744": 0,
+          "BB0319129X": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1595.0",
+      "old_manifest_version": "1.265.0",
+      "old_sources": 1529,
+      "old_shards": 285,
+      "open_issues": 60,
+      "version": "1.1596.0",
+      "manifest_version": "1.266.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-SONG-FOUR-PILLAR-BOUNDED-ADMISSION-20261201",
+      "date": "2026-12-01",
+      "focus": "13CU CURRENT ACTION 15FF-R11: five scoped Song natal case carriers (three received text/image records, two Ming catalog objects); 1534 sources/286 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient physical glyph, independent lineage or natal truth claim, no final acceptance.",
+      "next": "15FF-R11：继续宋元实际术式与早期紫微独立文献；保留吴曾卷十二及蔡氏1586目标原叶未核、洪迈1212原叶未绑定、珞琭子清刊目标叶、喬山堂己丑条件候选、TW-OPEN-0012/0059/0060及五P0；不终验。",
+      "manifest_key": "additional_research_evidence_15ff_r11_songcases",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }

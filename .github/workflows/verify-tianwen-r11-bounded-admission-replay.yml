@@ -44,3 +44,23 @@ jobs:
           python scripts/prepare-tianwen-r11-bounded-source-admission.py --case "$CASE" --historical-root historical
           test -z "$(git -C historical status --porcelain)"
           test -z "$(git status --porcelain --untracked-files=no)"
+
+  pending-songcases-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e .
+      - name: Validate unconsumed pinned Song cases without publication
+        run: |
+          set -euo pipefail
+          if python -c 'import json,sys; sys.exit(0 if "expected_blobs" not in json.load(open("docs/operations/TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1.json"))["cases"]["songcases"] else 1)'; then
+            python scripts/prepare-tianwen-r11-bounded-source-admission.py --case songcases
+          fi
+          test -z "$(git status --porcelain)"
