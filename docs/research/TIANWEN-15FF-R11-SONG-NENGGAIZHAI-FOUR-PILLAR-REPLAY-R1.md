@@ -76,3 +76,7 @@ B. [NLC511-027032013020324-14397 第8卷PDF](https://upload.wikimedia.org/wikipe
 ## 七、合批限域准入预备（2026-12-01）
 
 基线 8be2f1f3ae4b517bfb2a90337a0e0739d81aa6f1 / tree e2ac9b90d9749989c09e7769b84f12195861ebc3；连续性46574839796/job142394630255成功，63风险和18 R2专项通过，六权威binding 6/6。实际第三次字面查询 PASS：15FF-R11-tieweishan-gujinshuohai-jiajing-images-20261201，request 4115cbbd0b4847cc1b32dd34a323f4705776d172，manifest 9bdcd10f9d4c7453b5bf8433ffae51d64c9fc741，286文件/1529记录/18词各0/无截断；前两次21词、19词回执见§五六。同一checkpoint下三次字面查询合计58词，不保证语义零重复。此次重新实际目验嘉靖PDF零基5和近代PDF零基9，四柱及郑氏叙事一致；重新实读吴曾卷十二212–215及日本宫内厅馆目17–28。复用§五已核1586馆目。仅选五条：三件限定传文对象、两项明刊馆目，排除1509残卷、无正文的重复转录和未确补校范围的清钞。均physical_glyph_authority=false；不同载体不能算独立命验或宋代独立传承证人。沿用通用只读prepare，固定六authority、证据文档、候选shard、真实查询回执。预检通过前不得正式增加计数；计划1534/286（647+887），60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED不变。候选准入不确认古字、独立传承、日主完整体系、历史命例真实性或预测效力。下一步回收预检实际五blob；吴曾卷十二原叶及蔡氏1586目标叶、0059/0060、0012及五P0继续未决；转宋元其他术式及早期紫微证据，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five scoped Song natal case carriers (three received text/image records, two Ming catalog objects); 1534 sources/286 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient physical glyph, independent lineage or natal truth claim, no final acceptance.
