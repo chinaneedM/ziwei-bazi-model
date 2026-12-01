@@ -86,3 +86,82 @@ jobs:
           set -euo pipefail
           python scripts/prepare-tianwen-r11-bounded-source-admission.py --case caomuziholdings
           test -z "$(git status --porcelain --untracked-files=no)"
+
+  publish-caomuziholdings:
+    if: >-
+      github.event_name == 'push' &&
+      github.ref == 'refs/heads/agent/fusion-chart-core-r1-20260822' &&
+      github.event.head_commit.message == 'ops(tianwen): publish pinned R11 Caomuzi four holding bounded admission'
+    needs: [historical-replay, pending-caomuziholdings-preflight]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: tianwen-r11-caomuziholdings-publication
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e .
+      - name: Compare exact preflight blobs and commit only five permitted paths
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os, runpy, subprocess
+          from pathlib import Path
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True).strip()
+          head = git("rev-parse", "HEAD")
+          assert head == os.environ["GITHUB_SHA"]
+          assert git("rev-parse", "HEAD^") == "54d8398ca265999f339df9ea8c25c1a3805729c6"
+          assert git("diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD") == ".github/workflows/verify-tianwen-r11-bounded-admission-replay.yml"
+          assert git("rev-parse", "HEAD:scripts/prepare-tianwen-r11-bounded-source-admission.py") == "d58049d4942908906d889a33aa683ea34a201a0c"
+          assert git("rev-parse", "HEAD:docs/operations/TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1.json") == "8c65f0429e6f360c3f5b994b4bb1d0597578176c"
+          assert git("ls-remote", "origin", "refs/heads/agent/fusion-chart-core-r1-20260822").split()[0] == head
+          expected = {"docs/PROJECT-CURRENT-STATE-R1.json":"f650d5f8f3ebdaae5a561ce74208b656d9fa0088","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json":"22b21abbf7b825549c1ee45102645567e16f0ffb","docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json":"3a8c34db9609617cc7c47c55187d5dcb36cf4ebf","docs/PROJECT-RECOVERY-VIEW-R2.json":"657e8616d7c8687d35dac5db37bf36e3cad9eda0","docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md":"b390c70ad72aadeb06af7408386485f2aad71119"}
+          helper = runpy.run_path("scripts/prepare-tianwen-r11-bounded-source-admission.py")
+          repl = helper["prepare"](Path.cwd(), helper["load_case"]("caomuziholdings"))
+          assert set(repl) == set(expected) and helper["candidate_blobs"](Path.cwd(), repl) == expected
+          for path, raw in repl.items():
+              Path(path).write_bytes(raw)
+          subprocess.run(["git", "add", "--", *sorted(expected)], check=True)
+          assert set(git("diff", "--cached", "--name-only").splitlines()) == set(expected)
+          print("R11_CAOMUZIHOLDINGS_EXACT_PREFLIGHT_BLOBS_MATCH=5")
+          PY
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs(tianwen): admit four scoped Caomuzi holding witnesses"
+      - name: Verify local candidate and existing historical gates
+        run: |
+          set -euo pipefail
+          python scripts/verify-fusion-chart-product-r1.py
+          python scripts/verify-fusion-chart-capability-performance-r1.py
+          python scripts/verify-fusion-chart-historical-provenance-audit-r1.py
+          python scripts/verify-project-continuity-state-r1.py
+          python scripts/verify-historical-source-registry-extensions-r1.py
+          python scripts/verify-research-omission-risk-ledger-r1.py --check-parent
+          python scripts/project-context-r2.py verify
+          python scripts/project-context-r2.py request
+          python scripts/verify-g893-cross-ledger-live-stage-12xw.py
+          python scripts/verify-ncl03130-solar-d4-d30-prefix-geometry-13eh.py
+          python -m unittest discover -s tests -p 'test_research_omission_risk_ledger_r1.py' -v
+          python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
+          test -z "$(git status --porcelain)"
+      - name: Publish exact tested transaction without force
+        run: |
+          set -euo pipefail
+          parent="$(git rev-parse HEAD^)"
+          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
+          test "$actual" = "$parent"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          expected="$(git rev-parse HEAD)"
+          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
+          test "$actual" = "$expected"
+          echo "R11_CAOMUZIHOLDINGS_PUBLISHED_AND_VERIFIED_HEAD=$expected"
