@@ -668,3 +668,15 @@ NEXT先领取完整来源检索并消歧可能已登记果老星宗、郑氏星�
 **编纂者与术式分层。** 实读[集成艺术典584 CNKGraph受读](https://cnkgraph.com/Book/子部/類書類/欽定古今圖書集成.博物彙編.藝術典/14367/KR7a0017_584) l43–63，卷十八郑氏星案一，序末署诸首居士陆位，序称后人汇集郑氏批辞，并自称广其传；这属于编纂者自述，与孙诒让作者质疑相参，并非已证明唐张果至元郑氏直接传承。开篇三个图后文字涉及命身、宫主、宿度、限路、岁时及诸曜生克；属于星命实际推演受读，不证明现代紫微命身宫或历史事件真实。实读[集成585](https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物汇编/艺术典/第585卷)对应简体页面（实际URL为繁体路径百分号转义），l119–139目录郑氏星案二附杜氏星案，未核图、全案边界或郑杜独立计数。复用既有地方志、孙氏考辨，不把序作为郑氏本人文字。所有新候选均先字面查重再语义消歧；不按多个馆目重复加文本票。未分析PDF。
 
 NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体馆藏号及集成卷次），读取匹配记录；尝试IIIF逐页定位卷十郑杜星案分界、序及1594本原叶；核十四/十八十九卷关系，不直接将40案等同72占词。继续历史广度，五P0保留。无新正式史料、图谱边、Matrix/算法变化、风险关闭，不终验。
+
+### 15FF-R11 张果星宗既有物件消歧、郑杜编纂证言及四项限定预检（2026-12-01）
+
+基线 f24a37998ae36d5c1865719bba534cbb88ce6821 / tree 1c77357f091ccd052bb0c830b3fbf8ab5f5b4372；精确HEAD连续性[46640347588](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46640347588) job142617545355 success，63 risk、18 context tests通过；22/22成功。六权威binding6/6，五P0复核，1.1609.0、1568来源/299片、Matrix222/222、graph819/581、60 OPEN五P0、core CLOSED。实际全库查询15FF-R11-guolao-luwei-edition-holdings-20261201，request 49b540404be5c49dc0c2f45df867faab25ab7d10，manifest a33d7e43290977e54b94b030ed509fb4aabf27d1，checkpoint TW-CHECKPOINT-15FF-R11-MING-REGIONAL-BOUNDED-ADMISSION-20261201，PASS/ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，300文件1568记录、24词五文件命中、无截断。实际解析全部五个命中blob。
+
+**消歧并复用历史研究。** 根registry ea2ab50479450c39ce3fc7a00ea91cd713bf4a60 中 EXT-ZIWEI-ZHANGGUO-NCL-SOAS-MIRR0000375 已明确1593由序推原刊年、不是现存物件印年；EXT-ZIWEI-ZHANGGUO-SOAS-MORRISON-RM65及RM-C41-C1 已桥接1824目录与1797清重印物件，仍非原页。EXT-ZIWEI-ZHANGGUO-NIJL-1594 已直接核canvas195且有NACSIS BD05367609与五登记号消歧控制，精确BID到登记号未闭合，不能当独立新物件票；EXT-ZIWEI-ZHANGGUO-TOHOKU-HIRAYAMA-GUANGXU7已核卷7–8图56–57，卷9–10为同一平山文库MA/591册组，非额外独立物件。另根已有朝鲜、复旦、潍坊及Princeton等路线，以及唐谦紫微全集刊刻线索，不据同一书坊直接认定术式传承。15BZ 911ad8538d5d321d3f50373b672bb5bc2f5366b4实际命中集成568二变曜与天元禄，不是584/585；15CB 83fc135b83b50efe51e265826216e05e9e8f0a35、15CC 187ac72d8392323dad26ba7ea04fafe7d2bfd5fe、15CD a46627ee0080653d0596efa3872a878867b8f41e 均为陸位与《星学大成》卷数归属争议，不是郑杜星案序。明确修正上一轮“新定位”表述：1593 SOAS、1594 BD05367609、平山文库已登记，复用，不重复登记。全库字面命中不等于穷尽所有同义记录。
+
+本轮实读[大文堂后修馆目](https://ci.nii.ac.jp/ncid/BD05568258?l=ja) l163–193及[十册后印馆目](https://ci.nii.ac.jp/ncid/BD05337528) l163–205，两个NCID及卷十登记号均零命中，各限定馆目等级。实读[平山文库卷9–10](https://touda.tohoku.ac.jp/collection/database/library/10020000001145) l28–101，MA/591、TT21633871、00070308498、94图；重新打开IIIF manifest JSON，但本轮检索输出仅2行且service定位未返回实际画布列表，未取得目标图像或逐页确认，不宣称原叶核读。此前已登记同册组，暂不新计馆藏来源。
+
+**郑杜分界实读。** [CNKGraph集成584](https://cnkgraph.com/Book/子部/類書類/欽定古今圖書集成.博物彙編.藝術典/14367/KR7a0017_584) l43–66明确陆位序自称汇录、传播批辞，图后散文涉及星曜、宫主、宿度、限路与流岁。实际打开[识典集成585](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdhmb04obe) l101–120，l103附杜氏星案标题清楚，l105叙杜全括苍人、成化间著名、曾游永嘉及好事者汇二十余章。序尾OCR位崇谨识未裁原字。以下多韵文批辞，仍涉及身命福官、宫位、大限及星曜流转；与郑氏图后散文的形式差异可见，但不代表术法完全不同；没有按图逐案复原，不能据叙述定生辰、独立案例数、实际应验或直接传授。学术检索另见张哲嘉《中國星命學中案例的運用》及中研院PDF入口 https://www.ihp.sinica.edu.tw/~medicine/active/years/astro.PDF ，仅搜索定位未读PDF，不分析PDF、不入库，后续先查重。
+
+四项候选为两馆目与两受读文本，明刊1593/1594及平山已登记者不加票。新case guolaocases只读预检，拟1572来源/300片、1.1610.0，未正式入库。NEXT领取实际预检；继续原图及郑杜序文异文，另研究早期编纂与案例文献的独立性质，五P0和旧疑点不关闭，无Matrix/graph/算法变化，不终验。
