@@ -19,3 +19,7 @@
 
 限定三项传文/预览读页、两项书目说明；不确认古代原字、宋/朝鲜特定编表算法、预测有效性或直接谱系。暂缓同故事后出类书、无可核目标的其他馆目、重复数字替身、现代四化模型网站、未经正文核实的徐敬德及池圭植线索，保留在相应既有专题，不冒称已全部处理。朝鲜乙亥字十二变曜原页、南圃1831本卷14目标叶、CBM1252争议字和CBM0565刊记仍待核。五P0及0012/0059/0060保留；无新图谱边、算法变更或风险关闭。
 候选五记录待只读预检；正式发布须另核精确预检五blob及远端非破坏性原子发布，成功前仍为1534/286、state1.1596.0。拟1539/287、1.1597.0；不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five scoped Dongxuan/Huangchao and Nampo carriers (two bounded rendered folios, one modern received diary, two catalog/edition descriptions); 1539 sources/287 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient glyph, independent lineage, or prediction claim, no final acceptance.
