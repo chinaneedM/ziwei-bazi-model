@@ -106,3 +106,82 @@ jobs:
           set -euo pipefail
           python scripts/prepare-tianwen-r11-bounded-source-admission.py --case p4071controls
           test -z "$(git status --porcelain --untracked-files=no)"
+
+  publish-p4071controls:
+    if: >-
+      github.event_name == 'push' &&
+      github.ref == 'refs/heads/agent/fusion-chart-core-r1-20260822' &&
+      github.event.head_commit.message == 'ops(tianwen): publish pinned R11 P4071 coordinate controls bounded admission'
+    needs: [historical-replay, pending-p4071controls-preflight]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: tianwen-r11-p4071controls-publication
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e .
+      - name: Compare exact preflight blobs and commit only five permitted paths
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os, runpy, subprocess
+          from pathlib import Path
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True).strip()
+          head = git("rev-parse", "HEAD")
+          assert head == os.environ["GITHUB_SHA"]
+          assert git("rev-parse", "HEAD^") == "9a05821d618d3899f1f40fa6705f68d167c91127"
+          assert git("diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD") == ".github/workflows/verify-tianwen-r11-bounded-admission-replay.yml"
+          assert git("rev-parse", "HEAD:scripts/prepare-tianwen-r11-bounded-source-admission.py") == "57567febb2601aa188aa1a2f20d1a2737c78315b"
+          assert git("rev-parse", "HEAD:docs/operations/TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1.json") == "85f560e61d3bf005ceab4a307307b1c469220967"
+          assert git("ls-remote", "origin", "refs/heads/agent/fusion-chart-core-r1-20260822").split()[0] == head
+          expected = {"docs/PROJECT-CURRENT-STATE-R1.json":"84e5703208b2633bded030d66a6c266ab70a3070","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json":"21b08dff045bf3d8758475db720277975c0dec76","docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json":"55a2e19ad8fd829c14c090e8d8b864ffaa14371f","docs/PROJECT-RECOVERY-VIEW-R2.json":"af7f93678288d84e1c5a4f281b548476e3af6d22","docs/research/TIANWEN-15FF-R11-P4071-COORDINATE-CONTROLS-BOUNDARY-ADMISSION-R1.md":"5f840f96be597360b6bd57dd960dd0554a947de0"}
+          helper = runpy.run_path("scripts/prepare-tianwen-r11-bounded-source-admission.py")
+          repl = helper["prepare"](Path.cwd(), helper["load_case"]("p4071controls"))
+          assert set(repl) == set(expected) and helper["candidate_blobs"](Path.cwd(), repl) == expected
+          for path, raw in repl.items():
+              Path(path).write_bytes(raw)
+          subprocess.run(["git", "add", "--", *sorted(expected)], check=True)
+          assert set(git("diff", "--cached", "--name-only").splitlines()) == set(expected)
+          print("R11_P4071CONTROLS_EXACT_PREFLIGHT_BLOBS_MATCH=5")
+          PY
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs(tianwen): admit five scoped P4071 calendar and coordinate controls"
+      - name: Verify local candidate and existing historical gates
+        run: |
+          set -euo pipefail
+          python scripts/verify-fusion-chart-product-r1.py
+          python scripts/verify-fusion-chart-capability-performance-r1.py
+          python scripts/verify-fusion-chart-historical-provenance-audit-r1.py
+          python scripts/verify-project-continuity-state-r1.py
+          python scripts/verify-historical-source-registry-extensions-r1.py
+          python scripts/verify-research-omission-risk-ledger-r1.py --check-parent
+          python scripts/project-context-r2.py verify
+          python scripts/project-context-r2.py request
+          python scripts/verify-g893-cross-ledger-live-stage-12xw.py
+          python scripts/verify-ncl03130-solar-d4-d30-prefix-geometry-13eh.py
+          python -m unittest discover -s tests -p 'test_research_omission_risk_ledger_r1.py' -v
+          python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
+          test -z "$(git status --porcelain)"
+      - name: Publish exact tested transaction without force
+        run: |
+          set -euo pipefail
+          parent="$(git rev-parse HEAD^)"
+          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
+          test "$actual" = "$parent"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          expected="$(git rev-parse HEAD)"
+          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
+          test "$actual" = "$expected"
+          echo "R11_P4071CONTROLS_PUBLISHED_AND_VERIFIED_HEAD=$expected"
