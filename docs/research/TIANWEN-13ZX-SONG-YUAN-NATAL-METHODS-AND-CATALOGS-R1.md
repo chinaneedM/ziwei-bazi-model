@@ -680,3 +680,7 @@ NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体�
 **郑杜分界实读。** [CNKGraph集成584](https://cnkgraph.com/Book/子部/類書類/欽定古今圖書集成.博物彙編.藝術典/14367/KR7a0017_584) l43–66明确陆位序自称汇录、传播批辞，图后散文涉及星曜、宫主、宿度、限路与流岁。实际打开[识典集成585](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpxdhmb04obe) l101–120，l103附杜氏星案标题清楚，l105叙杜全括苍人、成化间著名、曾游永嘉及好事者汇二十余章。序尾OCR位崇谨识未裁原字。以下多韵文批辞，仍涉及身命福官、宫位、大限及星曜流转；与郑氏图后散文的形式差异可见，但不代表术法完全不同；没有按图逐案复原，不能据叙述定生辰、独立案例数、实际应验或直接传授。学术检索另见张哲嘉《中國星命學中案例的運用》及中研院PDF入口 https://www.ihp.sinica.edu.tw/~medicine/active/years/astro.PDF ，仅搜索定位未读PDF，不分析PDF、不入库，后续先查重。
 
 四项候选为两馆目与两受读文本，明刊1593/1594及平山已登记者不加票。新case guolaocases只读预检，拟1572来源/300片、1.1610.0，未正式入库。NEXT领取实际预检；继续原图及郑杜序文异文，另研究早期编纂与案例文献的独立性质，五P0和旧疑点不关闭，无Matrix/graph/算法变化，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped Guolao later holding catalogs and two Zheng/Du case compilation received texts; 1572 sources/300 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; reuse existing 1593/1594/Hirayama identities, no original glyph, 72-to-40 identity, direct lineage, algorithm or predictive validity; no final acceptance.
