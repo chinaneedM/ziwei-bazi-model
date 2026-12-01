@@ -175,3 +175,7 @@
 ### 15FF-R11 张之翰受读证据限定准入预检（2026-12-01）
 
 基线 `8f4123e1f65162c57e788902aa5aa27cd9099314` / tree `6fedafe14fbf3770f19f3e6efaa630aece247d34`；[精确HEAD连续性46606083709](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46606083709) success，六权威binding6/6、五P0复核。复用上节真实查重回执0ee42a680da9b2d10afb16f5ef8293de5d5d3f3e，manifest ae34d744f12feeb643602763da40d11b9d682213，15词0命中。仅登记张之翰〈陈学古谈星〉一个作品受读记录，不把四库转录、扫描机器提取和现代研究解释累计为独立见证；陆容、完孝录及宋濂数目负控不纳入此候选。十二曜名目、具体诗作年月、出生参数、月宿坐标与金宫含义、古影原字均未裁。正式1.1601.0、1544来源/291片，拟1.1602.0、1545来源/292片；60 OPEN五P0、222/222、819/581、core CLOSED保持。仅只读预检，未发布不增加计数，不证独立十二曜星表、十四正曜源流、预测效度，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one scoped Yuan Zhang Zhihan Chen Xuegu received-text testimony of lunar lodging Dou initial degree, twelve-luminary wording and limit into metal palace; 1545 sources/292 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, identified twelfth luminary, full chart, verified lineage or prediction claim, no final acceptance.
