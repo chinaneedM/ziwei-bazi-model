@@ -59,3 +59,17 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: one scoped Su Song biography received-text record for Su Yi's natal year/month/day/hour and five-elements star-number practice before 1077, burial 1084; 1541 sources/289 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no Song original glyph, complete chart algorithm, independent lineage or prediction claim, no final acceptance.
+
+
+### 15FF-R11 苏绎正式发布及四库逐叶影像复核（2026-12-01）
+
+实际远端 `f231c5d94c5041d724ccbaaa0bb5d176e9f3e06a` / tree `8a541522439c63ce4b597a93466e2e02050cfe5c`，父fc1fb8c17782d11bc858b5b3963cd46e1bab1f78；[只读预检46595474269](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46595474269) job142463388096成功，[限定发布46595709986](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46595709986) job142464479914成功，实际日志5候选blob相符、63风险+18上下文测试通过、无force推送及远端HEAD核实。五文件实际哈希逐一相符，六权威绑定6/6，正式1.1599.0、1541来源/289片、60 OPEN五P0、222/222、819/581、core CLOSED。bot提交本身0 runs，不冒称独立exact-HEAD CI通过；此次退役一次性写入与预检任务，转为固定历史只读复验并触发独立CI。
+
+新证据：找到[黄鹤楼古籍库图文页KR4d0035_062](https://hhl.cnkgraph.com/Book/224/KR4d0035_062)（l6–15、27–36、59–78），绕开此前63MB整册限制。实际逐图打开以下四叶，并直接目验：
+
+- [1a WYG1092-0665a](https://c.sou-yun.com/kanripoimgs/KR4d0035/WYG1092/WYG1092-0665a.png)：卷题、宋蘇頌撰、叔父衞尉寺丞景陵府君墓誌銘、諱繹字謀甫。
+- [2a WYG1092-0665c](https://c.sou-yun.com/kanripoimgs/KR4d0035/WYG1092/WYG1092-0665c.png)：右起第一、二行实见喜推考人生年月日時以五行星數參驗休咎，关键字读数/驗等保留图像字形，不用简体转录裁宋代原字。
+- [3b WYG1092-0666b](https://c.sou-yun.com/kanripoimgs/KR4d0035/WYG1092/WYG1092-0666b.png)：熙寧十年某月某日也，享年七十有二。
+- [4a WYG1092-0666c](https://c.sou-yun.com/kanripoimgs/KR4d0035/WYG1092/WYG1092-0666c.png)：元豐七年某月某日奉二櫬葬于某縣某鄉某里。
+
+另[文淵閣四庫全書1092冊数字影印文件目录](https://zh.wikisource.org/wiki/File:文淵閣四庫全書_1092冊.djvu)的检索结果列蘇學士集、蘇魏公文集、伐檀集，与WYG1092编号相合；尚未核对影印册对应页及实物馆藏号，不把两个平台、不同格式或数字页当作独立物件。以上仅DIRECT_RENDERED_FOLIO_READING，未取得原始字节自算SHA-256，不升physical_glyph_authority。现有入库传文记录保持不动，图像见证另行查重后决定是否需要独立限定登记或覆盖修订；不声称宋代原叶、实际星数算法或后世紫微/八字传承已证。全库查询绑定本次新checkpoint，待真实回执；不重计原传文及论文，不终验。
