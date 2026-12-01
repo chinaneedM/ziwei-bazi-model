@@ -119,7 +119,7 @@ def preflight(root, sp):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases"))
+    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo"))
     parser.add_argument("--historical-root",type=Path)
     a=parser.parse_args()
     sp=load_case(a.case)
