@@ -481,3 +481,10 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: four scoped received-text witnesses for Cheng Dachang Xiaoyun start branches, Hong Mai Huang-Dai hour-boundary narrative, Fei Gun time-slot critique and Zhao Yi later reception; 1557 sources/295 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no new physical glyph ruling, full algorithm, exact chart, independent Song event from Qing quotation, direct lineage or predictive validity; no final acceptance.
+
+
+### 15FF-R11 宋代小运及同生异命接受史正式准入与权限退役（2026-12-01）
+
+正式远端 `5f58362fbc188f89e9ba45a3234094faef2e8c2a` / tree `1ab3ec2420ec783bfa99eac33237091eacfa2156`，父 b4f3d4227dfd24472676c4f402807987e55d017f。[预检46626628744](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46626628744) job142569955623 success；[发布46627095944](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46627095944) 13/13 jobs success，publish job142572074380，实际日志 R11_NATALRECEPTION_EXACT_PREFLIGHT_BLOBS_MATCH=5、63风险+18 R2专项通过，非force发布并核远端HEAD。远端五文件与预检blob 5/5一致、六权威binding6/6、五P0复核。1.1605.0、1557来源/295片（647根+910扩展）、Matrix222/222、graph819/581、60 OPEN五P0、core CLOSED。正式bot HEAD无独立Actions（0条）；仅以发布job中的实际门禁和远端树验收本事务，不声称该HEAD独立CI通过。旧查询STALE_CHECKPOINT为预期，不作当前零命中。
+
+本次同事务移除已消费的pending-natalreception-preflight及publish-natalreception，将预检五expected_blobs写入原case，固定54a3c5cc71b2b11349cb0ffc34066a9d652aaff4为第十二案只读历史回放。新历史回放和退役HEAD的独立CI待核。四条作品受读正式准入，不裁原字、完整算法、确切出生时刻、直接传承或预测有效性；费衮明刊页证独立保留，程氏及黄戴原叶待证。NEXT：回到宋元实际术式和历史命例的广度研究，优先可定年原始篇目，避免重复追逐大PDF。六权威输入未变，不终验。
