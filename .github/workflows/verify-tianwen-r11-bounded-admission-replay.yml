@@ -94,3 +94,82 @@ jobs:
           set -euo pipefail
           python scripts/prepare-tianwen-r11-bounded-source-admission.py --case wenwuxingan
           test -z "$(git status --porcelain --untracked-files=no)"
+
+  publish-wenwuxingan:
+    if: >-
+      github.event_name == 'push' &&
+      github.ref == 'refs/heads/agent/fusion-chart-core-r1-20260822' &&
+      github.event.head_commit.message == 'ops(tianwen): publish pinned R11 Wenwu edition bounded admission'
+    needs: [historical-replay, pending-wenwuxingan-preflight]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: tianwen-r11-wenwuxingan-publication
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e .
+      - name: Compare exact preflight blobs and commit only five permitted paths
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os, runpy, subprocess
+          from pathlib import Path
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True).strip()
+          head = git("rev-parse", "HEAD")
+          assert head == os.environ["GITHUB_SHA"]
+          assert git("rev-parse", "HEAD^") == "f826f2b1c83047d7e1900ee511698a6a2604087c"
+          assert git("diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD") == ".github/workflows/verify-tianwen-r11-bounded-admission-replay.yml"
+          assert git("rev-parse", "HEAD:scripts/prepare-tianwen-r11-bounded-source-admission.py") == "cd33801d21f96c46bf6142fbce0d4bf25fce7891"
+          assert git("rev-parse", "HEAD:docs/operations/TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1.json") == "27b529ab9f37677681ce8d0ed303e7fff9963146"
+          assert git("ls-remote", "origin", "refs/heads/agent/fusion-chart-core-r1-20260822").split()[0] == head
+          expected = {"docs/PROJECT-CURRENT-STATE-R1.json":"5a1d862c4e95d116d194e79b29a2819913b34c23","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json":"56f374fbb5cdc9a2d981306ff8ff781983e4f72b","docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json":"ac2d18764c4897b0baf5d305d5fe4873acdf2095","docs/PROJECT-RECOVERY-VIEW-R2.json":"00a455fc249b5deb02a9ac0aa1306e93c12c963a","docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md":"293df7c599e3a6dfdcc93617e142a6b88aec071d"}
+          helper = runpy.run_path("scripts/prepare-tianwen-r11-bounded-source-admission.py")
+          repl = helper["prepare"](Path.cwd(), helper["load_case"]("wenwuxingan"))
+          assert set(repl) == set(expected) and helper["candidate_blobs"](Path.cwd(), repl) == expected
+          for path, raw in repl.items():
+              Path(path).write_bytes(raw)
+          subprocess.run(["git", "add", "--", *sorted(expected)], check=True)
+          assert set(git("diff", "--cached", "--name-only").splitlines()) == set(expected)
+          print("R11_WENWUXINGAN_EXACT_PREFLIGHT_BLOBS_MATCH=5")
+          PY
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs(tianwen): admit six scoped Wenwu Xing'an edition witnesses"
+      - name: Verify local candidate and existing historical gates
+        run: |
+          set -euo pipefail
+          python scripts/verify-fusion-chart-product-r1.py
+          python scripts/verify-fusion-chart-capability-performance-r1.py
+          python scripts/verify-fusion-chart-historical-provenance-audit-r1.py
+          python scripts/verify-project-continuity-state-r1.py
+          python scripts/verify-historical-source-registry-extensions-r1.py
+          python scripts/verify-research-omission-risk-ledger-r1.py --check-parent
+          python scripts/project-context-r2.py verify
+          python scripts/project-context-r2.py request
+          python scripts/verify-g893-cross-ledger-live-stage-12xw.py
+          python scripts/verify-ncl03130-solar-d4-d30-prefix-geometry-13eh.py
+          python -m unittest discover -s tests -p 'test_research_omission_risk_ledger_r1.py' -v
+          python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
+          test -z "$(git status --porcelain)"
+      - name: Publish exact tested transaction without force
+        run: |
+          set -euo pipefail
+          parent="$(git rev-parse HEAD^)"
+          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
+          test "$actual" = "$parent"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          expected="$(git rev-parse HEAD)"
+          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
+          test "$actual" = "$expected"
+          echo "R11_WENWUXINGAN_PUBLISHED_AND_VERIFIED_HEAD=$expected"
