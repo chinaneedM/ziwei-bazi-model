@@ -18,3 +18,7 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: two scoped six-juan Ziwei catalogue records (one received-text classification, one holding-catalogue locator); 1604 sources/308 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, independent edition or algorithm adjudication; no final acceptance.
+
+## 发布回执及回放退役（2026-12-02）
+
+正式发布工作流 [46693622333](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46693622333) 26/26 jobs成功，预检job142807471008及发布job142808599656成功；日志 SIXJUANCATALOGUE_EXACT_PREFLIGHT_BLOBS_MATCH=5、63风险及18 R2测试通过、SIXJUANCATALOGUE_PUBLISHED_AND_VERIFIED_HEAD=f3fe848ec4243e92280cae58d201b700a4da6ccc（日志变量含R11前缀）。独立回读远端ref、tree 036cd705cf74ae7a9d600020e7591c44eff71cf0、五产物哈希全部相符，六权威绑定6/6；state1.1618.0、1604来源/308片、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。机器人发布提交独立Actions查询无记录，不把发布作业内测试等同于新HEAD CI。撤销一次性发布任务，sixjuancatalogue转固定历史只读回放，保留预检基线及五产物哈希，不改权威状态。下一步核2012精钞公开目录、1982重印序及六卷题署，区分现代出版层与清刻实际正文；不终验。
