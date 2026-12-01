@@ -1081,3 +1081,17 @@ NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体�
 3. 六卷同名反例候选：[经国堂190244j](https://www.guoxuedashi.com/shumu/190244j.html)与[内蒙古馆藏线索906629cl](https://www.guoxuedashi.com/shumu/906629cl.html)后者题名为新刻合幷十八飛星策天紫微斗數合集六卷、清经国堂刻本；[683740fb](https://www.guoxuedashi.com/shumu/gj-683740fb.html)存四卷记录；[三友堂书目52526第三期PDF第130页索引](https://upload.wikimedia.org/wikipedia/commons/e/e8/NLC511-023031404016073-52526_%E4%B8%89%E5%8F%8B%E5%A0%82%E6%9B%B8%E7%9B%AE._%E7%AC%AC3%E6%9C%9F.pdf#page=130)搜索回显六卷陈希夷、小板竹纸四本。均仅检索线索，未核原页、物件或实际正文，不计为正式来源。六卷相同不能证明同版同术。下一轮优先已有来源比对及可公开小图原叶，三友堂是后代书目证据不是明代文本见证。
 
 提交当前检查点下24词全根及全部分片查询 15FF-R11-six-juan-ziwei-catalogues-yueqinglou-hongyulou-20261202，匹配上限20，若截断拆分；尚未取得回执，不断言零命中，不正式准入。保留全部未决和五P0，不改图谱、不改排盘、不终验。
+
+### 15FF-R11 六卷本查重回执与经国堂北大藏书目新定位（2026-12-02）
+
+基线 acd6b2f89e85d565fe702ac755bc47a12f19fbc1 / tree 5a73979ccfdaeb44a6b36659d2fa526f21e34eb2；精确HEAD连续性[46690829035](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46690829035) job142797450893 success，63风险及18 R2专项通过，R2 5796字节，六权威绑定6/6；20工作流成功、clean-training-system运行中。state1.1617.0、1602来源/307片、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。
+
+**完整既有查重。** 15FF-R11-six-juan-ziwei-catalogues-yueqinglou-hongyulou-20261202 / request c7cc146a6257d67e4c0bf0b0d4d6f24cee43bf07 / manifest 55a2e19ad8fd829c14c090e8d8b864ffaa14371f，308文件1602条24词，10文件命中，无截断。紫微數9文件命中：根ea2ab50479450c39ce3fc7a00ea91cd713bf4a60（fetch_blob完整976889字符，相关行为Sillokwiki汉阳明经阁馆藏条）、13ZU朝鲜取才及供词、13ZV越南VHb.165、14U韩国乙亥字残本及玄藪、14W韩国国图解题、14Y/15P/15AW其他传承边界提及、15BN朝鲜考试原叶定位，均非阅清楼目录身份。第10个15DX c7de908edcf65287734c1747d873e27974646b4c 已登1937年三友堂条EXT-TIANWEN-15DX-NLC52526-SANYOUTANG-1937，原刊印129页第1610号六卷、竹纸四本；不重复登记。阅清楼、红雨楼、906629cl等具体标识零字面命中，不据此声称所有语义等价已排除。
+
+**原文复核。** [阅清楼卷二](https://www.shidianguji.com/zh/book/NGJ892411999007662106974/chapter/1lujw79xgkcgq) 本次独立打开l534–591，确认卜类紫薇斗数六卷、紫薇数分列以及星类子平、果老。保留数字受读等级，不据分类裁决源流。红雨楼43/47页两候选矛盾仍未核原图。
+
+**新物件路线。** 实开[北京大学图书馆藏李氏书目中册PDF](https://upload.wikimedia.org/wikipedia/commons/3/33/SSID-10495577_%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%B8%E5%9C%96%E6%9B%B8%E9%A4%A8%E8%97%8F%E6%9D%8E%E6%B0%8F%E6%9B%B8%E7%9B%AE_%E4%B8%AD.pdf#page=86) l6891–6949，l6901电子提取题名新刻合併十八飛星策天紫微子數全集六卷、題宋陳摶撰、清經國堂刻本，印页83候选。截图零基85因16314276字节限制HTTP400失败；不把提取字“子”定为原字，也未绑定册数/李氏编号和具体栏。第三方[1629596oa](https://www.guoxuedashi.com/shumu/gj-1629596oa.html)搜索回显北京大学馆藏及同题，[190246e](https://www.guoxuedashi.com/shumu/gj-190246e.html)另有题宋陈搏及经国堂版本回显；[906629cl](https://www.guoxuedashi.com/shumu/906629cl.html)内蒙古自治区图书馆、合集六卷搜索回显，直接打开403。均未取得古籍实际正文和卷端，不确立独立祖本、翻刻关系或清代具体印年；北大机构[李氏藏书介绍](https://lib.pku.edu.cn/publish/bjdxtsg/3wxbz/34gwxzy/341mjyl/index.htm?mao=miji4)回显1939移交馆藏，仅为藏书史总体线索，非该本专门入藏日期。北大/内蒙古两馆藏路径与1870明经阁韩国馆藏分列，待实物馆号、版心、序跋及安星原页。
+
+**术式假说与已有控制。** 复读[15J术式对照](TIANWEN-15J-ZIWEI-MING-QING-REPUBLICAN-STAR-SYSTEM-AND-FEIXING-TERM-CROSSWALK-R1.md)：1607续道藏卷一已有按生年支起紫微、天杖按月逆计之限定原页读法；1581捷览卷首紫微/天府、四化，南阳堂七卷本月时安身命及闰正月从二月例均已登记，本次仅复用。实读[2010年新玄机傲天行文](https://fengshui-magazine.com.hk/No.156-Jun10/A10.htm) l13–40：作者称六卷全集合收术天机与希夷斗数，前者按节气、十八星，两者并存；是现代作者论述而非六卷目标原叶，且同文把1607误称万历十五年（正确为万历三十五年），故不整体采信。不得根据此文裁断南北派地理、十八飞星为前身或非前身；须用六卷分界页和起例逐项核对。当前没有新增可独立执行的六卷本公式或原叶。
+
+新24词查询15FF-R11-jingguotang-pku-and-six-juan-identity-20261202以当前manifest及检查点为限，覆盖北大题名、经国堂各馆目以及现代论述，limit20；先取回完整回执，若截断则拆分，随后将阅清楼受读及北大目录限定证据按身份分别准备准入。尚未正式入库，不变更60未决及五P0、图谱、算法或第一阶段验收状态。NEXT优先核北大目标物馆藏原始记录、经国堂分卷首尾与实际起例，再与明经阁及1607三卷本做机械对照。
