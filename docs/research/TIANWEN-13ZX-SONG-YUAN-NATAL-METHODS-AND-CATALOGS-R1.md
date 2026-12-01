@@ -570,3 +570,14 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: one scoped Caomuzi received text and two bibliography records for the 1875 Caomuzi and Kyujanggak Yingtian Ge holding; 1560 sources/296 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; reuse Joseon exam and printing records; no original glyph, direct lineage, four-juan versus eleven-juan identity or predictive validity; no final acceptance.
+
+
+### 15FF-R11 草木子正德本与日本宽文本物件级目录续查（2026-12-01）
+
+恢复时上一受限发布在运行，后核实际远端 ba793fd72cc4b252efe0701b1b45f95d27557081 / tree a437b64b6e8468887b549c10646cf4eb4528167e，发布 run46631680026 job142588237542 success，实际五路径准入；1.1606.0、1560源/296片、222/222、819/581、60 OPEN五P0、core CLOSED。六权威binding6/6。该机器人提交精确HEAD Actions返回0，不能以父提交成功代替；本轮只做不冲突的公开目录候选恢复及正常非强制检查点，使后继提交触发例行CI，不改变六权威输入。五P0保持原状态。普通大state读取空，未宣称全量读取。
+
+**早刊实物定位候选。** 实读[数位典藏联合目录6366601](https://catalog.digitalarchives.tw/item/00/61/25/89.html) l39–62：国立故宫博物院藏平图004105-004106，二册，明正德丙子（1516）叶溥福州刊本。与[识典《四库全书总目》草木子条](https://www.shidianguji.com/zh/book/SK0000A/chapter/1kgsns5daw20k) 所载正德重刻和篇章整理相参；不是1378作者手稿，也不能由目录确定今本命术段落在重刻前的原貌。该目录链接实际只转[馆方古籍舆图首页](https://rarebooks-maps.npm.edu.tw/index.php)，首页公告2024-06-30可免账号浏览影像，但页面依赖JS，本次未取目标原叶。不把公开服务等同已验证该书全文或授权下载。
+
+**日本重刊与流回台湾的物件线索。** 实读[联合目录1666028](https://catalog.digitalarchives.tw/item/00/19/6b/ec.html) l38–88：故宫故观004434-004437，排架569，四册，宽文九年（1669）仁兵卫刊，馆目记录杨守敬等藏印及刊末纪年；[联合目录519585](https://catalog.digitalarchives.tw/item/00/07/ed/a1.html) l40–68：台湾国家图书馆书号07371，四册，同年日本刊本，序跋著录叶子奇、黄衷、林大黼。两馆不同馆藏号，物件应分别验证，尚不能由同年和卷册数认定同版印次或不同版。国家图书馆原链接实际只到[古籍影像检索入口](https://rbook.ncl.edu.tw/NCLSearch/Search/Index/1)；未取图。故宫目录的藏印支持物件流传研究线索，不等同日本命理流派实际采用书中术式。旧本篇章、四库提要和正德刊本具体文字待并排核读。
+
+本次三个馆藏号均为待全库查重的目录候选，非正式新增来源；无原页、无传承边裁决、无Matrix/算法变化、无风险关闭，transmission_impact=NONE。复用现有草木子证据缺口，不设重复问题。查重请求绑定当前1560源manifest及最新checkpoint，收到真实全库结果后再判同本异名及准入。NEXT优先正德本卷二钩玄篇实际目标页与馆方公开定位，兼核1669两物件，不因未取影像阻断其他宋元明初历史骨架；先验收当前精确HEAD CI。未打开或分析PDF。
