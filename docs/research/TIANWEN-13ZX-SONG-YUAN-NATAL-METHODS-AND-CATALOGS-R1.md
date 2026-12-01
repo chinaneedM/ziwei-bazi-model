@@ -134,3 +134,8 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: two scoped Southern Song received-text records, Wang Mai natal solar lodging and metal/water palace relation, Zhen Dexiu 1204 Chi Shihui five-elements and stellar-numbers practice with year/hour and stellar motion; 1544 sources/291 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, full chart or joint algorithm, verified lineage or prediction claim, no final acceptance.
+
+
+## 15FF-R11 王迈、池师惠联合准入发布回执与权限退役（2026-12-01）
+
+实际远端 `27e238ff90682a6222586064855f772a553f2c67` / tree `ed0c2b1991966a015f9bff542a1ada7dbb4fd3d6`；[预检46604172005](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46604172005) job142492609660 success；[发布46604418124](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46604418124) job142493882135 success。日志确认五候选blob完全匹配、63风险+18 R2测试、七历史复验全部通过、非force发布及实际远端HEAD核实；R2六权威绑定6/6、全部五P0复核。正式1.1601.0、1544来源/291片、222/222、819/581、60 OPEN五P0、core CLOSED。发布bot HEAD自身无独立Actions，故本次退役一次性发布和预检任务，固定第八历史复验案例及五预检blob，触发独立连续性检查。旧查重请求预期STALE_CHECKPOINT，不将其解释为新全库0命中。王迈、池师惠仅限受读；未核原影、完整合参算法、历表身份及直接谱系仍开放。后续广度主线优先寻找宋元具可辨生时与星曜坐标的命例及实际排盘法，不把年度历法背景或预测叙述当作现代紫微/八字直接来源。无新来源计数、权威状态变更、风险关闭或核心变更，不终验。
