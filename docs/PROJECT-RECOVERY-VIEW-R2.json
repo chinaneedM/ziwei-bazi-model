@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "4ed0def4ada19f25b806f54e62b21a087f37130d",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "c17ad1362fa6ecf3d8b4c60979530ca32d88be7a",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9c0f22f10af9ab25e872d45213f67859f49e515a",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "f650d5f8f3ebdaae5a561ce74208b656d9fa0088",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "22b21abbf7b825549c1ee45102645567e16f0ffb",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "3a8c34db9609617cc7c47c55187d5dcb36cf4ebf",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1606.0",
+  "state_version": "1.1607.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,9 +23,9 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 913,
-    "total_sources": 1560,
-    "shards": 296,
+    "extension_sources": 917,
+    "total_sources": 1564,
+    "shards": 297,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 60,
@@ -36,16 +36,16 @@
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R11-CAOMUZI-YINGTIANGE-BOUNDED-ADMISSION-20261201",
+    "id": "TW-CHECKPOINT-15FF-R11-CAOMUZI-HOLDINGS-BOUNDED-ADMISSION-20261201",
     "evidence_refs": [
       "docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md",
-      "docs/research/TIANWEN-15FF-R11-CAOMUZI-YINGTIANGE-SOURCE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-CAOMUZI-HOLDINGS-SOURCE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3301,
-    "text": "13CU CURRENT ACTION 15FF-R11: one scoped Caomuzi received text and two bibliography records for the 1875 Caomuzi and Kyujanggak Yingtian Ge holding; 1560 sources/296 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; reuse Joseon exam and printing records; no original glyph, direct lineage, four-juan versus eleven-juan identity or predictive validity; no final acceptance.",
+    "index": 3302,
+    "text": "13CU CURRENT ACTION 15FF-R11: four scoped Caomuzi holding bibliography witnesses (1516 NPM and Kuraishi, 1669 NPM and NCL), 1564 sources/297 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; front matter and previews only, no target glyph, direct lineage or predictive validity; no final acceptance.",
     "truncated": false
   },
   "p0": [

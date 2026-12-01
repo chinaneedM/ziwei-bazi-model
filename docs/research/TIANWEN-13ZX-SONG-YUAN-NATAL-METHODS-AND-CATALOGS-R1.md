@@ -602,3 +602,7 @@
 本轮直接复核三联合目录[6366601](https://catalog.digitalarchives.tw/item/00/61/25/89.html) l39–62、[1666028](https://catalog.digitalarchives.tw/item/00/19/6b/ec.html) l38–88、[519585](https://catalog.digitalarchives.tw/item/00/07/ed/a1.html) l40–68。仓石本馆方目录直链本轮不可达，实际打开[卷首7页PDF](https://upload.wikimedia.org/wikipedia/commons/8/81/IOC.UTokyo-000239_%E8%8D%89%E6%9C%A8%E5%AD%90%E5%9B%9B%E5%8D%B7%E6%AD%A3%E5%BE%B7%E5%8D%81%E4%B8%80%E5%B9%B4%E8%91%89%E6%BA%A5%E5%88%8A%E6%9C%AC_%E5%8D%B7%E9%A6%96.pdf) 并逐页截图零基p1–6：p1馆方资料页确见书名正德十一年葉溥刊本、倉石30267及3023900；p2–5书衣、空叶及残旧封面；p6右半目录末、左半卷一管窺篇开头。非刊记/目标命术原页，不以现代资料页当明刊原字。卷二[文件说明](https://commons.wikimedia.org/wiki/File:IOC.UTokyo-000241_%E8%8D%89%E6%9C%A8%E5%AD%90%E5%9B%9B%E5%8D%B7%E6%AD%A3%E5%BE%B7%E5%8D%81%E4%B8%80%E5%B9%B4%E8%91%89%E6%BA%A5%E5%88%8A%E6%9C%AC_%E5%8D%B7%E4%BA%8C.pdf) l107–131、203–219证30页、17,022,201字节，原PDF实际请求超限；经公开预览入口可打开page1 500px资料页及page2 1280px书衣，但page20直接预览URL不可访问。下一步按页面导航定位真实预览而不宣称全卷可读；没有下载重算原文件SHA或获取目标命术页。四项均限定BIBLIOGRAPHIC_METADATA_ONLY。
 
 复用受限准备器，新case caomuziholdings，固定六权威、当前回执、候选及专题blob；上一caomuyingtian事务已消费，转入固定历史重放并移除已消费写入job。本次仅只读预检，预计1564来源/297片、1.1607.0，未正式准入；Matrix/图谱/风险/算法均不变。NEXT领取预检实际结果后再原子发布，转向明初实务广度并保留钩玄篇原叶深研，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Caomuzi holding bibliography witnesses (1516 NPM and Kuraishi, 1669 NPM and NCL), 1564 sources/297 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; front matter and previews only, no target glyph, direct lineage or predictive validity; no final acceptance.
