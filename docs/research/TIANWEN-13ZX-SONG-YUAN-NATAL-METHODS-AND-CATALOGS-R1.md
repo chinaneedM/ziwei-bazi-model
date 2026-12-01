@@ -388,3 +388,7 @@
 基线 `caac86d81c3f75f502e4e7b01d8011c81e253716` / tree `7d30449be6bd0eb195f75458f58ead3f4da0859a`；[精确HEAD连续性46617922134](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46617922134) job142539758188 success，启动20/21成功，主CI运行，目标分支无开放PR，六权威绑定6/6、五P0复核，1.1603.0、1547/293、222/222、819/581、60 OPEN五P0、core CLOSED。前一组宫廷/士人/市场查询（46616844631 job142536055383，request 3f5c6564ca2279e0cfb4c9a7b144c55c007cde31）294文件1547记录20词零命中；本轮实际复核叶氏查询（46617922134 job142539758188，request 2a5a1d69e684e769fef2dfd52777c6bb30e47fc1），相同manifest 1fcfcf9a07b32ac235a281b1168186383cd28bb0及checkpoint，PASS，20词一文件命中，无截断。前节已核唯一命中为卷29池师惠原登记及王迈专题，不是卷27叶宗山篇；不得重复登记旧ID。两个回执仅为全库字面查重，不声称语义穷尽。
 
 合批候选 `docs/research/TIANWEN-15FF-R11-SONG-ASTROLOGY-TRANSMISSION-SOURCE-SHARD-R1.json` blob `10756a3a867f51876591c74fe93f06cc9cafbe34`，6条均RECEIVED_TEXT_VERIFIED、physical_glyph_authority=false：高宗知命、刘克庄送叶大明、梦粱录夜市、文天祥赠叶大明、刘克庄题叶宗山、真德秀赠叶宗山。每条限定作品和证据功能，不计数字入口为独立古本；刘爚伪托系异文仅附真氏条目，叶子仁同人问题及赠诗暂不增条；北大整理说明仅作归属旁证。复用现有通用准备器及十案历史回放，新增只读预检，固定六权威/当前query/候选/evidence摘要，不开放远端写权限。预期通过后1553源/294片、1.1604.0、风险和核心不变；当前未正式准入，未取得新的宋元原叶，不增传承边、风险关闭或算法变更。后续按实际预检回执限定原子发布，继而继续其他宋元实际术式与历史命例及五P0，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six scoped Southern Song received-text witnesses for court natal terminology, literati consultation, urban Five Planets and Sanming trade, and Ye astrologer exchanges; 1553 sources/294 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, duplicated Liu attribution, confirmed Ye aliases, complete chart, direct lineage or predictive validity; no final acceptance.
