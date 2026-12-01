@@ -55,3 +55,7 @@
 实际打开[维基文库四库系卷62](https://zh.wikisource.org/wiki/蘇魏公文集_(四庫全書本)/卷62) l111–118，正文、题署、年款均可复核；墓志在卷首第一篇，l117原文明确用年月日時、五行星數，及熙寧十年卒、元豐七年葬。CTP卷62搜索结果有同一全文但本次直接访问403，不能当作另一次独立目验。另找到[CTP影印目录res242](https://ctext.org/library.pl?if=gb&remap=gb&res=242)检索摘要明确浙江大学图书馆来源、CADAL扫描72卷16册，目标卷62属于卷60–63合册；直接访问403，尚未取得IA对象及图像，不能声称核读四库原叶。四库提要传文可见苏携编集及乾隆四十六年六月校上，另分卷集成、馆臣编校、数字转录与北宋人物活动年代，不混层。
 
 本批拟只准入维基卷62传文一条，RECEIVED_TEXT_VERIFIED / physical_glyph_authority=false，不将CTP镜像、已登记赵论文、目录线索另算来源；文中生前事迹是北宋活动年代的证词而非完整算法，不据以定星平合参成书年或紫微源流。原叶继续待证，已知大PDF超限和CTP 403不重复探测。正式仍1.1598.0、1540/288，拟1.1599.0、1541/289，60 OPEN五P0、222/222、819/581、core CLOSED。只读预检待CI，不发布候选权威文件、不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one scoped Su Song biography received-text record for Su Yi's natal year/month/day/hour and five-elements star-number practice before 1077, burial 1084; 1541 sources/289 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no Song original glyph, complete chart algorithm, independent lineage or prediction claim, no final acceptance.
