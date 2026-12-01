@@ -924,3 +924,15 @@ NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体�
 **万卷堂八卷补证与新书目线索。** 实读[国图109216](https://www.shidianguji.com/zh/book/NGJ892411999007617109216/chapter/1luje4gszonin) l1788–1806及[台湾NCL04978A](https://www.shidianguji.com/zh/book/NCL04978A/chapter/1lz8by8lk4vff) l3234–3250，皆明见“紫薇斗數八卷”，位于醉醒集与梅花分金数之间；04978A不得和已登记04979径并，现无具体馆目及同物绑定，也不宣布两者独立祖本。另[閱清樓書目卷二](https://www.shidianguji.com/zh/book/NGJ892411999007662106974/chapter/1lujw79xgkcgq)搜索回显六卷紫薇斗数、并列中天数玉洞数紫薇数，暂作下一轮候选，未独立打开读完整段，不能用六卷将其认定为世善堂同版。
 
 本轮新增查询15FF-R11-danshengtang-hongyulou-and-eight-juan-catalogues-20261201，24词上限20。保持1587来源303片、60 OPEN五P0、222/222、819/581、core CLOSED，transmission_impact=NONE，不正式准入、不改算法、不终验。下一步优先可读江户抄本目标叶及徐氏107264单页公开影像；在完成新候选身份及语义查重后合并书目层限定来源准入，不重计旧数字载体或扩大既有原页等级。对大PDF失败路径不重复整份下载。
+
+### 15FF-R11 聿斯目录与刘熙古传记复读：新检查点下的限定准入查重（2026-12-01）
+
+基线 0aa1636718d742ff9d68fa9a882e17a5f1023926 / tree 8eac0682c4f6bb0cd3aa4239407232f718ad4730；精确HEAD连续性[46665551052](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46665551052) 63风险、18 R2测试通过，历史回放[46665550719](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46665550719) 21/21成功；六权威binding6/6、相关开放PR0、state1.1614.0、1590来源304片、60 OPEN五P0、222/222、819/581、core CLOSED。旧请求db0dcf92e8ab869f7b4fc647bb0994672799ce47在新检查点返回STALE_CHECKPOINT是预期的防过期行为，非零命中、非程序故障。必须重新查重当前1590项再准备下一批，不能将旧1587记录收据用作新准入。
+
+本轮实际直接复读：
+- [SAT T2174A](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&useid=2174A) 1111b20–24、1111c01–06（l478–494），五卷都利聿斯经与七曜历等列于杂书类；咸通六年求写及贞观七年东寺重勘，沿已记865年事件、非现存抄本年代。find未命中而精确行打开可读，不作负证。
+- [DILA CA0003587](https://authority.dila.edu.tw/catalog/search.php?code=CA0003587) l6–49，目录自身一卷、传统署宗叡、865、鎌仓高山寺底本及丰山享保刊校本。点击其所连[CBC@ T2174A](https://dazangthings.nz/cbc/text/425/) l22–33，仅见大正藏/CBETA题名著录断言及条目作者Michael Radich，未见西本全秀1981作者再考的实质论证，故不能以CBC@链接称已证撰者异说或推断另一作者。目录传统归属与论文未读状态不变。
+- [四库系《玉海》書](https://www.shidianguji.com/zh/book/SK1978/chapter/1l96l4ab6svex) l53–57，完整复读相邻刘羲叟与刘熙古两人、徐氏与刘氏续歌、楚衍等。原电子行推卜一星及六壬釋例序列保留，不裁原字。
+- [《宋史》卷263](https://zh.wikisource.org/zh-hant/宋史/卷263) l260–265、l279–287由此前搜索摘要升级到正文受读：刘熙古字义淳，开宝九年卒年七十四，阴阳象纬，明确两项一卷书题《续聿斯歌》《六壬释卦序例》。同卷子蒙叟传另著录《五运甲子编年历》三卷；只证明传记所载父子及各自著述，不能据此断家传算法、父传子术、五运历源自聿斯或六壬/紫微同源。开宝九年为976年的纪年标识，不能由卒年与岁数直接断出生具体日期。该新增传记受读范围不改旧姓名纠偏、不增加人物图谱边。
+
+已读15CW分片0053175920498a025e5cfa90856bd061151620f3的七个来源，宿曜运命勘录宫内厅、东大51号manifest、宿曜御运录、矢野2016及Kotyk2018已有登记，复用，不能再计独立来源。拟优先四项限定证据（SAT目标段、DILA版本元数据、《玉海》目标段、《宋史》刘熙古传）；是否实际准入取决于下一轮全库字面及语义查重。CBC@现无额外独立归属结论，不单列正式来源候选。新query 15FF-R11-yusi-japan-catalogue-song-biography-current-admission-20261201，24词上限20文件，当前manifest b189701968ba039dde63279a5b839550b93d1bad；若截断拆分。既有五P0、全部60未决、1590正式来源304片及算法不变，无原叶升级、不终验。
