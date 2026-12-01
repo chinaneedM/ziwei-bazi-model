@@ -21,3 +21,7 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: five scoped P4071 calendar and coordinate controls (four modern studies or method records and one received historical passage); 1602 sources/307 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; Julian day and waxing phase controls do not adjudicate historical lodge or lineage; no original glyph or algorithm authority; no final acceptance.
+
+## 发布回执及回放退役（2026-12-02）
+
+正式发布工作流 [46689720167](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46689720167) success，预检job142793443248及发布job142794281771成功；日志 R11_P4071CONTROLS_EXACT_PREFLIGHT_BLOBS_MATCH=5、63风险及18 R2测试通过、R11_P4071CONTROLS_PUBLISHED_AND_VERIFIED_HEAD=14dbbd1bca0137b7b18d1cdb44aab791e70843a5。独立回读远端ref、tree 2534ae88b606fda7fd09f65c82c7dae376c23870、五产物SHA全部匹配，六权威绑定6/6；state1.1617.0、1602来源/307分片、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。机器人发布提交精确HEAD Actions查询返回0条运行记录；不把发布作业内门禁等同于独立精确HEAD CI。退役一次性写权限，p4071controls加入只读固定历史回放，保留五产物哈希及预检基线，不改权威数据。下一步回到独立早期紫微文献及明代目录目标原叶，不终验。
