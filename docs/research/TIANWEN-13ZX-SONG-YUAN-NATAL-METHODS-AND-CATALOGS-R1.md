@@ -566,3 +566,7 @@
 本轮实际复读[草木子HY1772卷二](https://www.shidianguji.com/zh/book/HY1772/chapter/1knyyldchsizq) l327–348；固定八字、二运、十一曜、郭去非三命术证言仍成立于作品受读范围。SK1904搜索摘要与打开实际卷四不一致，不取作新增受读。另复核[CiNii BA65529059](https://ci.nii.ac.jp/ncid/BA65529059.amp) l8–15、185–205，1875重刊及明治大学两册物件号；[奎章阁分类列表](https://kyudb.snu.ac.kr/book/list.do?book_cate=SIC0107&mid=GDS) 明列奎中2062-v.1-2为木活字、1674著录，及[第一方题名检索](https://kyudb.snu.ac.kr/search/search.do?searchArea=0&totalSearchString=%E6%87%89%E5%A4%A9%E6%AD%8C) l216–231直接核6+5卷及两全题；l237–249另见板目索引，不把索引当原页。三项候选仅一条作品受读、两条目录，均physical_glyph_authority=false。未取得早刊目标原叶，未证杨恢原序、实际传承方向、四卷与合册关系。未打开任何PDF。
 
 候选分片 `docs/research/TIANWEN-15FF-R11-CAOMUZI-YINGTIANGE-SOURCE-SHARD-R1.json`；复用受限准备器，case caomuyingtian，固定六权威、现查询回执、候选与证据文档blob，新增只读预检。预期1560来源/296片、1.1606.0，尚未正式准入。1557+3=1560；风险、Matrix、graph和核心不变。下一步取得预检实际结果再限定原子发布，继而回到明初与元明实务的整体框架，不将局部原页阻滞全局。无正式来源增量、算法改动或风险关闭，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one scoped Caomuzi received text and two bibliography records for the 1875 Caomuzi and Kyujanggak Yingtian Ge holding; 1560 sources/296 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; reuse Joseon exam and printing records; no original glyph, direct lineage, four-juan versus eleven-juan identity or predictive validity; no final acceptance.
