@@ -392,3 +392,10 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: six scoped Southern Song received-text witnesses for court natal terminology, literati consultation, urban Five Planets and Sanming trade, and Ye astrologer exchanges; 1553 sources/294 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, duplicated Liu attribution, confirmed Ye aliases, complete chart, direct lineage or predictive validity; no final acceptance.
+
+
+### 15FF-R11 南宋星命传播六项正式准入及权限退役（2026-12-01）
+
+正式远端 `75e8d17d49b224f48eb65b912c4bf01b0ad39f56` / tree `16190897544c6313fc0e973859915e92abed79ec`，父377bce7407b5198e13e039d82202f09ef8528cbd。[预检46618449257](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46618449257) job142541565009 success；[发布46618739804](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46618739804) 十二job全部success，publish job142543228102。实际日志R11_SONGTRANSMISSION_EXACT_PREFLIGHT_BLOBS_MATCH=5、63风险+18 R2专项通过、非force发布且核远端HEAD。实际正式树五blob逐项与预检一致，六权威绑定6/6，五P0保持，1.1604.0、1553来源/294片（647根+906扩展）、222/222、819/581、60 OPEN五P0、core CLOSED。bot正式HEAD未产生独立Actions（实际0条），以发布job本地门禁和远端摘要为此批验收，不冒称该HEAD独立CI通过。旧查重STALE_CHECKPOINT为预期，不作当前零命中。
+
+本次同一原子提交移除已消费的publish-songtransmission及pending-songtransmission-preflight，配置保存五expected_blobs，固定46ca53757b0aff3bad0e6edafa5aeca6281fda19作为第十一案只读历史回放。新历史回放与退役HEAD独立CI尚待实际核验；不再运行旧发布权限。六来源均为作品层限定传文，不证宋代原字、完整命盘、师承、同名同人或预测效验；刘爚伪托系异文不作独立事件，叶子仁身份与赠序原叶保持候选。下一步扩大宋元星命实际术式、历史命例及制度传播覆盖，不重复本批已准入六项；保留五P0、0012/0059/0060及其余历史疑点，不重开核心，不终验。
