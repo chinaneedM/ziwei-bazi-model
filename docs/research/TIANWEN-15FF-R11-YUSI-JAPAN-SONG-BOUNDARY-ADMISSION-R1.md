@@ -18,3 +18,7 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: four scoped Yusi catalogue and Song biography records (three received-text scopes and one bibliographic version record); 1594 sources/305 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; 865 five-juan catalogue is not a surviving Tang manuscript or proof of direct Ziwei lineage; preserve Liu Xigu and Liu Xisou distinction and Liu Xigu book-title variants; no original glyph or algorithm authority; no final acceptance.
+
+## 发布回执及回放退役（2026-12-01）
+
+精确发布工作流 [46667982813](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46667982813) 成功，预检job142715087097及发布job142715902613成功；日志 R11_YUSIJAPANSONG_EXACT_PREFLIGHT_BLOBS_MATCH=5、63风险及18 R2测试通过、R11_YUSIJAPANSONG_PUBLISHED_AND_VERIFIED_HEAD=b6dbb57c47471d250e0d67fc731884e5269f0d6f。独立回读远端ref、tree 216723c77b7875ff03ce48d68795afd082ec60ea、五产物SHA全部匹配；六权威绑定6/6，R2 5447字节，1594来源/305分片，state1.1615.0、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。机器人发布提交本身无独立Actions运行，发布作业内验证不冒称独立精确HEAD CI。退役一次性写权限，yusijapansong加入固定9765007e1dc2f9870ec6cd54e307ee0299af08cc历史只读回放，保存五个预期哈希，不修改六权威文件。退役提交CI待核验；旧查询已消费，不得作为新查重。继续三辰卷30底本及西夏、独立早期紫微证据；无原叶升级或谱系边，不终验。
