@@ -130,3 +130,7 @@
 ## 15FF-R11 王迈、池师惠两项受读证据的联合限定准入预检（2026-12-01）
 
 基线 `3e7e0b36020f5273327c43aea0ce5ac2183ecff0` / tree `be8a664033908fc30aae837568a2384bd3b19d0e`；[精确HEAD连续性46603891738](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46603891738) success，21 runs中20 success/1主CI in_progress；R2六binding6/6、五P0复核。复用前节真实回执2215c5af1155eab463981f7b76d85455e0cbacfb，固定manifest4a11506175e76f8842eb1a75f55d6270343c7e17，16词0命中；覆盖王迈、真德秀和作品线索，但并非池师惠所有异名的语义去重。此次同一分片仅2条受读记录，各自作品/见证分离；王迈三首及常惺惺室合计一作品证据记录，真德秀送池师惠序四部丛刊/四库合计一事件证据记录，不把同文不同转录当独立历史事件。生日青词候选、现代研究及未核古影均不另登记。正式1.1600.0、1542来源/290片，拟1.1601.0、1544来源/291片；60 OPEN五P0、222/222、819/581、core CLOSED，限定受读等级、physical_glyph_authority=false。现仅只读预检，未发布不增加计数、不裁完整四柱或紫微十四星、星命术实际精度及直接传承，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped Southern Song received-text records, Wang Mai natal solar lodging and metal/water palace relation, Zhen Dexiu 1204 Chi Shihui five-elements and stellar-numbers practice with year/hour and stellar motion; 1544 sources/291 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, full chart or joint algorithm, verified lineage or prediction claim, no final acceptance.
