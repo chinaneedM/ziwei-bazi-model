@@ -17,3 +17,7 @@
 ## 支线阶段性结论与保留问题
 
 930-10-03儒略历与逆推格里历930-10-08为同一日JDN2061016己巳；盈月相位由两现代计算途径相符。黑白月/月份标签不能机械互换，P.4071实际术法或表值、原字及葛氏假说未裁定。近似女界296.751621°，当日取样牛/女候选跨界，不以该近似实验或日级日期确定女宿一度。两次精确坐标计算环境超时保留；古距星身份、赤黄道转换、申时地方时、原写本、MD-G03及其余五P0未关闭。此次五项仅作限定史料/方法控制，无独立古本增量、图谱边或排盘核心变更。下一单元回到早期紫微独立文献与明代目录/实际文本分层，保留全部历史缺口，不作第一阶段终验。待只读预检后再正式发布。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five scoped P4071 calendar and coordinate controls (four modern studies or method records and one received historical passage); 1602 sources/307 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; Julian day and waxing phase controls do not adjudicate historical lodge or lineage; no original glyph or algorithm authority; no final acceptance.
