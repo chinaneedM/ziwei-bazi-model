@@ -1,0 +1,73 @@
+{
+  "schema": "TIANWEN-15FF-R11-YUSI-JAPAN-SONG-SOURCE-SHARD-R1",
+  "sources": [
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-YUSI-SAT-T2174A-865-FIVE-JUAN",
+      "title": "《新書寫請來法門等目録》T2174A都利聿斯經五卷条",
+      "provider": "東京大学 SAT 大正蔵受读",
+      "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&useid=2174A",
+      "historical_period": "TANG_865_CATALOGUE_EVENT_LATER_RECEIVED_TEXT",
+      "source_role": "BOUNDED_CATALOGUE_TITLE_VOLUME_AND_ACQUISITION_PASSAGE",
+      "quality_notes": "T55.1111b20–24、1111c01–06（l478–494），五卷题录、咸通六年求写及贞观七年东寺重勘；CBETA和专修大学节录同目录不计独立古本。未见高山寺原写本、未读被列五卷正文，不裁作者、译本身份或具体传承。",
+      "physical_glyph_authority": false,
+      "access_date": "2026-12-01",
+      "evidence": "docs/research/TIANWEN-15FF-R11-YUSI-JAPAN-SONG-BOUNDARY-ADMISSION-R1.md",
+      "verification_status": "RECEIVED_TEXT_VERIFIED"
+    },
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-YUSI-DILA-CA0003587-T2174A",
+      "title": "佛教经录规范资料库CA0003587《新書寫請來法門等目録》",
+      "provider": "DILA 佛教經錄規範資料庫",
+      "url": "https://authority.dila.edu.tw/catalog/search.php?code=CA0003587",
+      "historical_period": "MODERN_BIBLIOGRAPHIC_RECORD_OF_865_CATALOGUE",
+      "source_role": "CATALOGUE_ATTRIBUTION_AND_EDITION_METADATA_ONLY",
+      "quality_notes": "l6–49传统宗叡撰、目录一卷、865；大正藏底本高山寺鎌仓写本，校大日本佛教全书及享保丰山刊本。非被列聿斯五卷原件，不增独立古本票。CBC@425未提供实质撰者再考论证，1981西本全文未读，署名未终判。",
+      "physical_glyph_authority": false,
+      "access_date": "2026-12-01",
+      "evidence": "docs/research/TIANWEN-15FF-R11-YUSI-JAPAN-SONG-BOUNDARY-ADMISSION-R1.md",
+      "verification_status": "BIBLIOGRAPHIC_METADATA_ONLY"
+    },
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-YUSI-YUHAI-SK1978-TANG-YUSI",
+      "title": "《玉海》卷五〈書·唐聿斯經〉限定题录受读",
+      "provider": "识典古籍 SK1978 四库系",
+      "url": "https://www.shidianguji.com/zh/book/SK1978/chapter/1l96l4ab6svex",
+      "historical_period": "SONG_COMPILATION_LATER_SIKU_RECEIVED_TEXT",
+      "source_role": "BOUNDED_CATALOGUE_AND_PERSON_TITLE_PASSAGE",
+      "quality_notes": "l53–57完整目标电子条，楚衍、刘熙古、徐氏续歌，刘羲叟在相邻条非同人；推卜一星疑OCR、六壬釋例序列字面保留。四库5.39b、1987印110及元刊原叶未核；另一国图数字本缺行与序例异读不据此补文。不同数字入口不计独立古本。",
+      "physical_glyph_authority": false,
+      "access_date": "2026-12-01",
+      "evidence": "docs/research/TIANWEN-15FF-R11-YUSI-JAPAN-SONG-BOUNDARY-ADMISSION-R1.md",
+      "verification_status": "RECEIVED_TEXT_VERIFIED"
+    },
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-YUSI-SONGSHI-V263-LIU-XIGU",
+      "title": "《宋史》卷263刘熙古及刘蒙叟传著述受读",
+      "provider": "维基文库 宋史卷263",
+      "url": "https://zh.wikisource.org/zh-hant/宋史/卷263",
+      "historical_period": "YUAN_DYNASTY_HISTORY_OF_SONG_LATER_RECEIVED_TEXT",
+      "source_role": "BOUNDED_BIOGRAPHICAL_AND_BIBLIOGRAPHIC_PASSAGE",
+      "quality_notes": "l260–265、279–287，刘熙古字义淳、开宝九年卒年七十四，续聿斯歌与六壬釋卦序例各一卷，子蒙叟另著五運甲子編年曆三卷。玉海异题分存；未取得版本原叶或著述现存件，父子身份不等于具体技术家传，不证紫微、八字或六壬同源。",
+      "physical_glyph_authority": false,
+      "access_date": "2026-12-01",
+      "evidence": "docs/research/TIANWEN-15FF-R11-YUSI-JAPAN-SONG-BOUNDARY-ADMISSION-R1.md",
+      "verification_status": "RECEIVED_TEXT_VERIFIED"
+    }
+  ],
+  "transmission_impact": {
+    "nodes_added_or_strengthened": [],
+    "edges_supported": [],
+    "edges_revised": [],
+    "edges_rejected_or_unproved": [
+      "865年五卷著录不等于唐代存世梵文五卷",
+      "目录署名不等于最终作者裁决",
+      "父子著述并存不等于术式世袭",
+      "同目录多数字入口不等于独立物件"
+    ],
+    "unresolved_lineage_questions": [
+      "T2174A高山寺底本及1981撰者再考",
+      "玉海原叶与宋史异题",
+      "865五卷与日本实际引用版本关系"
+    ]
+  }
+}
