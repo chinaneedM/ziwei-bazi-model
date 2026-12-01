@@ -25,3 +25,28 @@
 ## 四、待验及下一步
 
 本次启动同checkpoint/manifest全库字面请求，尚未得到完整回执，不计新正式来源。候选优先级：可获取卷十二和卷三的明确版次原叶，先完成物件消歧，再合批准入；历史风险保持开放。传文中的同八字叙事只能用于历史接受及方法局限研究，不作经验样本。0012、0059/0060及五P0完整保留；不改权威计数、图谱、算法，不终验。
+
+
+## 五、全库查重回执与明清实物版本约束（2026-12-01）
+
+基线 `1174729584798922dcdf93114695beb07bddee85` / tree e251e586a60758a0cc0851c495791da3dd99d73e；[连续性46573940383](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46573940383) job142391614050 success，63风险及18 R2专项通过，六权威绑定6/6；写入前实际Actions统计 {"success":20,"in_progress":1}。state1.1595.0、1529/285、222/222、819/581、60 OPEN五P0、core CLOSED。
+
+上节完整查询：query_id=15FF-R11-song-four-pillar-nenggaizhai-tieweishan-20261201，checkpoint=TW-CHECKPOINT-15FF-R11-HONGMAI-BOUNDED-ADMISSION-20261201，request blob 22699a618b8bfa1649be58dc2dce465deeb37b1d，manifest 9bdcd10f9d4c7453b5bf8433ffae51d64c9fc741，PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY / 286文件1529记录 / 0命中文件 / 无截断。21个请求词逐项0；具体词见该HEAD请求文件。仅此字面范围，不保证异名、同物件或语义零重复。
+
+### A. 《能改齋漫錄》：排除早期残卷误绑定
+
+- [NCL-07093](https://commons.wikimedia.org/wiki/File:NCL-07093_能改齋漫錄.pdf) 实读文件目录及跋释文l126–128，明正德四年1509叶琳手钞，清钱天树跋，一册二卷，11行21字。跋说明它只保存第六、第七卷事实名目，并与汪刻本对校。该残卷**不能绑定卷十二目标命例**，不是1509年目标字形证据。古本年代早不代表覆盖所需内容；不优先准入该残卷。
+- [NLC416-06jh007254-16540](https://commons.wikimedia.org/wiki/File:NLC416-06jh007254-16540_能改齋漫錄.pdf) 实读数字文件目录484页、16.71MB，分类标1939近代本；[NCCULIB-9900006079](https://commons.wikimedia.org/wiki/File:NCCULIB-9900006079_能改齋漫錄.pdf)仅检索到对象。未验版记、卷十二对应图页；不强求大PDF截图。
+- [四库传文卷12](https://zh.wikisource.org/zh-hant/能改齋漫錄_(四庫全書本)/卷12) 本轮实读l212–215，确认曾子宣年干支由同年说明取得，其余三柱明载，萧注四柱全列。下一条另载宋与辽闰月不同，这是历制史线索，不可解释为两国当前出生盘一律相差一月，也不是该两命例的定月规则。传文不增加独立古本票。
+
+### B. 《鐵圍山叢談》：实际藏本的优先级与版本分离
+
+1. [台湾联合目录1658692](https://catalog.digitalarchives.tw/item/00/19/4f/44.html) l41–60实读：国家图书馆书号15266-0036，明万历十四年1586刊本，宋蔡絛；原资料链接实跳馆方影像检索首页，而非该件正文。为明刊实物目录定位，目标原叶未得，未验证具体印次及卷次范围。优先于后出重排本取目标页。
+2. [NCL-08313](https://commons.wikimedia.org/wiki/File:NCL-08313_百衲居士鐵圍山叢談.pdf) l126–127实读馆目及跋释文：清张充之手钞六卷一册、10行21字；黄丕烈题记称据别本补蠹损，另有韩应陛咸丰戊午题记。目录中“宋元名钞名校”是藏印文字，不是该物件宋刊断代；雁里草堂钞本为题记推测的上游，不定为已证抄传边。未核具体补字位置，不能排除命例处受校补。
+3. [NCL-15343-0260](https://commons.wikimedia.org/wiki/File:NCL-15343-0260_鐵圍山叢談.pdf) l124–128实读1831六安晁氏活字本，六卷；镜像作者字段作蔡鞗，与其他记录蔡絛有差别，待实体卷端核正，不擅改著者。文件目录28.26MB，未直接核读命例。
+4. [NLC892-411999013187-121830](https://commons.wikimedia.org/wiki/File:NLC892-411999013187-121830_鐵圍山叢談.pdf) l123–135、153实读清钞本、9行21字、清季锡畴校跋、善本06932，六卷，42.38MB；不得与08313同物或独立古本直接投票。[NCL-08316](https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-08316_%E9%90%B5%E5%9C%8D%E5%B1%B1%E5%8F%A2%E8%AB%87.pdf) 搜索索引见卷二卷端，实际PDF打开400（32,841,672字节超限），未取得可核截图，停止重复探针。
+5. [识典CZBZZ055卷三](https://www.shidianguji.com/zh/book/CZBZZ055/chapter/1kxs1htf5jx97)、[CADAL01040957学海类编卷二](https://www.shidianguji.com/zh/book/CADAL01040957/chapter/1lk1mbefkfprn)、[SK2059卷二](https://www.shidianguji.com/zh/book/SK2059/chapter/1jurtbnq2yz2z)、[NGJ89241199902345646337卷二](https://www.shidianguji.com/zh/book/NGJ89241199902345646337/chapter/1lozg5ahmchzd) 检索索引均见同一蔡京四柱。实际find均未定位目标正文，故仅作卷次定位线索；卷二/三不同不自动推出文本异文或独立抄传。暂保留上节明确的传文6/6机械相容性，不升级为古页确认。
+
+### C. 下一步与停止点
+
+本轮新收获为1586明刊馆号、清钞补校及1509残卷的明确排除，不是直接原字证据。以新物件号及文献入口发起下一次完整字面查询，旧请求回执已固定；候选只准在查重与证据等级校验后合批处理。原图访问不足，未下载PDF字节或计算SHA256。若目标明刊或清钞图像持续不可获取，保留精确馆号与缺口，不反复探测同一大PDF，优先其他真实宋元具体术式。60 OPEN五P0、0059/0060、0012及core CLOSED均不变，不增加正式计数及传承边，不终验。
