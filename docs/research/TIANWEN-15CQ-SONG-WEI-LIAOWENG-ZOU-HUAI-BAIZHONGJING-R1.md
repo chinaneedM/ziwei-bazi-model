@@ -89,3 +89,8 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: one scoped Jiajing 1531 Qizheng Chandu NLC11459/24918 carrier, rendered monthly visibility/motion and daily ephemeris fields with bounded sexagenary and month-length controls; 1542 sources/290 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no hash-bound glyph, complete ephemeris validation, Song-Yuan lineage or prediction claim, no final acceptance.
+
+
+### 7.5 正式发布与一次性权限退役（2026-12-01）
+
+实际远端 `bd15fb85bfd83fe3b1fb89f95988b2afa4c3a55a` / tree `cefb08ec0c049131efadb1731b7c31afe07766c7`；[预检46597877748](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46597877748) job142471431724 success；[发布46598469634](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46598469634) job142473696582 success。实际日志五候选blob匹配、63风险+18 R2测试、无force推送及远端HEAD核实；R2六权威绑定6/6，全部五P0复核，正式1.1600.0、1542来源/290片、222/222、819/581、60 OPEN五P0、core CLOSED。发布bot HEAD本身0 runs，不冒称独立精确HEAD连续性通过。本次移除临时发布/预检任务，固定第七历史复验案例及预检哈希，触发只读独立连续性检查。新checkpoint已替换旧查询绑定，旧请求预期STALE_CHECKPOINT，不解释为查重0命中。后续主线回到宋元实际星命算法及行度表，避免重复将明代历表内容当作宋代证据。未追加来源、关闭风险或修改排盘核心，不终验。
