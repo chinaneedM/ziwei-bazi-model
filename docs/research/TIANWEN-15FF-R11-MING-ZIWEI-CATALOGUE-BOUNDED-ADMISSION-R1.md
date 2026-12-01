@@ -15,3 +15,7 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: three scoped Ming Ziwei catalogue records (two received-text scopes and one first-party holding catalogue); 1590 sources/304 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; catalogue title and volume counts are not original glyphs, independent ancient copies, proven lineage or algorithm authority; no final acceptance.
+
+## 发布回执及回放退役（2026-12-01）
+
+精确发布工作流 [46664821884](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46664821884) 22/22 jobs成功，发布job142704757855输出 R11_MINGZIWEI_EXACT_PREFLIGHT_BLOBS_MATCH=5、63风险及18 R2测试通过、R11_MINGZIWEI_PUBLISHED_AND_VERIFIED_HEAD=942ec8259e2dd175651ce306f92a2ec966fee2e5。独立回读远端 ref、tree 7686cd032b6e9a549232622caca2a7dc2e7e1df0、五产物SHA全部匹配；六权威绑定6/6，R2 5173字节，1590来源/304分片，state1.1614.0、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。机器人发布提交本身无独立Actions运行，不能把发布作业内测试说成精确HEAD CI。退役一次性写权限，mingziwei加入只读固定历史回放，保留预检基线及五个预期哈希，不修改任何权威数据。下一步检查退役提交CI后继续新一批候选；仍无原叶升级或谱系边，未终验。
