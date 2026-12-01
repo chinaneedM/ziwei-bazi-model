@@ -14,3 +14,7 @@
 4. [宋史卷263](https://zh.wikisource.org/zh-hant/宋史/卷263) l260–265、279–287：刘熙古字义淳、开宝九年卒年七十四、续聿斯歌及六壬释卦序例各一卷；其子蒙叟另有五运甲子编年历三卷。与玉海异题分存，不由传记推具体技术世袭、书籍现存或术式同源。
 
 候选仅为收到的文字/馆目，原叶权威false。不得以865五卷等同原梵五卷、二卷汉本、1152日本实际引用底本或早期紫微。无需重复计Mak附录及既登记日本物件。准备不等于正式登记，五P0和60未决保留，transmission_impact=NONE。重放精确查重及五个产物门禁通过后另行有界原子发布。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Yusi catalogue and Song biography records (three received-text scopes and one bibliographic version record); 1594 sources/305 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; 865 five-juan catalogue is not a surviving Tang manuscript or proof of direct Ziwei lineage; preserve Liu Xigu and Liu Xisou distinction and Liu Xigu book-title variants; no original glyph or algorithm authority; no final acceptance.
