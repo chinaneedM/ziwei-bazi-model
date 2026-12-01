@@ -120,3 +120,7 @@ M的奇偶恒为m−1的奇偶：旧法大运方向在此读法下随常月奇�
 本轮实际点击第11册原文件链接39，38页，再目验[零基1/数字p2](https://upload.wikimedia.org/wikipedia/commons/3/36/NLC892-411999028759-141274_%E6%A0%BC%E8%87%B4%E5%8F%A2%E6%9B%B8_%E7%AC%AC11%E5%86%8A.pdf#page=2)及[零基36/数字p37](https://upload.wikimedia.org/wikipedia/commons/3/36/NLC892-411999028759-141274_%E6%A0%BC%E8%87%B4%E5%8F%A2%E6%9B%B8_%E7%AC%AC11%E5%86%8A.pdf#page=37)。卷首题署与§7相合：“方壺 秀峰 歐陽友山 撰”“男 主信 歐陽忠 註”“錢唐 全庵 胡文煥 校”，分列题署不强判方壶是否另名或另一责任者；红印仍遮叠末部，不擅补。卷末明确大字洞微与流年相应，右侧小字“洞微大限小限也流年雷公急腳斗底黃泉也”，左末“新刻望斗經終”；再次实见正文与注层，并见下端藏印但不裁定印主。只作限法名称及分类的有限传文证据，不含斗底完整算式或传承方向。未取得文件原始字节及自算页hash，不升级physical_glyph_authority；具体刊年及原作者年代仍不明。两次目验同一物件不是两票。第10册、识典141101、清代集成与四库星学电子转录不因这批准入自动新增：后两者已有作品层登记，尚待按具体对象消歧；暂不将未核目标古影、搜索片段或邻册独立计源。
 
 本批拟仅准入一项：141274《新刻望斗经》直接渲染页读证＋同件目录元数据合一记录，RECEIVED_TEXT_VERIFIED、physical_glyph_authority=false，待只读预检及原子发布。正式仍1539/287、1.1597.0，拟1540/288、1.1598.0。P0与全部60风险、0012/0059/0060、图谱及Matrix原样，排盘核心不变；第一阶段不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one scoped Wangdou Gezhi 17008/141274 carrier with direct rendered opening and closing folios and same-item catalog attribution; 1540 sources/288 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient glyph, precise imprint year, independent lineage or prediction claim, no final acceptance.
