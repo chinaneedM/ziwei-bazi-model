@@ -750,3 +750,7 @@ NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体�
 基线 4ff18ce596e04d19bdcbab5d22eddb75b87cfecc / tree 9b1a2beb23eded141b795fe1525b4740dab1ae09，六权威binding6/6，精确HEAD连续性[46649514587](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46649514587) job142649608884 SUCCESS，63风险及18 R2专项通过。实际全库查询15FF-R11-sanchen-compilation-identity-20261201/request 8a52601403ae97849c69888899524324829cd729/manifest ac2d18764c4897b0baf5d305d5fe4873acdf2095，302文件1578记录、24词0匹配、无截断。上一轮另已对宋学士文集、赵2019/2023、Mak 2014与俄藏编号语义核查，复用其ID。不能由零字面匹配推出穷尽别名。复核五个实际网页：识典SK1609卷14 l8–14编者明确重编；CADAL02091390卷51 l198–223目录30/34及陆氏完整性判断；北大期刊250431513 l33–74 赵2020摘要；《史林》f19736ada27e31239555cf90e2e402ff l21–68、187–205 秦2025摘要注释；识典SK3260禄命辨l0–8程敏政汇编层。前两现代论文不作全文或独立古证；明文衡与宋氏别集分载同作者文字不作独立古代论证。
 
 **实物获取路线的新突破（尚非原页）。** 秦2025注68报告俄罗斯科学院圣彼得堡东方文献研究所Инв.№6382原件及未刊照片；未访问该照片，不作西夏原字或确切年代裁决。注73明确列西山尚志、王震《子海珍本编·海外卷（日本）》479–747页为三辰通载刊布入口，注74卷一再论福德宫变格498页上栏，注75另提天险桑星大镜（转载题名异字待核）。479–747为现代汇编页码，不是静嘉堂原册叶号或249/269独立古证。下一步定点查影印的具体册号、版权及合法公开阅读路径；不能取得则保留待核，不走收费或账户依赖。另检索到清《浙江通志》卷247题录34卷并明确引书录解题，依赖旧目录，不新计独立证据；现代转载西夏钞本两文本说法不重复登记秦氏论文。五项候选（三受读、两现代摘要注释）预期1583来源/302片、1.1612.0；实际仅提交只读预检，60 OPEN五P0、222/222、819/581、core CLOSED，暂无古字/直接谱系/算法变化，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five scoped Sanchen/Yusi records (three received texts, two modern abstracts/notes); 1583 sources/302 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; explicit compilation declaration distinct from direct lineage, no original glyph, confirmed missing four juan, algorithm or predictive validity; no final acceptance.
