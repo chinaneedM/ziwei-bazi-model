@@ -754,3 +754,13 @@ NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体�
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: five scoped Sanchen/Yusi records (three received texts, two modern abstracts/notes); 1583 sources/302 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; explicit compilation declaration distinct from direct lineage, no original glyph, confirmed missing four juan, algorithm or predictive validity; no final acceptance.
+
+### 15FF-R11 三辰／聿斯正式准入及西夏百六限文本定位（2026-12-01）
+
+发布HEAD 5f563bb8a6eb21766dd1f98af665d89f325d5b46 / tree 77111512820c879d5623e7f74059233d1cb3ff32，run [46650725648](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46650725648) job142654621873 SUCCESS，20/20 job成功，五预检blob逐项一致、63风险及18 R2测试通过，非force推送及远端HEAD核验成功。正式五blob5/5，六权威binding6/6，state1.1612.0、1583来源/302片、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。bot HEAD精确Actions 0条，不视为独立CI通过。本次撤除已消费预检及发布job，保存五输出预期blob，新增固定 af0e9a396202b536ee857acd708c9445cb9151ba 的只读回放；19历史案例新CI待实证。
+
+**现代影印身份确证（非原叶）。** 实读[CiNii BB22529145](https://ci.nii.ac.jp/ncid/BB22529145) l108–185：静嘉堂文库编，西山尚志、王震主编，凤凰出版社2016.7，ISBN9787550624023，2,7,866页，明确影印；大谷大学00731443、关西大学211777374、中京大学1206670三藏登记为同一现代出版物，不是三个古抄本。秦2025注73给479–747页，葛业静、钮卫星2025《唐宋之际道教对佛教、景教天文学的回应》[期刊页](https://worl.cbpt.cnki.net/portal/journal/portal/client/paper/88995245347c55112b2b70ebdc418112) l223、248–260 明列静嘉堂分册2016及646、660页；交叉支撑具体分册身份，不证明所引页完整或版本原字。本轮没有取得影印页，未购买、未登录，暂不推进收费路径。三现代藏书号非静嘉堂原件索书号。
+
+**西夏残叶及实际术式候选。** 实读[湖南大学岳麓书院作者论文目录](https://ylsy.hnu.edu.cn/info/1353/11242.htm) l26–30，徐阳、韦兵《英藏黑城出土Or.12380-1796西夏文〈百六吉凶歌〉残叶考》，《宁夏社会科学》2020(6)。[公开文章页面](https://www.academia.edu/116086396/英藏黑城出土Or_12380_1796西夏文_百六吉凶歌_残叶考_徐阳_韦兵_A_Textual_Research_on_Or_12380_1796_Tangut_Version_Bai_Liu_Ji_Xiong_Ge_in_British_Khara_Khoto_Collection_Xu_Yang_Wei_Bing_) l3–4 是抽取文本，称残叶为1914黑城出土、照片刊布《英国国家图书馆藏黑水城文献》2册p202，18.9×13.6cm，残7行，大字与双行夹注，并与静嘉堂卷29 pp731–734比较；文中涉及俄藏5722、4434、3582，需先按各物件区分。只记录研究者的物件描述及对照入口，未看论文完整PDF、原图或独立西夏语释读；不把抽取OCR当原字，不据一残叶证明全部限法同源。实读[识典《星学大成》〈百六吉凶歌〉](https://www.shidianguji.com/zh/book/SK1609/chapter/1m1qpug7zcapa) l5–62：有宫限、三方、七强五弱、五星增减及六曜平度等术语，后段涉及庙乐增岁及怒宫减限。属于明代汇编受读的明确计算条件线索，并非现代紫微大限算法；须先比对西夏残叶实际对应行与卷29，区分同题名、同文本、同算法、直接译本的证据门槛。未分析PDF。
+
+**竞争路线增补。** 实读[陕西师范大学2021会议记录](https://gyy.snnu.edu.cn/info/1060/1735.htm) l66–68：余欣以粟特康遵及中古西方星命学为题，联读西夏重刻聿斯经并注、谨算、道藏灵台经、三辰通载引西天聿斯歌及希腊波斯材料。是学术活动报告及研究路线，非论文全文或直接传承终证；同校另一报道不重复计。新查询 15FF-R11-tangut-bailiu-facsimile-identity-20261201 24词，上限20，若截断分批，不提前登记。保持三辰卷30及缺四卷、6382与1796物件区分、早期紫微独立文献及全部五P0，暂不新增正式来源或关系边，不终验。
