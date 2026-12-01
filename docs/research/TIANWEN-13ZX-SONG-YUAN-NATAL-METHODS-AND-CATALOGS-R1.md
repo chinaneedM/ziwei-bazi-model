@@ -501,3 +501,16 @@
 **版本定位。** 实读[CiNii BN11178815](https://ci.nii.ac.jp/ncid/BN11178815) l118–131、203–205：台湾学生书局1973年3月影印、历代画家诗文集28、10卷附录1卷，国立中央图书馆藏清黄荛圃跋明初刻本；东京大学物件4802744963、4800218515为1973影印馆藏号而非明刊实物号。实读[CiNii BA72520484](https://ci.nii.ac.jp/ncid/BA72520484) l120–138、168–176：商务印书馆1923年7月再版、涵芬楼秘笈第5集5–6、上下两册、旧钞本影印。两条馆目显示不同底本类型，尚未检验实物、篇页、编排或文本依赖；不认定独立谱系，也不把后出印刷年份当写作年代。另BA45259381、BN09118628为检索馆目候选，未直接核正文。当前证据仅作品受读与目录，未读取PDF正文或原影。
 
 **查重与NEXT。** 同事务更新既有PROJECT-REGISTRY-QUERY-R2.json，query 15FF-R11-yuan-zhuderun-liaoruchuan-20261201，固定现行checkpoint、manifest，19词覆盖作者异体、书名、篇名、物件目录与CADAL号。待精确HEAD完整回执核实296文件1557记录、命中与截断后判断是否有新作品证据，再按受读及目录分级准入；不把未完成请求当零命中。当前无正式来源增量、六权威变更、graph、Matrix、风险关闭或算法改动，transmission_impact=NONE，不终验。
+
+
+### 15FF-R11 廖如川旧登记回执、唐元引文与《至正集》版本定位（2026-12-01）
+
+基线 `a4b1cd6fa5e1482216b419e6d331c175910da7de` / tree `e38179701fda2470514417b037a5b66054dd83ae`，精确HEAD连续性[46628321714](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46628321714) job142575849099 success，20/21成功、主CI运行。R2六权威binding6/6，五P0复核，1.1605.0、1557源/295片、222/222、819/581、60 OPEN五P0、core CLOSED。上一查询15FF-R11-yuan-zhuderun-liaoruchuan-20261201，request 2d89304dda5e2d7d087950aa30a38674c0d6b706，manifest 75b19e9a3d9022f59b9a3e002cc45efeb35d305d，checkpoint TW-CHECKPOINT-15FF-R11-NATAL-TIME-RECEPTION-BOUNDED-ADMISSION-20261201，PASS，296文件1557记录，19词一文件命中、未截断。实读命中[15CM分片](TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-SOURCE-SHARD-R1.json) blob5300290c2edb2fb8bfa2855e12c58179d475a813及[旧专题](TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-R1.md) blob5d8cb82644dfb010fccbe1b397db291c3b41612f。朱德润同篇早已登记两条 EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-V4、EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-CADAL；许氏卷三、三十三亦已登记。前批仅新版本目录线索为增量，不重复准入同篇。旧专题直接给出CADAL02099917目标章，纠正前批只查其他卷章未命中的检索范围限制。
+
+**唐元文本依赖负控。** 本轮实读[许有壬《至正集》卷33〈送廖如川序〉](https://zh.wikisource.org/wiki/至正集_(四庫全書本)/卷33) l128–129，与[韩愈〈殿中侍御史李君墓志铭〉](https://zh.wikisource.org/zh-hant/殿中侍御史李君墓誌銘) l112–113 对读。韩文出生年月日与日辰支干、五行旺衰判断的表述，许氏前半论李虚中时压缩为年月所直，保留预断年时及传授困难的措辞；后半转入廖氏案例又出现年月日所直。这里存在明显文字承接关系，不能把许氏对唐人方法的缩写算作独立唐代算法证据或用年月两字裁定两柱起法。许氏归属廖术于李虚中是元人接受史证言；与朱氏四项出生时间描述合读仍不确定廖氏是否明确排四组干支、取日主或使用纳音，不能从简略列举反推排除时辰。“年时”在预断语境不可无条件等同出生年柱与时柱。序末为荐介性质且用熟人试术，不能视为独立盲测。
+
+**年代负控。** 实读同集[卷32〈送冯照磨序〉](https://zh.wikisource.org/wiki/至正集_(四庫全書本)/卷32) l120–121，作者自述泰定丁卯（1327）来鄂；卷33 l116–117另一篇自述寓居武昌，提及延祐乙卯（1315）及至治壬戌（1322）的旧游，但未给寓居精确年。卷81所载本传 [传文](https://zh.wikisource.org/wiki/至正集_(四庫全書本)/卷81) 又有重纪至元初南游湘汉、至元六年（1340）召回的另一阶段。至少有多次区域行踪候选，不能把1327或1335–1340之一直接定为廖氏会面年，也不能用江湖二十年作精确起算。卷3赠诗另有黄鹄山语，但不据地名独立定年。保留会面及作文年代未定。
+
+**版本传递与新物件路线。** 实读[四库提要](https://zh.wikisource.org/zh-hans/至正集_(四库全书本)) l114–117，馆臣称原百卷、存81卷，明代失传及杨士奇藏本仅推测，乾隆46年（1781）校上。不是已证原本完整，也不把馆臣推测当已证抄传谱系。实读Commons早稻田[第3册](https://commons.wikimedia.org/wiki/File:WUL-bunko11_d0093_至正集_03.pdf) l107、121–145及[第4册](https://commons.wikimedia.org/wiki/File:WUL-bunko11_d0093_至正集_04.pdf) 同区，著录1911河南教育总会本10册，馆藏文庫11 D0093，分别79及71页；为同一实物的数字册，不算独立古本。第一方目录由Commons链接访问503，尚未直接核其书端、卷次与目标叶。未分析PDF正文或图像。CiNii BA52007072仅为另一影印合集的检索定位，不声称已证相异版本。
+
+本次更新同一查询请求为许氏版本及异体名，15词，现manifest/checkpoint不变；待精确HEAD查重后决定是否有独立目录层增量。已登记四条朱、许受读复用，不增加来源；不修改六权威、风险状态、Matrix、graph或排盘，transmission_impact=NONE。下一步优先转向尚未登记的元明命术直接证据，避免在同一篇重复登记或无限取图；五P0保持，不终验。
