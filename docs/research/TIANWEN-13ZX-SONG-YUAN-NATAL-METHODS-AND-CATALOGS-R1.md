@@ -179,3 +179,8 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: one scoped Yuan Zhang Zhihan Chen Xuegu received-text testimony of lunar lodging Dou initial degree, twelve-luminary wording and limit into metal palace; 1545 sources/292 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, identified twelfth luminary, full chart, verified lineage or prediction claim, no final acceptance.
+
+
+### 15FF-R11 张之翰限定准入发布回执与权限退役（2026-12-01）
+
+实际远端 `874609a0de53cd530b267642c6feb470ac132136` / tree `531214997d3789e26937c6216b955cf60fb735bb`；[预检46606390324](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46606390324) job142500136313 success；[发布46606824178](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46606824178) job142502043477 success。日志确认五候选blob完全匹配、63风险+18 R2测试、八历史复验全部通过、非force发布及实际远端HEAD核实；R2六权威绑定6/6、全部五P0复核。正式1.1602.0、1545来源/292片、222/222、819/581、60 OPEN五P0、core CLOSED。发布bot HEAD自身无独立Actions，故本次退役一次性发布和预检任务，固定第九历史复验案例及五预检blob，触发独立连续性检查。旧查重请求预期STALE_CHECKPOINT，不作新一轮零命中回执。张之翰仅限受读；十二曜名单、数字原叶、出生年月日时、金宫及行限算法仍未裁定。后续优先核读具有明确生时与实际坐标/安命方法的宋元星命文献，继续区分七政四余、四柱与紫微体系，不以星曜数目推断直接祖源。无新来源计数、权威状态变更、风险关闭或核心变更，不终验。
