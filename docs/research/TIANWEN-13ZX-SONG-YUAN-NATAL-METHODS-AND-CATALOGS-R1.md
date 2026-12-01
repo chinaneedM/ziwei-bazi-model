@@ -657,3 +657,14 @@ NEXT先领取完整来源检索并消歧可能已登记果老星宗、郑氏星�
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: three scoped received texts for Zheng Xicheng regional practice, Sun Yirang authorship criticism and Zhan Yongda four-time input; 1568 sources/299 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, 72-to-40 identity, direct lineage, algorithm or predictive validity; no final acceptance.
+
+
+### 15FF-R11 张果星宗十卷明刊、后印与陆位编纂序（2026-12-01）
+
+恢复基线 0d5dcba940da1019ac8cd662fdab5fbdc930e61a / tree 4c43e8175da800c84f414aac4e9486a3ba48e3b3；正式发布[46639381340](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46639381340) job142614762536 success，五输出blob与预检一致，63 risk、18 context tests通过，实际push核验HEAD等于本基线。六权威binding6/6，五P0复核，1.1609.0、1568来源/299片、60 OPEN五P0、222/222、819/581、core CLOSED。机器人HEAD自身Actions为0，本检查点恢复例行CI并撤除已消费写入任务。
+
+**明刊与后印的物件分层。** 本轮实际读取[国家图书馆联合目录mirr0000375](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=0&item=4d49327ec5a14df4b31deae023849cfafDk3MTI30.WuivSY2RngP1AoCQSj60_woTSo6UZDy90JPEkgtURzU_&page=81174&sourceWhereString=&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_) l34–49：SOAS藏《新編評註通玄先生張果星宗大全》十卷，陆位辑校，唐谦锓梓，金陵，万历癸巳1593，刊年据韦环序，数量字段1 v.，不强行解释为现存完整十卷实物。未取SOAS第一方原页。[CiNii BD05367609](https://ci.nii.ac.jp/ncid/BD05367609?l=ja) l116–201：东北大学另一十卷五册藏本，卷9–10号01793921865；馆目明确1593序而封面1594甲午周氏文光新梓，故区分序年与重刊年。责任者题录唐譙与其他馆唐謙异写，未核原字。[CiNii BD05568258](https://ci.nii.ac.jp/ncid/BD05568258?l=ja) l116–207：大文堂十卷六册，卷十01793905985，著录万历21年序金陵唐谦刊后修，出版年不明；[BD05337528](https://ci.nii.ac.jp/ncid/BD05337528) l116–200：十卷十册，卷十01793919655，1593序刊后印、出版者年均未定。不同物件，不凭同序推同印或全同文。[东北大学平山文库卷7–8](https://touda.tohoku.ac.jp/collection/database/library/10020000001144) l25–104，MA/591、TT21633871、00070308503、光绪7序；[卷9–10](https://touda.tohoku.ac.jp/collection/database/library/10020000001145) l25–101 同管理ID，00070308498、q06506、94图；[卷1–2](https://touda.tohoku.ac.jp/collection/database/library/10020000001141) l25–101 同ID，00070308538、89图，属同一五册物件而非多独立藏本。实际打开[卷9–10 IIIF manifest](https://touda.tohoku.ac.jp/collection/iiif/metadata/10020000001145/manifest.json)，返回JSON元数据；本轮未获取实际书叶图像或计数核对，不能以94图当94叶，光绪七年仅序年。
+
+**编纂者与术式分层。** 实读[集成艺术典584 CNKGraph受读](https://cnkgraph.com/Book/子部/類書類/欽定古今圖書集成.博物彙編.藝術典/14367/KR7a0017_584) l43–63，卷十八郑氏星案一，序末署诸首居士陆位，序称后人汇集郑氏批辞，并自称广其传；这属于编纂者自述，与孙诒让作者质疑相参，并非已证明唐张果至元郑氏直接传承。开篇三个图后文字涉及命身、宫主、宿度、限路、岁时及诸曜生克；属于星命实际推演受读，不证明现代紫微命身宫或历史事件真实。实读[集成585](https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物汇编/艺术典/第585卷)对应简体页面（实际URL为繁体路径百分号转义），l119–139目录郑氏星案二附杜氏星案，未核图、全案边界或郑杜独立计数。复用既有地方志、孙氏考辨，不把序作为郑氏本人文字。所有新候选均先字面查重再语义消歧；不按多个馆目重复加文本票。未分析PDF。
+
+NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体馆藏号及集成卷次），读取匹配记录；尝试IIIF逐页定位卷十郑杜星案分界、序及1594本原叶；核十四/十八十九卷关系，不直接将40案等同72占词。继续历史广度，五P0保留。无新正式史料、图谱边、Matrix/算法变化、风险关闭，不终验。
