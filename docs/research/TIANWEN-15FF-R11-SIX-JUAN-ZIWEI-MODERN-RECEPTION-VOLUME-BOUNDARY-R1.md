@@ -100,3 +100,42 @@ NEXT：按本批公开受读ID、图文页及现代校本查重，尤其6058；�
 现代交叉控制：[农历的天文计算](https://lhttjdr.github.io/calendar/docs/folk/ziwei) l332–346已明确指出天空不入十八名单，故前轮发现不是学界首创；作者称曾校原刻，未独立核验其页图，不增古本票。[成宜隆2026-08-31现代重构说明](https://destin-field.com/ctzwds/guide/tiankong-open-sky) l16–23、87–98亦区分天空与天虚，引用维基、CTEXT及2012精钞；仅现代解释/依赖关系证据，不能代替旧本。[黄家騁《增補道藏紫微斗數》公开书目](https://www.ncc.com.tw/books/goods.php?from=rss&id=7608) l94–101，2012-06-01大元，ISBN9789866171710，530页；l121–124明确自述增补重校，l221列23星图，l230列天姚起例原闕，l343及364列天空相关篇章原闕。只证明现代目录的编辑声明，不推定古书整套缺星或采纳作者排斥其他流派的判断。19个起星对象加三台八座龙池凤阁四辅，共23，是名义计数候选；不含流年十二神，不把现代23星图冒充明刊原图。未购买书籍、未绕过付费访问。继续按新ISBN、现代研究URL和题名查重，再转可核独立原叶；无原叶不得关闭异文。
 
 NEXT：核新的候选现代资料身份及既有重复，必要时只登记现代接受史；不继续无限扩大天空外围，转早期独立术式原页。state1.1624.0，1630/314、222/222、819/581、60 OPEN五P0、core CLOSED，六权威对象保持不变，无新增正式史料、传承边、风险关闭或算法改动。
+
+## 2026-12-02｜分类查重回执与停止点
+
+基线 8a0aeb1db3591ff2c287ba8998a52f9d92859b28 / tree c64bbafd2f85097ea6fcd6f59f8b2751777daac7，精确[连续性46875709480](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46875709480) job143441201629 success，20/21 Actions成功、主CI运行。六权威绑定实核6/6。315文件1630条、15词零字面命中，无截断；现代补本及网页不是古本原字，不因零命中自动准入。
+
+```json
+{
+  "query_id": "15FF-R11-xudaozang-polarity-benefic-malefic-list-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "13cf6e99e530f74baa85943361662ca2906a0f81",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "9789866171710": 0,
+    "du1057": 0,
+    "id=7608": 0,
+    "增補道藏紫微斗數": 0,
+    "增补道藏紫微斗数": 0,
+    "destin-field.com": 0,
+    "tiankong-open-sky": 0,
+    "成宜隆": 0,
+    "lhttjdr.github.io/calendar/docs/folk/ziwei": 0,
+    "DZ1485_4": 0,
+    "九凶星入廟例": 0,
+    "九凶星入庙例": 0,
+    "九陽星": 0,
+    "九阳星": 0,
+    "廿三星": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+
+本轮实际重开[识典DZ1485_4](https://www.shidianguji.com/zh/book/DZ1485/chapter/DZ1485_4) l8–135，再确认九阳/九阴各九、九吉九名、九凶八名，未扩大既有结论。直接打开139580 PDF返回不可访问，没有新的原刻原页。三台八座、龙池凤阁跨家族公式已在紫微史纲及15FF-R11-XUDAOZANG-DAY-NIGHT-POLARITY-KE-LAYERS-R1.md §6–8记载，不重复演算、不报新增。现代网页候选留待以后有限准入，不继续外围扩展。本轮转15AV朝鲜私人阅读记录；权威状态1.1624.0、1630/314、222/222、819/581、60 OPEN五P0、core CLOSED不变。
