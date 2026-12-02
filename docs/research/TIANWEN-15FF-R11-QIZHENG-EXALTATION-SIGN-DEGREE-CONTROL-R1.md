@@ -28,3 +28,59 @@ JS实际输出 {"signGreek":7,"signIndian":7,"comparable":5,"nominalGreek":3,"no
 [续道藏受读照胆经](https://www.shidianguji.com/zh/book/DZ1485/chapter/DZ1485_4) l35–58及87确实以地支起紫微等虚拟星位、同时使用狮子/宝瓶对照及人马寅的称谓； l117–135使用强弱宫、庙旺。现有段落未展示这套七政旺宫度表如何进入十八飞星或十四主星的局数/生日安星，故仅保留TW-OPEN-0059上游技术比较候选；未确认直接传授、借用方向或特定南印度来源。后续以有物件身份的《三辰通載》目标叶、相关聿斯传本及独立古典度数表为优先，另继续早期紫微实际安星规则；不重复本次失败的大PDF截图。
 
 新候选以本次查询请求核全库，未领取前不称零命中，未正式准入；无新增古籍原叶、传承边、风险关闭、Matrix或排盘改动。六权威对象、60 OPEN五P0保留，transmission_impact=NONE，不终验。
+
+
+## 2026-12-02｜西天聿斯经校勘层、乘读竞争解释与明译天文书对照（前向补正）
+
+基线 87a65dc2bdff015b2e332c757d9f52afe30a0033 / tree b027b348453c4ebe983c5417cd26458adae836ba，[精确HEAD连续性46883656550](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46883656550) success，job143469004159，20 success / 1 in_progress。六权威输入未变，state1.1624.0、1630来源/314分片、222/222、819/581、60 OPEN五P0、core CLOSED。先领取并保存上一请求的完整回执：
+```json
+{
+  "query_id": "15FF-R11-qizheng-exaltation-sign-degree-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "6a3a80d7c40786513327f616d39675ade402b71e",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "50257": 0,
+    "七政旺宮星度": 0,
+    "七政旺宫星度": 0,
+    "白羊十九": 0,
+    "天秤二十一": 0,
+    "1m1qptylcb29e": 0,
+    "janeh-2023-0014": 0,
+    "Pilloni": 0,
+    "ossendrijver-2025-the-exaltations": 0,
+    "The exaltations of Greco-Roman astrology": 0,
+    "brihat-jataka/1/13": 0,
+    "196174216674_10151670519936675": 0,
+    "1loio4766bv2h": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+零字面命中不证明同本语义无重复。13ZW已登记Mak 2014，参见15FF-R总检查点既有记录；本次新增页码和机械比较范围，不另计这篇论文。 
+
+### A. 三层古歌、散文及校勘解读
+
+[三辰通載卷1](https://www.shidianguji.com/zh/book/7461522579262537769/chapter/1loio4766bv2h) 实读l104–107：原电子受读不仅有歌诀四與七、三五中，其紧接散文明确把火星写作丑宫四度与七度、水星巳宫三度与五度。故上一节3/5及1/5是对这一散文分读的限定统计，不能作为所有聿斯传文的最终统计。未见该物件原图。
+
+[星學大成卷7西天聿斯經](https://www.shidianguji.com/book/SK1609/chapter/1m1qpugc4h9uj) 实读l6，[四库受读](https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷07) 搜索复核：火星四与七，水星二五，金星旺在室。与卷一旺宫歌三五读法并存。两入口不是独立古代物件票。
+
+Mak 2014 [原刊PDF](https://www.sciamvs.org/files/SCIAMVS_15_105-169_Mak.pdf) 本次实际截图零基20、38、39（印页125、143、144）。p125表1将四与七乘读为28，卷7二五乘读为10，卷1三五为15。p143校勘装置及注17明确水星三五为编辑改字，由二五改三五；注18把室改奎，属为解决所选宿坐标矛盾的校勘假说，不是古刻新证。p143注13同时保留卷1散文的分读，证明并非所有中文接受层都明确按乘法解释。p144并列P4071r3的水居双女引文，是另一条宫主/所好宫证据，不能自动证明974写卷已载完整旺度表或该句即擢升15度。分别记录旺宫、所好宫、本宫、具体度数。Mak p125说明Dorotheus I.2平行表，并指出Ptolemy只列擢升宫不列具体度，故具体数字不应归为直接翻译Tetrabiblos的证明。
+
+### B. 三个可重放模型（并非版本优选器）
+
+依日月土火水顺序，明确宫内数五曜。实际工具输出 {"literal":{"dorotheus":3,"indian":1},"multiplication":{"dorotheus":5,"indian":3},"xtysjUnemended":{"dorotheus":4,"indian":2}}；散文分读3/5希腊表、1/5印度表保持；卷1乘读候选5/5、3/5；卷7未改二五乘读4/5、2/5。均为名义数匹配而非坐标等同；另木金仍保留宿度及现代校改，不靠一致率判祖源。
+
+p125木星表格巨蟹13;10与脚注100给出的区间93;20—106;40、均值100°之间有内部数值不一致。按等宽30度黄道宫，巨蟹始90°，工具实际得到 {"meanLongitudeArcMin":6000,"cancerOffsetArcMin":600,"printedTableArcMin":790,"discrepancyArcMin":190}，即巨蟹10°，而非13°10′，差3°10′。仅标为现代论文表/注不一致待核，不宣称古书原字误、不改该作者发表表值。p143注20也写13°10′，需另核作者所据Yano 2011 p127或勘误；不以本轮计算确认真实历史宿度。金星室→奎的现代编辑值亦单列，不能把古代不等宽中国宿度直接替换成等宽印度nakṣatra。
+
+### C. 明译天文书的精确数字控制
+
+[Yano 1997, 明譯天文書校本](https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf#page=297) 提取印页268、l8837–8844，1.14.1七曜度按日月土木火金水为19/3/21/15/28/27/15；与Mak表所列Dorotheus 7/7名义数一致。还有计都阴阳宫3、罗睺人马宫3；1.14.2及插段区分旺宫、极旺度、有效范围与对宫无力。实际请求截图零基296及PDF直开均失败，本轮只得现代校本提取，另用Mak p143并列文字及p125表核对，不称独立古页。Mak §II.2.5 将此作品与约1383年的译书工程及Kūshyār的Madkhal相联，并保留阿拉伯语/中古波斯语底本不确定性。这条后出伊斯兰星占翻译线提供比单纯七曜宫名更强的机制对照，仍不能证明与早期聿斯是同一译本或直接传递给十四主星。
+
+NEXT：复用13ZW而非重复登记Mak；新候选Yano 1997具体载体、卷7章ID及Kūshyār原校本须查全库，优先校本目标原页或正式有限准入。未获中国古籍原叶；TW-OPEN-0059及全部60 OPEN五P0保留，六权威对象不变，无新增来源、图谱边、算法变更，transmission_impact=NONE，不终验。
