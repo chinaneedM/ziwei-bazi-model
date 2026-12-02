@@ -15,3 +15,85 @@
 
 ## 下一步
 以当前checkpoint和manifest发起全库字面查重（含既有14W、14U、15BV及天一閣旧目录同物件），先区分新馆目范围与已存原页；若旧见证已登记则仅补可访问页位。未取得古籍新增原叶，未修改正式来源、图谱、算法、风险状态。全部60未决五P0保留，不终验；若目标原叶入口继续不可用，转宋元实际命式及明前独立紫微术式，不重复超限PDF访问。
+
+
+## 2026-12-02｜全库检索回执、同物件复核与年代更正（前向追加）
+
+精确基线 `c9eeac2ae934864d33da6efef25d49e783b83be3` / tree `bc8a9a84c9c0a034bdebd1e48e9c403d34bcf33f`，[连续性 run 46862888396](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46862888396)，job 143396518038，实际日志已读。全根及311片312文件、1617条，20词，4命中文件，无截断。请求、manifest与checkpoint见下列原始结果；不把零字面命中解释为语义无重复。
+
+```json
+{
+  "query_id": "15FF-R11-ziping-yuanyuan-tianyige-korea-loci-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-HE-YUYUE-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "8c6ec7d45a587571ee2fde1bcfad9c0ee5792331",
+  "registry_manifest_blob_sha": "0203b469cebfa4ff58fea8958893a667b3c372e5",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 312,
+  "records": 1617,
+  "matching_files": 4,
+  "per_term_matching_files": {
+    "317637": 0,
+    "461225367": 0,
+    "461225369": 0,
+    "000000134095": 2,
+    "000000134097": 2,
+    "000000724230": 1,
+    "貴135": 0,
+    "KDMT1201930296": 0,
+    "096415189c3e86deffe0bdc3ef48d419": 1,
+    "김면수": 1,
+    "0009199": 1,
+    "0010232": 0,
+    "1kthxgyuwt6w3": 0,
+    "SK0000B": 0,
+    "寸金易鑑": 0,
+    "寸金易鑒": 0,
+    "子平三命淵源註": 0,
+    "子平三命淵源注": 0,
+    "李欽夫": 0,
+    "王瓚中": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-13ZU-JOSEON-ZIWEI-BAZI-SOURCE-SHARD-R1.json",
+      "blob_sha": "2e2f1d364b2d3239f9fb2ebf98385ed14f0faea4",
+      "terms": [
+        "000000134095",
+        "000000134097",
+        "000000724230"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-SOURCE-SHARD-R1.json",
+      "blob_sha": "dbbe350718fd8e704eb82c5f82781407a353e280",
+      "terms": [
+        "0009199"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-13ZY-WENYUANGE-JOSEON-SOURCE-SHARD-R1.json",
+      "blob_sha": "ad14397e7c28fc3983e006ea5029d7f9acbbda35",
+      "terms": [
+        "096415189c3e86deffe0bdc3ef48d419",
+        "김면수"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-14X-KU-SANCHE-1518-CATALOG-SOURCE-SHARD-R1.json",
+      "blob_sha": "e4b0563d60a2dad0eadd0492bae72caed7a85adf",
+      "terms": [
+        "000000134095",
+        "000000134097"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+四个命中分片均按精确基线读取实际JSON并核对返回blob SHA与上表一致。13ZU `EXT-TIANWEN-13ZU-KU-SANCHE-724230`、14X `EXT-TIANWEN-14X-KU-SANCHE-TIAN-134095-CATALOG`及 `EXT-TIANWEN-14X-KU-SANCHE-REN-134097-CATALOG` 已覆盖同一高丽大学三册物件的馆目及人册《繼善篇》；天/人分册不增独立物件。13ZX `EXT-TIANWEN-13ZX-TIANYIGE-GUANGXU-ZIPING-CUNJIN` 已登记光绪330000-1705-0009199；此次PDF文字路径是同目录物件补位，不另计见证。13ZY `EXT-TIANWEN-13ZY-RISS-KIM-2019-TONGBIAN` 已登记2019年김면수论文，KDMT1201930296是同一研究的候选馆目入口，不作为独立史学投票。罗振玉目录0010232及四库粤本数字路径尚待同本语义核查，不据零命中准入。
+
+**年代更正：** 本文上文的“中宗15年（1518）馆目断代”只能作为馆目原始矛盾的转述，不可作为无矛盾年代。13ZU既有记录明确保留此矛盾。独立复核[韩国国史编纂委员会《朝鲜王朝实录》年代导航](https://sillok.history.go.kr/search/inspectionMonthList.do?id=kka_122090)：中宗十三年=1518（戊寅），中宗十五年=1520（庚辰）。这是年号换算控制，不证明该册1518或1520实际刊印，也不证明同1430考试用本同版。维持原始历史文字，以上述限定修正读法。李欽夫1307题记与1326序仍未得原叶。
+
+NEXT：同本馆目去重后优先实际术式原叶及宋元日主参照；不重跑同一失败的PDF截图，保留未得原叶及待裁版次。本次仅保存已完成检索与限定更正，无新正式来源、无权威六文件变化、无算法或图谱变更、无历史未决关闭，保持state 1.1621.0、1617来源/311片、60 OPEN含5 P0、Matrix222/222、graph819/581、core CLOSED；广度不终验。
