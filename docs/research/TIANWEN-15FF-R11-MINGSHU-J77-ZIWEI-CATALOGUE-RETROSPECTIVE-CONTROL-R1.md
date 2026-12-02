@@ -329,3 +329,7 @@ NEXT：以雜8-2及新论文精确标识发起全库查重；后续以4757移交
 ```
 
 本轮实际重新打开《明书》第六册PDF并成功截图零基0、1、183、184；卷首题国学基本丛书、傅维鳞纂、商务印书馆发行，进一步明确后出载体；仍未见印年、清初原底本或文件hash。目标印页1570–1571题名支持此前照胆读法。重新打开雜8-2馆方目录l29–39、所庆展览l40–41、傅图珍本介绍l6–17及谢文华论文PDF零基8截图（印107）。傅图1300余种仅作同机构辅助说明，不额外计来源；选择性迁运说明与移交档案馆目分作不同范围，不等于独立的4757藏本证人。论文脚注34的不同数字不合并。候选四项仅后出目录受读、一手档案馆目及两项近现代迁移说明；见[TIANWEN-15FF-R11-MINGSHU-ZHAODAN-CUSTODY-SOURCE-SHARD-R1.json](./TIANWEN-15FF-R11-MINGSHU-ZHAODAN-CUSTODY-SOURCE-SHARD-R1.json)。不增加物理原字权威，不认定谱系边，不关闭TW-OPEN-0012或其他风险。预检后转独立早期紫微实际安星术式，避免书目外围无限扩张；不冒称正式准入。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Ming Shu and Zhaodan custody records (one later catalogue received edition, one transfer archive catalogue, one institutional relocation report and one modern research page); 1625 sources/313 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; 4757 custody unbound, no new original glyph, independent early witness, direct lineage or final acceptance.
