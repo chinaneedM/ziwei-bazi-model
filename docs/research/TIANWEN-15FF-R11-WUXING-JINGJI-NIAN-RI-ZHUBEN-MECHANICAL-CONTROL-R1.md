@@ -334,3 +334,39 @@ NEXT：新馆号和异体词小范围全库查询，仅为上述真正新增定�
 ### 4. 史纲结论及边界
 
 早期年命三元、年本日主、日干单中心及四干/胎干多参照是不同的技术对象；通會所见迭相段与日干月令格局在一篇中并存，不能将历史描述成简单的由年到日一次性完全替换。保留平行文本候选，未确定传授方向或直接抄录链。不将四干互取官印或格局吉凶新增为产品算法；不重开CLOSED。全库查重申请只覆盖本轮具体卷章、异文及引文词，未领取之前不称零命中；无正式来源增量、图谱边或语义状态变更，transmission_impact=NONE，全部60未决含五P0保留，不终验。NEXT：优先独立早期紫微实际安星文献与宋元日主术式的可定年原叶，不重复已核受读。
+
+
+## 2026-12-02｜迭相官印全库查询回执
+
+基线 5f46bd8e05439f4eadb0985709e01184ecf1b9a9 / tree 6af8ed0d839f81a6845783a09628358785e345f0，[连续性46882735917](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46882735917) job143465775603 success；实际领取精确请求和manifest匹配的回执，13词零字面命中，非同本/异名的语义排重，也不升级原页。
+
+```json
+{
+  "query_id": "15FF-R11-jingji-pairwise-officer-seal-reference-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "d857bc90cba23271bbf326d091c5518bf00c4e4b",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "四干迭相": 0,
+    "四干疊相": 0,
+    "四干叠相": 0,
+    "四千迭相": 0,
+    "西蜀知命者": 0,
+    "回蜀知命者": 0,
+    "呂吉甫": 0,
+    "吕吉甫": 0,
+    "章子厚": 0,
+    "1lmyjab24e2i6": 0,
+    "1lnvyvnn3hh5u": 0,
+    "1lvorfakpmlnt": 0,
+    "藝術典/第604卷": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
