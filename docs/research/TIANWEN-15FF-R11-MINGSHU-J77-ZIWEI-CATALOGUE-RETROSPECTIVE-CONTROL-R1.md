@@ -102,3 +102,98 @@ NEXT：全库查询下列请求中的书号、作者异体及题名，读取实�
 A/B在限定候选题名映射下次序12/12、相邻对11/11；A/C投影的最长公共子序列8/12、相邻对4/11。C投影数组[1,2,6,7,3,5,4,9,8,10,11,12]，A/B均[1,2,3,4,5,6,7,8,9,10,11,12]。不能将投影相邻当作实际原文紧邻，不能用该小样本计算历史概率。更大的同序区还延及子平诸题及阴阳、六壬等书目，尚未作全表计数。由此A/B目录的共享重排、直接或中介承袭为待证假说，非三份独立明初目录。时间方向仍须结合清初编纂、弘治著录和具体翻刻叶，绝不据此确认源本传承或术式。保留13ZY既有《一统赋补》AMNL0086路线，新NA11707身份待全库及物件核对。
 
 NEXT：补照膽/照瞻、洞元/洞玄与NA11707查重；优先限定有新证据的《明书》局部页及该书目依赖，不将《一统赋补》重复入库。转独立早期紫微实际术式和可读原叶。保持state1.1622.0、1621来源/312片、60 OPEN五P0、222/222、819/581、core CLOSED，无新增权威记录及传承边，未终验。
+
+## 2026-12-02｜第二轮查重及照胆经4757藏书迁移追索
+
+基线 bf069c7852d8d571a4f57052579823cd1a1f25bd / tree e8f025559153197b585cc012fa015bb18bc3cc65，精确连续性run46867980006 success，job143414303810。实际读取请求和manifest固定回执，313文件1621记录、18词6命中文件、无截断。重点命中13ZY与14I实际读取且blob一致；其余4文件与上一轮回执路径及blob完全相同，复用上一轮已核内容，不重新计算独立票。
+
+```json
+{
+  "query_id": "15FF-R11-mingshu-yitongfu-catalogue-sequence-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "ee89c62413d199a5137020afbddd36f7a1bb8cee",
+  "registry_manifest_blob_sha": "3e07a66528d36597d02dfeb974427a0555fc6633",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 313,
+  "records": 1621,
+  "matching_files": 6,
+  "per_term_matching_files": {
+    "32918": 0,
+    "2001530411": 1,
+    "NA11707": 1,
+    "1mkyewyn6lxra": 0,
+    "7459883360972177434": 0,
+    "AMNL0086": 1,
+    "1ma06cafwhr83": 1,
+    "CADAL01026865": 1,
+    "1labk5wd9woc2": 1,
+    "紫微照膽經": 1,
+    "紫微照瞻經": 0,
+    "紫微照胆经": 0,
+    "紫微堂星數": 0,
+    "紫堂星數": 0,
+    "紫微真数": 0,
+    "紫微千金赋": 0,
+    "明書": 2,
+    "明书": 3
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "明書",
+        "明书"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-13ZY-WENYUANGE-JOSEON-SOURCE-SHARD-R1.json",
+      "blob_sha": "ad14397e7c28fc3983e006ea5029d7f9acbbda35",
+      "terms": [
+        "NA11707",
+        "AMNL0086",
+        "1ma06cafwhr83",
+        "2001530411",
+        "CADAL01026865",
+        "1labk5wd9woc2"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-14D-REPUBLICAN-SHENFENG-TONGKAO-SOURCE-SHARD-R1.json",
+      "blob_sha": "007e059e5199106545d0693595c63c81a5cfc869",
+      "terms": [
+        "明書"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+      "blob_sha": "f8c877975061c4c1519a2e13426931a842e65daf",
+      "terms": [
+        "紫微照膽經"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15AF-HK-TAIWAN-XINGXIANG-PERIODICAL-CROSSCHECK-SOURCE-SHARD-R1.json",
+      "blob_sha": "159989a07ad5fa75811ea35a1e98c82071558dba",
+      "terms": [
+        "明书"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-SIX-JUAN-ZIWEI-CATALOGUE-SOURCE-SHARD-R1.json",
+      "blob_sha": "5aa64ce11da472f4fbf876ce77e5c72f5174696c",
+      "terms": [
+        "明书"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+复用 EXT-TIANWEN-13ZY-MODAN-FUBU-V3（parallel_transcription已含NA11707另一章节入口），EXT-TIANWEN-13ZY-LOC-FUBU-2001530411、EXT-TIANWEN-13ZY-WENYUANGE-SHIDIAN-LIE。新增局部章节定位不自动成为独立底本。复用 EXT-TIANWEN-14I-NLK-CNTS-47978965-ZHAODAN-P59 及[14I原叶回执](./TIANWEN-14I-XUDAOZANG-ZIWEI-FOLIO-EVIDENCE-R1.json)：1938–1939藏书目录p59载《紫微照膽經》一卷、无撰者、钞本、4757。非新发现；原目已核，抄本本身尚未取得。续道藏卷一p27的照胆经四言十八飞星直指序及p28–32起紫微、天杖等既有局部原叶，不能证明即4757原书。14I及13ZZ的读画斋原页、菉竹堂p43–44均复用。TW-OPEN-0012保持OPEN。
+
+**真正新增追索：** [猪倉貴幸〈中央研究院傅斯年圖書館藏明鈔本「條例全文」残本三種について〉PDF第12页检索段](https://ritsumei.repo.nii.ac.jp/record/14575/files/eah_43_inomata.pdf#page=12) 报告1945-10-05桥川时雄与教育部沈兼士移交北京人文科学研究所藏书，1946-08-01沈向兼任北大校长及史语所所长傅斯年移管。实际打开PDF及截图均失败，本轮仅索引所显示段落，不称读全文、脚注或移交原件。傅斯年图书馆[珍本古籍馆方介绍](https://lib.ihp.sinica.edu.tw/3-1.php) l6–17 实际打开，明确1946年教育部拨交北平东方文化事业总委员会善本1300余种；这只支持机构级接收，不能将研究所全部藏书与拨交善本等同，尤其不能确认4757是否在内。可查[馆方珍藏检索](https://lib.ihp.sinica.edu.tw/2-2.php) l7–16，包含善本、线装古籍及史语所档案入口；实际WorldCat题名查询URL返回不可访问，站点限定搜索没有目标实物记录，不能据此判失佚、在台或在京。后续需逐件移交清册、现号、印记或馆员回复绑定4757与现藏。未发送询问、未申请付费或受限复制。
+
+另搜得1995年中州古籍《飞星紫微斗数》公开检索目录列“紫微照胆经”，本轮仅索引，尚未核正文、底本或正式馆目，不作古代独立原本；先与既有14E及15J飞星传播研究去重，避免现代重排伪作早期原书。新请求按移交文献、馆目与现代题名对象号查重。优先实物定位，停止重复旧目录下载，保留全部未决。正式state1.1622.0、1621来源/312片、222/222、819/581、60 OPEN五P0、core CLOSED；本次仅候选研究，不改六权威对象、不增图谱边、不终验。
