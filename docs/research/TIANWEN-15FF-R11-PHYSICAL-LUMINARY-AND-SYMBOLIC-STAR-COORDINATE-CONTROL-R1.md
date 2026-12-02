@@ -19,3 +19,48 @@
 [CiNii BA3544791X](https://ci.nii.ac.jp/ncid/BA3544791X) 实读l118–132、277–299，Yano 1997版确含明译天文书中文附录、阿英汉语、xxviii+319页；[NDL 000003264054](https://ndlsearch.ndl.go.jp/books/R100000002-I000003264054) l13–48、183–239 明确HR511-A30、数字pid14807662，2025-09-29数字制作、2026-05-20公开开始、馆内限定、非个人/馆际送信对象。馆目可读不等于目标原页可取得；不要求用户到馆、不注册、不购买。两馆目仅现代版的书目定位与访问边界，不是两个独立古代见证。上一批Yano校本旺度段仍为提取级；新馆号待全库字面及物件消歧。
 
 NEXT：继续有明确版片/页坐标的早期紫微安星原页，寻找七政至符号安星的中间机制，特别比较宫主、宫序、四正三合及天体坐标与符号输入的不同；不以本轮反例判断历史传承方向或术数效力。新候选待全库查重，未正式准入，无新原叶、图谱边、风险关闭、Matrix或运行时修改；六权威对象不变，全部60 OPEN五P0保留，transmission_impact=NONE，不终验。
+
+
+## 2026-12-02｜坐标控制查重回执及俞樾既有来源消歧
+
+基线 1ed6b3466b01563e919961b1cb2f308933ee2a62，连续性46885215353 job143474450341 success。唯一命中15BW分片blob b2699b45b7000ccd893faf06626d83298a916200，实际读EXT-TIANWEN-15BW-YUYUE-YOUYILU-V5-ZIWEI，复用既有记录；原登记为晚清受读文本，1877出版描述未绑定实物刊记，不升格。
+
+```json
+{
+  "query_id": "15FF-R11-physical-symbolic-luminary-coordinate-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "a0bbe2eb873d4b576251cd9e82ccd665ffee9f85",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "14807662": 0,
+    "BA3544791X": 0,
+    "000003264054": 0,
+    "HR511-A30": 0,
+    "rfrdaed7": 0,
+    "Guide-to-observing-Mercury": 0,
+    "CADAL01025514": 1,
+    "1l47nq0uupv6u": 1,
+    "游藝錄": 1,
+    "游艺录": 0,
+    "遊藝錄": 0,
+    "1loio4scflycm": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15BW-QING-ZIWEI-TECHNICAL-WITNESSES-SOURCE-SHARD-R1.json",
+      "blob_sha": "b2699b45b7000ccd893faf06626d83298a916200",
+      "terms": [
+        "CADAL01025514",
+        "1l47nq0uupv6u",
+        "游藝錄"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
