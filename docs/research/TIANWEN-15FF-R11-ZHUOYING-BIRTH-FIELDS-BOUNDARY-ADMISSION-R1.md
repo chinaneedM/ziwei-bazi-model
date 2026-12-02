@@ -13,3 +13,7 @@
 3. 京都大学馆目BB19567077及卷6–8索书号413818B；馆目级，序年/印年及版次分开。
 
 本轮选择二个受读范围与一个馆藏定位作有限准入准备，三项来源不是三件古本。此前DJVU公开原件访问unsupported content-type、容器DNS失败；原叶尚未取得。本轮仅依前轮已保存受读与馆目证据，不升级物理字形或图谱边。年月时/年月日时仍保留转录漏字及底本真异文两个候选；不以四字段直接证明四柱干支、日主或五代真实师承。60未决五P0及算法不变，不终验。NEXT：正式发布后转向宋元独立四柱实际输入和日主机械证据；戴冠及万氏明刻原叶继续待免费公开渠道，不反复访问相同受阻入口。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Zhuoying birth-field, editorial preface and Kyoto holding records (two received-text scopes, one bibliographic locator); 1607 sources/309 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph or founder-lineage adjudication; no final acceptance.
