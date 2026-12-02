@@ -282,3 +282,50 @@ NEXT：补照膽/照瞻、洞元/洞玄与NA11707查重；优先限定有新证�
 [谢文华〈傅斯年圖書館藏黃嘉善本《古今書刻》研究〉2019年12月《中正汉学研究》34，99–118](https://ccjournal.ccu.edu.tw/var/file/58/1058/img/173/34_05.pdf#page=9)，本轮实际打开全文PDF20页并成功截图零基8（印页107）。该页引汤蔓媛2008书p14称史语所接收15420部168529册；本文称1947年底挑选1400余种约万余册至南京，1949年底迁台，1954入南港。脚注34明确另一史语所介绍数字为15000余种、选700余种，且作者2019检索带总委员会藏印书籍1929笔。数字口径不一致，分别保留来源/时间/计量单位，不裁总数，不计算4757迁台概率。本文针对《古今书刻》个案，以两馆藏印控制流传；不可推广到《紫微照胆经》。该论文印107原页为现代研究原页，并非1946档案原件或古籍目标原叶。未下载字节或核全文各页，不称全本校勘。
 
 NEXT：以雜8-2及新论文精确标识发起全库查重；后续以4757移交附件、留存北京藏本登记、现馆藏号、藏印或馆方回复为目标。暂不重复失效链接，不将总会全部书视为台湾善本；不付费、不申请受限复制，本轮未发馆方询问。优先在限域准入后返回早期紫微实际术式。TW-OPEN-0012、0059/0060及五P0全部保持。state1.1622.0、1621/312、222/222、819/581、60 OPEN五P0、core CLOSED；无六权威对象、正式来源或谱系边变化。
+
+## 2026-12-02｜移交档案查重及四条限域准入预检
+
+精确基线 181e60428c362765059b26a25bf867f98b1dd773 / tree 5df00d8039be633f9c3058bc65cbe35f6fb45906；[连续性run46869672299](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46869672299) job143420193165实际成功，313文件1621条、15词、1命中文件、无截断。命中15BN分片blob e1e0acf12a22db3608dc7fefe8b47ed5f70edab4，15420实际为嵌图SHA256的一段字符，非移交藏书数量，sources无对应记录；判字面误命中。前两轮已核明书及目录转录、第三轮已核迁移来源。四候选不与既有13ZY/14I重计。
+
+```json
+{
+  "query_id": "15FF-R11-zhaodan-transfer-archive-za8-2-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "2f25167cccbf198782d8906185e2f60aac6e4b1b",
+  "registry_manifest_blob_sha": "3e07a66528d36597d02dfeb974427a0555fc6633",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 313,
+  "records": 1621,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "15420": 1,
+    "168529": 0,
+    "museum.sinica.edu.tw/collection/2/item/240": 0,
+    "dc1257392507": 0,
+    "雜8-2": 0,
+    "杂8-2": 0,
+    "圖書傢具清冊": 0,
+    "图书家具清册": 0,
+    "museum.sinica.edu.tw/exhibitions/10": 0,
+    "34_05.pdf": 0,
+    "傅斯年圖書館藏黃嘉善本": 0,
+    "謝文華": 0,
+    "湯蔓媛": 0,
+    "張政烺": 0,
+    "lib.ihp.sinica.edu.tw/7-7.php": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15BN-JOSEON-EXAM-FOLIOS-SOURCE-SHARD-R1.json",
+      "blob_sha": "e1e0acf12a22db3608dc7fefe8b47ed5f70edab4",
+      "terms": [
+        "15420"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+本轮实际重新打开《明书》第六册PDF并成功截图零基0、1、183、184；卷首题国学基本丛书、傅维鳞纂、商务印书馆发行，进一步明确后出载体；仍未见印年、清初原底本或文件hash。目标印页1570–1571题名支持此前照胆读法。重新打开雜8-2馆方目录l29–39、所庆展览l40–41、傅图珍本介绍l6–17及谢文华论文PDF零基8截图（印107）。傅图1300余种仅作同机构辅助说明，不额外计来源；选择性迁运说明与移交档案馆目分作不同范围，不等于独立的4757藏本证人。论文脚注34的不同数字不合并。候选四项仅后出目录受读、一手档案馆目及两项近现代迁移说明；见[TIANWEN-15FF-R11-MINGSHU-ZHAODAN-CUSTODY-SOURCE-SHARD-R1.json](./TIANWEN-15FF-R11-MINGSHU-ZHAODAN-CUSTODY-SOURCE-SHARD-R1.json)。不增加物理原字权威，不认定谱系边，不关闭TW-OPEN-0012或其他风险。预检后转独立早期紫微实际安星术式，避免书目外围无限扩张；不冒称正式准入。
