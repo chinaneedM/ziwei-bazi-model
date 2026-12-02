@@ -21,3 +21,38 @@
 ## 4. 后续及边界
 
 查重请求核新具体术语与入口，领取后再判同本/异名、引书身份。优先卷17目标原叶及三命钤/录、天宝经等独立引文，保留旧纳音/日干/多干参照异法。尚无新增古籍原叶，正式来源、图谱、风险、Matrix、运行时不变，TW-OPEN-0059与全部60 OPEN五P0保留，transmission_impact=NONE，不终验。
+
+
+## 2026-12-02｜官神月表全库查询及旧研究复用
+
+基线 edf2d4107462dfac37f2ec4cc3f347026e6a36f4，连续性46890802125 job143494049397 success；完整回执12词零字面命中。总检查点11-29 R9已有官神机制、15CG相关真官原页；既有证据不计首次发现或新物件。新增三元官库与通會完整例见[三元专题](./TIANWEN-15FF-R11-JINGJI-SANYUAN-OFFICER-STORAGE-CONTROL-R1.md)。
+
+```json
+{
+  "query_id": "15FF-R11-jingji-officer-month-table-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "42b10082bf1241ac5610bf76ee8f5087d2afc13d",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "天官鄉": 0,
+    "天官乡": 0,
+    "地官鄉": 0,
+    "地官乡": 0,
+    "月干制歲干": 0,
+    "月幹制歲幹": 0,
+    "命前三辰": 0,
+    "祿命身三等官": 0,
+    "禄命身三等官": 0,
+    "癸丑木命": 0,
+    "1lmyjab24e2i6": 0,
+    "1lnvyvnn3hh5u": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
