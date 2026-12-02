@@ -176,3 +176,7 @@ NEXT：锁定候选印本及馆藏身份、查重，优先早期同德堂或十�
 ```
 
 本轮复用本专题此前实际取得的1933印页5–9、东京同德堂馆目、1870馆目、2019版本研究及2008印63截图，不冒称重新下载或目验原页。候选五条见[TIANWEN-15FF-R11-XINGSHI-YINYUAN-EDITION-SOURCE-SHARD-R1.json](./TIANWEN-15FF-R11-XINGSHI-YINYUAN-EDITION-SOURCE-SHARD-R1.json)。只登记1个后出命例受读对象、2个馆藏定位和2个现代研究对象；不将两则小说命例独立计来源，不将现代网络转载、未读Harvard册或天津清刻索引增加正式条数。18/20为有限条件的机械对应，女命命宫地支是推算而非原文明示，天杖系差异、男命安身原句及紫库互换仍未决。暂时收束小说版本追索，转独立早期紫微实际术式与宋元术式证据；全部60未决五P0保持，不加谱系边、原字权威或算法。候选仅进入只读预检，未正式入库。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five scoped Xingshi Yinyuan records (one later literary chart text, two holding catalogues, two modern edition studies); 1630 sources/314 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; conditional 18/20 annual-star comparisons not prediction evidence, Qing chapter61 original folios unbound, no direct lineage or final acceptance.
