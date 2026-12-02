@@ -59,3 +59,53 @@ NEXT：优先明确可定年的古刻昌曲辅弼起法、文昌六/七星夹注
 ### B. 可确定与未确定
 
 现有新增定位表明七卷影像系统将目标章归卷三，三卷电子系统归卷二；其明确文字实例支持上一节的工作公式，但证据层仍为现代受读及图像索引。缺少目标原页、固定页图hash及两种数字载体页序对应，故不升级原字，不认定刻印日期、直传关系或改变排盘。1581捷览关键页仍未取到，不再访问相同试阅失败入口。下一轮优先可读的早期安星图、其他明清实体传本，若原图路径继续受阻，则暂收束单点转入宋元四柱及其他高缺口，避免反复消耗。新候选全库请求仅用于消歧，未领取前不称通过；六权威文件不变，全部60 OPEN五P0保持，TW-OPEN-0059 OPEN，transmission_impact=NONE，不终验。
+
+
+## 2026-12-02｜南阳堂替代载体完整查重回执
+
+基线 ace424912312c87bc64754b804cd136745e836c7，精确连续性46889307877 job143488761369 success。根库实际核EXT-ZIWEI-QUANSHU-NANYANGTANG-SCAN（vr-d既登记同URL）、EXT-NAJ-ZWDSQS-MING-1078787（馆目）；13ZZ分片ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82实际核EXT-TIANWEN-13ZZ-NAJ-NANYANGTANG-IIIF-CANVASES。复用不重复计数，新阅读器/转录仍是同物件候选入口，未取76–77原页，暂停反复访问。
+
+```json
+{
+  "query_id": "15FF-R11-nanyang-fubi-changqu-alternate-carrier-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "b5e09749d028ec6d2c942d5d930dbaf458b637e1",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 2,
+  "per_term_matching_files": {
+    "1078787": 1,
+    "4468520": 2,
+    "nanyang-ming-seven-volumes-20261112": 0,
+    "changxianyi.com/guji/ziwei": 0,
+    "chenshupaipan.com/books/1/3206.html": 0,
+    "vr-d.com/pdf-file": 1,
+    "紫微斗數全書_七卷_明代南阳堂刊本": 0,
+    "子060-0001": 1,
+    "sndmp.com/classics/facsimile/quanshu/book-1/0076.jpg": 0
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "vr-d.com/pdf-file",
+        "4468520",
+        "子060-0001",
+        "1078787"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-SOURCE-SHARD-R1.json",
+      "blob_sha": "ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82",
+      "terms": [
+        "4468520"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
