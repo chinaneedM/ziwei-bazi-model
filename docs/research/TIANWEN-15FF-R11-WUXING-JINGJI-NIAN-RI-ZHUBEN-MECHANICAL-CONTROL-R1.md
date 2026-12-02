@@ -81,3 +81,195 @@
 - [2025校订凡例](https://www.xingmao.co/blog/posts/%E6%9D%8E%E9%8F%98%E6%BF%A4%EF%BD%9C%E3%80%8A%E5%85%AB%E7%A8%AE%E4%BA%94%E8%A1%8C%E7%B2%BE%E7%B4%80%E7%AE%8B%E8%A8%82%E2%80%A7%E5%87%A1%E4%BE%8B%E3%80%8B) l128–143列八组版本及刻板/母本关系假说：日本所谓宋刊再刊、延世/奎章阁、韩国国学本、张氏钞本、明钞本、海虞钞本、九行本、湘藏本。只作为公开现代编辑的版本定位线索，未购买或读取付费书，不将其母本关系升级为证实传承。该凡例对韩国行款的概括与馆目11/10行不能直接归并；须以具体原叶计行及版框比较。日本所谓宋刊再刊尚无第一方馆号、目标叶或实际刊刻年代。
 
 NEXT：按实际新发现的物件号、书名、既有来源ID可能拼写发起第二组精确查重，领取后逐项读命中内容；可复用原来已登记的作品及物件。原页路线受限时转其他免费可达数字替身及早期目录/术式证据，不重复失败请求、不付费。本文不修改权威六文件，不准入新来源、升级原字或师承、不修改算法、不关闭任何风险。保持state1.1621.0、1617来源/311片、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED；不终验。
+
+## 2026-12-02｜第二轮查重、既有原叶恢复与奎章阁残本（前向追加）
+
+基线 825918cca5d4292d0a7fa7b3c65234e32123da47 / tree f37a327d4249ccad69c7f71df93d69c97b872ed1，[精确连续性run46864739366](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46864739366) job143402993388，实际读取请求及日志并核对request/manifest blob。312文件1617条，24词17命中文件，无截断。17个实际分片/根JSON均已打开，主要相关记录与泛五行或传承问题文字命中分开。
+
+```json
+{
+  "query_id": "15FF-R11-wuxing-jingji-edition-identity-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-HE-YUYUE-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "2963f39af3cc0e2038c74eac90aefb3cce56ff9d",
+  "registry_manifest_blob_sha": "0203b469cebfa4ff58fea8958893a667b3c372e5",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 312,
+  "records": 1617,
+  "matching_files": 17,
+  "per_term_matching_files": {
+    "114408": 0,
+    "209348": 0,
+    "209456": 1,
+    "21785735": 0,
+    "五行精紀": 5,
+    "五行精纪": 3,
+    "五行精紀": 0,
+    "五行精記": 2,
+    "WUXING": 12,
+    "WU-XING": 0,
+    "Wuxing Jingji": 5,
+    "NGJ8922621209348": 0,
+    "411999013122": 2,
+    "NCL-06584": 0,
+    "CNTS-00047981911": 0,
+    "KOL000021672": 0,
+    "LIB_116678": 0,
+    "K3-437": 0,
+    "MF35-143": 0,
+    "恬裕齋": 0,
+    "小琅嬛福地": 0,
+    "延世本": 0,
+    "八種五行精紀": 0,
+    "宋刊本再刊本": 0
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "五行精纪",
+        "WUXING"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-13ZM-WUXING-JINGJI-SOURCE-SHARD-R1.json",
+      "blob_sha": "19733047cc76707ec1c62fc2022006ac46ce73d1",
+      "terms": [
+        "五行精紀",
+        "WUXING",
+        "209456"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-13ZU-JOSEON-ZIWEI-BAZI-SOURCE-SHARD-R1.json",
+      "blob_sha": "2e2f1d364b2d3239f9fb2ebf98385ed14f0faea4",
+      "terms": [
+        "五行精紀",
+        "五行精記",
+        "WUXING"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-14U-NATAL-HISTORY-SOURCE-SHARD-R1.json",
+      "blob_sha": "fcf7a30bedafed3e485be2ab3618207f9f305313",
+      "terms": [
+        "五行精纪",
+        "WUXING",
+        "411999013122"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-14Z-SEJO-1466-INSTITUTION-SOURCE-SHARD-R1.json",
+      "blob_sha": "a7d16d7206ab2824de62dccc2292c68a46d4f519",
+      "terms": [
+        "五行精紀"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15I-SONG-BREADTH-SECONDARY-SCHOLARSHIP-SOURCE-SHARD-R1.json",
+      "blob_sha": "eb40a0d6fc9608b0e0bdd896d18d2f4170e67247",
+      "terms": [
+        "Wuxing Jingji"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15BN-JOSEON-EXAM-FOLIOS-SOURCE-SHARD-R1.json",
+      "blob_sha": "e1e0acf12a22db3608dc7fefe8b47ed5f70edab4",
+      "terms": [
+        "五行精紀",
+        "五行精記",
+        "Wuxing Jingji"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15BV-ZIPING-MING-RETROSPECTIVE-SOURCE-SHARD-R1.json",
+      "blob_sha": "1a9dd466aa8e63bbbff34d2562ed0f2481f278fb",
+      "terms": [
+        "Wuxing Jingji"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15CG-WUXING-JINGJI-18-FOOD-SPIRIT-REFERENCE-STEM-SOURCE-SHARD-R1.json",
+      "blob_sha": "6d746a750ee5a4100a0f2d3ce13905ef3be0bf3f",
+      "terms": [
+        "五行精纪",
+        "WUXING",
+        "411999013122"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15CI-XINGMING-ZONGKUO-LIAO-GORYEO-AND-CATALOG-ORDER-SOURCE-SHARD-R1.json",
+      "blob_sha": "db1ef58ca039f4375a640396ef8dcc8bd604617e",
+      "terms": [
+        "Wuxing Jingji"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15CK-SONG-XIAOYUN-AND-MIZHAI-NATAL-EXAMPLES-SOURCE-SHARD-R1.json",
+      "blob_sha": "72f00b7e0c8f63c5e35aafaf293b82498575a91a",
+      "terms": [
+        "五行精紀",
+        "WUXING",
+        "Wuxing Jingji"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15CP-SONG-CHAO-BUZHI-WUXING-NAYIN-GUANGUI-SOURCE-SHARD-R1.json",
+      "blob_sha": "be7a26a30774f6860b1c00fc09cec176e9a75904",
+      "terms": [
+        "WUXING"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15CU-WUXING-DAYI-YOUNIAN-SOURCE-SHARD-R1.json",
+      "blob_sha": "06ad0517fc9be40c786cd36ace7d4c14e1add404",
+      "terms": [
+        "WUXING"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15CV-JAPAN-WUXING-DAYI-SOURCE-SHARD-R1.json",
+      "blob_sha": "b3b3caae930255fc63d814b1469a41a1198f8a89",
+      "terms": [
+        "WUXING"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R-UPSTREAM-ASTRAL-SOURCE-SHARD-R1.json",
+      "blob_sha": "83308161f783b939d5d7e1192f9b98fd69bde1ad",
+      "terms": [
+        "WUXING"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R6-UPSTREAM-VERSION-AND-NAVAGRAHA-SOURCE-SHARD-R1.json",
+      "blob_sha": "50ebb9bac1d83c6fb8b10d8ae27670e81d6c58d3",
+      "terms": [
+        "WUXING"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-SONG-ASTROLOGY-TRANSMISSION-SOURCE-SHARD-R1.json",
+      "blob_sha": "10756a3a867f51876591c74fe93f06cc9cafbe34",
+      "terms": [
+        "WUXING"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+### 既有证据恢复及更正（不增加原叶数量）
+
+- [13ZM既有版本核对](./TIANWEN-13ZM-WUXING-JINGJI-SONG-YUAN-CATALOG-AND-MANUSCRIPTS-R1.md)（blob066b1b961cd691551cf4293934dc9e1f47819b93）已比对2621与06584卷首、卷尾的书迹、印记和换行，判为同一底本页影组；06857为另一抄写见证。三者不得当三独立物件投票。前文仅依据本轮目录比较所留下的身份未知，以此已存核页证据更正；实物现藏及翻摄方向仍未裁。
+- [14U既有原叶记录](./TIANWEN-14U-NATAL-HISTORY-FOLIO-EVIDENCE-R1.json)（blob42e8a4a3507c0c04eed56cd317a7d2dacc2b3e8c）已经绑定2621第6册PDF 40–41与06857第4册PDF 96–97；两组PDF及列出的抽图SHA-256均在历史证据中。王氏注年本日主及甲子、乙亥、戊子、庚申例已核，2621首次庚字后缺一字，复见完整庚申；06857两次见庚申。原叶本轮没有重新取得或亲自核读，现为复用历史回执，不把本轮截图失败误报为项目从未取得原叶。既有EXT-TIANWEN-13ZM-NLC2621-WUXING-JINGJI-V33、EXT-TIANWEN-14U-NLC-06857-WUXING-JINGJI-J32不重录。
+- [15CG食神对照](./TIANWEN-15CG-WUXING-JINGJI-18-FOOD-SPIRIT-REFERENCE-STEM-R1.md)（blob3249d42d037983c14cb28b5106f13e92fd26e308）已在两抄本卷18核读三个例：韩魏公戊年取庚、秦太师庚年取壬、陈朝议辛年取癸；若改日干，三个例所求食神均不见明干。这里是年干参照，不是卷32年柱纳音参照；日干起时干与年干取食神可以并行。保留卷10主本倒置及卷32五音/五行题名未裁，不能以14U局部原叶覆盖所有段落或古法全系统。
+- 根登记册已有卷23、28、33的局部受读；13ZM宋元书目、13ZU朝鲜考试与高丽大学残本、15BN考试原叶、15CK小运、15CI菉竹堂目录均复用，不计新来源。其他泛词命中包括《五行大义》、晁补之、研究问题字段，不当本书同物件。朝鲜1430书目与具体藏本传承仍分层。
+
+### 新候选：奎章阁GC01822_00
+
+本轮实际读取[首尔大学奎章阁原文检索](https://kyudb.snu.ac.kr/book/view.do?book_cd=GC01822_00) l223–270：奎中1822-v.1-5，木板本28卷5册残本，刊地/刊者/刊年未详；半叶11行20字，版框21.2×14.9厘米，书高31.4×20.8厘米；目录记岳珂序、弘文馆及帝室图书之章，缩微M/F05-16-12-E。馆目明确缺卷29–34，故它不能用于此次卷32王注原叶补证，可作为卷10及18未来核查候选。馆目署寥中(宋)，与[藏书阁LIB_116678](https://jsg.aks.ac.kr/dir/view?dataId=LIB_116678) l53–65的廖中(明)、34卷6册10行20字不同；后者与[藏书阁同物件另一条目](https://jsg.aks.ac.kr/dir/view?dataId=JSG_K3-437)须合并物件，不按网址加票。前者只核馆目，尚未读缩微影像；不提交复制申请，不推断刊年、刻板关系或实际考试用本。与高丽大学740556乙亥字残本暂分记录；同版关系待原叶。日本所称宋刊再刊本在公开出版凡例与[2014版书目信息](https://books.google.com/books?id=iw4WjwEACAAJ)仍只是现代编辑报告，未找到具体馆号。未购买资料。
+
+NEXT：新馆号和异体词小范围全库查询，仅为上述真正新增定位及现代书目候选；已登记原叶不再重复获取，优先整合既有证据和新增可核馆目，暂不深入失败的PDF路线。无权威六文件修改，无新来源、原字升级或风险关闭；state1.1621.0、1617来源311片、60 OPEN五P0、222/222、819/581、core CLOSED保持。
