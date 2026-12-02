@@ -11,3 +11,7 @@
 本轮重新打开[朱松四库卷10](https://zh.wikisource.org/zh-hant/韋齋集_(四庫全書本)/卷10) l119–120、[CiNii BA66434286](https://ci.nii.ac.jp/ncid/BA66434286) l251–280、[台北06580](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=e9a18d58e12744db9ac263855fce6c9dfDcyODA30.8qp6rMEEKiogz5s9l10I88eue3v18YFnDjfUK7Qni4s_&page=) l35–59、[06581](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=64c811779a634038b8d1c738fd1a0ad3fDcyODA40.Z8xXhrBTO_tD4iUtOc0r8D_Jb8QTTyuS5TxEdnYs_aA_&page=) l43–61，以及[国图四家注卷一数字受读](https://www.shidianguji.com/zh/book/NGJ892411999013121121839/chapter/1lmyhwp2ee6ti)，精确find年本日主与胎月主段（本轮短版页面l52–53，之前长版l394–439）；文本同一数字入口存在行号动态差异，应以篇名与原句定位而非硬绑定行号。另北京两册定位搜索结果明确同母物件411999013121。前轮p58–61有限影印目验仍保存在13ZX研究记录，未取得字节哈希，本批不授予物理字形权威，也不把四页当四来源。
 
 六项候选：2受读、4书目/物件定位；按现有通用准入器支持等级准备，暂不登记manifest，不改状态及图谱，不将它们计为六个独立古本。06580元刊字段与元末明初版式鉴定保留并列，06581仅影钞元本；四家注年本日主与胎月主生月本不可合并。前轮所有未决及P0保持。新合并查询覆盖六条候选及版本异名；须精确CI领取、逐一消歧，再走现有固定五文件原子准入预检。NEXT：完成实际正式入库，后转独立早期紫微文本与宋元日主原叶，避免反复积累未经准入的相同候选。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six scoped Weizhai and Luoluzi records (two received texts and four bibliography/holding locators); 1613 sources/310 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, direct lineage, or final acceptance.
