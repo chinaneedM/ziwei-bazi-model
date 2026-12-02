@@ -76,6 +76,8 @@ jobs:
             ref: 7e0b305ecc44129ec6e6643389fd5b44945c1fbd
           - case: mingshuzhaodan
             ref: 871f259b50cd1997649fac26f38cbae8d9c58a97
+          - case: xingshiyinyuan
+            ref: be2797a82af7f31003171194b03697001613a69c
     steps:
       - uses: actions/checkout@v4
         with:
@@ -103,96 +105,3 @@ jobs:
 
 
 
-  pending-xingshiyinyuan-preflight:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python -m pip install -e .
-      - run: python scripts/prepare-tianwen-r11-bounded-source-admission.py --case xingshiyinyuan
-      - run: test -z "$(git status --porcelain --untracked-files=no)"
-
-  publish-xingshiyinyuan:
-    if: >-
-      github.event_name == 'push' &&
-      github.ref == 'refs/heads/agent/fusion-chart-core-r1-20260822' &&
-      github.event.head_commit.message == 'ops(tianwen): publish pinned R11 Xingshi Yinyuan five-source bounded admission'
-    needs: [historical-replay, pending-xingshiyinyuan-preflight]
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    concurrency:
-      group: tianwen-r11-xingshiyinyuan-publication
-      cancel-in-progress: false
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.sha }}
-          fetch-depth: 2
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python -m pip install -e .
-      - name: Compare exact preflight blobs and commit only five permitted paths
-        run: |
-          set -euo pipefail
-          python - <<'PY'
-          import os, runpy, subprocess
-          from pathlib import Path
-          def git(*args):
-              return subprocess.check_output(["git", *args], text=True).strip()
-          head = git("rev-parse", "HEAD")
-          assert head == os.environ["GITHUB_SHA"]
-          assert git("rev-parse", "HEAD^") == "be2797a82af7f31003171194b03697001613a69c"
-          assert git("diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD") == ".github/workflows/verify-tianwen-r11-bounded-admission-replay.yml"
-          assert git("rev-parse", "HEAD:scripts/prepare-tianwen-r11-bounded-source-admission.py") == "796d2e8d5a7707fc7a83770ede4b050a0c7774d0"
-          assert git("rev-parse", "HEAD:docs/operations/TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1.json") == "13bc6961d3b85bc88f2b811bf4849bb033d49646"
-          assert git("ls-remote", "origin", "refs/heads/agent/fusion-chart-core-r1-20260822").split()[0] == head
-          expected = {"docs/PROJECT-CURRENT-STATE-R1.json":"ca31f3591e290d371cb3799d329f6f59439f7592","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json":"67958b394cdc6d58f08a4d6c276f6c48e78f93dc","docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json":"dff93cea9fb735e8369c8d2b32ca9cc028b51ce0","docs/PROJECT-RECOVERY-VIEW-R2.json":"149b140ec419dae1bd640f556226633fe0621142","docs/research/TIANWEN-15FF-R11-XINGSHI-YINYUAN-J61-EIGHTEEN-STAR-REPLAY-R1.md":"8049b4be86c7ad1466b47afc73ce236ad9869be6"}
-          helper = runpy.run_path("scripts/prepare-tianwen-r11-bounded-source-admission.py")
-          repl = helper["prepare"](Path.cwd(), helper["load_case"]("xingshiyinyuan"))
-          assert set(repl) == set(expected) and helper["candidate_blobs"](Path.cwd(), repl) == expected
-          for path, raw in repl.items():
-              Path(path).write_bytes(raw)
-          subprocess.run(["git", "add", "--", *sorted(expected)], check=True)
-          assert set(git("diff", "--cached", "--name-only").splitlines()) == set(expected)
-          print("R11_XINGSHIYINYUAN_EXACT_PREFLIGHT_BLOBS_MATCH=5")
-          PY
-          git diff --cached --check
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "docs(tianwen): admit five scoped Xingshi Yinyuan edition records"
-      - name: Verify local candidate and existing historical gates
-        run: |
-          set -euo pipefail
-          python scripts/verify-fusion-chart-product-r1.py
-          python scripts/verify-fusion-chart-capability-performance-r1.py
-          python scripts/verify-fusion-chart-historical-provenance-audit-r1.py
-          python scripts/verify-project-continuity-state-r1.py
-          python scripts/verify-historical-source-registry-extensions-r1.py
-          python scripts/verify-research-omission-risk-ledger-r1.py --check-parent
-          python scripts/project-context-r2.py verify
-          python scripts/project-context-r2.py request
-          python scripts/verify-g893-cross-ledger-live-stage-12xw.py
-          python scripts/verify-ncl03130-solar-d4-d30-prefix-geometry-13eh.py
-          python -m unittest discover -s tests -p 'test_research_omission_risk_ledger_r1.py' -v
-          python -m unittest discover -s tests -p 'test_project_context_r2.py' -v
-          test -z "$(git status --porcelain)"
-      - name: Publish exact tested transaction without force
-        run: |
-          set -euo pipefail
-          parent="$(git rev-parse HEAD^)"
-          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
-          test "$actual" = "$parent"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
-          expected="$(git rev-parse HEAD)"
-          actual="$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | awk '{print $1}')"
-          test "$actual" = "$expected"
-          echo "R11_XINGSHIYINYUAN_PUBLISHED_AND_VERIFIED_HEAD=$expected"
