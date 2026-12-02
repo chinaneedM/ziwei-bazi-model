@@ -273,3 +273,37 @@ NEXT：按实际新发现的物件号、书名、既有来源ID可能拼写发�
 本轮实际读取[首尔大学奎章阁原文检索](https://kyudb.snu.ac.kr/book/view.do?book_cd=GC01822_00) l223–270：奎中1822-v.1-5，木板本28卷5册残本，刊地/刊者/刊年未详；半叶11行20字，版框21.2×14.9厘米，书高31.4×20.8厘米；目录记岳珂序、弘文馆及帝室图书之章，缩微M/F05-16-12-E。馆目明确缺卷29–34，故它不能用于此次卷32王注原叶补证，可作为卷10及18未来核查候选。馆目署寥中(宋)，与[藏书阁LIB_116678](https://jsg.aks.ac.kr/dir/view?dataId=LIB_116678) l53–65的廖中(明)、34卷6册10行20字不同；后者与[藏书阁同物件另一条目](https://jsg.aks.ac.kr/dir/view?dataId=JSG_K3-437)须合并物件，不按网址加票。前者只核馆目，尚未读缩微影像；不提交复制申请，不推断刊年、刻板关系或实际考试用本。与高丽大学740556乙亥字残本暂分记录；同版关系待原叶。日本所称宋刊再刊本在公开出版凡例与[2014版书目信息](https://books.google.com/books?id=iw4WjwEACAAJ)仍只是现代编辑报告，未找到具体馆号。未购买资料。
 
 NEXT：新馆号和异体词小范围全库查询，仅为上述真正新增定位及现代书目候选；已登记原叶不再重复获取，优先整合既有证据和新增可核馆目，暂不深入失败的PDF路线。无权威六文件修改，无新来源、原字升级或风险关闭；state1.1621.0、1617来源311片、60 OPEN五P0、222/222、819/581、core CLOSED保持。
+
+## 2026-12-02｜第三轮查重回执与四项候选准入预检
+
+精确基线 fec6443c9f5f88e630001d3ecfbf8cd3a539e40b / tree cff91bd92c153d2094666f6cf7e6bf0d8d92c02f；[连续性run46865790241](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46865790241) job143406686608。实际日志核对request及manifest；312文件1617条、10词零字面命中、无截断。既有第二轮17命中文件均已经复核，保留2621/06584同页影组及06857独立抄写组。
+
+```json
+{
+  "query_id": "15FF-R11-wuxing-jingji-kyujanggak-holding-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-HE-YUYUE-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "d2492273bfdfe3c30ee994d6dfe88490af54d8f5",
+  "registry_manifest_blob_sha": "0203b469cebfa4ff58fea8958893a667b3c372e5",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 312,
+  "records": 1617,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "GC01822_00": 0,
+    "奎中1822": 0,
+    "05-16-12-E": 0,
+    "JSG_K3-437": 0,
+    "iw4WjwEACAAJ": 0,
+    "精校宋本五行精紀": 0,
+    "李鏘濤": 0,
+    "李锵涛": 0,
+    "莊圓": 0,
+    "庄圆": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+
+本轮再次实访奎章阁GC01822_00 l223–269、藏书阁LIB_116678 l29–65、Commons CNTS-00047981911第1册l123–153及出版社2025-05-29凡例l125–143。韩国国图官方详细入口21785735不可访问，故第三条仅按馆目镜像准入。现代凡例只作为编辑报告，不升格母本关系；奎章阁缺29–34，不能验证卷32。与已登记高丽大学740556的不同馆号及残存范围分开；不同持有者不等于独立文本。候选四条见[TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json](./TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json)。仅候选准备与只读预检，不宣告正式入库。原来的全部史料风险及五P0保留；优先下一单元转独立早期紫微实际术式，避免继续单书过度深入。
