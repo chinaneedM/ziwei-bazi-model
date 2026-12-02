@@ -84,3 +84,45 @@ p125木星表格巨蟹13;10与脚注100给出的区间93;20—106;40、均值100
 [Yano 1997, 明譯天文書校本](https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1997.pdf#page=297) 提取印页268、l8837–8844，1.14.1七曜度按日月土木火金水为19/3/21/15/28/27/15；与Mak表所列Dorotheus 7/7名义数一致。还有计都阴阳宫3、罗睺人马宫3；1.14.2及插段区分旺宫、极旺度、有效范围与对宫无力。实际请求截图零基296及PDF直开均失败，本轮只得现代校本提取，另用Mak p143并列文字及p125表核对，不称独立古页。Mak §II.2.5 将此作品与约1383年的译书工程及Kūshyār的Madkhal相联，并保留阿拉伯语/中古波斯语底本不确定性。这条后出伊斯兰星占翻译线提供比单纯七曜宫名更强的机制对照，仍不能证明与早期聿斯是同一译本或直接传递给十四主星。
 
 NEXT：复用13ZW而非重复登记Mak；新候选Yano 1997具体载体、卷7章ID及Kūshyār原校本须查全库，优先校本目标原页或正式有限准入。未获中国古籍原叶；TW-OPEN-0059及全部60 OPEN五P0保留，六权威对象不变，无新增来源、图谱边、算法变更，transmission_impact=NONE，不终验。
+
+
+## 2026-12-02｜聿斯旺度、明译校本全库查询回执
+
+基线 2db6223676e1fbddb3c7aa5999e25c6a31e0f47b / tree 976655300b603af53c2a247c4fc4b33b6d379c59，[连续性46884470289](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46884470289) job143471835236 success；唯一命中分片13ZW实际读取blob 35ba14024d22fd90c948bb5daf37c4dbc2710773，EXT-TIANWEN-13ZW-MAK-2014的同一PDF已登记，复用而不新增。其余字面零命中非同本异名绝对排除。
+```json
+{
+  "query_id": "15FF-R11-yusi-exaltation-emendation-mingyi-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "31f6992d698fab5515420d7c37d52f0d882acdf8",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "Yano_1997.pdf": 0,
+    "明譯天文書": 0,
+    "明译天文书": 0,
+    "Mingyi tianwen shu": 0,
+    "1m1qpugc4h9uj": 0,
+    "Kūshyār": 0,
+    "Kushyar": 0,
+    "Kusyar": 0,
+    "Madkhal": 0,
+    "SCIAMVS_15_105-169_Mak": 1,
+    "雙女辰星二五中": 0,
+    "双女辰星二五中": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-13ZW-TANG-SONG-NATAL-SOURCE-SHARD-R1.json",
+      "blob_sha": "35ba14024d22fd90c948bb5daf37c4dbc2710773",
+      "terms": [
+        "SCIAMVS_15_105-169_Mak"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
