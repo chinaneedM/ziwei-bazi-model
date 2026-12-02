@@ -137,3 +137,54 @@ job143444323249，原始请求及manifest blob见回执。已实读唯一根库�
 - [1971国译书目4Pp](https://db.mkstudy.com/opendatabase/itkc/transbook/4Pp/) l63–90：车天辂著、양대연译、1971、ITKC_BT_1313A链接；书目明确提示链接版次可能不同，点击跳转不可访问。先前私人转录网页实际打开，find紫微數、康節、徐敬德及韩文人名均未命中；原摘要差异仍是未核候选，不作正文缺失裁决。
 
 结论：后出轶事的传本路径更明确；不能升格为16世纪实物或邵雍/陈抟著作权证据。独立于1430考试及乙亥字本，实际安星方法仍未知。下一步从奎3654卷五或1914684卷五目录定位到确切目标影像；新候选查询词GK03654_00、奎3654、1914684、BN11636352、ITKC_BT_1313A、db.mkstudy.com/opendatabase/itkc/transbook/4Pp、山說林草稿、五山説林草藁。当前不新计来源或图谱关系，不改变六权威对象、不改算法、所有未决保持，transmission_impact=NONE，不终验。
+
+
+## 2026-12-02｜2012学年度／2013年学位论文实页校核及荷齋日記目标定位
+
+基线 df5b6288146b9378f3bd802a308987e2d75eb58b / tree 8a460f133417ba5f850a6fb6a03214fb545644f8，[精确HEAD连续性46878782849](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46878782849) success，job143451951763；20 success / 1 in_progress。R2既有六权威绑定不变，state1.1624.0、1630来源/314分片、222/222、819/581、60 OPEN五P0、core CLOSED。
+
+### 已领取查重回执
+
+```json
+{
+  "query_id": "15FF-R11-joseon-osan-manuscript-and-print-locators-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "83e21006d46ec5d69f18e5e982038719815de9da",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "987714": 0,
+    "1914684": 0,
+    "GK03654_00": 0,
+    "奎3654": 0,
+    "BN11636352": 0,
+    "ITKC_BT_1313A": 0,
+    "db.mkstudy.com/opendatabase/itkc/transbook/4Pp": 0,
+    "山說林草稿": 0,
+    "五山説林草藁": 0,
+    "朝鮮古書刊行會": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+
+上一轮十个馆号/版本词全量字面查重零命中，不等于所有候选相互独立；不覆盖本轮新词。
+
+### 前向勘误及实际页图证据
+
+前两节曾将相关论文称为2008研究索引，现有实际页图足以纠正**论文身份和日期**，保留旧记录供审计。[公开论文PDF](https://files-scs.pstatic.net/2025/09/25/WxS4FR5Fwy/%EC%A1%B0%EC%84%A0%EC%8B%9C%EB%8C%80%20%EC%9D%8C%EC%96%91%EA%B3%BC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC.pdf) 实际截图零基1为2012學年度、圓光大學校大學院、韓國文化學科、李洙銅，题为朝鲜时代阴阳科研究；[RISS学位目录78b23922eb2fdd3affe0bdc3ef48d419](https://m.riss.kr/search/detail/DetailView.do?control_no=78b23922eb2fdd3affe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09) l88–119明确2013年2月博士学位、2013年出版。2012学年度与2013年授位分开；不得继续沿用2008检索日期。截图零基0为CC BY-NC-ND 2.0 KR许可页，本次不上传论文图像或整份文件。实际截图零基192、印174，脚注233确有五山說林草藁所引“康節所著紫微數”，而成均馆[汇辑](https://ygc.skku.edu/ygc/sub.do?dataid=H_bgh_KJM_0210_0020_0010) l420写作康節《紫微數》。此为两个现代受读层的明确异文，不是两个独立古本或对真实作者的裁决；论文脚注未给具体抄本号/叶次，不能解决古本原字。论文只引阅读片段，汇辑继续载弟崇德问数及焚书，不得从论文截引推断该书无其余情节。论文正文推论徐氏接近此学，不等于可证其实施排盘。
+
+### 1898民间抄录线索及卷册分层
+
+同一论文印174脚注234明确指荷齋日記5、戊戌年(1898)七月三日，正文称抄录陈希夷名下算命紫微數；作者名正文作池主植，应保留为论文表记，按[韩国国立文化遗产研究院2017调查条733](https://portal.nrich.go.kr/kor/diaryUsrView.do?idx=733&menuIdx=1035) l452–483的明确身份池圭植（1851~?）规范索引，不以论文人名异文制造第二人物。馆目称1891–1911、9件、奎章阁藏。其调查资料许可KOGL第4型，未上传原图。
+
+[奎章阁GR33289_00](https://kyudb.snu.ac.kr/book/view.do?book_cd=GR33289_00&mid=GDS&target=master) 检索回显第5册1896九月至1898十月，包含目标日期；直接open/find不可访问，故暂列具体原册目录定位候选，不声称实读原页。[韩国国家记录院](https://www.archives.go.kr/next/newsearch/showDetailPopup.do?rc_code=1310377&rc_rfile_no=201003413391&rc_ritem_no=&sitePage=) 目录回显2008年国译荷齋日記第4卷、1896.9–1898.10、CM00055930；区分原第5册和现代国译第4卷，不能因卷数不一断为两个古物件。七月三日保留传统日期，未做公历换算。未经原日记目标叶核验，不认定实际抄录内容、书版、排星、流派或广泛流行程度。论文引文是一项明确待复核线索，不计新增独立古代见证。与1430取才、1644推步、1659文人交谈及徐氏阅读轶事各自分层。
+
+[Poetry Talks B013](https://poetrytalks.org/B013) l38–52载五山說林二卷、奎章阁抄本、大東野乘收145条、该项目选33条；实际页面仅显示前15条索引，find紫微/徐敬德均未命中，不作全书缺文证据。此仅现代选本定位控制，非全文或原叶。本轮仍未取得五山草藁原册目标页。
+
+NEXT：领取本次论文身份及荷齋日記词组查重，若可获得原册第五册目标叶或现代国译第四卷相应脱草再核原文；五山原叶保留为未决，不无效反复同一阻塞入口。转回独立早期紫微实际安星术式与宋元日主参照。新候选未正式准入，不改六权威输入，不新增直接传承边、不改排盘，全部60未决五P0保持，transmission_impact=NONE，不终验。
