@@ -14,3 +14,7 @@
 三种证据相互补充：1859题署分列著注、1883俞樾自述不知其人、1925后出刊本仍保存署名。现代2011编辑认为岳庆山樵、何汝檉同人并推定凤尾氏为别号。前者不足以否定同一人化名，后者不足以证明。保留各身份，不以牙牌占术推广为斗数算法关系或预测效验。此单元只解决身份史料定位，非新增占术研发。
 
 四候选（1受读+3馆目）待统一全库查重及限域准入；不新增正式来源、节点、边或算法。全部60未决五P0及0012维持；下一轮领取查重，按现有只读预检批次有限入库后回归早期斗数原页、宋元日主机制，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped He Rucheng and Yu Yue attribution/reception records (one received text and three holding catalogues); 1617 sources/311 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no identity merger, original glyph, direct lineage or final acceptance.
