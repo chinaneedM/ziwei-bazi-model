@@ -78,3 +78,62 @@
 - [另一电子受读](https://leeza.tistory.com/46015?category=841342)检索摘要含“康節所著紫微數”，机构汇辑读“康節《紫微數》”，该差别仅为候选异文；本次未打开完整私人转录，不能判早期原字。2008论文PDF仅检索结果页193/印174，未实际打开或截图，因此不作为论文全文阅读。优先原书《大東野乘》卷内目标叶、具体馆藏及引文上下文，查明署名差异，不继续累加现代转引。
 
 **证据边界：** 这条阅读轶事与1430取才、1644实录推步及1659私人交谈等已经登记的传播节点各有不同作用域；不能从它们构造直接师承或实际起星算法。2021韩国国图乙亥字解题本轮只重新检索，仍复用14U/15AV原登记，不重复加票。下一步按精确机构汇辑ID、五山题名、徐敬德/崇德与大东野乘版本进行全库查重，若可取得独立旧版目标叶再比较；同时保留独立早期紫微实际术式主线。未得原页、未增正式来源、无图谱边、不修改排盘、全部60未决及五P0保留，不终验。
+
+
+## 2026-12-02｜五山草藁抄本及刊本定位、全库查重回执
+
+基线 72162383945147a90a9268f8d1fdeb3fd1eb61b3 / tree 3397fdfb03ea5b59963285d857e71a7d753469ea；[精确HEAD连续性46876596451](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46876596451) success，R2六权威绑定6/6；首次检查21项Actions中20成功、clean-training-system运行中。state1.1624.0，1630来源/314分片，222/222，819/581，60 OPEN含五P0，core CLOSED。
+
+### 已领取的真实查重回执
+
+job143444323249，原始请求及manifest blob见回执。已实读唯一根库命中：EXT-SHIM-SUGYEONG-GYEONHANJAPROK-CALENDAR-TYPE-LOSS-RECOVERY-TRANSCRIPTION，沈守慶《遣閑雜錄》的战争历器损失及铸字回收证据，因传于大東野乘命中；并非车天辂目标轶事，不能作为独立阅读事件票。该轮字面检索不含下列新取得馆号，未宣称新馆号查重完成。
+
+```json
+{
+  "query_id": "15FF-R11-joseon-seo-gyeongdeok-osan-seollim-reading-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "99c48c86d307dc305442d409c4ff9a598bb7f168",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "H_bgh_KJM_0210_0020_0010": 0,
+    "E0038309": 0,
+    "五山說林": 0,
+    "五山说林": 0,
+    "五山說林草藁": 0,
+    "徐敬德": 0,
+    "崇德": 0,
+    "車天輅": 0,
+    "车天辂": 0,
+    "大東野乘": 1,
+    "大东野乘": 0,
+    "오산설림초고": 0,
+    "leeza.tistory.com/46015": 0,
+    "GR35590_00": 0,
+    "古貴819.52-Se61s": 0,
+    "康節所著紫微數": 0
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "大東野乘"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+### 新取得的限定版本定位（尚未正式准入）
+
+- [首尔大学奎章阁GK03654_00](https://kyudb.snu.ac.kr/book/view.do?book_cd=GK03654_00) l247–269：奎3654-v.1-72，编者未详，笔写本72卷72册，目录判断17世纪前半（仁祖1623–1649）以后，桂蒼山房版心、杨山世家赵秉稷藏书印；卷5目录记山說林草稿（按显示保留缺“五”候选，不作古本原字裁决）。半叶10行20字，部分有张次。目录身份不同于徐敬德生时及车氏自稿；未取得卷五目标原叶。
+- [NDL次世代数字图书馆1914684](https://lab.ndl.go.jp/dl/book/1914684?page=5) 搜索结果列卷五入口0269.jp2；直接open无可读行，仅作导航候选，非命中文字所在图号。[同一数字物件Commons第3部分目录](https://commons.wikimedia.org/wiki/File:NDL1914684_%E6%9C%9D%E9%AE%AE%E7%BE%A4%E6%9B%B8%E5%A4%A7%E7%B3%BB_-_%28%E6%AD%A3%2924%E8%BC%AF%E7%B6%9A24%E8%BC%AF%E7%B6%9A%E3%80%8524%E8%BC%AF%E5%88%A5%E9%9B%867%E8%BC%AF_%E3%80%94%E6%AD%A3_%E7%AC%AC3%E3%80%95_part3.pdf) 搜索结果明列正第3辑大東野乗第1卷5五山説林草藁车天辂撰；未实际读该PDF或目标影像，分part不增物理票。[CiNii BN11636352](https://ci.nii.ac.jp/ncid/BN11636352?l=en) 1909–1911朝鮮古書刊行會刊，第一册卷1–5、第二册卷6–10。另实际打开[NDL987714](https://ndlsearch.ndl.go.jp/books/R100000039-I987714) l51–67，目录起卷六，故不以该数字对象为卷五目标载体。
+- [1971国译书目4Pp](https://db.mkstudy.com/opendatabase/itkc/transbook/4Pp/) l63–90：车天辂著、양대연译、1971、ITKC_BT_1313A链接；书目明确提示链接版次可能不同，点击跳转不可访问。先前私人转录网页实际打开，find紫微數、康節、徐敬德及韩文人名均未命中；原摘要差异仍是未核候选，不作正文缺失裁决。
+
+结论：后出轶事的传本路径更明确；不能升格为16世纪实物或邵雍/陈抟著作权证据。独立于1430考试及乙亥字本，实际安星方法仍未知。下一步从奎3654卷五或1914684卷五目录定位到确切目标影像；新候选查询词GK03654_00、奎3654、1914684、BN11636352、ITKC_BT_1313A、db.mkstudy.com/opendatabase/itkc/transbook/4Pp、山說林草稿、五山説林草藁。当前不新计来源或图谱关系，不改变六权威对象、不改算法、所有未决保持，transmission_impact=NONE，不终验。
