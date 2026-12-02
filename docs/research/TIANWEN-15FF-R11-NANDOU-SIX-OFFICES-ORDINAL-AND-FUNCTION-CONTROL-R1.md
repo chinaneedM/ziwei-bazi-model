@@ -17,3 +17,38 @@
 [开元占经卷61](https://www.shidianguji.com/book/SK1586/chapter/1kg3n86pw58v6) 与[四库卷061电子受读](https://zh.wikisource.org/wiki/唐開元占經_(四庫全書本)/卷061) 复用12h的北官候引文，南斗别名、二星组、天府廷/天相/天梁及爵禄寿命语境，不能与六司一星一名、紫微单星的落宫算法混同。此处不是新增唐代实物。当前明确三层：天文星官的二星组/别名；仪轨六司的六符、职司及序号；斗数六星斗属及另行排盘的紫微系/天府系。证据能支持具体词汇及职司联系、结构变换的研究候选，尚无直接中介传本或完整算法转换证据。所选读本的机械差异不涉及预测有效性。
 
 NEXT：优先核南北斗职司与十四主星的原刻段落、北斗辅弼与昌曲实际起法及更早具纪年中间载体；避免重复13c计数和13b故宫目标图。新查询先核道藏11-350实际载体与已有来源是否重复，再决定限定准入；未领取前不声称全库查重通过。正式来源/图谱/风险/算法均不变，未关闭TW-OPEN-0059，全部60 OPEN五P0保留，transmission_impact=NONE，不终验。
+
+
+## 2026-12-02｜南斗六司完整查重回执
+
+基线 30799506731a902350ca642b4131fe82b6f665c1，连续性46887609300 job143482791797 success。12词零字面命中，不能据此认定所有书目异名/影印物件均独立。新载体尚待限域准入。
+
+```json
+{
+  "query_id": "15FF-R11-nandou-six-offices-ordinal-function-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "011ccef0157b08f5db458bc7c4b8b0a4ae9364f9",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "11-350.pdf": 0,
+    "11-352": 0,
+    "中書000059": 0,
+    "王道化": 0,
+    "南斗六司": 0,
+    "南斗六星": 0,
+    "太上說南斗六司延壽度人妙經": 0,
+    "太上説南斗六司延壽度人妙經": 0,
+    "7710364893832052774": 0,
+    "DZ0624_2": 0,
+    "1kg3n86pw58v6": 0,
+    "天樞度厄": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
