@@ -1,0 +1,7 @@
+# 15FF-R11 朱松及四家注六项有限准入发布回执与权限退役（2026-12-02）
+
+只读预检 run46816407156 job143239010492：27/27 success（26历史回放+本批预检），63风险及18 R2专项通过。正式发布 run46816909518 job143241223318：28/28 success；R11_WEIZHAILUOLUZI_EXACT_PREFLIGHT_BLOBS_MATCH=5；63风险及18 R2专项通过；实际非force推送 R11_WEIZHAILUOLUZI_PUBLISHED_AND_VERIFIED_HEAD=b29fd05e448fe94400187b194d581543348c26a9，父f9af64db36c02859661c9a0db24bae3bdbcd41ad，tree 8b3490595c9727199ce6b0c92ad5dbb8279cef9f。本轮API直接读远端HEAD及五个blob，对比预检5/5、六权威树绑定6/6。bot正式HEAD独立Actions为0条，不能宣称该HEAD另外运行全部CI。旧query因checkpoint推进返回预期STALE_CHECKPOINT，不是失败。
+
+正式state1.1620.0，1613来源（647根+966扩展）310片、Matrix222/222、graph819/581、60未决五P0、core CLOSED。两项受读、四项书目/物件定位，非六件独立古本；未裁影印原字、四家注题署、直接抄传关系或最初术式年代。
+
+本轮仅修改准入配置和历史回放workflow并新增本回执，保存五expected_blobs，删除已消费pending及publish job，恢复全只读历史回放27案。历史回放固定预检基线3c47e6967a6073e7df67b5581dc7e40c05584590。不重放已消费写入权限，六权威输入不变。退役HEAD独立CI仍待实际验收。NEXT：恢复早期紫微斗数及宋元日主史料双线，优先核独立古籍原页，全部未决及P0保留，不终验。
