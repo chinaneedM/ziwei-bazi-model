@@ -188,3 +188,68 @@ job143444323249，原始请求及manifest blob见回执。已实读唯一根库�
 [Poetry Talks B013](https://poetrytalks.org/B013) l38–52载五山說林二卷、奎章阁抄本、大東野乘收145条、该项目选33条；实际页面仅显示前15条索引，find紫微/徐敬德均未命中，不作全书缺文证据。此仅现代选本定位控制，非全文或原叶。本轮仍未取得五山草藁原册目标页。
 
 NEXT：领取本次论文身份及荷齋日記词组查重，若可获得原册第五册目标叶或现代国译第四卷相应脱草再核原文；五山原叶保留为未决，不无效反复同一阻塞入口。转回独立早期紫微实际安星术式与宋元日主参照。新候选未正式准入，不改六权威输入，不新增直接传承边、不改排盘，全部60未决五P0保持，transmission_impact=NONE，不终验。
+
+
+## 2026-12-02｜荷齋日記查重回执、既有论文身份合并及原文访问边界
+
+基线 90a39ec29b762b49928dd7f2b5b56e4c4d77b04c / tree 45e76f4000bae43487a6de4654ee805af06eb9b6；[精确HEAD连续性46879336722](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46879336722) success，job143453879797；20 success / 1 in_progress。六权威输入不变，state1.1624.0、1630来源/314分片、222/222、819/581、60 OPEN五P0、core CLOSED。
+
+```json
+{
+  "query_id": "15FF-R11-joseon-hajae-diary-thesis-date-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "2240bc41a8c3d74d490b2c850c8469941b71cb1e",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 2,
+  "per_term_matching_files": {
+    "78b23922eb2fdd3affe0bdc3ef48d419": 0,
+    "李洙銅": 1,
+    "이수동": 1,
+    "조선시대 陰陽科에 관한 연구": 1,
+    "GR33289_00": 0,
+    "荷齋日記": 0,
+    "荷斋日记": 0,
+    "하재일기": 0,
+    "池圭植": 0,
+    "池主植": 0,
+    "算命紫微數": 0,
+    "CM00055930": 0,
+    "diaryUsrView.do?idx=733": 0,
+    "poetrytalks.org/B013": 0,
+    "WxS4FR5Fwy": 1
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-14F-JOSEON-ZIPING-ZIWEI-SOURCE-SHARD-R1.json",
+      "blob_sha": "f7be6405a22853e1a8708be18063e14035a0bf0c",
+      "terms": [
+        "李洙銅",
+        "조선시대 陰陽科에 관한 연구",
+        "WxS4FR5Fwy"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-14Y-AKS-SANCHE-SILLOKWIKI-SOURCE-SHARD-R1.json",
+      "blob_sha": "5b76ab2ad5e85442425d56dffa32584c45427d13",
+      "terms": [
+        "이수동"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+实读两命中分片：14F的 EXT-TIANWEN-14F-WONKWANG-LEE-YINYANG-EXAMINATION（blob f7be6405a22853e1a8708be18063e14035a0bf0c）原已正确记2012学年度，且为同一个PDF URL；原登记核印125、147–148、173，本次仅追加印174证据作用域，不重复准入、不改原登记字节。14Y的 EXT-TIANWEN-14Y-AKS-SILLOKWIKI-SANCHE-RETROSPECTIVE-IDENTITY（blob 5b76ab2ad5e85442425d56dffa32584c45427d13）是《三車一覽》现代辞条，韩文署名이수동匹配，不是荷齋日記正文。根库进一步核读 EXT-AKS-SILLOKWIKI-HANYANG-MINGJINGGE-ZWDSQJ-HOLDING：原已登记[紫微數辞条](https://dh.aks.ac.kr/sillokwiki/index.php/%EC%9E%90%EB%AF%B8%EC%88%98%28%E7%B4%AB%E5%BE%AE%E6%95%B8%29)之1870汉阳大学藏本信息；此次网页实读确认其署名이수동、参考文献含荷齋日記与圆光大学论文（标2012），但正文没有1898年七月三日抄录句，故不能把辞条与论文当成两票独立原始证言。论文人名汉字/辞条韩文署名关联并非独立作者身份完整裁决。也说明全库字面零命中并不证明网页正文未含该词。
+
+### 原文访问补证（非目标原页）
+
+- [奎章阁GR33289_00](https://kyudb.snu.ac.kr/book/view.do?book_cd=GR33289_00&mid=GDS&target=master) 搜索目录明确原九册边界，第5册1896九月—1898十月；仍未获该册原图。
+- [韩国国家记录院国译第4卷](https://www.archives.go.kr/next/newsearch/showDetailPopup.do?rc_code=1310377&rc_rfile_no=200902496177&rc_ritem_no=&sitePage=) 实读l113–132：2008年首尔市政府出版物，CM00030687，釜山分院，与前录CM00055930为不同馆藏管理记录，不计两个古代原本；点击实际进入[公开阅览器](https://theme.archives.go.kr/viewer/common/archWebViewer.do?bsid=200902496177&gubun=search)，仅得40行控件及书名，无目标页图或正文。国家记录院目录可访问不等于目标页可核。
+- [韩国学数据库国译本OnQ](https://db.mkstudy.com/opendatabase/itkc/transbook/OnQ/) l63–90 明列池圭植、김상환/이종덕译、2005–2009，链接ITKC_BT_1441A并注明版本或异；点击该站转介链接不可访问。 [首尔历史编纂院出版系列](https://history.seoul.go.kr/content.do?key=2210200005) 记录2004–2009国译八卷；[电子书列表](https://history.seoul.go.kr/archive/ebook/list.do?codeId=EBK0009&key=2211220003) 实读首屏未列目标，不能据此宣布全站无书。国家记录院[2008馆目](https://www.archives.go.kr/next/newsearch/viewDescClassContents.do?businessFunctionId=G00000000518&descClassDiv=G&descFullId=T00000000020%2FT00000000023%2FG00000000518&doctype=M&page=88&sitePage=&viewSel=archive) 搜索回显CM00055930及1896.9–1898.10覆盖，和前册界一致。未取得现代脱草目标页，亦未取得原日记图像；1898抄录事件继续为论文明确引证候选，不据之断实际安星体系。
+
+已保存候选路径和检索回执；不为同一被阻入口重复创建查询或无效检索。**NEXT：转回独立早期紫微实际安星及宋元日主参照术式**，仅在取得《五山說林草藁》目标原叶、荷齋日記第五册原图或第四卷可靠脱草正文时恢复本小支线。新目录未作正式来源准入，既有候选与60未决五P0全部保留，不修改六权威对象或算法，transmission_impact=NONE，不终验。
