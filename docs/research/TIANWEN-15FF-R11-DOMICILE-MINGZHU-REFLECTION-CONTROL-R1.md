@@ -16,3 +16,54 @@
 用全书B表作统一控制，比较B[生年支] 与B[命宫支]。命宫=寅+普通月序(正月0)−生时支，模12；工具实际穷举12年支×12普通月×12时支=1728名义输入，结果见上；不涉及实际日期、闰月、真太阳时，不是出生人口样本。固定子年、正月、子时，年支候选贪狼，命宫寅取禄存，明确异值；子年正月寅时命宫子则两者同贪狼。俞樾仅明确可读的子/丑年例直接支持前者局部输出，其全表假设不得作为版本裁定。命主是一种按索引取出的星名，可另查此星所居宫；驻命主星是安星后落入命宫的实体集合；功能宫主（化气分类）是第三种语义。三者不互代，亦与七政星历的宫主位置不互代。
 
 NEXT：优先核独立明清命主表原页和俞樾原字，比较北斗星序、地支配对与早期十八飞星，保留年支/命宫索引竞争解释。当前无新增古籍原页、正式来源、谱系边、风险关闭或运行时改动；新候选待全库查重，TW-OPEN-0059及全部60 OPEN五P0保留，transmission_impact=NONE，不终验。
+
+
+## 2026-12-02｜配对专题全库回执与既有北斗本命记录的复用
+
+基线 85c205b66841e18e9ce0fd42434c967c7d364ad1，连续性46886706356 job143479693095 success。两命中分片实际核对：15BW EXT-TIANWEN-15BW-YUYUE-YOUYILU-V5-ZIWEI，15FF-R EXT-TIANWEN-15FF-R-K1367-XIUYAO。均已有来源，复用不重复准入。总检查点13c此前已进行命主表与北斗本命配支比较并记录完全一致；1728格264同1464异属既有重放，上一节仅复核。新南斗符图及完整序号比较见[南斗专题](./TIANWEN-15FF-R11-NANDOU-SIX-OFFICES-ORDINAL-AND-FUNCTION-CONTROL-R1.md)。
+
+```json
+{
+  "query_id": "15FF-R11-domicile-mingzhu-reflection-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "163a4f2c83fefd9daf5913573de149804de3befd",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 2,
+  "per_term_matching_files": {
+    "1kkt2w6oj73fo": 1,
+    "K1367": 1,
+    "乾象典/第062卷": 0,
+    "1B%2A.html": 0,
+    "1B*.html": 0,
+    "十二宮所屬七政四餘": 0,
+    "觀星節要": 0,
+    "观星节要": 0,
+    "貪狼子宮": 0,
+    "贪狼子宫": 0,
+    "乃定命主": 0,
+    "1l47nq0uupv6u": 1
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15BW-QING-ZIWEI-TECHNICAL-WITNESSES-SOURCE-SHARD-R1.json",
+      "blob_sha": "b2699b45b7000ccd893faf06626d83298a916200",
+      "terms": [
+        "1l47nq0uupv6u"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R-UPSTREAM-ASTRAL-SOURCE-SHARD-R1.json",
+      "blob_sha": "83308161f783b939d5d7e1192f9b98fd69bde1ad",
+      "terms": [
+        "1kkt2w6oj73fo",
+        "K1367"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
