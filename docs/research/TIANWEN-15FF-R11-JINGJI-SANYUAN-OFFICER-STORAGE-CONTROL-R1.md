@@ -23,3 +23,38 @@
 ## 4. 边界
 
 尚未取得新增古籍原叶，天寶經独立物件、三命鈐/录/铃身份、卷9和卷17具体版本原字仍待核。新查重只覆盖具体术语及入口，不以零字面命中推语义无重复；不重开历史已验收的确定性产品、不将三元官库新增为运行时规则，不增加来源、图谱边或关闭风险，全部60 OPEN五P0保留，transmission_impact=NONE，不终验。NEXT：优先独立原页及其他宋元日干参照例，不重复古官表和原PDF失效入口。
+
+
+## 2026-12-02｜三元官库全库查询回执
+
+基线 bb851cf3aa177832eb47beb162cfd87a25ff5dc6，连续性46892322109 job143499395748 success；12词零字面命中，非语义绝对无重，已有原页不升级。转卷18六丙食神独立条件对照，见[专题](./TIANWEN-15FF-R11-JINGJI-FOOD-STEM-BRANCH-AND-MULTIPLICITY-CONTROL-R1.md)。
+
+```json
+{
+  "query_id": "15FF-R11-jingji-sanyuan-officer-storage-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "5bd6f3b6a459df9f00afc769979821a43412ba58",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "1lmyja2v41elu": 0,
+    "1lnvyvabnek2r": 0,
+    "1kf5v78ool43u": 0,
+    "NLC416-13jh000624-42998": 0,
+    "官庫源歌": 0,
+    "官库源歌": 0,
+    "三等官庫": 0,
+    "三等官库": 0,
+    "劉行素": 0,
+    "刘行素": 0,
+    "三元得一字": 0,
+    "干爲祿定貴賤": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
