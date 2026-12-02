@@ -71,3 +71,38 @@
 ## 4. 后续与边界
 
 新请求查具体词/页面，领取后核语义重复及底本。优先更早独立原页或宋元月令、人元分日及日干参照文字，避免反复复算已经核过的食合印、年干食神、财库。未获取新增古籍原叶、未增加正式来源或图谱边、未关闭风险、未修改Matrix/运行时；全部60 OPEN五P0保留，transmission_impact=NONE，不终验。
+
+
+## 2026-12-02｜六丙食神完整全库查询回执
+
+基线 f61bdd5c66cfe40333842a84b39c32d659835092；精确连续性46893305439 job143502891673 success；12词零字面命中，非同本异名或旧专题无重复。后续[玉井约束专题](./TIANWEN-15FF-R11-YUJING-MONTH-DAYS-CONSTRAINT-AND-TRANSCRIPTION-CONTROL-R1.md)复用13ai/aj原有证据。
+
+```json
+{
+  "query_id": "15FF-R11-jingji-food-stem-branch-multiplicity-control-20261202",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+  "request_blob_sha": "6426decb050e6d066c3de032fda85bb5a8fe1832",
+  "registry_manifest_blob_sha": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 315,
+  "records": 1630,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "丙辰為正印": 0,
+    "丙辰为正印": 0,
+    "丙午為自刑破命": 0,
+    "丙午为自刑破命": 0,
+    "丙戌為身衰破空亡": 0,
+    "子返哺": 0,
+    "爭啜爭哺": 0,
+    "争啜争哺": 0,
+    "eluc.app/read/KR3g0042/6": 0,
+    "chenshupaipan.com/books/2/984.html": 0,
+    "1lmyjac5b6i2y": 0,
+    "1lnvyvp6o9u03": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
