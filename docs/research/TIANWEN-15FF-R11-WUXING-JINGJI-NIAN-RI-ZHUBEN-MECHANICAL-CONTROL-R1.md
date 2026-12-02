@@ -307,3 +307,7 @@ NEXT：新馆号和异体词小范围全库查询，仅为上述真正新增定�
 ```
 
 本轮再次实访奎章阁GC01822_00 l223–269、藏书阁LIB_116678 l29–65、Commons CNTS-00047981911第1册l123–153及出版社2025-05-29凡例l125–143。韩国国图官方详细入口21785735不可访问，故第三条仅按馆目镜像准入。现代凡例只作为编辑报告，不升格母本关系；奎章阁缺29–34，不能验证卷32。与已登记高丽大学740556的不同馆号及残存范围分开；不同持有者不等于独立文本。候选四条见[TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json](./TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json)。仅候选准备与只读预检，不宣告正式入库。原来的全部史料风险及五P0保留；优先下一单元转独立早期紫微实际术式，避免继续单书过度深入。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Wuxing Jingji records (three Korean holding or digital catalogues and one modern editorial report); 1621 sources/312 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; reuse 13ZM/14U/15CG prior folios, no new original glyph, independent physical witness adjudication, direct lineage or final acceptance.
