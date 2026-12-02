@@ -1176,3 +1176,18 @@ NEXT 先领取全库查重（重点既有果老/张果星宗、陆位、具体�
 **靖康丁未术式记录。** 实读[朱松韦斋集四库卷10](https://zh.wikisource.org/zh-hant/韋齋集_(四庫全書本)/卷10) l119–120〈送日者蘇君序〉，篇末署靖康丁未四月望（1127），叙福唐苏黻及五行星历结合，依日時、分至气节及日月五星位置，配合五行生死旺相等判断；对时刻不合诉诸立表下漏也有所质疑。此为宋人作品后出受读见证，非唐李虚中原始算法；序文所引韩愈墓志不能单凭作者句读证三柱或四柱，亦无完整八字日主实例。[四部丛刊续编406韦斋集3-3第58页](https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian406-朱松-韋齋集-3-3.djvu/58) l103–115明确尚未校对并有本篇开端；l107宣和辛丑属于前篇，不能用作苏君序日期；未取得/核读原图，不新增物理见证。现代[赵江红2023〈星平合参：域外星命术的本土化路径〉](https://soyj.cbpt.cnki.net/portal/journal/portal/client/paper/cb8db3223b6c46968e2b7fb97e23dcba) DOI10.16764/b.cnki.ssyjlc.2023.0082 l151–170、176–193提供晁补之、周必大、朱松、朱熹等文献定位，未取得论文全文，不把参考文献列表当作者全文论证。下一步以独立宋元文献补实际四柱日主参照，且核这两项是否早已登记。
 
 新查询覆盖晁/朱姓名异体、篇名、数字对象、现代DOI及说郛续候选，固定当前manifest及checkpoint。无新准入、图谱边、算法或风险状态变化，transmission_impact=NONE，不终验。保留60未决五P0；NEXT领全库查重，复用已有来源并优先核日主参照柱、完整四组干支及时代性。
+
+
+### 15FF-R11 朱松〈送日者蘇君序〉明刊影印四頁有限目驗與書目層（2026-12-02）
+
+基线 1c947627ddbdbb11d2112baf4a71f4d966f09fb5 / tree 0f11c9c2a23ed143fa3bdc2f4b2aeb9fb16cfd08，精确连续性[46812153553](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46812153553) job143224791887成功，63风险及18 R2专项通过，六权威树绑定6/6；20项工作流成功、主CI当次读取仍运行。state1.1619.0、1607来源309片、60未决五P0、Matrix222/222、graph819/581、core CLOSED。
+
+**前轮全库查重。** 15FF-R11-song-chao-zhusong-stem-nayin-reference-20261202 / request a2819a7c138d3bafbb5547912ed3eaa2a8582a8c / manifest de7620d43468f8e5a24591aaeebe7d2e0b76f76b，ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY PASS，310文件1607记录23词，6文件命中、无截断。实际逐一读取15I eb40a0d6fc9608b0e0bdd896d18d2f4170e67247（赵2023摘要）、15CP be7a26a30774f6860b1c00fc09cec176e9a75904（既有鸡肋集四部丛刊、另一国图转录及1137后序）、15CQ 9d644156d18c4e80b608b218236e87e86acff2d0（赵2019节选）、苏绎824cb3ffeb1cafc964a9d2025f312d277c8518c6、三辰3cd7d6d0707676db36e3b2354bcee9cc52fe318b、西夏dafaaeee69f703985d6ae244fb2206c82e51bda7（不同文献/现代摘要）。晁氏与赵2023复用，不重复登记；朱松篇名与影印数字对象未命中，仍需同本异名判断。群书、集成601等此前候选未消失。
+
+**实际页图新证据。** 公开[四部丛刊续编第406册影印p58](https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian406-朱松-韋齋集-3-3.djvu/58)、[p59](https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian406-朱松-韋齋集-3-3.djvu/59)、[p60](https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian406-朱松-韋齋集-3-3.djvu/60)、[p61](https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Xubian406-朱松-韋齋集-3-3.djvu/61)各页点击图像链接，浏览器实际返回page58–61-1920px JPEG渲染（均显示706×1000），本轮逐页目验目标字及篇首尾；数字页58–61并非四件物理本。图像路径共有前缀 https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sibu_Congkan_Xubian406-朱松-韋齋集-3-3.djvu/ ，各文件名 page58-1920px-Sibu_Congkan_Xubian406-朱松-韋齋集-3-3.djvu.jpg 至 page61 同式；未取得本地字节、未计算哈希，不作hash-bound native glyph或全书校勘宣称。目标对读：
+- p58右起第4栏篇题，左侧倒数第2栏见“王充皆有禄命之語”，与[四库卷10](https://zh.wikisource.org/zh-hant/韋齋集_(四庫全書本)/卷10)l119–120数字文本“六命”不同。影印p58明确禄命，四库物理原字未见，保留四库OCR误识/版本异文候选，不据此判断四库实体。
+- p59右侧第3–4栏墓志引文为“始生年月日所直日辰支干”，见日期语句但未明列第四时干；中间第5–8栏明确五行星曆、日時、分至氣節、日月五星与生死王相，末栏见植表下漏。图中“日”不能自动当日主；区别被引唐墓志与宋人论述当时所见术式。
+- p60中间苏生以所识十余人岁时评之，为朱松记录的叙事，不是独立统计检验；篇尾苏名黻。p61右两栏清楚署靖康丁未四月望日新安朱某序，1127纪年归属于序文，不是所见刻本年代；相邻前篇宣和辛丑与后篇绍兴十年不能移给本篇。
+- [四部丛刊书目入口](https://zh.wikisource.org/zh-hant/韋齋集_(四部叢刊本))记底本为常熟瞿氏铁琴铜剑楼藏明刊本；[CiNii BA66434286](https://ci.nii.ac.jp/ncid/BA66434286)l118–130、251–270记商务印书馆1934.4、三册、十二卷附玉澜集一卷，涵芬楼景印该明刊本；此为影印版本书目，不把1934出版年当成明刊刻年，也不凭馆目断定当前DjVu扫描所用的具体1934实物。两处受读与图像分级保存。
+
+**进一步早期命书定位。** [台北国图06580馆目](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=e9a18d58e12744db9ac263855fce6c9dfDcyODA30.8qp6rMEEKiogz5s9l10I88eue3v18YFnDjfUK7Qni4s_&page=)l35–57《新編四家註解經進珞琭子消息賦》六卷三册，王廷光序宣和五年，馆目版本元刊而行款说明元末明初，1855胡珽跋为后代版本判断。[Commons同物件](https://commons.wikimedia.org/wiki/File:NCL-06580_新編四家註解經進珞琭子消息賦.pdf)l101–128载119页17.49MB；仅打开文件描述、未读取PDF原页，不产生新字形票。待查重并检查仓库既有原页覆盖；优先对照各注中本、主、胎、年、日所指是否同一规则。搜索发现现代网页王廷光及李仝本主解释不同，尚未核原叶，不作新术式结论。NEXT：领取新查询，按朱松四页有界图像与CiNii书目分级准入；复用06580既有证据或定位真实缺口。所有60未决五P0、正式来源、图谱及算法保持，transmission_impact=NONE，不终验。
