@@ -189,6 +189,34 @@ LEDGER_STORAGE_PARTS = "docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1"
 LEDGER_STORAGE_SCHEMA = "TIANWEN-LEDGER-STORAGE-BINDING-R1"
 
 
+def prepare_ledger_storage_payload(raw):
+    """Prepare fixed-path bounded storage blobs; never modify a checkout.
+
+    Input is the exact logical ledger bytes supplied by an already verified
+    transaction. This does not validate or authorize research changes.
+    """
+    import tempfile
+    probe = runpy.run_path(str(Path(__file__).resolve().with_name("ledger-storage-probe-r1.py")))
+    with tempfile.TemporaryDirectory(prefix="tianwen-prepare-storage-") as temp:
+        parts = Path(temp) / "parts"
+        manifest = probe["split"](raw, parts)
+        need(probe["reconstruct"](parts, probe["digest"](raw)) == raw,
+             "prepared storage failed exact reconstruction")
+        payload = {LEDGER_STORAGE_PARTS + "/" + p.name: p.read_bytes()
+                   for p in sorted(parts.iterdir())}
+        binding = {
+            "schema": LEDGER_STORAGE_SCHEMA,
+            "manifest_blob_sha": blob_sha(payload[LEDGER_STORAGE_PARTS + "/manifest.json"]),
+            "ledger_blob_sha": blob_sha(raw),
+            "ledger_sha256": probe["digest"](raw),
+            "ledger_bytes": len(raw),
+        }
+        payload[LEDGER_STORAGE_BINDING] = probe["encode"](binding)
+    need(all(0 < len(v) <= probe["MAX_PART"] for v in payload.values()),
+         "prepared storage blob exceeds budget")
+    return payload
+
+
 def read_sharded_revision_ledger(root, commit):
     """Experimental pinned-tree reconstruction without the legacy blob.
 

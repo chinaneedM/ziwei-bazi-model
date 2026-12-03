@@ -594,6 +594,100 @@ class ContextR2Tests(unittest.TestCase):
                 "consumer_results": results,
             }, ensure_ascii=False, separators=(",", ":")), flush=True)
 
+    def test_recent_candidate_locked_sharded_transaction(self):
+        """Exercise the real locked four-source admission in a temporary Git repo.
+
+        The historic preflight hashes must not change. No production writes.
+        Once the case's baseline is consumed, this current-case probe is
+        explicitly skipped; the fixed historical replay remains separate.
+        """
+        import subprocess
+        import tempfile
+        preparer = runpy.run_path(str(ROOT / "scripts/prepare-tianwen-r11-bounded-source-admission.py"))
+        sp = preparer["load_case"]("recentcandidates")
+        baseline = {p: (ROOT / p).read_bytes() for p in mod["PATHS"].values()}
+        if any(mod["blob_sha"](baseline[p]) != sha for p, sha in sp["pins"].items()):
+            self.skipTest("locked recentcandidates baseline not present; retain historical replay")
+        # Do not silently skip evidence/config drift on the matching baseline.
+        self.assertNotIn("expected_blobs", sp)
+        repl = preparer["prepare"](ROOT, sp)
+        locked = {
+            mod["PATHS"]["state"]: "ebdbf1c68d11c01931243fe002fe2836a558df06",
+            mod["PATHS"]["ledger"]: "fbfc6c827613ce70a88f64f0835d39449a33f307",
+            mod["PATHS"]["manifest"]: "2cb254fccc5b01c3c0f6ec1d06451d4ea5a542cb",
+            mod["VIEW"]: "c542e1c2fa400fd18b86acec34ad1d31b26b5f60",
+            sp["doc"]: "3e8dc79c1ddf5139a83fa9cba0b717739976dcbe",
+        }
+        self.assertEqual({p: mod["blob_sha"](v) for p, v in repl.items()}, locked)
+        ledger = mod["PATHS"]["ledger"]
+        base_payload = mod["prepare_ledger_storage_payload"](baseline[ledger])
+        candidate_payload = mod["prepare_ledger_storage_payload"](repl[ledger])
+        self.assertEqual(candidate_payload, mod["prepare_ledger_storage_payload"](repl[ledger]))
+        with tempfile.TemporaryDirectory(prefix="tianwen-locked-storage-") as temp:
+            root = Path(temp)
+            def git(*args):
+                return subprocess.check_output([
+                    "git", "-C", temp, "-c", "user.name=Context Test",
+                    "-c", "user.email=context-test@example.invalid", *args
+                ]).decode().strip()
+            def write(path, raw):
+                target = root / path
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(raw)
+            def commit(label):
+                git("add", "-A")
+                git("commit", "--no-gpg-sign", "-qm", label)
+                return git("rev-parse", "HEAD")
+            git("init", "-q")
+            for p, raw in baseline.items():
+                write(p, raw)
+            for p in (mod["VIEW"], sp["doc"], sp["shard"]):
+                write(p, (ROOT / p).read_bytes())
+            old = commit("original locked authority")
+            (root / ledger).unlink()
+            for p, raw in base_payload.items():
+                write(p, raw)
+            migrated = commit("storage-only transition")
+            self.assertEqual(mod["verify_first_ledger_migration"](root, migrated)["parent"], old)
+            # Build a single exact candidate tree. Obsolete parts must be
+            # deleted in that same transaction, never left as stale files.
+            for p in set(base_payload) - set(candidate_payload):
+                (root / p).unlink()
+            for p, raw in candidate_payload.items():
+                write(p, raw)
+            for p, raw in repl.items():
+                if p != ledger:
+                    write(p, raw)
+            candidate = commit("locked four-source candidate in isolated repo")
+            self.assertEqual(git("rev-parse", candidate + "^"), migrated)
+            self.assertEqual(git("ls-files", ledger), "")
+            rebuilt = mod["read_revision_ledger"](root, candidate)
+            self.assertEqual(rebuilt, repl[ledger])
+            self.assertEqual(mod["read_revision_ledger"](root, migrated), baseline[ledger])
+            actual = {p: mod["blob_sha"](rebuilt if p == ledger else (root / p).read_bytes())
+                      for p in locked}
+            self.assertEqual(actual, locked)
+            risk = runpy.run_path(str(ROOT / "scripts/verify-research-omission-risk-ledger-r1.py"))
+            self.assertEqual(risk["check_forward_only"](json.loads(baseline[ledger]),
+                                                        json.loads(rebuilt))["status"], "PASS")
+            view = mod["recover_commit"](root, candidate)
+            self.assertEqual(view, json.loads(repl[mod["VIEW"]]))
+            self.assertEqual(view["state_version"], "1.1625.0")
+            self.assertEqual(view["counts"]["total_sources"], 1634)
+            self.assertEqual(view["counts"]["shards"], 315)
+            self.assertEqual(view["counts"]["open_issues"], 60)
+            self.assertEqual(view["counts"]["p0"], 5)
+            self.assertEqual(git("status", "--porcelain"), "")
+            self.assertEqual({p: (ROOT / p).read_bytes() for p in baseline}, baseline)
+            print("TIANWEN_LEDGER_LOCKED_CANDIDATE_PROBE " + json.dumps({
+                "status": "PASS_ISOLATED_LOCKED_TRANSACTION_NOT_PUBLISHED",
+                "logical_candidate_blobs": actual,
+                "storage_blobs": len(candidate_payload),
+                "max_storage_blob_bytes": max(map(len, candidate_payload.values())),
+                "candidate_counts": view["counts"],
+                "forward_only": True, "fixture_clean": True,
+            }, separators=(",", ":")), flush=True)
+
     def test_current_view_reproduces_canonical_inputs(self):
         result = mod["verify_view"](ROOT)
         self.assertEqual(result["status"], "PASS")
