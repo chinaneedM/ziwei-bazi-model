@@ -155,3 +155,17 @@ def read_shadow_ledger(root: Path, destination: Path) -> bytes:
     recovered = reconstruct(destination, digest(raw))
     need(recovered == raw, "shadow differs from canonical bytes")
     return recovered
+
+def read_shadow_json_inputs(root: Path, paths, *, ledger_shadow_parts: Path):
+    """Test the real ordered JSON inputs with exactly one explicit shadow.
+
+    Other inputs retain their normal paths and values. The R1 ledger is
+    still independently read by read_shadow_ledger; never fall back.
+    """
+    ledger = Path("docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json")
+    paths = tuple(Path(p) for p in paths)
+    need(paths.count(ledger) == 1, "expected exactly one canonical ledger input")
+    recovered = read_shadow_ledger(root, Path(ledger_shadow_parts))
+    return tuple(json.loads(recovered) if p == ledger else
+                 json.loads((root / p).read_text(encoding="utf-8"))
+                 for p in paths)

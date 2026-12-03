@@ -12,7 +12,12 @@ OLDER="docs/research/TIANWEN-12XW-G893-CROSS-EDITION-LIVE-STAGE-OVERLAY-R1.json"
 def require(test,msg):
     if not test:raise ValueError(msg)
 
-def load():
+def load(*, ledger_shadow_parts=None):
+    if ledger_shadow_parts is not None:
+        import runpy
+        reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+        return reader["read_shadow_json_inputs"](ROOT, (P,LEDGER,STATE,OLDER),
+                                                 ledger_shadow_parts=ledger_shadow_parts)
     return tuple(json.loads((ROOT/p).read_text(encoding="utf-8")) for p in (P,LEDGER,STATE,OLDER))
 
 def validate(d,lg,st,old):

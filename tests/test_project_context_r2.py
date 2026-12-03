@@ -148,6 +148,41 @@ class ContextR2Tests(unittest.TestCase):
                 "canonical_unchanged": True,
             }, ensure_ascii=False, separators=(",", ":")), flush=True)
 
+            # Exercise the next three actual G893 readers with their original
+            # validation functions and explicitly injected shadow parts.
+            group = (
+                ("verify-g893-l124-live-stage-r1.py", "validate"),
+                ("verify-g893-l101-d16-neighbor-scope-12xy.py", "verify"),
+                ("verify-g893-l101-direct-field-12xz.py", "verify"),
+            )
+            group_results = {}
+            for name, validator in group:
+                with self.subTest(reader=name):
+                    consumer = runpy.run_path(str(ROOT / "scripts" / name))
+                    normal = consumer["load"]()
+                    shadow = consumer["load"](ledger_shadow_parts=destination)
+                    self.assertEqual(normal, shadow)
+                    result = consumer[validator](*normal)
+                    self.assertEqual(result, consumer[validator](*shadow))
+                    self.assertEqual(result.get("status", result.get("result")), "PASS")
+                    self.assertEqual(result["cross_witness_numeric_decisions"], 0)
+                    group_results[name] = result
+                    with self.assertRaises((ValueError, OSError)):
+                        consumer["load"](ledger_shadow_parts=Path(temp) / "missing")
+                    first.write_bytes(original_part + b" ")
+                    try:
+                        with self.assertRaises((ValueError, OSError)):
+                            consumer["load"](ledger_shadow_parts=destination)
+                    finally:
+                        first.write_bytes(original_part)
+                    self.assertEqual(canonical.read_bytes(), raw)
+            print("TIANWEN_LEDGER_G893_GROUP1_PROBE " + json.dumps({
+                "status": "PASS_READ_ONLY_NOT_MIGRATED",
+                "consumer_results": group_results,
+                "entrypoint_faults_rejected": 2 * len(group_results),
+                "canonical_unchanged": True,
+            }, ensure_ascii=False, separators=(",", ":")), flush=True)
+
             # Main CI has a shallow checkout; the continuity job fetches two
             # commits and independently requires the parent gate. Never treat
             # an absent parent as a successful historical comparison.

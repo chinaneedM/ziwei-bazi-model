@@ -13,7 +13,12 @@ XS="docs/research/TIANWEN-12XS-G893-THREE-TARGET-PIXEL-ROI-GATES-R1.json"
 VARIANT="docs/research/MING-DATONG-1569-CROSS-EDITION-VARIANT-LEDGER-R1.json"
 def require(q,msg):
     if not q: raise ValueError(msg)
-def load():
+def load(*, ledger_shadow_parts=None):
+    if ledger_shadow_parts is not None:
+        import runpy
+        reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+        return reader["read_shadow_json_inputs"](ROOT, (DOC,STATE,LEDGER,XY,XS,VARIANT),
+                                                 ledger_shadow_parts=ledger_shadow_parts)
     return tuple(json.loads((ROOT/p).read_text(encoding="utf-8")) for p in (DOC,STATE,LEDGER,XY,XS,VARIANT))
 def verify(d,state,ledger,xy,xs,variant):
     require(d["schema"]=="TIANWEN-12XZ-G893-L101-SOURCE-ORIGINAL-FULL-LITERAL-FIELD-R1","source evidence schema")

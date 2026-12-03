@@ -66,3 +66,9 @@
 | verify-g893-mingshi-siku-dual-locus-12yk.py | dd62b8dfc9fb3a3ec76f4028e7c1cadb1072eea1 | 17 |
 
 迁移边界：这些读取函数将当前ledger与state及专题证据同时解析，verify函数核对TW-OPEN-0005、证据引用、reviewed_state_version及未决/核心不变量。不得将其替换成旧快照或只取P0投影。与已验收的12XW shadow兼容入口分开记录；下一步优先为这些同型活跃读取入口建立共享、显式、默认行为不变的兼容读取合同及等价/故障测试，再审计其余主CI和历史回放消费者。历史路径 git show HEAD^:docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json（risk verifier）和R11固定31历史checkout的五blob重放必须单独保持旧提交语义；当前R11准备器通过R2 PATHS读取并写回五个限定对象，不得先单独切换写入者。现有shadow读取器需要原单体摘要，仅是只读等价证明，不可当成独立分片权威。另有continuity workflow路径触发需在真正迁移时纳入；未修改任何消费者/测试/工作流、未实施生产迁移、未批准或发布新权威结构。仍保持四候选待原子发布、正式1630/314、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。NEXT：延续R2 §20–24的消费者分组与独立历史读取合同；不重复已完成预检、不扩大写权限、不把本节审计视为准入。
+
+## 6. 第一组活跃读取入口兼容实现（2026-12-03，验收待定）
+
+基线 `d9e3197603f68b74ee1118a0d92c00ebfd55765e` / tree `d4ca8d564bc333b89b576fa3916728800ce74cbb`；[连续性run47059120447](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47059120447) SUCCESS；20/21 Actions成功，主CI运行中。六权威绑定6/6及五P0保持。当前容器实际 git ls-remote DNS失败（exit128），不重复无效发布。
+
+按§5实际调用分类，先选12XX、12XY、12XZ三项同型读取入口：仅增加显式keyword-only ledger_shadow_parts参数，通过既有probe共享read_shadow_json_inputs；缺省读取表达式、数据位置、所有原有validator、CLI不变。共享函数要求路径中恰好一次canonical ledger，先由现行单体字节独立绑定重建分片，再按原顺序解析全部JSON；不提供替代权威、自动回退或写入。复用现有R2临时分片测试，三真实入口逐项比较完整输入及实际validator结果，保留零跨版数值裁决；每入口缺目录及损坏分片均必须拒绝，并核对canonical不变。连续性workflow补三脚本精确路径触发，权限仍只读。待本提交真实CI回执，未宣称新测试已通过。NEXT：通过后继续12YA–12YK其余11读者，再审计历史父提交读取；正式迁移、四项候选准入均未完成。六权威输入、五P0、60 OPEN、1630/314、222/222、819/581、CLOSED均无改动。
