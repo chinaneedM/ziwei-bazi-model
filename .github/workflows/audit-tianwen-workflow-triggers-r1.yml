@@ -1,0 +1,31 @@
+name: audit-tianwen-workflow-triggers-r1
+on:
+  push:
+    branches: [staging/tianwen-workflow-trigger-audit-20261203]
+    paths:
+      - scripts/audit-tianwen-workflow-triggers-r1.py
+      - .github/workflows/audit-tianwen-workflow-triggers-r1.yml
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 3
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install PyYAML==6.0.2
+      - name: Audit exact published admission delta without modifying triggers
+        run: python scripts/audit-tianwen-workflow-triggers-r1.py --head 968a1c3d6c4b8a4f2b5f088ccc350db168594317 --output "$RUNNER_TEMP/workflow-trigger-inventory.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tianwen-workflow-trigger-inventory
+          path: ${{ runner.temp }}/workflow-trigger-inventory.json
+          retention-days: 1
+          if-no-files-found: error
