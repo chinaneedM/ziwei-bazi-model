@@ -379,7 +379,8 @@ class ContextR2Tests(unittest.TestCase):
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes((ROOT / path).read_bytes())
             git("init", "-q")
-            copy_file(mod["PATHS"]["state"])
+            for path in (*mod["PATHS"].values(), mod["VIEW"]):
+                copy_file(path)
             baselines = {}
             for name in consumers:
                 path = "scripts/" + name
@@ -389,6 +390,11 @@ class ContextR2Tests(unittest.TestCase):
                 baselines[name] = json.loads(subprocess.check_output(
                     [sys.executable, str(ROOT / path)], cwd=ROOT))
                 self.assertEqual(baselines[name].get("status", baselines[name].get("result")), "PASS")
+            git("add", ".")
+            git("commit", "--no-gpg-sign", "-qm", "isolated original ledger fixture")
+            original_head = git("rev-parse", "HEAD")
+            legacy = root / mod["PATHS"]["ledger"]
+            legacy.unlink()
             parts = root / mod["LEDGER_STORAGE_PARTS"]
             manifest = probe["split"](raw, parts)
             binding_path = root / mod["LEDGER_STORAGE_BINDING"]
@@ -407,6 +413,12 @@ class ContextR2Tests(unittest.TestCase):
             self.assertFalse(legacy.exists())
             self.assertEqual(git("ls-files", mod["PATHS"]["ledger"]), "")
             self.assertEqual(git("status", "--porcelain"), "")
+            gate = mod["verify_first_ledger_migration"](root, fixture_head)
+            self.assertEqual(gate["status"], "PASS_STORAGE_ONLY_TRANSITION")
+            self.assertEqual(gate["parent"], original_head)
+            self.assertEqual(gate["ledger_blob_sha"], mod["blob_sha"](raw))
+            self.assertEqual(gate["unchanged_authorities_and_view"], 6)
+            self.assertEqual(gate["changed_storage_paths"], len(manifest["parts"]) + 3)
             # Test only: the source digest comes from outside this fixture.
             # Never take it from the sharded fixture itself.
             recovered = mod["read_sharded_revision_ledger"](root, fixture_head)
@@ -458,7 +470,55 @@ class ContextR2Tests(unittest.TestCase):
             self.assertEqual(mod["read_sharded_revision_ledger"](root, fixture_head), raw)
             with self.assertRaises(ValueError):
                 mod["read_sharded_revision_ledger"](root, "HEAD")
+            # Rebuild independent candidate commits directly on the original
+            # monolithic parent, so coherent alterations cannot pass simply
+            # by satisfying all internal shard and binding hashes.
+            def reject_migration(label, candidate_raw, extra_edit=None, message=None):
+                git("reset", "--hard", original_head)
+                legacy.unlink()
+                self.assertFalse(parts.exists())
+                probe["split"](candidate_raw, parts)
+                candidate_binding = dict(binding,
+                    manifest_blob_sha=mod["blob_sha"]((parts / "manifest.json").read_bytes()),
+                    ledger_blob_sha=mod["blob_sha"](candidate_raw),
+                    ledger_sha256=probe["digest"](candidate_raw),
+                    ledger_bytes=len(candidate_raw))
+                binding_path.write_bytes(probe["encode"](candidate_binding))
+                if extra_edit:
+                    extra_edit()
+                git("add", "-A")
+                git("commit", "--no-gpg-sign", "-qm", label)
+                candidate = git("rev-parse", "HEAD")
+                self.assertEqual(mod["read_sharded_revision_ledger"](root, candidate), candidate_raw)
+                with self.assertRaisesRegex(ValueError, message):
+                    mod["verify_first_ledger_migration"](root, candidate)
+                git("reset", "--hard", fixture_head)
+                self.assertEqual(git("status", "--porcelain"), "")
+            changed = json.loads(raw)
+            changed["checkpoint_log"].pop()
+            reject_migration("coherent checkpoint deletion", probe["encode"](changed),
+                             message="preserve exact parent ledger bytes")
+            state_path = root / mod["PATHS"]["state"]
+            reject_migration("bundled state alteration", raw,
+                             lambda: state_path.write_bytes(state_path.read_bytes() + b" "),
+                             "changed or omitted another authority")
+            reject_migration("bundled unrelated change", raw,
+                             lambda: (root / "unrelated.txt").write_bytes(b"unrelated"),
+                             "non-storage changes")
+            # A later sharded revision is not a first migration.
+            (root / "later.txt").write_bytes(b"later")
+            git("add", "-A")
+            git("commit", "--no-gpg-sign", "-qm", "later sharded revision")
+            with self.assertRaisesRegex(ValueError, "parent already contains"):
+                mod["verify_first_ledger_migration"](root, git("rev-parse", "HEAD"))
+            git("reset", "--hard", fixture_head)
+            self.assertEqual(git("status", "--porcelain"), "")
+            self.assertEqual(mod["verify_first_ledger_migration"](root, fixture_head), gate)
             self.assertEqual((ROOT / mod["PATHS"]["ledger"]).read_bytes(), raw)
+            print("TIANWEN_LEDGER_FIRST_MIGRATION_PROBE " + json.dumps({
+                **gate, "status": "PASS_STORAGE_ONLY_FIXTURE_NOT_MIGRATED",
+                "transition_faults_rejected": 4, "fixture_clean": True,
+            }, separators=(",", ":")), flush=True)
             print("TIANWEN_LEDGER_PINNED_STORAGE_PROBE " + json.dumps({
                 "status": "PASS_PINNED_SINGLE_STORAGE_FIXTURE_NOT_MIGRATED",
                 "fixture_head": fixture_head,

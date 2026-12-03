@@ -239,6 +239,48 @@ def read_sharded_revision_ledger(root, commit):
     return raw
 
 
+def verify_first_ledger_migration(root, commit):
+    """Experimental storage-only transition gate, never a publisher.
+
+    A single parent with the old authority is mandatory. Do not bundle
+    research admissions, policy changes, bootstrap code or unrelated edits
+    with the first storage transition. Compare the exact logical bytes,
+    not just self-consistent shard hashes or semantic JSON equality.
+    """
+    tree = commit_tree(root, commit)
+    parents = git(root, "rev-list", "--parents", "-n", "1", commit).decode("ascii").split()
+    need(len(parents) == 2 and parents[0] == commit,
+         "migration requires exactly one available parent")
+    parent = parents[1]
+    parent_tree = commit_tree(root, parent)
+    need(not git(root, "ls-tree", "-z", parent_tree, "--",
+                 LEDGER_STORAGE_BINDING, LEDGER_STORAGE_PARTS),
+         "parent already contains sharded ledger storage")
+    previous = read_revision_ledger(root, parent)
+    current = read_sharded_revision_ledger(root, commit)
+    need(current == previous, "first storage migration must preserve exact parent ledger bytes")
+    unchanged = tuple(p for p in PATHS.values() if p != PATHS["ledger"]) + (VIEW,)
+    before = tree_blobs(root, parent_tree, unchanged)
+    after = tree_blobs(root, tree, unchanged)
+    need(set(before) == set(unchanged) and before == after,
+         "migration changed or omitted another authority or recovery view")
+    # Ensure the entire transition is storage-only, including unlisted
+    # documents, executable modes, workflows and tests.
+    changed = set(filter(None, git(root, "diff-tree", "--no-commit-id", "--no-renames",
+                                  "--name-only", "-r", "-z", parent, commit).decode("utf-8").split("\0")))
+    storage = set(tree_blobs(root, tree, (LEDGER_STORAGE_BINDING, LEDGER_STORAGE_PARTS)))
+    need(changed == {PATHS["ledger"], *storage},
+         "migration includes non-storage changes or missing storage changes")
+    return {
+        "status": "PASS_STORAGE_ONLY_TRANSITION",
+        "commit": commit, "parent": parent,
+        "ledger_blob_sha": blob_sha(current),
+        "ledger_bytes": len(current),
+        "unchanged_authorities_and_view": len(unchanged),
+        "changed_storage_paths": len(changed),
+    }
+
+
 def recover_commit(root, commit, *, ledger_shadow_parts=None):
     tree = commit_tree(root, commit)
     blobs = tree_blobs(root, tree, PATHS.values())
