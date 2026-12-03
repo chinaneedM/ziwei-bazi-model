@@ -108,3 +108,24 @@
 ### 8.3 全库字面查重实际回执
 
 [run47206625283](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47206625283) job144612459330完成成功，query_id=15FF-R11-shilin-guangji-edition-holdings-20261204，request blob ccf8c1a1eb902056c12204a1c597db97ca267d27，manifest blob 248128026f25a9758d571a3b45b19f6d02d59020，PASS，ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，318 files/1642 records，24词中唯一命中P020141217510201045887（1 file），其余23词零命中，未截断。实际读取命中分片 docs/research/TIANWEN-13WX-TAIZHOU-NCL-YUANSHI-CATALOG-SOURCE-SHARD-R1.json，blob 9d44e457df7c2d52f02ba0d5802a73d3585bd918；旧登记 EXT-TIANWEN-13WX-NLC2008-YUANSHI-01487-TAIZHOU-J54-CATALOG 使用同一国家珍贵古籍名录PDF，但为01487《元史》而非本次00815《事林广记》条目。共享目录PDF容器不等于共享古籍实物；如后续正式准入须说明同容器不同条目及旧ID复用边界。该查重只涵盖已请求24词，不等同语义穷尽或覆盖8.1、8.2新发现的全部ID；仍不正式增加来源。
+
+
+## 九、2026-12-04：较早明刊公开路线与版本框架的证据边界
+
+基线 cbcd611776eed7f695ffe13fcb1a0c3a283f035e / tree 67028fa8dac7288771c1a870c4609f2bdb9f2292；[精确HEAD连续性47206959030](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47206959030) job144613665943 success，日志SHARDED重构、logical blob eff851a971499f67120afd490f7f646c66e897ca、4248231 bytes，63+21项通过；初查20 success、1 in_progress。R2绑定、state1.1627.0、1642/317、222/222、819/581、60未决五P0、core CLOSED维持。
+
+### 9.1 新的版本学对照
+
+实际读取[櫻井智美2023，《事林広記》に見る江南知識人の正統意識](https://meiji.repo.nii.ac.jp/record/17638/files/sundaishigaku_178_29.pdf)，駿台史学178，29–53页，网页提取l93–156（印页31–32）；尝试零基2、3截图均失败，证据级别为论文电子提取文字，非页面目验。作者区分六种元刊系（含后世和刻、抄本）及九种以上明刊；研究范围为地舆等，不能用其版木判断替代星命篇正文。尤其A类1699和刻的底本至元间形成、1325增补，是现代版本学概括，不是每一条星命规则的年代；E椿庄与D西园版木大量复用是论文陈述，不能直接增加独立传承票。F列1340北大及宫内厅本、2012影印103–104册，补强§8学术年代候选而不消除官方目录冲突。B叡山文库为后世抄录、C对马宗家旧藏为早期元刊候选，不能以物件整体年代推定其中含有星命篇。另实读[宫纪子2008 NDL 9580560](https://ndlsearch.ndl.go.jp/books/R000000004-I9580560) l197–221摘要及全文入口；京都库下载仅空HTML，未核全文。摘要讨论经日本及朝鲜的书籍传播，僧侣传入等为作者推断，不建立命理术式传播边。
+
+### 9.2 三条可替换取证路线
+
+- [庆应1392梅溪书院本](https://dcollections.lib.keio.ac.jp/en/kanseki/1005-574-6-2?page=15)：1005@574@6@2、c177、六集35卷六册；实际点击[IIIF manifest](https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/KAN/1005-574-6-2/manifest.json) 返回JSON头部且馆藏题名、年代匹配，但工具不展开完整canvas序列；[PDF](https://iiif.lib.keio.ac.jp/KAN/1005-574-6-2/pdf/1005-574-6-2.pdf)访问失败。未见星命目标叶、不假设卷次与元刊相同。
+- [台北国图1478福建刊本](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=881be8902b3641bf87b1720faf45c6dbfDc0MDY50.iJ8kXW2leDfMJqaPpQSNMbS_eWNRPvv2YqRfIsn1hy4_&page=)：309 07898，四十卷16册，馆目载李昂成化十四年序、刘廷宾等刊、钟景清增、13行23字。当前影像入口有拼图验证界面，未绕过、未访问受限图像。Commons公开同号扫描候选可另查，不重复计物件。
+- [1699台北国图和刻本替身](https://commons.wikimedia.org/wiki/File:NCL-07897_新編羣書類要事林廣記.pdf)：309 07897，94卷15册，站列PDF 715页217.77MB；只核文件说明页，未下载PDF，未核正文。与东京大学他004是不同馆号，尚不证明不同版木。
+
+东京大学100200641官方馆目再次可读，manifest此次不可访问，公开viewer仅空壳。另实读[CiNii BB10420116](https://ci.nii.ac.jp/ncid/BB10420116) l160–177：1699中野/山冈刊、15册，第13册含壬6–10；[BB26942405](https://ci.nii.ac.jp/ncid/BB26942405) l197–214：同年中野/今井刊、10册，壬七卷首另题重刊群书事林广记。两物件馆目之刊者、装订和题名不同，不以13册导航直接套入东大635图幅；不把两馆目差别提升为已核星命原字异文。
+
+### 9.3 执行决策
+
+优先1392、1478直接目标原叶，若不能在有界尝试内取得，暂停版本外围扩展并转其他独立宋元术式。新候选仍待全库字面查重。无本轮原叶、正式史料增量、图谱新边、风险关闭或算法改动；第一阶段不终验。
