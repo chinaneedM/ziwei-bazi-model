@@ -16,6 +16,8 @@
 
 同会话用 §28 的 `startup` 或工具层比对，只有 Git blob 相同且所需正文当前仍可用的路径才可复用。工作树有改动或需跳过文件检出时，直接以 `recover --head <完整SHA>` 读对应权威 Git 对象。
 
+**台账存储布局兼容（2026-12-03，正式切换待独立提交）**：按精确HEAD的Git树判定，若仅存在 `docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json`，继续旧单体规则；若存在 `docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json` 或 `docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/`，必须验证完整分片布局，不得回退单体，禁止双重权威。六逻辑绑定的五个非台账路径仍逐一比对真实Git blob；分片模式下旧ledger路径在view中表示**重建后的逻辑Git blob SHA**，不再要求该路径是跟踪文件。固定Git树的独立storage绑定、manifest及所有正规分片严格核对；可用 `recover --head <完整SHA>` 或 `startup --head <完整SHA>` 复核；仅当精确HEAD连续性CI成功、完整分片绑定核对及其余门禁均满足时使用恢复视图。Chat无checkout时，先核对storage绑定及manifest真实blob；逐片按manifest的顺序、数量、字节数、SHA256、Git对象身份读入并无损重建，核对逻辑Git SHA、SHA256及长度，不用工具截断/空正文冒充已读。旧脚本需在受控checkout先运行 `bootstrap-ledger --head <完整SHA>`；其旧路径只是未跟踪的临时投影，不可提交或作为第二权威。首次切换必须单独提交，只允许删除旧ledger并新增固定binding/manifest/parts，父原字节及其余五权威/view完全不变；后续研究变更继续同一原子事务及forward-only门禁。既有历史固定commit仍保留原布局及重放语义。详见近期候选回执§18。
+
 <!-- TIANWEN-R2-STARTUP-END -->
 
 以下保留 R2 的专题合同、试点过程和历史回执。续接只按已触发的事项调取对应章节，历次回执中的 HEAD、进度与待办均以其当时基线理解。

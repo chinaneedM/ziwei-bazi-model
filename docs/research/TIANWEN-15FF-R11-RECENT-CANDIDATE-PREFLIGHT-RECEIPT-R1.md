@@ -138,3 +138,34 @@
 基线 `4d99231871e5ec49850448cf14d58490671363d7` / tree `01baa053df29976113339acfd0e4ca948a027e12`，R2六绑定与树6/6匹配；[main run47065664961](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47065664961) isolated-sharded job144111892716真实rehearse、bootstrap均SUCCESS，观测215/228步骤completed、无失败；current job144111893268观测221/228、无失败，仍未完成。continuity run47065664907/job144111891385 SUCCESS，另19项专项在现有单体布局均SUCCESS，不算分片验收。
 
 逐个读取19个实际触发专项workflow及其命令，并交叉同HEAD真实CI的全仓库字面依赖清单：13FY/FZ/GA/GB/GC/GD/GE/GF/GG/GH/GI共11个实际校验脚本明确引用旧ledger并有直接JSON read/load；各workflow在setup Python后、任何消费者前接入固定路径bootstrap，保留原测试、条件、权限、触发规则。其余GS/GV/GW/GX/GY/GZ/HA/HB八个及其命名测试未命中该清单，不做无依据批量修改（动态依赖仍需实际回归/后续观察，非证明绝对无依赖）。11个改造须实际CI验证，尚未正式迁移；不再次强制触发双矩阵，保留既有精确演练回执用于判断。NEXT：领取第二次完整双环境结论及11个专项结果，处理实际故障；在全部门禁满足前不删除正式旧台账或准入四候选。正式1630/314、60 OPEN五P0、CLOSED保持。
+
+## 18. 全量双环境验收与正式迁移对象锁定（2026-12-03）
+
+精确当前基线 `2c70c9caafd15a756deff64dd33df9f6528a6bcd` / tree `c986284aa6ad586b39a9acc233261dd76038dee9`，[main run47066102550](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47066102550) job144113382575 SUCCESS，21/21实际工作流成功（含11项已改专项）；[双矩阵run47065664961](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47065664961) isolated-sharded job144111892716及current job144111893268均最终SUCCESS、229/229 steps完成无失败。分片环境Full unittest实际Ran 6299 tests in 639.009s，最后VERIFIED_EXISTING_PROJECTION及风险父比较通过。前轮启动缺陷关闭。精确continuity run47066102474实际63风险+21 R2通过；原字节4221497、SHA256 61e5ba83503e646d3950440221bb400ce8d9c4c98adf555271b47ec195a456b9、逻辑blob67958b394cdc6d58f08a4d6c276f6c48e78f93dc。完整原blob已由连接器fetch_blob读取，JS compact roundtrip逐字符一致、UTF8长度、SHA256及Git SHA1均核对，独立重建的19片manifest SHA与Python真实CI锁定542e0a104490317a74462db4d4621f65e4cfacde完全一致。先试上传最大262077字节片成功，单次批量调用超工具次数上限，改分批；前12片通过远端fetch_blob读取重算真实Git SHA/长度，后7片、manifest及binding实际create_blob返回SHA全部吻合。共21个Git对象已准备但未进入正式树。
+
+锁定固定路径 `docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/`，各片如下（Git blob SHA-1/字节）：
+
+| 文件 | SHA | bytes |
+|---|---|---:|
+| part-0000.json | 7513e02dba95fd369a8473a9af5bd33bf171c1e5 | 1511 |
+| part-0001.json | 4eeb8bf5bc153fd55e047b9e076f02d0f9d6d0b9 | 261473 |
+| part-0002.json | 7838cf36081545a83bd5240686875cc07600d93d | 36981 |
+| part-0003.json | 1cd07fc55c34b43d6d89617e8856f95375a6f92b | 261938 |
+| part-0004.json | 71a1e3b93461c01c97608a783666cbe700ed3b64 | 258293 |
+| part-0005.json | f9de8a1fa5e24f35c59a0cbdf81c5284d5009c59 | 242378 |
+| part-0006.json | 84b1943ac426b4d5d4ce7ea2bcca6dee73427ceb | 240015 |
+| part-0007.json | 66809d307e3e9a50987e3089702a1ac8652f3459 | 243503 |
+| part-0008.json | 4f06714ae30be8b64a20bbb22c8ad6116bfda1a2 | 261467 |
+| part-0009.json | 954d1ae39fba8ed3106b8298c0b2fe02c2dbc201 | 261839 |
+| part-0010.json | 86efb282536177811a138a064113965d5b48f9b0 | 261916 |
+| part-0011.json | f52a664ef762d00cc1c036336294590a6e44608e | 173920 |
+| part-0012.json | 83432d498910d6243a60f850bb9d88d9a4a98acb | 261903 |
+| part-0013.json | 2b572ae14360b05f33e5f11aec2c75e632308f9f | 262077 |
+| part-0014.json | 8410c1c5dc159d81bdddf6babe7be4fddb5aabc9 | 261783 |
+| part-0015.json | 7388ef92ee0baf14f344c0d869618509cdefb6bf | 261643 |
+| part-0016.json | bc9d52c8e3024a5515d61401442a18df9fe3443b | 261038 |
+| part-0017.json | 72cce66f1c6b503c669c61041aa4fdd528c7dd57 | 258114 |
+| part-0018.json | c6f9deb84601e4730c25f0d40e4137b71eea370a | 182745 |
+| manifest.json | 542e0a104490317a74462db4d4621f65e4cfacde | 3230 |
+
+独立binding `docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json` blob0d816d8db28686a9993eaf4d3a77423ff666eccf（276 bytes）。本轮先更新R2启动规则为双布局兼容，独立文档提交不改变任何权威数据；实际迁移必须另作storage-only commit，原单体删除+21固定对象新增（22 paths），父提交必须为已验收精确HEAD；旧ledger逻辑字节、其余五权威与view不改。后续可先创建不指向正式分支的候选树及commit、核对diff/全部绑定，待本协议准备提交精确CI成功且远端HEAD lease未变，再正式切换；迁移后独立CI成功方可发布锁定候选。不得以准备对象当实际发布。四来源仍未准入，正式1630/314、60 OPEN五P0、222/222、819/581、CLOSED不变。
