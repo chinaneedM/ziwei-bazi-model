@@ -117,9 +117,82 @@ def preflight(root, sp):
         for p,raw in prior.items():
             (root/p).write_bytes(raw)
 
+
+def preflight_sharded(root, sp):
+    """Read-only CI rehearsal of an actual sharded child, not an in-place projection edit."""
+    import os
+    need(root.resolve()==ROOT.resolve(), "sharded preflight requires current disposable checkout")
+    need(os.environ.get("GITHUB_ACTIONS")=="true", "disposable Actions checkout required")
+    ctx=runpy.run_path(str(root/"scripts/project-context-r2.py"))
+    def git(*args):
+        return ctx["git"](root,*args)
+    head=os.environ.get("GITHUB_SHA","")
+    tree=ctx["commit_tree"](root,head)
+    need(git("rev-parse","HEAD").decode().strip()==head, "unexpected checkout HEAD")
+    need(subprocess.run(["git","symbolic-ref","-q","HEAD"],cwd=root,capture_output=True).returncode==1, "detached checkout required")
+    need(not git("status","--porcelain"), "clean disposable checkout required")
+    need(ctx["ledger_storage_mode"](root,tree)=="SHARDED", "sharded preflight requires sharded authority")
+    ledger=ctx["PATHS"]["ledger"]
+    binding=ctx["LEDGER_STORAGE_BINDING"]
+    parts=ctx["LEDGER_STORAGE_PARTS"]
+    target=root/ledger
+    need(not target.exists() and not target.is_symlink(), "unexpected legacy projection")
+    original=ctx["read_revision_ledger"](root,head)
+    need(ctx["blob_sha"](original)==sp["pins"][ledger], "logical parent pin mismatch")
+    ctx["bootstrap_ledger"](root,head)
+    repl=prepare(root,sp)
+    logical=candidate_blobs(root,repl)
+    physical={p:raw for p,raw in repl.items() if p!=ledger}
+    storage=ctx["prepare_ledger_storage_payload"](repl[ledger])
+    physical.update(storage)
+    old_storage=ctx["tree_blobs"](root,tree,(binding,parts))
+    allowed=set(physical)|set(old_storage)
+    old=ctx["tree_blobs"](root,tree,tuple(sorted(allowed)))
+    deleted=set(old_storage)-set(storage)
+    changed={p:raw for p,raw in physical.items() if old.get(p)!=ctx["blob_sha"](raw)}
+    need(bool(changed) and ledger not in allowed and set(changed).isdisjoint(deleted), "invalid physical delta")
+    target.unlink()
+    for p in sorted(deleted):
+        (root/p).unlink()
+    for p,raw in changed.items():
+        dst=root/p
+        need(not dst.is_symlink(), "unexpected symlink")
+        dst.parent.mkdir(parents=True,exist_ok=True)
+        dst.write_bytes(raw)
+    git("add","-A","--",*sorted(allowed))
+    actual=set(filter(None,git("diff","--cached","--name-only","-z").decode().split("\\0")))
+    need(actual==set(changed)|deleted, "unexpected staged paths")
+    need(not git("ls-files","--",ledger), "legacy projection must remain untracked")
+    git("-c","user.name=R11 admission rehearsal","-c","user.email=admission-rehearsal@example.invalid","commit","--no-gpg-sign","-m","Local isolated R11 sharded admission rehearsal")
+    candidate=git("rev-parse","HEAD").decode().strip()
+    candidate_tree=ctx["commit_tree"](root,candidate)
+    need(git("rev-parse",candidate+"^").decode().strip()==head, "unexpected candidate parent")
+    need(set(filter(None,git("diff","--name-only","-z",head,candidate).decode().split("\\0")))==actual, "candidate changed paths drift")
+    need(ctx["read_revision_ledger"](root,candidate)==repl[ledger], "candidate ledger reconstruction mismatch")
+    need(ctx["recover_commit"](root,candidate)==json.loads(repl[ctx["VIEW"]]), "candidate view mismatch")
+    need(ctx["tree_blobs"](root,candidate_tree,tuple(sorted(physical)))=={p:ctx["blob_sha"](raw) for p,raw in physical.items()}, "physical Git blob mismatch")
+    need(not git("status","--porcelain"), "candidate checkout not clean")
+    ctx["bootstrap_ledger"](root,candidate)
+    for cmd in (["python","scripts/verify-project-continuity-state-r1.py"],["python","scripts/verify-historical-source-registry-extensions-r1.py"],["python","scripts/verify-research-omission-risk-ledger-r1.py","--check-parent"],["python","scripts/project-context-r2.py","verify"],["python","scripts/project-context-r2.py","request"],["python","-m","unittest","discover","-s","tests","-p","test_research_omission_risk_ledger_r1.py"],["python","-m","unittest","discover","-s","tests","-p","test_project_context_r2.py"]):
+        subprocess.run(cmd,cwd=root,check=True)
+    need(not git("status","--porcelain","--untracked-files=no"), "gates changed tracked candidate")
+    result={"status":"PASS_PREPARED_NOT_PUBLISHED","mode":"SHARDED","parent":head,"candidate":candidate,"tree":candidate_tree,"version":sp["version"],"logical_blobs":logical,"changed_blobs":{p:ctx["blob_sha"](raw) for p,raw in changed.items()},"deleted_paths":sorted(deleted),"remote_write":False}
+    # Fixed-path, short-retention artifact contains only the prepared changed bytes.
+    # It is not a Git ref, authorization, or a substitute for independent SHA checks.
+    out=Path(os.environ["RUNNER_TEMP"])/"tianwen-r11-catalogwenshan-prepared"
+    out.mkdir(exist_ok=False)
+    (out/"receipt.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    for p,raw in changed.items():
+        dst=out/"payload"/p
+        dst.parent.mkdir(parents=True,exist_ok=True)
+        dst.write_bytes(raw)
+    print("TIANWEN_R11_SHARDED_PREFLIGHT="+json.dumps(result,ensure_ascii=False,separators=(",",":")),flush=True)
+    target.unlink()
+    need(not git("status","--porcelain"), "candidate checkout not clean after projection removal")
+
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates"))
+    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan"))
     parser.add_argument("--historical-root",type=Path)
     a=parser.parse_args()
     sp=load_case(a.case)
@@ -131,7 +204,10 @@ def main():
         print("TIANWEN_R11_BOUNDED_HISTORICAL_EQUIVALENCE="+json.dumps({"case":a.case,"status":"PASS","blobs":actual},separators=(",",":")))
     else:
         need("expected_blobs" not in sp,"consumed historical case")
-        preflight(ROOT,sp)
+        if a.case=="catalogwenshan":
+            preflight_sharded(ROOT,sp)
+        else:
+            preflight(ROOT,sp)
 
 if __name__=="__main__":
     main()

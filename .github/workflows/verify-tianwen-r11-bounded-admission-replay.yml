@@ -116,11 +116,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.sha }}
           fetch-depth: 2
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install -e .
-      - name: Verify current R11 candidate admission without publishing
-        run: python scripts/prepare-tianwen-r11-bounded-source-admission.py --case recentcandidates
+      - name: Verify current R11 sharded candidate without publishing
+        run: python scripts/prepare-tianwen-r11-bounded-source-admission.py --case catalogwenshan
+      - name: Retain verified candidate delta for independent publication checks
+        uses: actions/upload-artifact@v4
+        with:
+          name: tianwen-r11-catalogwenshan-prepared
+          path: ${{ runner.temp }}/tianwen-r11-catalogwenshan-prepared
+          retention-days: 1
+          if-no-files-found: error

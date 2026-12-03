@@ -2728,6 +2728,79 @@
         "RECEIVED_TEXT_VERIFIED",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "catalogwenshan": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "ebdbf1c68d11c01931243fe002fe2836a558df06",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "fbfc6c827613ce70a88f64f0835d39449a33f307",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "2cb254fccc5b01c3c0f6ec1d06451d4ea5a542cb",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-CATALOG-WENSHAN-RECEPTION-SOURCE-SHARD-R1.json",
+      "shard_sha": "c79c8583d164e51583b0fcbc6534b730b07fdc19",
+      "doc": "docs/research/TIANWEN-15FF-R11-CATALOG-WENSHAN-RECEPTION-ADMISSION-TRIAGE-R1.md",
+      "doc_sha": "3e3ae8c5926402bf150455a4b50555996d3a8c85",
+      "query_sha": "0c6f2a7f9b3f1d2415e6821181a9376f440bd761",
+      "receipt": {
+        "query_id": "15FF-R11-catalog-wenshan-reception-admission-20261203",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-RECENT-CANDIDATES-BOUNDED-ADMISSION-20261203",
+        "request_blob_sha": "0c6f2a7f9b3f1d2415e6821181a9376f440bd761",
+        "registry_manifest_blob_sha": "2cb254fccc5b01c3c0f6ec1d06451d4ea5a542cb",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 316,
+        "records": 1634,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "380988": 0,
+          "773790": 0,
+          "1787678": 0,
+          "2939610": 0,
+          "3064517356": 0,
+          "CADAL02091188": 0,
+          "1lb3i3a6gn4t6": 0,
+          "百川書志": 0,
+          "百川书志": 0,
+          "高儒": 0,
+          "000000882866": 0,
+          "029.6-Se119s": 0,
+          "000000946493": 0,
+          "029.6-Ko548s2": 0,
+          "静嘉堂文庫漢籍分類目録": 0,
+          "靜嘉堂文庫漢籍分類目錄": 0,
+          "031480946": 0,
+          "HR511-M174": 0,
+          "9784906724680": 0,
+          "阿藤大昇": 0,
+          "NLC416-06jh007155-16534": 0,
+          "文文山文集": 0,
+          "正誼堂": 0,
+          "正谊堂": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1625.0",
+      "old_manifest_version": "1.295.0",
+      "old_sources": 1634,
+      "old_shards": 315,
+      "open_issues": 60,
+      "version": "1.1626.0",
+      "manifest_version": "1.296.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-CATALOG-WENSHAN-RECEPTION-BOUNDED-ADMISSION-20261203",
+      "date": "2026-12-03",
+      "focus": "13CU CURRENT ACTION 15FF-R11: five scoped records (Baichuan received bibliographic text, Seikado 1930 catalogue and 1951 supplement, Ato 2021 modern book catalogue, Wenshan later reset-print received text); 1639 source records/316 shards, 60 OPEN five P0, Matrix222/222, graph819/581, deterministic core CLOSED; no ancient original glyph authority, direct lineage, prediction claim or final breadth acceptance.",
+      "next": "15FF-R11：三辰卷30西天聿斯经正文、数字底本与2016影印479–747、明刊洞微飞限原表子女财帛差值及秤星原叶、西夏1796/6382及聿斯传承、独立早期紫微文献；子海珍本编海外卷日本479–747页及三辰通载卷30/四卷争议、黑水城6382及聿斯传承、独立早期紫微文献；文武星案1616/1620及清初本原叶、卷六同八字五星异、郑杜卷十原图及72张/40案、现代郑氏与张哲嘉候选；詹氏早期方志、苏伯衡1442本、徐进善、草木子早刊、应天歌郭氏原序及四卷/十一卷、费衮及程大昌黄戴原叶；叶氏赠序、秦氏赵本、张翥生时、文天祥月宿、张之翰十二曜、王迈池师惠、纪元历、明清七政台历、邹淮、苏绎及望斗版本、CBM1252、CBM0565、南圃1831、乙亥十二变曜、吴曾蔡氏、洪迈1212、珞琭子清刊、0012/0059/0060及五P0保留，不终验。 明代目录继续核澹生堂上下栏、万卷堂1570序与后出传本、红雨楼107264目标叶及北海1146498原页；八卷/六卷/一卷不归并。 聿斯经：高山寺T2174A底本目标叶及撰者再考、玉海5.39b/1987印110原图、楚衍及刘熙古书目异读、日本卷908引文原页；宋元传记与实际术式分层。 大集经宿直：独立核P.4071生辰黑白月日及原栏；8085/X37星历原页、赵2022及靳2021全文、5722/6382原件；维持现代复算与原文分层。 P.4071历日及盈月现代控制完成有限登记，古原叶、历史距星、地方时及黑白月术式未裁；下一单元优先独立早期紫微文献、目录原叶与实际排盘文本分层，保留既有全部未决。 六卷本：阅清楼卷二与经国堂北大目录有限登记，卷二末/卷三首原页及馆号仍待核；2012精钞本公开目录及韩国105图导航待新查重，不等同清刻原叶。 戴冠沈诚：另入口年月日时反例、陆粲1547序及京都馆目有限登记；日字原叶、两底本身份、沈诚原稿及宋元实际日主术式待核。 朱松及四家注六项有限准入后，仍待影印页字节与原字、四家注题署及本主目标原叶、06580/06581/北京影元抄本物件关系；转独立早期紫微实际术式与宋元日主参照机制，保留其余全部未决。 何汝檉及俞樾：1859序、1883序、1925本及春在堂馆目限域登记后，清钞原页及身份仍未裁；暂停外围身份扩展，转早期斗数实际术式与宋元日主参照，全部未决保持。 五行精紀：复用13ZM/14U/15CG原叶，韩国三馆目及现代凡例有限准入后，卷10主本、卷32引书题名及日本本馆号仍待核；转独立早期紫微实际术式与宋元日干机制，不重复现有原页，保留全部未决。 明书与照胆经：后出目录及1946档案馆目、选择性迁运说明、2019论文有限登记后，4757现藏及原文、明书与一统赋补依赖仍未证；转独立早期紫微实际安星术式，全部未决保留。 醒世姻缘传：1933局部命例、两馆目及两现代版本研究限域登记后，清刻61回、星曜异文、天杖组与安身仍待证；暂收束小说外围，转独立早期紫微实际术式及宋元规则，不重复旧证据，全部未决保持。 百川十八格书目、静嘉堂正续目录、阿藤现代接受及文山后出排印限域登记；十八格原成员、静嘉堂目标藏本、文山己巳与期数、五曜源流及乙亥十二变曜原叶保持未决；优先早期紫微独立术式与宋元日主参照，不重复既有物件。",
+      "manifest_key": "additional_research_evidence_15ff_r11_catalog_wenshan_reception",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
