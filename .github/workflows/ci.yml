@@ -11,12 +11,21 @@ jobs:
   verify-and-test:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        ledger_storage: ${{ fromJSON(contains(github.event.head_commit.message || '', '[ledger-storage-rehearsal]') && '["current","isolated-sharded"]' || '["current"]') }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
+      - name: Rehearse storage-only transition in disposable checkout
+        if: matrix.ledger_storage == 'isolated-sharded'
+        run: python scripts/rehearse-ledger-storage-transition-r1.py
       - name: Verify or project pinned research ledger before consumers
         run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - name: Install package
@@ -931,3 +940,10 @@ jobs:
         run: python scripts/combined-workbench-smoke.py
       - name: Workbench HTTP smoke
         run: python scripts/combined-workbench-http-smoke.py
+      - name: Verify rehearsal projection remains untracked and intact
+        if: matrix.ledger_storage == 'isolated-sharded'
+        run: |
+          set -euo pipefail
+          python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
+          test -z "$(git ls-files -- docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json)"
+          python scripts/verify-research-omission-risk-ledger-r1.py --check-parent
