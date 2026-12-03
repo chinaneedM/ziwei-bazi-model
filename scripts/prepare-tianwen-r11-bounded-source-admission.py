@@ -118,7 +118,7 @@ def preflight(root, sp):
             (root/p).write_bytes(raw)
 
 
-def preflight_sharded(root, sp):
+def preflight_sharded(root, sp, case="catalogwenshan"):
     """Read-only CI rehearsal of an actual sharded child, not an in-place projection edit."""
     import os
     need(root.resolve()==ROOT.resolve(), "sharded preflight requires current disposable checkout")
@@ -179,7 +179,7 @@ def preflight_sharded(root, sp):
     result={"status":"PASS_PREPARED_NOT_PUBLISHED","mode":"SHARDED","parent":head,"candidate":candidate,"tree":candidate_tree,"version":sp["version"],"logical_blobs":logical,"changed_blobs":{p:ctx["blob_sha"](raw) for p,raw in changed.items()},"deleted_paths":sorted(deleted),"remote_write":False}
     # Fixed-path, short-retention artifact contains only the prepared changed bytes.
     # It is not a Git ref, authorization, or a substitute for independent SHA checks.
-    out=Path(os.environ["RUNNER_TEMP"])/"tianwen-r11-catalogwenshan-prepared"
+    out=Path(os.environ["RUNNER_TEMP"])/f"tianwen-r11-{case}-prepared"
     out.mkdir(exist_ok=False)
     (out/"receipt.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
     for p,raw in changed.items():
@@ -192,7 +192,7 @@ def preflight_sharded(root, sp):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan"))
+    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan","liuyubaicheng"))
     parser.add_argument("--historical-root",type=Path)
     a=parser.parse_args()
     sp=load_case(a.case)
@@ -204,8 +204,8 @@ def main():
         print("TIANWEN_R11_BOUNDED_HISTORICAL_EQUIVALENCE="+json.dumps({"case":a.case,"status":"PASS","blobs":actual},separators=(",",":")))
     else:
         need("expected_blobs" not in sp,"consumed historical case")
-        if a.case=="catalogwenshan":
-            preflight_sharded(ROOT,sp)
+        if a.case in ("catalogwenshan", "liuyubaicheng"):
+            preflight_sharded(ROOT,sp,a.case)
         else:
             preflight(ROOT,sp)
 

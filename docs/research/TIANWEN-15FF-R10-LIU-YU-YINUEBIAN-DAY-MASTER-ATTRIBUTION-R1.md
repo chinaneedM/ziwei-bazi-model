@@ -60,3 +60,16 @@
 - [CBM1244第7册Commons](https://commons.wikimedia.org/wiki/File:NLC892-CBM1244-371132_稗乘_四十七卷_第7冊.pdf) l124–141、181再次实际查看；原文件再次访问失败，不声称读到45幅原页。既有两种目标数字载体均未取得真实PDF，因此无截图、hash或原字。
 
 1618馆目较1647早29年，但不等于作品创作于1618，亦不能证明日干中心论的宋代起源。总目、子目及邻接索引是同一馆藏证据链，限定一个目标对象候选。新增17词请求固定当前manifest；未领取结果不准入。正式state1.1626.0、1639来源/316分片、222/222、819/581、60 OPEN五P0、core CLOSED均不变。NEXT领取新查重，限定候选准入或保留待查；暂停重复外围目录扩张，转独立早期紫微实际安星及宋元日干机制。历史版本的原页、日于/日干及三徐身份仍未决；无直接传承、预测或排盘修改，不终验。
+
+
+## 7. 2026-12-03：1618馆目复核及三项限域候选冻结
+
+基线 9d99c44c291862828cf3746d8f82582dd4fc9e77 / tree 2f3eb4d770b108b733d18cad7db5cf2c47a48c57。[连续性run47140146512](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47140146512)/job144373080060 success，SHARDED重建4238941 bytes，63+21专项成功。21 Actions实查20 success，主CI仍运行。真实17词全库收据：
+
+```json
+{"query_id":"15FF-R11-liu-yu-1618-ncl-holding-20261203","checkpoint_id":"TW-CHECKPOINT-15FF-R11-CATALOG-WENSHAN-RECEPTION-BOUNDED-ADMISSION-20261203","request_blob_sha":"8588682ddb4e132f2d3209534dec998e23204bed","registry_manifest_blob_sha":"efcee258167af6023e4453f77a28576ebc093f7d","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":317,"records":1639,"matching_files":3,"per_term_matching_files":{"15295":1,"156801":0,"371132":1,"542829":0,"542858":0,"12905570":0,"15295-0029":0,"00/08/48/8a":0,"00/08/48/6d":0,"稗乘":1,"孫幼安":0,"孙幼安":0,"CBM1244":0,"SSID-12905570":0,"已瘧編":1,"己瘧編":0,"巳瘧編":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["15295"]},{"path":"docs/research/TIANWEN-15EX-EUROPE-EARLY-ZIWEI-SOURCE-SHARD-R1.json","blob_sha":"a3880b2029c28f3d77a87039f0173809abd75210","terms":["371132"]},{"path":"docs/research/TIANWEN-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-SOURCE-SHARD-R1.json","blob_sha":"7098d26c6f64b24cbb9e531905a1673ce0397285","terms":["稗乘","已瘧編"]}],"truncated":false}
+```
+
+实际读全部命中：根registry的15295是《明实录》CTEXT chapter=152950，与目标无关；15EX的371132为法国现代著作FRBNF37113260；R10命中三条既有来源，已据§6消歧。当前manifest下三候选未见目标物件/数字替身编号重复。再次实际打开1618国家图书馆子目、CBM1244第7册Commons文件页、SSID-12905570文件页。两次点击实际PDF原文件链接仍被访问工具拒绝，未取得PDF，不能核读截图、目标字形或哈希。
+
+冻结[三项候选分片](TIANWEN-15FF-R11-LIU-YU-BAICHENG-HOLDINGS-SOURCE-SHARD-R1.json)：1618目标子目作为馆藏书目；CBM1244第7册作为具体数字册次定位；SSID作为既有1939版数字替身定位，非新增独立古本。全部BIBLIOGRAPHIC_METADATA_ONLY、physical_glyph_authority=false。京都十三种、傅斯年三十三种、顾修目录及其他二手线索暂不扩张来源，不把独立馆藏未判定当作同一物件。旧1647/1939馆目和传本文字不重复计数。三项正式准入仍需同一原子事务及真实分片只读预检；不提前增加正式来源数。无宋代师承、古籍原字、算法或预测裁决。NEXT先领取预检结果，再有限准入或排查失败；收束本专题外围，转独立早期紫微安星及宋元日干参照机制；原叶、日于/日干及三徐身份未决均保留，第一阶段不终验。
