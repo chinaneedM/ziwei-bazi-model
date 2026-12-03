@@ -17,3 +17,14 @@
 ## 三、证据分工和后续
 
 韦兵2017[《宋元士大夫与星命、星命术士》公开转载](https://www.sohu.com/a/147372202_649798) 提供夏、尹人物检索路线；其引用同两篇并不增加独立原始证人，不能把现代学者综合解释当作元代原文。方回为具十一曜构成和书名的技术外围旁证，赵文为星术/雷法职业并行的社会史旁证；两者均不证明十四主星安星或宋元现代十神体系。仅作候选保存，固定新20词全库字面查询，必须领取精确HEAD回执并语义消歧；不新增正式来源、谱系边、风险关闭或运行时。下一轮回到可定年独立宋元日干技术或早期紫微实际安星，不继续扩张术士生平旁支。原叶、年代、传承以及60 OPEN五P0保持，不终验。
+
+
+## 四、实际全库查重回执（2026-12-04）
+
+精确HEAD 3fbc08234eeada32fa2da98dd622cd6c0d74191c / tree 19b1e2aa08189c111b0dce5d4816a05fbbcf9b4b，[run47202583784](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47202583784) job144597982599 success，SHARDED逻辑ledger eff851a971499f67120afd490f7f646c66e897ca、4248231 bytes，63+21专项通过；20 success、1 in_progress初查，未作全CI终验。
+
+```json
+{"query_id":"15FF-R11-fanghui-zhaowen-astral-practitioners-20261204","checkpoint_id":"TW-CHECKPOINT-15FF-R11-LIU-YU-BAICHENG-HOLDINGS-ADMISSION-20261203","request_blob_sha":"e36f128b62a4e270d527044f940eef2cd776158f","registry_manifest_blob_sha":"248128026f25a9758d571a3b45b19f6d02d59020","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":318,"records":1642,"matching_files":1,"per_term_matching_files":{"63629":0,"580938":0,"911333":0,"953117":0,"12330502":0,"147372202":0,"夏仁玉":0,"夏推官":0,"仁玉談星":0,"仁玉谈星":0,"尹壽翁":0,"尹寿翁":0,"桐江續集":0,"桐江续集":0,"青山集":0,"方回":1,"方囘":0,"趙文":0,"赵文":1,"舊業三元賦":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["方回","赵文"]}],"truncated":false}
+```
+
+实际解析根表647来源，命中EXT-CTEXT-TONGJIANGJI-SUNJUN-SHANJING-1281-CONTROL（方回另一篇孙君山经序，非夏仁玉篇）、EXT-YANZHAO-CULTURE-3-QIN-JUNZE-GAO-BANBEN-SUOJI-2020（燕赵文化字符串跨词命中，非作者赵文）。当前两篇赠序无同题字面命中，不能据此证明语义全集无重。只收束旧候选及查重回执，暂未正式准入。
