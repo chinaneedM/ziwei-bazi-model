@@ -19,3 +19,14 @@
 ## 四、保存与下一步
 
 固定20词全库字面查重；须领取精确HEAD成功query、读所有匹配物件并消歧。旧戴冠、万氏来源复用，不重计；拟比较卷134/143两传与许词序独立作用域，若准入也只限人物纪年与社会活动，不能据此证明命术。暂无新古原叶、正式来源增加或风险关闭。广度优先：下一单元转独立宋元实际日干参照或早期斗数术式，不无限延伸人物旁支。主CI仍需验收。
+
+
+## 五、2026-12-03 精确全库回执
+
+基线 bbd29ca0ee17607a4671db41067233338a9e4bd2 / tree c4f05b0237cff4f1217e1204397ecb00f409088c，[连续性run47142527697](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47142527697) job144381605764 success；SHARDED逻辑blob eff851a971499f67120afd490f7f646c66e897ca，4248231 bytes，63+21项测试成功，21 Actions初查20 success、主CI仍运行。真实查重结果：
+
+```json
+{"query_id":"15FF-R11-shencheng-yuan-anonymous-practitioner-chronology-20261203","checkpoint_id":"TW-CHECKPOINT-15FF-R11-LIU-YU-BAICHENG-HOLDINGS-ADMISSION-20261203","request_blob_sha":"29a42a495bfb4e841a4fb2878b02a958b3509c6b","registry_manifest_blob_sha":"248128026f25a9758d571a3b45b19f6d02d59020","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":318,"records":1642,"matching_files":2,"per_term_matching_files":{"259668":0,"815360":0,"也先不花":0,"也先不華":0,"貫雲石":0,"贯云石":0,"小雲石海涯":0,"小云石海涯":0,"疏仙萬戶":0,"疏仙万户":0,"廉園":0,"廉园":0,"CADAL01027890":0,"1lb96ldob8a44":0,"至大戊申":0,"1k2ku7er1925u":0,"沈誠":2,"沈诚":1,"濯纓亭筆記":2,"濯缨亭笔记":0},"hits":[{"path":"docs/research/TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-SOURCE-SHARD-R1.json","blob_sha":"5300290c2edb2fb8bfa2855e12c58179d475a813","terms":["沈誠","濯纓亭筆記"]},{"path":"docs/research/TIANWEN-15FF-R11-ZHUOYING-BIRTH-FIELDS-SOURCE-SHARD-R1.json","blob_sha":"8e13c7345374387a9904ab0c05a684443438f5a9","terms":["沈誠","沈诚","濯纓亭筆記"]}],"truncated":false}
+```
+
+实际读两个命中分片：15CM已有CADAL02096808卷八，R11已有CADAL02056556反例、陆粲序及京都馆目；均复用，不重复入库。新增人物纪年候选词零字面命中，不等于其他别名、史书同版本或同物件均已排除。现仅保留纪年旁证候选，未作新增正式来源；不因查询成功虚构匿名术者身份。暂收束旁支，转卷29参照体系，不阻断主线。
