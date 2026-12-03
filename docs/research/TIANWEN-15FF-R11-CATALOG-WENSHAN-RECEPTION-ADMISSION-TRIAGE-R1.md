@@ -1,0 +1,21 @@
+# 15FF-R11｜目录、文山与日本接受史五候选合批预审（未正式准入）
+
+2026-12-03。基线 161aca1446da5563ca8fb0d629085e6575239eac / tree fcd8260d3ecbea50bff3a70514fbbbf729c1528e。精确 [continuity run47128240311](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47128240311)/job144330483640 实际SHARDED bootstrap PASS，逻辑blob fbfc6c827613ce70a88f64f0835d39449a33f307，4229906 bytes，registry/view/父提交60事项保持 PASS，63+21专项测试通过。提交前20/21 Actions成功，未见失败；未完成项不计通过。保持state1.1625.0、1634/315、222/222、819/581、60 OPEN含5 P0、core CLOSED。
+
+## 1. 近期候选收束与来源角色
+
+复用[十八格专题](TIANWEN-15FF-R11-YUANYUAN-EIGHTEEN-PATTERN-MEMBERSHIP-CONTROL-R1.md) §§5–9、[文山专题](TIANWEN-15BC-WENSHAN-TWO-ZHU-DOUNAN-PREFACES-SOUTHERN-SONG-BAZI-RULE-AND-CRITIQUE-R1.md) §§6–7，不重复写已有原文。此次实际再次打开识典CADAL02091188卷十、NDL正编000000882866（1930、1495p、PID1787678）、续编000000946493（1951、68p、PID2939610）、阿藤031480946（2021.6、355p）；既有书影核读限定为原专题记录，不声称本次重新取得这些PDF。五候选仅2条RECEIVED_TEXT_VERIFIED、3条BIBLIOGRAPHIC_METADATA_ONLY，physical_glyph_authority全部false。固定同一证据文档及候选分片；不写正式manifest，不更新state/ledger/view，不建立图谱边。
+
+- 《百川书志》为古代书目受读，不将三个数字转录另计三条；日本公文书馆扫描提取未获目标原页。
+- 静嘉堂正续为两次目录出版，不计两件原命书；目标藏本仍未知。此前术数类仅限正编第43幅、续编第19幅。
+- 阿藤现代出版物与JPRO书志同一对象，只记录现代传播；不买书，不证明其底本。
+- 文山为后出排印本实际版面证据，不当宋代原刻，不重登15BB四库、四部丛刊传文。两种己巳与期数异读保留。
+- 伯克利目录提取冲突、五曜源流古本身份、KU原叶、静嘉堂未定位目标古本、NLK十二变曜原叶、现代教学自述与1997道藏馆目暂不准入本批。既有2018论文及馆藏复用详15P新节。
+
+## 2. 真实既有查重及本轮请求
+
+十八格专题§7的精确query 15FF-R11-yuanyuan-seikado-object-20261203：316文件1634条、4命中文件；§9的baichuan-eighteen-and-japan-reception：19词全零、316/1634；文山专题§7的wenshan-zhengyitang-folio：316/1634、2命中文件，均已实际核读。同一正式manifest 2cb254fccc5b01c3c0f6ec1d06451d4ea5a542cb。上述回执不涵盖1951续编的所有编号和高儒别名；本轮统一24词请求，待实际CI取得新回执并按对象语义逐项消歧，不能提前报已查重或准入。
+
+## 3. 分片写入门禁及NEXT
+
+现有prepare-tianwen-r11-bounded-source-admission.py历史case保持旧五逻辑输出，不修改历史预期blob。当前分片布局唯一权威；实际8503a2aeedcc301586a791f6535b6f3447c6037a曾将锁定五逻辑输出转为8个物理路径变更，证明可复用prepare_ledger_storage_payload。现阶段新case尚未准备，当前checkout原旧路径仅经bootstrap产生未跟踪投影；不得直接用旧preflight覆盖投影后声称通过真实分片父比较。下一步读取实际合批查询，冻结新case及候选，优先用只读权限、隔离Git commit检验logical prepare→storage payload→精确pinned重建、forward-only、registry、R2 view与原门禁；新旧case均保留回放，不授予任意写权限。实际候选树预检及精确CI成功后才非强制lease原子发布。未取得全量新case门禁，本轮不增加正式来源数、不终验。继续独立早期紫微安星与宋元日干机制，不为已登记对象重复检索。
