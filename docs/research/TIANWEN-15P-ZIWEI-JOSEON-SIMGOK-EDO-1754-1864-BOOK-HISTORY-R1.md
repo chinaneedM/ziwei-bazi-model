@@ -35,3 +35,13 @@ transmission_impact:
 - edges_revised: none
 - edges_rejected_or_unproved: 1430《紫微數》≠可证的金緻底本；《深谷秘訣》≠未断年《補遺》；1754海商载来≠1864元治藏本≠今日内阁文库；后世陈抟/罗洪先序题≠历史作者和原刻年。
 - unresolved_lineage_questions: 17世纪朝鲜实际传入的版次、金緻具体安星数式与原抄本日期、张书阁《補遺》底本及同题物件、1754具体来货所据版刻与1864幕府藏印的关系。
+
+## 15FF-R11 现代传入史命题及术式边界补查（2026-12-03）
+
+基线 ff3d14ea68e83824e24b0331fb7f0121588da1ec / tree 9ab0faa3694019587ca09b8894f109dda604005d，exact continuity run47127286134/job144327085597 实读SHARDED bootstrap PASS，registry/forward-only/view PASS，63+21专项测试通过；20/21 Actions成功，无已知失败。六权威对象不改，保持1634/315、222/222、819/581、60 OPEN五P0、core CLOSED。
+
+- 实际打开[韩国KCI ART002431369](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002431369)及[RISS A105999260](https://www.riss.kr/link?id=A105999260)同一2018吳定祐论文《中國紫微斗數的朝鮮傳來研究》，刊457–483页，KCI摘要明确将使行团亲属输入《全集》的路径称作推论（추론），并提出十七世纪初、陈希夷创法、罗洪先1550集成及金緻首次输入等历史命题。只读摘要及RISS目录，未读论文正文、原始使行记录或作者所据抄本刊记。不以两平台计两独立研究，不把现代作者的绝对“首次”判断升为历史事实。需同既有13ZU/14Z/15P早期制度及文献证据分别比对：1430同名书目早于十七世纪，但同名不证明当时已有《深谷秘訣》对应十四主星术式；两种主张不互为直接反证，不能混同书题出现与特定技术传入。
+- [韩国国史编纂委《大典會通》现代韩译 jlawa_403r_0200_0010](https://db.history.go.kr/joseon/item/level.do?allViewYn=Y&levelId=jlawa_403r_0200_0010)列命课学背讲袁天綱及开卷讲紫微數等，脚注含陈搏作者归属。译文/现代注释与古法令原字、制度时点必须分层；暂不据译文策圍數/文任等提取词确定古字。该记录可能与既有13ZU法典证据同源，待查重，不作新古本。 
+- [NLK 2021紫微數专题 CO20211102161426612100](https://www.nl.go.kr/NL/contents/N20103000000.do?schIdSub=CO20211102161426612100&schM=contView) 实际读l546–587，馆方介绍称编者年代未详，缺首叶及局部正文；列木局、水局、土局、起天数、起地数、定十二宫及外局十二从星，另见巽震宫的行星/星名组合和十二变曜。此为机构现代解题，非原页新核；不能将木局等同现行局数或由紫微數同名归入十四主星系统。既有乙亥字紫微术及玄叟原图范围不扩大。后续优先核该专题的具体馆藏号、书页与既有登记身份。
+- 复用[方書 Commons CNTS-00047996572](https://commons.wikimedia.org/wiki/File:CNTS-00047996572_紫微斗數方書.pdf) 153页/75,687,209 bytes/笔写本二卷一册/KOL200100663/21581878。全PDF、第五六幅直接入口与缩图失败，无新页；已有15FF-R11-FANGSHU §2–8及late-Zi核读保留，不重复计算。复开[南阳堂影像阅读器](https://sndmp.com/library/quanshu/scan)及其[封面](https://sndmp.com/classics/facsimile/quanshu/book-1/0001.jpg)实际见汉15856、子60-1；上册官方IIIF manifest 4468520可打开，未重算全清单或原始图像摘要。与13ZZ旧记录同件同一影像入口，非新发现；160/161导航与book-2/0032失败，不重复尝试。原页缺口保持。另[韩国国会图书馆1997道教大藏经版紫微斗数](https://dl.nanet.go.kr/detail/MONO1199707376)馆目为现代出版接受史候选，未读正文。
+- 现提交17词registry查询，复用当前checkpoint/manifest；未领取回执，非正式准入或零命中。NEXT优先实际早期独立术式或NLK题解对应原页，取不到则转已可获取的宋元日干机制；同时合批处理已完成查询且未正式准入的候选。保持各P0、0013/0059/0060和早夜子时、方书原叶、深谷版本传承未决，不开核心或终验。
