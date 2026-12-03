@@ -73,3 +73,7 @@
 ### 5.4 当前准备器与预检
 
 新来源片 `TIANWEN-15FF-R11-RECENT-CANDIDATE-SOURCE-SHARD-R1.json`含4条来源记录；现有准备器只允许固定case列表，且当前分支没有可执行的current-checkout只读preflight入口。为避免绕过项目既有的限域预检，本轮先增加一个受限、只读的current-preflight job（仅当提交说明带`[preflight]`运行；预检工作流权限仍为contents:read；预检会在checkout内暂时改写五个规定文件、运行既有门禁并恢复，绝不push）。随后由其输出5个candidate blob，再原子发布；发布后历史回放使用预检提交作为固定baseline。此预检完成前，正式来源计数仍保持1630/314，不提前宣告准入。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped source records (Tao An and Chen Gao distinct Yuan received-text essays, Fan Zhongyan chronology received text, one NLK Simgok two-fascicle digital carrier); 1634 source records/315 shards, 60 OPEN five P0, Matrix222/222, graph819/581, deterministic core CLOSED; no native original glyph authority, identity merger, direct lineage, prediction claim or final breadth acceptance.

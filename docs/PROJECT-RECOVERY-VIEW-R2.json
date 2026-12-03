@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "ca31f3591e290d371cb3799d329f6f59439f7592",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "67958b394cdc6d58f08a4d6c276f6c48e78f93dc",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "dff93cea9fb735e8369c8d2b32ca9cc028b51ce0",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "ebdbf1c68d11c01931243fe002fe2836a558df06",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "fbfc6c827613ce70a88f64f0835d39449a33f307",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "2cb254fccc5b01c3c0f6ec1d06451d4ea5a542cb",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1624.0",
+  "state_version": "1.1625.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,9 +23,9 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 983,
-    "total_sources": 1630,
-    "shards": 314,
+    "extension_sources": 987,
+    "total_sources": 1634,
+    "shards": 315,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 60,
@@ -36,16 +36,16 @@
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R11-XINGSHI-YINYUAN-EDITION-BOUNDED-ADMISSION-20261202",
+    "id": "TW-CHECKPOINT-15FF-R11-RECENT-CANDIDATES-BOUNDED-ADMISSION-20261203",
     "evidence_refs": [
-      "docs/research/TIANWEN-15FF-R11-XINGSHI-YINYUAN-J61-EIGHTEEN-STAR-REPLAY-R1.md",
-      "docs/research/TIANWEN-15FF-R11-XINGSHI-YINYUAN-EDITION-SOURCE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-RECENT-CANDIDATE-ADMISSION-TRIAGE-R1.md",
+      "docs/research/TIANWEN-15FF-R11-RECENT-CANDIDATE-SOURCE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3319,
-    "text": "13CU CURRENT ACTION 15FF-R11: five scoped Xingshi Yinyuan records (one later literary chart text, two holding catalogues, two modern edition studies); 1630 sources/314 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; conditional 18/20 annual-star comparisons not prediction evidence, Qing chapter61 original folios unbound, no direct lineage or final acceptance.",
+    "index": 3320,
+    "text": "13CU CURRENT ACTION 15FF-R11: four scoped source records (Tao An and Chen Gao distinct Yuan received-text essays, Fan Zhongyan chronology received text, one NLK Simgok two-fascicle digital carrier); 1634 source records/315 shards, 60 OPEN five P0, Matrix222/222, graph819/581, deterministic core CLOSED; no native original glyph authority, identity merger, direct lineage, prediction claim or final breadth acceptance.",
     "truncated": false
   },
   "p0": [
