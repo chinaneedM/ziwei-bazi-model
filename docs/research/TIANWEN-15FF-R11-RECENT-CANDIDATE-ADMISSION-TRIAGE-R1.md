@@ -40,3 +40,36 @@
 为补足第一轮遗漏的作者、作品别名和题名变体，本次再发24词完整根库及全部分片字面查询：query_id=15FF-R11-taoan-chen-fan-simgok-alias-control-20261203；绑定同一当前checkpoint及manifest，词表包括陶安/《陶学士集》、陈高/《不系舟渔集》别名、范仲淹/《范文正公年谱》、深谷两种韩汉书名及国图标识。第二轮结果尚待精确CI回执；不以第一轮结果替代，也不把零字面命中等同语义同本无重复。
 
 目前预审判断：陶安、陈高两篇同题序须分立作品；范氏年谱为后出传文中的命例反证；深谷国图二册只拟作一条目录/数字载体来源，physical_glyph_authority=false。只有两轮查询、同名异题身份核验及物件角色限定均通过，才决定是否做小规模正式准入。原叶阻碍与TW-OPEN-0059、0060、五P0均不受影响。
+
+
+## 5. 第二輪全庫回執、語義去重及限域來源候選（2026-12-03）
+
+### 5.1 第一輪回執
+
+精確HEAD `f405af894e6ba94563d5010a6d8f290499bd0adc`，[continuity run47051912114](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47051912114)，job144065681521 success；`scripts/project-context-r2.py` blob `88bbe93471eb1192063a7cf4e18c2e61a14ae40c`。query `15FF-R11-tao-chen-fan-cunjin-korea-triage-20261203`，request `1f346882252c1534f9d68c25edddb41793863b25`，manifest `dff93cea9fb735e8369c8d2b32ca9cc028b51ce0`。真实回执PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY / 315文件、1630记录 / 2命中文件 / truncated=false。仅`12637508`和`CNTS-00047996572`命中，其余22词0：
+- `12637508` 命中 `docs/research/TIANWEN-15K-WENYUANGE-CATALOG-1935-1937-SOURCE-SHARD-R1.json`，blob `d54229af6ebcf3d2db12f322aae35f917f6a084f`，既有1935文渊阁书目记录，BIBLIOGRAPHIC_METADATA_ONLY；复用，不新增。
+- `CNTS-00047996572` 命中根登记 `docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json`，blob `ea2ab50479450c39ce3fc7a00ea91cd713bf4a60`，既有韩国《紫微斗数方书》春冈藏本直接物件记录；复用，不新增。
+
+### 5.2 第二轮别名与人物身份回执
+
+精确HEAD `e6ac809d4301487cfd68adb7803570f20919f688`，[continuity run47053116397](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47053116397)，job144069729072 success；同一验证程序blob `88bbe93471eb1192063a7cf4e18c2e61a14ae40c`。query `15FF-R11-taoan-chen-fan-simgok-alias-control-20261203`，request `3659f749534dacd8795eb87cc52e03896acb957e`，manifest `dff93cea9fb735e8369c8d2b32ca9cc028b51ce0`。真实回执PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY / 315文件、1630记录 / 3命中文件 / truncated=false。陶安、陈高、范仲淹及年谱、两册NLK馆号与数字文件标识均零字面命中；唯一命中词`深谷秘訣`三文件：
+- `docs/research/TIANWEN-15P-ZIWEI-JOSEON-EDO-SOURCE-SHARD-R1.json` blob `e6419982b8680ba5474cbbc88f3f4af7185c6b5a`；
+- `docs/research/TIANWEN-15AW-JOSEON-TAESAN-ILGI-1739-GRID-AND-2026-SCHOLARLY-SOURCE-SHARD-R1.json` blob `50a3a0500ffac3769b524b838cbe662819e26f72`；
+- `docs/research/TIANWEN-15BX-JOSEON-ZIWEI-FIRST-TITLE-AND-SIMGOK-SOURCE-SHARD-R1.json` blob `0e56be977844b7682e5500c46936083479438012`。
+
+实际读取三片命中内容后发现，15P与15BX各自重复登记同一AKS百科URL `E0033728`，以及同一KCI论文URL `ART002431369`，各形成一对不同source_id的语义重复。15AW命中的是另一篇2026年学术文章，属于不同出版物。保留既有历史记录供审计；同一AKS条目与同一KCI论文各只算一个来源身份，不把两片重复记录当独立证言。此次不擅改历史分片或source_id，留待单独forward-only identity correction；记录计数仍是1630个登记record，不将其宣传为1630个独立古代证人。
+
+复用此前《深谷秘訣》专题§4的19词全库回执：CNTS-00053735536、KOL000030402、21685416、两册站列SHA1均零；题名`深谷秘訣`命中15P/15AW/15BX三片。现可明确：题名命中仅为既有百科/学术/相关研究上下文，不是国图二册数字载体登记。NLK二册为一个目录对象，仍属新候选。旧的15P/15BX AKS/KCI重复身份已纳入本次语义审查。
+
+### 5.3 四项限域来源裁定（拟准入）
+
+1. **陶安《陶學士集》卷十一**：以识典四库本受读登记一个RECEIVED_TEXT_VERIFIED来源；维基四库同作品呈现仅交叉核对，不重复计票。作者卒年1368不是序文写作年；中山刘仲彬的出生五行、七政四余和子平书语境是作品受读证据，不证明其师承或完整日干取用规则。
+2. **陈高《不繫舟漁集》卷十一**：以识典四库本受读登记一个RECEIVED_TEXT_VERIFIED来源；维基同卷是同作品受读，不另计。与陶安同题序分立；乐清/中山籍贯异文不合并人物。识典出生时段落提取缺损，维基更完整，保持文本层差异。
+3. **《范文正公年譜》SBCK192**：以识典四部丛刊系数字受读登记一个RECEIVED_TEXT_VERIFIED来源。仅作为《五行精纪》具名范文正命例的后出年代反证，不是同时代出生记录，不确认辛丑时的真实性；其它两个数字年谱未核原叶，不计独立版本票。
+4. **韩国国图《深谷秘訣》CNTS-00053735536**：上、下两个PDF段属于同一不分卷二册馆藏对象，合登记一个BIBLIOGRAPHIC_METADATA_ONLY来源。站列146+161幅与SHA1只作为载体元数据；14幅约500px预览不构成原始PDF字节或native glyph attestation。不得与奎章阁三卷五册抄本合并，也不建立与1430《紫微數》或明刊《全集》的直接谱系。
+
+**复用不新增**：1935《文渊阁书目》SSID-12637508（既有15K）；韩国《紫微斗数方书》CNTS-00047996572（根登记已有）；AKS《深谷秘訣》百科与2018 KCI论文（15P/15BX既有且存在语义重复）；15AW为独立2026学术出版物。四条拟准入记录physical_glyph_authority均false，3条RECEIVED_TEXT_VERIFIED、1条BIBLIOGRAPHIC_METADATA_ONLY。无新原叶、无人物合并、无传承边、无格局算法裁定。
+
+### 5.4 当前准备器与预检
+
+新来源片 `TIANWEN-15FF-R11-RECENT-CANDIDATE-SOURCE-SHARD-R1.json`含4条来源记录；现有准备器只允许固定case列表，且当前分支没有可执行的current-checkout只读preflight入口。为避免绕过项目既有的限域预检，本轮先增加一个受限、只读的current-preflight job（仅当提交说明带`[preflight]`运行；预检工作流权限仍为contents:read；预检会在checkout内暂时改写五个规定文件、运行既有门禁并恢复，绝不push）。随后由其输出5个candidate blob，再原子发布；发布后历史回放使用预检提交作为固定baseline。此预检完成前，正式来源计数仍保持1630/314，不提前宣告准入。
