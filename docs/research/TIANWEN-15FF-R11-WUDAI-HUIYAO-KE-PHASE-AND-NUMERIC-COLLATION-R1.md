@@ -65,3 +65,7 @@
 ### 7.3 研究收束与后续
 
 本轮完成从作品、卷、叶标到数字扫描幅号的定位，未取得原叶可见图像；同系转录相符并不解决原字、版次或真实历史报时精度问题。保留543幅、SSID目标页及CADAL06049339三个明确坐标，后续仅在有可用影像渠道时续取，不再循环请求不可访问的接口。未修改历史权威对象、未新增正式来源、未改变算法、图谱、Matrix或风险状态。下一工作单元优先转向既有候选的有限准入预检及可读独立原页，或直接可取得的P0数表证据，避免仅累积定位记录；不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped received-text records (Wudai Huiyao j10 938 time-label phase reform and Kunxue Jiwen j9 later quotation/variant control); 1644 sources/318 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, independent event witness, historical clock precision, late-Zi adjudication or final acceptance.
