@@ -132,3 +132,9 @@
 ## 16. 全仓库演练首轮启动故障修复（2026-12-03）
 
 基线 `d50745135c401b3c58b1a3ab8df02abc06bd12fe` / tree `7e95a7d20dc8070233bb2e212c295015518d5df6`，[main run47065128116](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47065128116) 的 isolated-sharded job144110055037 FAILURE：真实日志 ValueError: detached checkout required，停于rehearsal脚本第30行，早于任何台账写入；原current job144110055376观测221/228 steps completed、无失败、Verify运行中；continuity run47065128270/job144110056308 SUCCESS。原因是checkout默认按push分支名创建本地分支，非台账或研究数据错误。保留detached检查及所有安全限制，仅将主CI checkout ref显式固定为github.sha，继续persist-credentials=false、contents:read；精确commit checkout应形成detached HEAD，重新以[ledger-storage-rehearsal]标识触发双矩阵。未改变台账、状态、分片、候选或权限；待第二次真实回执，不声称全量通过。正式1630/314、60 OPEN五P0、CLOSED不变。NEXT：确认rehearsal真正启动后继续独立专项workflow实际依赖检查及主CI结果，修复出现的真实兼容缺陷。
+
+## 17. 第二次演练启动成功与专项实际读取依赖适配（2026-12-03）
+
+基线 `4d99231871e5ec49850448cf14d58490671363d7` / tree `01baa053df29976113339acfd0e4ca948a027e12`，R2六绑定与树6/6匹配；[main run47065664961](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47065664961) isolated-sharded job144111892716真实rehearse、bootstrap均SUCCESS，观测215/228步骤completed、无失败；current job144111893268观测221/228、无失败，仍未完成。continuity run47065664907/job144111891385 SUCCESS，另19项专项在现有单体布局均SUCCESS，不算分片验收。
+
+逐个读取19个实际触发专项workflow及其命令，并交叉同HEAD真实CI的全仓库字面依赖清单：13FY/FZ/GA/GB/GC/GD/GE/GF/GG/GH/GI共11个实际校验脚本明确引用旧ledger并有直接JSON read/load；各workflow在setup Python后、任何消费者前接入固定路径bootstrap，保留原测试、条件、权限、触发规则。其余GS/GV/GW/GX/GY/GZ/HA/HB八个及其命名测试未命中该清单，不做无依据批量修改（动态依赖仍需实际回归/后续观察，非证明绝对无依赖）。11个改造须实际CI验证，尚未正式迁移；不再次强制触发双矩阵，保留既有精确演练回执用于判断。NEXT：领取第二次完整双环境结论及11个专项结果，处理实际故障；在全部门禁满足前不删除正式旧台账或准入四候选。正式1630/314、60 OPEN五P0、CLOSED保持。

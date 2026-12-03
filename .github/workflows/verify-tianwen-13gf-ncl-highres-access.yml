@@ -12,5 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python scripts/verify-tianwen-13gf-ncl-highres-access.py
       - run: python -m unittest discover -s tests -p 'test_verify_tianwen_13gf_ncl_highres_access.py' -v

@@ -12,6 +12,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - name: Verify direct later 1909 original D29 D30 D31 and older NLC D30 NULL
         run: python scripts/verify-tianwen-13ge-nlc416-1909-p152.py
       - name: Mutation rejection tests
