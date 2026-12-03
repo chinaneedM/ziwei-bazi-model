@@ -469,21 +469,43 @@ def check_forward_only(old,new):
    require(y["resolution_evidence"][:len(x["resolution_evidence"])]==x["resolution_evidence"],"historical resolution evidence removed: "+k)
  return {"status":"PASS","old_issues_preserved":len(before)}
 def parent_revision(*, ledger_shadow_parts=None):
- if ledger_shadow_parts is not None:
-  import runpy
-  context=runpy.run_path(str(Path(__file__).resolve().with_name("project-context-r2.py")))
-  parent=context["git"](ROOT,"rev-parse","--verify","HEAD^").decode("ascii").strip()
-  return json.loads(context["read_revision_ledger"](ROOT,parent,ledger_shadow_parts=ledger_shadow_parts))
- p=subprocess.run(["git","show",f"HEAD^:{LEDGER.as_posix()}"],cwd=ROOT,capture_output=True,text=True)
- if p.returncode:
-  # Initial installation only: ensure it was actually added this commit.
-  check=subprocess.run(["git","diff-tree","--no-commit-id","--name-status","-r","HEAD","--",LEDGER.as_posix()],cwd=ROOT,capture_output=True,text=True)
-  require(check.returncode==0 and any(s.startswith("A") for s in check.stdout.splitlines()),"cannot compare parent ledger; fetch at least 2 commits")
-  return None
- return json.loads(p.stdout)
+ import runpy
+ context=runpy.run_path(str(Path(__file__).resolve().with_name("project-context-r2.py")))
+ git=context["git"]
+ head=git(ROOT,"rev-parse","--verify","HEAD").decode("ascii").strip()
+ tree=context["commit_tree"](ROOT,head)
+ mode=context["ledger_storage_mode"](ROOT,tree)
+ try:
+  parent=git(ROOT,"rev-parse","--verify","HEAD^").decode("ascii").strip()
+ except subprocess.CalledProcessError:
+  require(mode=="MONOLITHIC" and ledger_shadow_parts is None,"cannot compare parent ledger; fetch at least 2 commits")
+  parent=None
+ if parent is not None:
+  parent_tree=context["commit_tree"](ROOT,parent)
+  parent_mode=context["ledger_storage_mode"](ROOT,parent_tree)
+  if parent_mode=="SHARDED":
+   require(mode=="SHARDED","cannot silently restore monolithic authority after migration")
+  if mode=="SHARDED" and parent_mode=="MONOLITHIC":
+   context["verify_first_ledger_migration"](ROOT,head)
+  # A corrupt or unavailable existing Git object must not become an
+  # initial installation. Only actual absence of the old path qualifies.
+  has_parent_ledger=(parent_mode=="SHARDED" or
+      bool(git(ROOT,"ls-tree","-z",parent_tree,"--",LEDGER.as_posix())))
+  if has_parent_ledger:
+   previous=context["read_revision_ledger"](ROOT,parent,ledger_shadow_parts=ledger_shadow_parts)
+   if mode=="SHARDED":
+    require((ROOT/LEDGER).read_bytes()==context["read_revision_ledger"](ROOT,head),
+            "legacy projection differs from pinned sharded ledger")
+   return json.loads(previous)
+ require(mode=="MONOLITHIC" and ledger_shadow_parts is None,"missing historical ledger authority")
+ # Initial installation only: ensure it was actually added this commit.
+ check=subprocess.run(["git","diff-tree","--no-commit-id","--name-status","-r","HEAD","--",LEDGER.as_posix()],cwd=ROOT,capture_output=True,text=True)
+ require(check.returncode==0 and any(s.startswith("A") for s in check.stdout.splitlines()),"cannot compare parent ledger; fetch at least 2 commits")
+ return None
 def verify(check_parent=False, *, ledger_shadow_parts=None, parent_ledger_shadow_parts=None):
  # Shadow mode is an explicit internal compatibility test, not a CLI input
- # or authority selector. Default reads and historical parent gate are unchanged.
+ # or authority selector. Default worktree validation remains compatible
+ # with bounded monolithic preflight; the parent gate is pinned to Git.
  require(parent_ledger_shadow_parts is None or check_parent,"parent shadow requires parent check")
  if ledger_shadow_parts is None:
   data=read(LEDGER)

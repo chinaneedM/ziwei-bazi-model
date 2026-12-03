@@ -235,9 +235,8 @@ class ContextR2Tests(unittest.TestCase):
             if parent_ref.returncode == 0:
                 parent = risk["parent_revision"]()
                 self.assertIsNotNone(parent, "expected historical ledger in parent")
-                parent_bytes = subprocess.run(
-                    ["git", "show", "HEAD^:" + mod["PATHS"]["ledger"]],
-                    cwd=ROOT, capture_output=True, check=True).stdout
+                parent_sha = parent_ref.stdout.strip()
+                parent_bytes = mod["read_revision_ledger"](ROOT, parent_sha)
                 self.assertEqual(parent, json.loads(parent_bytes))
                 original_forward = risk["check_forward_only"](parent, data)
                 reconstructed_forward = risk["check_forward_only"](parent, recovered)
@@ -247,7 +246,6 @@ class ContextR2Tests(unittest.TestCase):
                                  risk["verify"](check_parent=True, ledger_shadow_parts=destination))
                 parent_parts = Path(temp) / "parent-parts"
                 parent_manifest = probe["split"](parent_bytes, parent_parts)
-                parent_sha = parent_ref.stdout.strip()
                 self.assertEqual(mod["read_revision_ledger"](ROOT, parent_sha,
                                  ledger_shadow_parts=parent_parts), parent_bytes)
                 self.assertEqual(risk["parent_revision"](ledger_shadow_parts=parent_parts), parent)
@@ -379,8 +377,17 @@ class ContextR2Tests(unittest.TestCase):
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes((ROOT / path).read_bytes())
             git("init", "-q")
-            for path in (*mod["PATHS"].values(), mod["VIEW"]):
+            view = json.loads((ROOT / mod["VIEW"]).read_bytes())
+            refs = (view["latest_matrix_batch"], view["latest_breadth_batch"],
+                    *(p.partition("#")[0] for p in view["checkpoint"]["evidence_refs"]
+                      if p.startswith("docs/")))
+            for path in dict.fromkeys((*mod["PATHS"].values(), mod["VIEW"],
+                                       *mod["GOVERNING_PATHS"], *refs,
+                                       "scripts/project-context-r2.py",
+                                       "scripts/ledger-storage-probe-r1.py",
+                                       "scripts/verify-research-omission-risk-ledger-r1.py")):
                 copy_file(path)
+            fixture_risk = runpy.run_path(str(root / "scripts/verify-research-omission-risk-ledger-r1.py"))
             baselines = {}
             for name in consumers:
                 path = "scripts/" + name
@@ -430,6 +437,11 @@ class ContextR2Tests(unittest.TestCase):
                              mod["recover_commit"](root, original_head))
             self.assertEqual(mod["recover_commit"](root, fixture_head),
                              json.loads((root / mod["VIEW"]).read_bytes()))
+            startup = mod["startup_plan"](root, fixture_head, original_head)
+            self.assertEqual(startup["status"], "LOCAL_BINDINGS_MATCH")
+            self.assertEqual(startup["view"], view)
+            self.assertEqual(set(startup["unchanged_paths"]),
+                             set(mod["GOVERNING_PATHS"]) | set(refs))
             with self.assertRaisesRegex(ValueError, "exact commit"):
                 mod["bootstrap_ledger"](root, original_head)
             # Worktree tampering cannot change the pinned Git read.
@@ -456,6 +468,9 @@ class ContextR2Tests(unittest.TestCase):
             self.assertEqual(bootstrap["action"], "CREATED_UNTRACKED_PROJECTION")
             self.assertEqual(mod["bootstrap_ledger"](root, fixture_head)["action"],
                              "VERIFIED_EXISTING_PROJECTION")
+            self.assertEqual(fixture_risk["parent_revision"](), json.loads(raw))
+            self.assertEqual(fixture_risk["check_forward_only"](
+                fixture_risk["parent_revision"](), json.loads(raw))["status"], "PASS")
             results = {}
             for name in consumers:
                 result = json.loads(subprocess.check_output(
@@ -532,12 +547,24 @@ class ContextR2Tests(unittest.TestCase):
             (root / "later.txt").write_bytes(b"later")
             git("add", "-A")
             git("commit", "--no-gpg-sign", "-qm", "later sharded revision")
+            later_head = git("rev-parse", "HEAD")
             with self.assertRaisesRegex(ValueError, "parent already contains"):
-                mod["verify_first_ledger_migration"](root, git("rev-parse", "HEAD"))
+                mod["verify_first_ledger_migration"](root, later_head)
+            mod["bootstrap_ledger"](root, later_head)
+            self.assertEqual(fixture_risk["parent_revision"](), json.loads(raw))
+            legacy.write_bytes(b"altered generated projection")
+            with self.assertRaisesRegex(ValueError, "projection differs"):
+                fixture_risk["parent_revision"]()
+            legacy.unlink()
             git("reset", "--hard", fixture_head)
             self.assertEqual(git("status", "--porcelain"), "")
             self.assertEqual(mod["verify_first_ledger_migration"](root, fixture_head), gate)
             self.assertEqual((ROOT / mod["PATHS"]["ledger"]).read_bytes(), raw)
+            print("TIANWEN_LEDGER_WORKFLOW_COMPATIBILITY_PROBE " + json.dumps({
+                "status": "PASS_ISOLATED_PARENT_AND_STARTUP_NOT_MIGRATED",
+                "startup_view_equal": True, "monolithic_parent_equal": True,
+                "sharded_parent_equal": True, "changed_projection_rejected": True,
+            }, separators=(",", ":")), flush=True)
             print("TIANWEN_LEDGER_BOOTSTRAP_PROBE " + json.dumps({
                 "status": "PASS_FIXED_PATH_BOOTSTRAP_FIXTURE_NOT_MIGRATED",
                 "old_action": old_bootstrap["action"], "new_action": bootstrap["action"],
