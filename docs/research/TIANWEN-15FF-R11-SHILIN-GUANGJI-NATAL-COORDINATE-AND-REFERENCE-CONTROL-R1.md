@@ -103,3 +103,8 @@
 实际打开[东京大学数字档案](https://da.dl.itc.u-tokyo.ac.jp/portal/assets/61d05171-8dcb-10a8-03b4-2fc931105c74) l19–68：1699中野五郎左卫门，东大他004，国文研微缩357-0119-002，DOI 10.20730/100200641，宗教学研究室藏，图片CC BY-NC-SA 4.0、元数据CC BY 4.0。点击[原站IIIF manifest](https://kokusho.nijl.ac.jp/biblio/100200641/manifest)，实际核头部及末部：canvas 1至635，例示原图6614×5017，右至左，资源号0357-011902，末幅0634.tif。数据源声明中野五郎左卫门、山冈市兵卫。635是清单图幅数，不等于635古叶、完整卷数或独立见证数。按清单第三幅服务试1200宽公开缩图，工具访问失败；尚未取得可视正文，不将第三幅当目标叶，不声称实际下载635幅或重算图像摘要。新路线为1699后出和刻证据，不自动把星命术式上溯1325或宋元；与宫内厅两和刻本亦须独立物件识别。仅记录公开定位URL，不将NC-SA影像上传公开仓库。
 
 下一步：核验本轮24词查询回执，另将新东大DOI/UUID、微缩号及善本影譜馆目ID作查重候选；优先借可用公开图像定位壬集星命要括目标叶，而不是反复检索同一馆目。若此路径仍不能目验，则保留访问边界并转独立宋元术式。无正式史料准入、算法、图谱、Matrix、风险状态变动，1642/317、222/222、819/581、60未决及五P0、core CLOSED维持，第一阶段不终验。
+
+
+### 8.3 全库字面查重实际回执
+
+[run47206625283](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47206625283) job144612459330完成成功，query_id=15FF-R11-shilin-guangji-edition-holdings-20261204，request blob ccf8c1a1eb902056c12204a1c597db97ca267d27，manifest blob 248128026f25a9758d571a3b45b19f6d02d59020，PASS，ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，318 files/1642 records，24词中唯一命中P020141217510201045887（1 file），其余23词零命中，未截断。实际读取命中分片 docs/research/TIANWEN-13WX-TAIZHOU-NCL-YUANSHI-CATALOG-SOURCE-SHARD-R1.json，blob 9d44e457df7c2d52f02ba0d5802a73d3585bd918；旧登记 EXT-TIANWEN-13WX-NLC2008-YUANSHI-01487-TAIZHOU-J54-CATALOG 使用同一国家珍贵古籍名录PDF，但为01487《元史》而非本次00815《事林广记》条目。共享目录PDF容器不等于共享古籍实物；如后续正式准入须说明同容器不同条目及旧ID复用边界。该查重只涵盖已请求24词，不等同语义穷尽或覆盖8.1、8.2新发现的全部ID；仍不正式增加来源。
