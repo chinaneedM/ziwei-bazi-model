@@ -9,7 +9,12 @@ PAGES={"001a":"8b07513ca8aad42ae167a93f22c39f14850c8cd1c345db9ce98c1e0e769226a5"
 ROIS={"SOLAR_ORIGINAL_HEADER":"c62fa68a04efe945f8375610c51425c978072781a1d992b98b6d74467894ae0d","D15_PRINTED_DAY_HEADING":"f842112fbd1181a4f900b27e857cca4c896044dcced7af3b81d1f9fe6c25c87f","D16_PRINTED_DAY_HEADING":"50d615a2cd6aa887353f0ecca1283e470b5b64625d1ebe0dbf5df7f0565fc6bf","D17_PRINTED_DAY_HEADING":"04bc782eb91e6094e259fe80af5407331f987ad8dfecafb59680b289369cdd0a","D15_PRINTED_CANDIDATE_LANE":"e594682be69f1e6c293a8bb84e66c77f929ef28d6647fa7658f04e5a8c3ba69f","D16_PRINTED_CANDIDATE_LANE":"adca5d1c4026f68eb269e2e04597a4f8eeeb833c81c944095dc789294fd8270f","D17_PRINTED_CANDIDATE_LANE":"19f1cf42e1b7e149bb4595a0cd96706f6db6d199ed02236f82773854581aa0a6","D15_D17_UNBROKEN_LAYOUT":"a9f03e62ecb24ea14fb613b12a1af44573c9f7b35e66c6d4f199fad44e673425"}
 def need(x,msg):
  if not x: raise ValueError(msg)
-def load():
+def load(*, ledger_shadow_parts=None):
+ if ledger_shadow_parts is not None:
+  import runpy
+  reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+  return reader["read_shadow_json_inputs"](ROOT, (DOC,"docs/research/TIANWEN-12YA-G893-D16-SOLAR-HEADER-AND-EXTERNAL-ARITHMETIC-R1.json","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json",
+   ledger_shadow_parts=ledger_shadow_parts)
  return tuple(json.loads((ROOT/p).read_text(encoding="utf8")) for p in (DOC,"docs/research/TIANWEN-12YA-G893-D16-SOLAR-HEADER-AND-EXTERNAL-ARITHMETIC-R1.json","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json"))
 def verify(d,ya,ledger,state):
  need(d["schema"]=="TIANWEN-12YD-G893-BOUNDED-D15-D17-SOLAR-SHORT-COLUMN-READINGS-R1" and d["source_id"]=="EXT-KYUJANGGAK-SHOUSHI-LICHENG-G893","source identity")

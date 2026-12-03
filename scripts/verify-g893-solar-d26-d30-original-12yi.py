@@ -13,7 +13,12 @@ SHA=["0d8714530db50731b45d5a4d3b39df9aee4506d8051cec830e6b59b585ac7698","cb4a9dd
 RECTS=[[815,600,866,1420],[870,600,918,1420],[620,600,672,1420],[675,600,723,1420],[426,600,478,1420],[482,600,533,1420],[224,600,279,1420],[283,600,333,1420],[29,600,80,1420],[84,600,133,1420]]
 def need(value,reason):
  if not value:raise ValueError(reason)
-def load():
+def load(*, ledger_shadow_parts=None):
+ if ledger_shadow_parts is not None:
+  import runpy
+  reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+  return reader["read_shadow_json_inputs"](ROOT, (DOC,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json",
+   ledger_shadow_parts=ledger_shadow_parts)
  return tuple(json.loads((ROOT/p).read_text(encoding="utf-8")) for p in (DOC,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json"))
 def verify(d,ledger,state):
  need(d["schema"]=="TIANWEN-12YI-G893-DIRECT-PRINT-SOLAR-D26-D30-R1" and d["source_id"]=="EXT-KYUJANGGAK-SHOUSHI-LICHENG-G893","schema")

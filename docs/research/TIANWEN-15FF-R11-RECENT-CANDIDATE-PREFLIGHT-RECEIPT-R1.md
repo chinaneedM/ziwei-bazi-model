@@ -72,3 +72,9 @@
 基线 `d9e3197603f68b74ee1118a0d92c00ebfd55765e` / tree `d4ca8d564bc333b89b576fa3916728800ce74cbb`；[连续性run47059120447](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47059120447) SUCCESS；20/21 Actions成功，主CI运行中。六权威绑定6/6及五P0保持。当前容器实际 git ls-remote DNS失败（exit128），不重复无效发布。
 
 按§5实际调用分类，先选12XX、12XY、12XZ三项同型读取入口：仅增加显式keyword-only ledger_shadow_parts参数，通过既有probe共享read_shadow_json_inputs；缺省读取表达式、数据位置、所有原有validator、CLI不变。共享函数要求路径中恰好一次canonical ledger，先由现行单体字节独立绑定重建分片，再按原顺序解析全部JSON；不提供替代权威、自动回退或写入。复用现有R2临时分片测试，三真实入口逐项比较完整输入及实际validator结果，保留零跨版数值裁决；每入口缺目录及损坏分片均必须拒绝，并核对canonical不变。连续性workflow补三脚本精确路径触发，权限仍只读。待本提交真实CI回执，未宣称新测试已通过。NEXT：通过后继续12YA–12YK其余11读者，再审计历史父提交读取；正式迁移、四项候选准入均未完成。六权威输入、五P0、60 OPEN、1630/314、222/222、819/581、CLOSED均无改动。
+
+## 7. 第一组真实验收、第二组11项读取入口兼容实现（2026-12-03）
+
+精确HEAD `d488714bbc154e165d9de395c22e7a582659039b` / tree `b6b56062041544207905280c7417500b9bd4679d`；[continuity run47059526663](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47059526663) job144091223660 SUCCESS，63风险专项+18 R2测试通过。实际日志 TIANWEN_LEDGER_G893_GROUP1_PROBE：三个真实validator均PASS，完整输入与结果等价，6项坏片/缺目录拒绝，零跨版数值裁决，canonical_unchanged=true。既有两中央入口及父提交检查PASS。当前ledger 4,221,497 bytes，SHA256 61e5ba83503e646d3950440221bb400ce8d9c4c98adf555271b47ec195a456b9，60 issue/899 history/1055 checkpoints，19片，最大262077 bytes，8项基础故障全部拒绝。此为只读实证，不是权威迁移。
+
+余下12YA–12YK十一真实load入口复用同一read_shadow_json_inputs，只加显式keyword-only参数，保留原默认读取、validator及可选原始archive重放逻辑。复用既有测试分片，按各历史validator返回字段分别校验零跨版裁决或D16未决边界；新增22项入口级拒绝检查。连续性workflow补精确路径触发，权限不变。新提交仍需真实CI验收。十四个已审计入口均已实施兼容，但目前仅前三个已有新合同实证；12XW及中央入口为此前已验收独立组。未穷尽其他主CI和历史消费者，不宣称正式迁移或四候选准入。NEXT：验收第二组后审计历史父提交读取及剩余直接消费者，保留原子事务和六权威绑定。正式1630/314、60 OPEN五P0、222/222、819/581、core CLOSED不变。

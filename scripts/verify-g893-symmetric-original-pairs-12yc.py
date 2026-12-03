@@ -8,7 +8,12 @@ PAGES={"018b":"4decd1801d832ba5b471b047dd84cca487245038622a589b48552a0fb43ab83a"
 ROIS={"ORIGINAL_CHIJI_LOSSGAIN_HEADER":"143639e6dc2fed98c61a9d4f3197276869d58e8f50e339b7529be309b93d3cf5","L8_COMPLETE_ORIGINAL_LOSSGAIN_COLUMN":"2189fbc2c721cbb1c27019050c8cfeda7314175bdfed173629dddd72707c7596","L35_COMPLETE_ORIGINAL_LOSSGAIN_COLUMN":"88fd0c52b7f45ac0f1d995cdc249bf540c192994cc1fe26cfa1cbdc2ee40bfad","L132_COMPLETE_ORIGINAL_LOSSGAIN_COLUMN":"6af672e0132d9bffde4f6f7c5e62f29fc5cee6de87d99566349e3543e499dbbe","L159_COMPLETE_ORIGINAL_LOSSGAIN_COLUMN":"4835b3d4bb9919f4c3d9e40c828487b1682f14ac6dec690109c5650ef1c475ac","L8_DAY_HEADING":"dbccc60b064dd6a82d687d4fd00a6a666ae4a7015341b7a1b3c107434384319b","L35_DAY_HEADING":"f4db9d6d1c312253dff9b90f70475170801f0fdabf667130f1fb5a203dda1792","L132_DAY_HEADING":"92ecc60db8c8d070c4d9b5b337e70a0ef2d0d12e98080e5b1a2575e68e68b55c","L159_DAY_HEADING":"fc823fb481e5edf844c63704dae979183a96943e5c4ee5623596e205dcaedc6c"}
 def need(ok,why):
     if not ok: raise ValueError(why)
-def load():
+def load(*, ledger_shadow_parts=None):
+    if ledger_shadow_parts is not None:
+        import runpy
+        reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+        return reader["read_shadow_json_inputs"](ROOT, (DOC,"docs/research/TIANWEN-12XU-G893-L8-L132-SOURCE-GLYPH-AND-SYMMETRIC-LOCATORS-R1.json","docs/research/TIANWEN-12YB-G893-L35-L159-SAME-COPY-LOSSGAIN-POLARITY-R1.json","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json",
+            ledger_shadow_parts=ledger_shadow_parts)
     return tuple(json.loads((ROOT/p).read_text(encoding="utf-8")) for p in (DOC,"docs/research/TIANWEN-12XU-G893-L8-L132-SOURCE-GLYPH-AND-SYMMETRIC-LOCATORS-R1.json","docs/research/TIANWEN-12YB-G893-L35-L159-SAME-COPY-LOSSGAIN-POLARITY-R1.json","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json"))
 def verify(d,xu,yb,ledger,state):
     need(d["schema"]=="TIANWEN-12YC-G893-SAME-ORIGINAL-LOSSGAIN-FOUR-ROW-GLYPH-EQUALITY-R1" and d["source_id"]=="EXT-KYUJANGGAK-SHOUSHI-LICHENG-G893","original source or schema")

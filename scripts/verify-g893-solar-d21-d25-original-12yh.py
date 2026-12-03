@@ -12,7 +12,12 @@ LG=["四百〇三分二四〇三","三百九十七分九一一一","三百九十
 SHA=["4be18fc49297ada3c853e4478c9408dc51dc3f4e2bdfeb4bf6e6d76feaf19cec","2d89b91c47a3420666188f5098d06b9dbce620ac04aca3cb8cf1f4efb7b48208","9357d463b0d5875d5a021b50eba90a7cbfe8e98992ea145c365fd7f9eecded2d","fd4e26d7e677d38da6b1bd57989c3e5db1595877accbf70877f5f1069e78174b","3c333d22dcd8ed6fdd2f97eb954b6fda57717aa740bc0155c6f64342963e2570","a0b9a9f33d5fbc4a39942a729bcb177ce38ea73ec393d2b396c6d39f1cf43a52","7a0ecf6fd16d23beec2b0513da9e146521e9de61ccd1184dacd484eb8eb12ed4","d1fa9a5aa8085fc1dec26544e2d7ea4955a9314a7bc338d50c0368ef91959607","095ca408a8ac4db385ecead5dc4145e3050b3bae2b04e1e1c8d734435e473508","45ad9c07aef600d4d5c1da3991b5c98e72273112bede60f9c66000975772c2dc"]
 def need(value,reason):
  if not value:raise ValueError(reason)
-def load():
+def load(*, ledger_shadow_parts=None):
+ if ledger_shadow_parts is not None:
+  import runpy
+  reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+  return reader["read_shadow_json_inputs"](ROOT, (DOC,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json",
+   ledger_shadow_parts=ledger_shadow_parts)
  return tuple(json.loads((ROOT/p).read_text(encoding="utf-8")) for p in (DOC,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json"))
 def verify(d,ledger,state):
  need(d["schema"]=="TIANWEN-12YH-G893-DIRECT-PRINT-SOLAR-D21-D25-R1" and d["source_id"]=="EXT-KYUJANGGAK-SHOUSHI-LICHENG-G893","schema")

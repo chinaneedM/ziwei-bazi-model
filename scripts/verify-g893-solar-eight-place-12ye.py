@@ -10,7 +10,12 @@ GLYPHS=["五分二一七六八二四九","五分二三六二六〇七三","五�
 HASHES=["7774923553373bd6fa0fdcc7f7cda005842451859219fa0179c997693c832a47","e0c8b48ba433ec87687d76250e47eb73a2db51ea153cf69411bb8eb6f9e8250f","431440e240c24e7a875d729e586d7b1cbdb67562caa80f2f195ac31dfb7866f5","daffb805e7730de9186396c4a0bb3d198c201bebf9de68c9666669d1f3d00cd7"]
 def need(value,msg):
  if not value:raise ValueError(msg)
-def load():
+def load(*, ledger_shadow_parts=None):
+ if ledger_shadow_parts is not None:
+  import runpy
+  reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+  return reader["read_shadow_json_inputs"](ROOT, (DOC,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json",
+   ledger_shadow_parts=ledger_shadow_parts)
  return tuple(json.loads((ROOT/p).read_text(encoding="utf-8")) for p in (DOC,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json"))
 def verify(d,ledger,state):
  need(d["schema"]=="TIANWEN-12YE-G893-SOLAR-EIGHT-PLACE-SOURCE-PRECISION-R1","schema")

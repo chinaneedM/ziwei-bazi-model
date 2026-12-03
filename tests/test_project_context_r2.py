@@ -183,6 +183,49 @@ class ContextR2Tests(unittest.TestCase):
                 "canonical_unchanged": True,
             }, ensure_ascii=False, separators=(",", ":")), flush=True)
 
+            # Remaining audited G893 direct readers. Preserve each verifier's
+            # own no-adjudication or unresolved-field return contract.
+            remaining = (
+                ("verify-g893-d16-solar-scope-12ya.py", "final_cross_witness_numeric_decisions", 0),
+                ("verify-g893-symmetric-polarity-12yb.py", "cross_witness_final", "0/6"),
+                ("verify-g893-symmetric-original-pairs-12yc.py", "all_cross_witness_final_decisions", 0),
+                ("verify-g893-solar-original-short-lane-12yd.py", "cross_witness_mechanical_final", "0/6"),
+                ("verify-g893-solar-eight-place-12ye.py", "original_d16_mechanical_field", "UNPROVEN"),
+                ("verify-g893-dual-column-erratum-12yf.py", "cross_witness_final", "0/6"),
+                ("verify-g893-solar-seven-day-original-12yg.py", "cross_witness_final", "0/6"),
+                ("verify-g893-solar-d21-d25-original-12yh.py", "cross_witness_final", "0/6"),
+                ("verify-g893-solar-d26-d30-original-12yi.py", "cross_witness_final", "0/6"),
+                ("verify-g893-header-mingshi-received-arithmetic-12yj.py", "cross_witness_final", "0/6"),
+                ("verify-g893-mingshi-siku-dual-locus-12yk.py", "cross_witness_final", "0/6"),
+            )
+            remaining_results = {}
+            for name, boundary_key, boundary_value in remaining:
+                with self.subTest(reader=name):
+                    consumer = runpy.run_path(str(ROOT / "scripts" / name))
+                    normal = consumer["load"]()
+                    shadow = consumer["load"](ledger_shadow_parts=destination)
+                    self.assertEqual(normal, shadow)
+                    result = consumer["verify"](*normal)
+                    self.assertEqual(result, consumer["verify"](*shadow))
+                    self.assertEqual(result["status"], "PASS")
+                    self.assertEqual(result[boundary_key], boundary_value)
+                    remaining_results[name] = result
+                    with self.assertRaises((ValueError, OSError)):
+                        consumer["load"](ledger_shadow_parts=Path(temp) / "missing")
+                    first.write_bytes(original_part + b" ")
+                    try:
+                        with self.assertRaises((ValueError, OSError)):
+                            consumer["load"](ledger_shadow_parts=destination)
+                    finally:
+                        first.write_bytes(original_part)
+                    self.assertEqual(canonical.read_bytes(), raw)
+            print("TIANWEN_LEDGER_G893_GROUP2_PROBE " + json.dumps({
+                "status": "PASS_READ_ONLY_NOT_MIGRATED",
+                "consumer_results": remaining_results,
+                "entrypoint_faults_rejected": 2 * len(remaining_results),
+                "canonical_unchanged": True,
+            }, ensure_ascii=False, separators=(",", ":")), flush=True)
+
             # Main CI has a shallow checkout; the continuity job fetches two
             # commits and independently requires the parent gate. Never treat
             # an absent parent as a successful historical comparison.

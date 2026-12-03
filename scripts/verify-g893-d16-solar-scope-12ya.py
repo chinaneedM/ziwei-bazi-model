@@ -14,7 +14,12 @@ XZ="docs/research/TIANWEN-12XZ-G893-L101-DIRECT-FULL-GLYPH-R1.json"
 VARIANT="docs/research/MING-DATONG-1569-CROSS-EDITION-VARIANT-LEDGER-R1.json"
 def need(x,reason):
     if not x: raise ValueError(reason)
-def load():
+def load(*, ledger_shadow_parts=None):
+    if ledger_shadow_parts is not None:
+        import runpy
+        reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+        return reader["read_shadow_json_inputs"](ROOT, (EVIDENCE,LEDGER,STATE,XY,XZ,VARIANT,
+            ledger_shadow_parts=ledger_shadow_parts)
     return tuple(json.loads((ROOT/p).read_text(encoding="utf-8")) for p in (EVIDENCE,LEDGER,STATE,XY,XZ,VARIANT))
 PAGES={"001a":"8b07513ca8aad42ae167a93f22c39f14850c8cd1c345db9ce98c1e0e769226a5","002a":"31d0452e9350e32ff73549f49d894ab26f6e588654926d45b3a603ae4da9a914","002b":"f9812e8c6a357eb6cd1117bb2af58d816e01030d5b93f34e7094bddb766b2b55"}
 ROIS={"SOLAR_WINTER_ACTIVE_PRINTED_COLUMN_LABELS":"79587768ac45f0a989de16eb0738357f2b6da18ab31985e452c3f3cbe231ff4e","DAY15_SINGLE_PRINT_PAIR":"1889dd7bf7643d7c908c70964921c78b973a7771e7f0a90000a91752f06e40d0","DAY16_SINGLE_PRINT_PAIR":"1a0e93cbac318563e799e79259280deb94bc06ad69aa364151511655c6a3d353","DAY17_SINGLE_PRINT_PAIR":"f474bc7b8fcfccb220dd4654379ce2eb0ca5da642f524a322950a526b8abf2b0","D15_D16_D17_BOUNDARY_UNBROKEN":"234af60ba561fb3df28e51cdefe64e9716c0cb11b0e32786206c97ef4bb77777","D13_SAME_SERIES_CONTINUITY":"7cc4bdc662f59b3e72e4fb478e03e685450ed7807bc7f91f91363a81b917b38d"}

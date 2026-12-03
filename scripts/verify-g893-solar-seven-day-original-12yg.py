@@ -13,7 +13,12 @@ ROIS=["a501af8303b7395b6e40e8e09ca5295e2c343ce7d45701aa1776999697b14ba1","cf5290
 PAGES=["8b07513ca8aad42ae167a93f22c39f14850c8cd1c345db9ce98c1e0e769226a5","f9812e8c6a357eb6cd1117bb2af58d816e01030d5b93f34e7094bddb766b2b55","8f9df8af972a76ec5939d7fb6c2bbe4400a8e2505a6253fe4ba6bc9fcc3f6966"]
 def need(ok,msg):
  if not ok:raise ValueError(msg)
-def load():
+def load(*, ledger_shadow_parts=None):
+ if ledger_shadow_parts is not None:
+  import runpy
+  reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+  return reader["read_shadow_json_inputs"](ROOT, (PATH,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json",
+   ledger_shadow_parts=ledger_shadow_parts)
  return tuple(json.loads((ROOT/p).read_text(encoding="utf-8")) for p in (PATH,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json"))
 def verify(doc,ledger,state):
  need(doc["schema"]=="TIANWEN-12YG-G893-SEVEN-DAY-SECOND-ERRATUM-R1" and doc["source_id"]=="EXT-KYUJANGGAK-SHOUSHI-LICHENG-G893","schema")
