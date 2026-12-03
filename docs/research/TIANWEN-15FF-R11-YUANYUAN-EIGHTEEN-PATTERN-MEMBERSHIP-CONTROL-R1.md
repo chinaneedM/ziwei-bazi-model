@@ -17,3 +17,19 @@
 ## 4. 下一步与边界
 
 [东里书斋编辑说明](https://www.donglishuzhai.net/books/111.html)及上述出版说明均提日本藏本（前者称静嘉堂），未取得第一方馆号或图像，仅候选线索，优先核独立藏本而非再收现代同文。2025财格对比研究[韩国KCI ART003272446](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003272446)为现代研究候选，待全库查重。下一步锁定图11实际下卷目录、正文标题与可核版次，再验证十八计数的真实依据；不得为凑数任意归并、将六格同集视为直接传承、将后人解释当宋原术式。保持既有所有风险及来源计数。
+
+## 5. 静嘉堂第一方历史目录的限定负证据（2026-12-03）
+
+本专题正式基线 12abde93c3854e8f6eac97f48a35dca720ea330e / tree 19a12b64a1edf6d1ded33bd07380f5591079a9a4，continuity run47101843182 success，22项Actions观测20 success、两个主CI运行中。以日本国立国会图书馆[1930年正篇馆目](https://ndlsearch.ndl.go.jp/books/R100000002-I000000882866) PID1787678（029.6-Se119s）为物件，原Next Digital Library 0243–0247直读文字接口5/5失败。改用[同PID Commons分册目录](https://commons.wikimedia.org/wiki/Category:静嘉堂文庫漢籍分類目録)，第3 PDF共100幅（总201–300幅），其章节导航明确术数从第43幅起、艺术从48幅起，实际获取以下连续五幅（印462–471页）：
+
+| 正篇part3幅号 | 印页 | 实际目验范围 |
+|---|---|---|
+| 43（1280px） | 462–463 | 术数类标题、数學 |
+| 44（1280px） | 464–465 | 数學、占候、相宅相墓 |
+| 45（960px） | 466–467 | 相宅相墓、占卜、命書相書起 |
+| 46（960px） | 468–469 | 命書相書至陰陽五行起 |
+| 47（960px） | 470–471 | 陰陽五行末段 |
+
+[43幅](https://commons.wikimedia.org/w/index.php?page=43&title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf) · [44幅](https://commons.wikimedia.org/w/index.php?page=44&title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf) · [45幅](https://commons.wikimedia.org/w/index.php?page=45&title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf) · [46幅](https://commons.wikimedia.org/w/index.php?page=46&title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf) · [47幅](https://commons.wikimedia.org/w/index.php?page=47&title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf)。45–47幅1280px失败，改站列960px成功；未取得原PDF字节或图像hash，限大字书名目验。印468页可辨星命溯源、三命指迷賦、三命通會等；印469页可辨命理正宗；印470页飞星斗数（題飛星斗數）；印471页徐子平淵海大全集成。命书类及相邻术数类所见大字书名中未找到明确题作子平三命通變淵源的独立条目，不据缩略影像判细注、合装、另题或册内附录；不推断今无藏本。相邻紫微书、八字书先作候选定位，待原字号及版次核读/全库查重。
+
+[1951年续篇 Commons](https://commons.wikimedia.org/wiki/File:NDL2939610_静嘉堂文庫漢籍分類目録_続.pdf) PID2939610、029.6-Ko548s2，章节导航术数印23页、分册第19幅；实际目验1280px[对应幅](https://commons.wikimedia.org/w/index.php?page=19&title=File:NDL2939610_静嘉堂文庫漢籍分類目録_続.pdf)，术数类仅五行大義一条（书名层），随即艺术类，未见目标独立条目。原PDF链接失败，不冒称取得文件。正续篇限定负证据与2017出版商所说静嘉堂藏本并置，不抹去任何线索。NEXT：查现行馆目、别题/附装及现代整理本所据具体物件号，优先获取韩国目录原图；不重复无效同一尺寸调用。正式1634来源/315片、60 OPEN五P0、222/222、819/581、core CLOSED，不新增来源或裁决。
