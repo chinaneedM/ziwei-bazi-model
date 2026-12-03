@@ -41,3 +41,28 @@
 只允许通过已验证、范围锁定的Git checkout原子事务发布五个预检blob，并在提交前核验五个SHA与本回执一致；若当前执行环境无法运行该既有事务，则先完成ledger消费者依赖审计与获批存储迁移，再处理准入。不得引入任意路径/命令写入器，不得拆成逐文件主分支提交，不得以预检PASS冒充正式准入。
 
 `staging/tianwen-r11-recent-candidates-ledger-20261203` 是本轮上传尝试建立的临时别名分支，目前只指向上述候选基线，不含额外文件变更；待获准的原子发布路径恢复后再决定其后续处理。
+
+## 5. 现行台账消费者定向审计（2026-12-03，未迁移）
+
+基线 `f3dd1cc1bb33871e765f9885d88cb9f510e30b26` / tree `a1b8b45db973af7d748177a536451c3a1ac9c0a6`。精确连续性 [run47058443735](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47058443735) success，六权威 Git tree binding 6/6；22个返回Actions中20成功、2个clean-training-system运行中（本轮读取时）。主CI run47058443839 的下列G893步骤均实际成功，完整CI尚未结束。无该工作分支相关开放PR。现行canonical ledger blob `67958b394cdc6d58f08a4d6c276f6c48e78f93dc` 4,221,497 bytes；state blob `ca31f3591e290d371cb3799d329f6f59439f7592` 1,834,096 bytes。候选约3,849,506 bytes是预检生成的新ledger大小，非当前单体大小。当前执行容器 git ls-remote 实际DNS失败，不能执行既有checkout原子发布；不重复大对象上传或增加写权限。
+
+依据实际主CI .github/workflows/ci.yml blob 89fafeb3249fae0822a148cbdf9b6b60e54c6ca0，逐个完整读取12XX至12YK的14个生产校验脚本及14个对应测试。下表列出固定脚本blob与JSON读取行，均是活跃单体读者，非仅文献引用；14个对应测试通过importlib加载相应脚本，未直接字面引用canonical ledger。不是全库依赖穷尽证明。
+
+| 实际脚本（scripts/） | blob | JSON读取行 |
+|---|---|---:|
+| verify-g893-l124-live-stage-r1.py | 5f3ee9612f28848c189adedf14c8ea2e2b0df73d | 16 |
+| verify-g893-l101-d16-neighbor-scope-12xy.py | 5406aa8b58f1e3e69d40cf8f04467af554478b79 | 17 |
+| verify-g893-l101-direct-field-12xz.py | 760cabb7ee83a49f6d9c81d2451399692aeaf3d6 | 17 |
+| verify-g893-d16-solar-scope-12ya.py | 1dc2e5f0eb25671c21a4793e95860bb6c8ca544e | 18 |
+| verify-g893-symmetric-polarity-12yb.py | 9531b4d8eb846c01f41095f3839f5e3ac3043863 | 8 |
+| verify-g893-symmetric-original-pairs-12yc.py | 47173a2a43358894011f5e5e21dda53403da2e1a | 12 |
+| verify-g893-solar-original-short-lane-12yd.py | ae1216e718bef78645e22cebdd724eaca2c330ea | 13 |
+| verify-g893-solar-eight-place-12ye.py | 3a0bc7c7f2347d2c6628b8966ca0cb876f425bd3 | 14 |
+| verify-g893-dual-column-erratum-12yf.py | 35a5d61870ccd9c3d76b2f5cbfa3b396aedbad6d | 16 |
+| verify-g893-solar-seven-day-original-12yg.py | 776355f53c742f7095cb1a06825ff6e4600bb384 | 17 |
+| verify-g893-solar-d21-d25-original-12yh.py | 4880d08ba0f6a2699c069b17c69806a05746c3d6 | 16 |
+| verify-g893-solar-d26-d30-original-12yi.py | 4d2c3743fe797ee5e74ef939f671b233eab9833e | 17 |
+| verify-g893-header-mingshi-received-arithmetic-12yj.py | 4b5960faa8833a56f8f700ce89d13182ade546f8 | 11 |
+| verify-g893-mingshi-siku-dual-locus-12yk.py | dd62b8dfc9fb3a3ec76f4028e7c1cadb1072eea1 | 17 |
+
+迁移边界：这些读取函数将当前ledger与state及专题证据同时解析，verify函数核对TW-OPEN-0005、证据引用、reviewed_state_version及未决/核心不变量。不得将其替换成旧快照或只取P0投影。与已验收的12XW shadow兼容入口分开记录；下一步优先为这些同型活跃读取入口建立共享、显式、默认行为不变的兼容读取合同及等价/故障测试，再审计其余主CI和历史回放消费者。历史路径 git show HEAD^:docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json（risk verifier）和R11固定31历史checkout的五blob重放必须单独保持旧提交语义；当前R11准备器通过R2 PATHS读取并写回五个限定对象，不得先单独切换写入者。现有shadow读取器需要原单体摘要，仅是只读等价证明，不可当成独立分片权威。另有continuity workflow路径触发需在真正迁移时纳入；未修改任何消费者/测试/工作流、未实施生产迁移、未批准或发布新权威结构。仍保持四候选待原子发布、正式1630/314、60 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。NEXT：延续R2 §20–24的消费者分组与独立历史读取合同；不重复已完成预检、不扩大写权限、不把本节审计视为准入。
