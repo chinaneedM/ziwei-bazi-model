@@ -15,3 +15,21 @@
 ## 3. 技术与传承边界
 
 目录明确区分子平与五星，并归述日干参照、衰旺宜忌及十干时分，但未给出可直接复现的日时算法。清目称三命通会、星平会海收录属于后出目录判断，尚无具名引文、原书与两汇编对应篇章的逐文证据，不建立直接传承边、不以书题反推宋元年代、不修改生产算法。此前聊天提出的四明天一阁藏书目录一册及己巳庚子/甲子异读本轮没有直接重验，暂不进入此候选证据。NEXT：领取当前checkpoint绑定的完整查重，处理同一目录和替身的语义重复；定位独立原书或具名引文及汇编日时论，保留古页与版本未决。此次未发现需关闭风险的证据，五P0及既有60项全部保持。
+
+## 4. 全库字面查重实际回执与来源身份（2026-12-03）
+
+精确HEAD bc0089a71ff3cd22715ed481e564668078e19116，continuity [run47095694657](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47095694657)/job144215931997 SUCCESS；request blob12155bf22858bb3fbfbd8beabddc01076078ab8d，manifest2cb254fccc5b01c3c0f6ec1d06451d4ea5a542cb，脚本fa0e884534ad66052f974e8d616555e535e3633c；checkpoint TW-CHECKPOINT-15FF-R11-RECENT-CANDIDATES-BOUNDED-ADMISSION-20261203。query_id=15FF-R11-wuyao-yuanliu-catalog-scope-20261203，PASS，scope=ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，316 files/1634 records，5匹配文件，truncated=false。21词中 SK0000A 3、Tianyige-330000-1705-0009199 1、天一閣見存書目 2、星平會海 2（均为命中文件数），其余17词均0（完整词列表见固定request）。
+
+实际读完5个命中对象，非仅题名查重：
+- 根ea2ab50479450c39ce3fc7a00ea91cd713bf4a60：罗经顶门针条与筮箧理数日钞条、国图天一阁目录整理史。
+- 13ZW 35ba14024d22fd90c948bb5daf37c4dbc2710773：星命溯源引杜牧。
+- 13ZX dbbe350718fd8e704eb82c5f82781407a353e280：EXT-TIANWEN-13ZX-SIKU-111-NATAL-CATALOGS（卷111传文已登记）及EXT-TIANWEN-13ZX-TIANYIGE-GUANGXU-ZIPING-CUNJIN（同光绪目录PDF物件/卷末已登记）。两者按既有来源补证而非新身份；根中相同识典天一阁章节另有题名范围不同的登记，亦不作独立实物票。
+- 14R 1155fdcf9a5f404e57a69b3b9a847058ee36b7b0：千顷堂书目与两1877馆目。
+- 15DL 9499ea9e441a21604345ab3ea7917dcf5806c81f：隔离的民国书末广告提取。
+零字面不等于无同本。文渊阁图像及下述NLC物件为待核具体版本身份的候选；未正式准入。
+
+## 5. 国图数字提取误读的原页纠正（2026-12-03）
+
+重试[国图NLC511-027032013020028-15178](https://upload.wikimedia.org/wikipedia/commons/c/c2/NLC511-027032013020028-15178_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E7%B8%BD%E7%9B%AE%E6%8F%90%E8%A6%81_%E7%AC%AC21%E5%8D%B7.pdf#page=87)实际取得零基86截图（印83页），左起第三正文栏题五曜源流二卷；左两栏并见宜忌十干。提取l985-987“一卷”“安忌”“十神”均与实际可见字不符，纠正§2该物件的异读为提取层错误；不推广至其他尚未取原页的物件。确见老僧说后的质疑语，和浙本受读相容，文渊阁该处未见此句；非已证编订年代。未获PDF原字节hash，不宣称native文件级登记。重试Tianyige-330000-1705-0009199 p199、Tianyige-330000-1705-0010232 p106截图均失败，后者提取明示抄一本（同页并有子平三命淵源註一本），可作目录候选而不能证明抄本现存；一册与二卷不冲突，须核编目时点、实际藏本及物件关系。
+
+[三命通会卷八识典HY1521](https://www.shidianguji.com/book/HY1521/chapter/1knweoxh848i3)及[SK1610受读](https://www.shidianguji.com/ens/book/SK1610/chapter/1kf5v7vdlq0wq)定位六甲日甲子时及乙丑时断。只是与目录所述日时分论的结构相容，不是书名明确引文或逐字来源证明；尚不归属于五曜源流。下一步优先定位现存明刊或具名引文，不再重复相同泛词搜索。候选来源总数不变。
