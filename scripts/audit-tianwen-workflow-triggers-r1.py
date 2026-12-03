@@ -49,7 +49,7 @@ def push_spec(events):
         if "push" not in events:
             return None
         v = events["push"]
-        return {} if v in ("", None) else v
+        return {} if v in ("", None, "null", "Null", "NULL", "~") else v
     return False
 
 def branch_filter(spec):
