@@ -84,3 +84,11 @@
 基线 `88691c1457755439b7a62e1eb88e037714b32569` / tree `33be7dac27209b634c993956e28032ec14b46ed5`。[continuity run47059928567](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47059928567) job144092580242 SUCCESS；实际 TIANWEN_LEDGER_G893_GROUP2_PROBE 十一入口全部PASS，完整输入和validator结果等价、22项拒绝、原单体不变；63风险+18 R2专项通过，中央入口父提交比较PASS。此前14个已审计G893读者现均实际验收（不含其余未审计读者）。中间提交的括号生成缺陷已在本精确成功HEAD修复，不将中间提交当通过。
 
 本轮复用R2固定提交/tree/regular blob读取，增加read_pinned_ledger与read_revision_ledger；历史shadow须由指定Git对象的原字节独立绑定并检查Git SHA，不能用当前工作树、分片自身摘要、浮动ref或缺失blob替代。现有probe字节校验共享，R2 recover_commit及risk parent_revision/verify只增加显式内部shadow参数，缺省路径、历史compare语义与CLI保持；没有写入权限、自动回退或新权威。真实父提交测试分别重建父片、比较完整历史recover及风险校验，拒绝缺目录、坏片、未要求父比较；另用两个不同台账提交、污染工作树及删除台账的隔离Git测试验证错版本拒绝。实际CI待验。NEXT：验收历史读取合同，继续实际消费者分类及迁移写入/存储方案，不得以只读shadow当作正式分片。四候选依旧未准入，正式1630/314、60 OPEN五P0、222/222、819/581、CLOSED不变。
+
+## 9. 历史版本实证与低复杂度兼容路径验证（2026-12-03）
+
+基线 `75f333c9ac7fcf52fc5ffb5df2308cd24d0da443` / tree `e1176945040f07761d55900e887c71aea07c5ac2`。[continuity run47060867792](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47060867792) job144095722591 SUCCESS；63风险+19 R2专项通过。实际 TIANWEN_LEDGER_HISTORICAL_PARENT_PROBE：父提交88691c1457755439b7a62e1eb88e037714b32569、ledger blob67958b394cdc6d58f08a4d6c276f6c48e78f93dc，父验证与历史recover等价，3项入口故障拒绝；两个不同台账版本隔离测试亦OK。依然不是正式分片权威。
+
+同一精确日志的全库字面清单：ledger路径/schema命中440文件，非docs数据427（304脚本、93 workflows、30测试）。实际主ci.yml命令去重207个Python脚本，其中166个在路径/schema命中清单中；这是静态交集而非166个已证活跃读者。此前已验收14+12XW及两中央入口；逐个扩展全部脚本可能产生不必要的重复维护。实际核读12YL/12YM/12YN/12YO/12YP五个不同历史主题的直接读者及13IE的条件读者，前五均为简单JSON读取，13IE仍需单独分析执行分支。基于R2 §20兼容bootstrap边界，新增一个隔离Git fixture实验：将实际台账拆成已验证的临时分片并与真实state/五个证据及未改写校验脚本一起提交到临时仓库，旧台账路径不在其Git tree；从外部原台账SHA256重建旧路径，跑五个原脚本并比较完整结果，证明临时生成物未被跟踪、没有tracked修改，随后移除并确认fixture干净，正式原台账字节不变。实验待CI，不是生产bootstrap、更非权威切换。未向历史生产脚本新增重复适配，亦未加入任意写入或路径权限。
+
+后续方案决策：若该实证通过，优先以单一权威分片+显式受校验的旧路径临时投影兼容同型直接读取者，而非逐个改300余脚本；必须先定义固定路径/manifest的独立Git绑定、旧commit兼容与生产bootstrap/触发、写入事务及无旧单体checkout完整回归，原有风险门禁不能依赖未经验证的生成物。正式迁移前仍以R1单体为唯一权威，四候选待发布，1630/314、60 OPEN五P0、222/222、819/581、CLOSED保持。NEXT：领取隔离投影真实测试结果，核查活跃workflow入口与写入者，决定正式迁移合同，不重复只读探针。

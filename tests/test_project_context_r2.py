@@ -348,6 +348,84 @@ class ContextR2Tests(unittest.TestCase):
                 mod["read_revision_ledger"](root, missing, ledger_shadow_parts=old_parts)
             self.assertEqual(mod["read_revision_ledger"](root, old, ledger_shadow_parts=old_parts), before)
 
+    def test_legacy_consumers_from_isolated_sharded_checkout(self):
+        """Prove a generated legacy path is viable without editing old readers.
+
+        This uses an independent source digest from the actual canonical
+        ledger, and an isolated Git fixture, not a production authority switch.
+        """
+        import subprocess
+        import tempfile
+        import sys
+        probe = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+        raw = (ROOT / mod["PATHS"]["ledger"]).read_bytes()
+        expected = probe["digest"](raw)
+        consumers = (
+            "verify-mingshi-cadal-12yl-bibliography.py",
+            "verify-mingshi-cadal-12ym-original-dual-locus.py",
+            "verify-mingshi-nlc1892-two-originals-12yn.py",
+            "verify-mei-lizhi-12yo-facsimile-locator.py",
+            "verify-mei-v3-v4-received-field-12yp.py",
+        )
+        with tempfile.TemporaryDirectory(prefix="tianwen-legacy-projection-") as temp:
+            root = Path(temp)
+            def git(*args):
+                return subprocess.check_output([
+                    "git", "-C", temp, "-c", "user.name=Context Test",
+                    "-c", "user.email=context-test@example.invalid", *args
+                ]).decode().strip()
+            def copy_file(path):
+                target = root / path
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes((ROOT / path).read_bytes())
+            git("init", "-q")
+            copy_file(mod["PATHS"]["state"])
+            baselines = {}
+            for name in consumers:
+                path = "scripts/" + name
+                consumer = runpy.run_path(str(ROOT / path))
+                copy_file(path)
+                copy_file(consumer["DOC"])
+                baselines[name] = json.loads(subprocess.check_output(
+                    [sys.executable, str(ROOT / path)], cwd=ROOT))
+                self.assertEqual(baselines[name].get("status", baselines[name].get("result")), "PASS")
+            parts = root / "ledger-parts"
+            manifest = probe["split"](raw, parts)
+            git("add", ".")
+            git("commit", "--no-gpg-sign", "-qm", "isolated sharded ledger fixture")
+            fixture_head = git("rev-parse", "HEAD")
+            legacy = root / mod["PATHS"]["ledger"]
+            self.assertFalse(legacy.exists())
+            self.assertEqual(git("ls-files", mod["PATHS"]["ledger"]), "")
+            self.assertEqual(git("status", "--porcelain"), "")
+            # Test only: the source digest comes from outside this fixture.
+            # Never take it from the sharded fixture itself.
+            recovered = probe["reconstruct"](parts, expected)
+            self.assertEqual(recovered, raw)
+            with legacy.open("xb") as output:
+                output.write(recovered)
+            results = {}
+            for name in consumers:
+                result = json.loads(subprocess.check_output(
+                    [sys.executable, str(root / "scripts" / name)], cwd=root))
+                self.assertEqual(result, baselines[name])
+                results[name] = result
+            self.assertEqual(git("status", "--porcelain"),
+                             "?? " + mod["PATHS"]["ledger"])
+            self.assertEqual(git("rev-parse", "HEAD"), fixture_head)
+            self.assertEqual(legacy.read_bytes(), raw)
+            legacy.unlink()
+            self.assertEqual(git("status", "--porcelain"), "")
+            self.assertEqual((ROOT / mod["PATHS"]["ledger"]).read_bytes(), raw)
+            print("TIANWEN_LEDGER_LEGACY_PROJECTION_PROBE " + json.dumps({
+                "status": "PASS_ISOLATED_GENERATED_LEGACY_PATH_NOT_MIGRATED",
+                "source_blob_sha": mod["blob_sha"](raw),
+                "parts": len(manifest["parts"]),
+                "legacy_path_not_tracked": True,
+                "fixture_clean_after_removal": True,
+                "consumer_results": results,
+            }, ensure_ascii=False, separators=(",", ":")), flush=True)
+
     def test_current_view_reproduces_canonical_inputs(self):
         result = mod["verify_view"](ROOT)
         self.assertEqual(result["status"], "PASS")
