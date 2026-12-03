@@ -393,6 +393,8 @@ class ContextR2Tests(unittest.TestCase):
             git("add", ".")
             git("commit", "--no-gpg-sign", "-qm", "isolated original ledger fixture")
             original_head = git("rev-parse", "HEAD")
+            old_bootstrap = mod["bootstrap_ledger"](root, original_head)
+            self.assertEqual(old_bootstrap["action"], "VERIFIED_TRACKED_MONOLITH")
             legacy = root / mod["PATHS"]["ledger"]
             legacy.unlink()
             parts = root / mod["LEDGER_STORAGE_PARTS"]
@@ -423,16 +425,37 @@ class ContextR2Tests(unittest.TestCase):
             # Never take it from the sharded fixture itself.
             recovered = mod["read_sharded_revision_ledger"](root, fixture_head)
             self.assertEqual(recovered, raw)
+            self.assertEqual(mod["read_revision_ledger"](root, fixture_head), raw)
+            self.assertEqual(mod["recover_commit"](root, fixture_head),
+                             mod["recover_commit"](root, original_head))
+            self.assertEqual(mod["recover_commit"](root, fixture_head),
+                             json.loads((root / mod["VIEW"]).read_bytes()))
+            with self.assertRaisesRegex(ValueError, "exact commit"):
+                mod["bootstrap_ledger"](root, original_head)
             # Worktree tampering cannot change the pinned Git read.
             first = parts / manifest["parts"][0]["file"]
             original_part = first.read_bytes()
             first.write_bytes(original_part + b" ")
             try:
                 self.assertEqual(mod["read_sharded_revision_ledger"](root, fixture_head), raw)
+                with self.assertRaisesRegex(ValueError, "tracked checkout changes"):
+                    mod["bootstrap_ledger"](root, fixture_head)
             finally:
                 first.write_bytes(original_part)
-            with legacy.open("xb") as output:
-                output.write(recovered)
+            self.assertFalse(legacy.exists())
+            legacy.write_bytes(b"stale projection")
+            with self.assertRaisesRegex(ValueError, "refuse overwrite"):
+                mod["bootstrap_ledger"](root, fixture_head)
+            self.assertEqual(legacy.read_bytes(), b"stale projection")
+            legacy.unlink()
+            legacy.symlink_to(parts / "manifest.json")
+            with self.assertRaisesRegex(ValueError, "invalid ledger projection file"):
+                mod["bootstrap_ledger"](root, fixture_head)
+            legacy.unlink()
+            bootstrap = mod["bootstrap_ledger"](root, fixture_head)
+            self.assertEqual(bootstrap["action"], "CREATED_UNTRACKED_PROJECTION")
+            self.assertEqual(mod["bootstrap_ledger"](root, fixture_head)["action"],
+                             "VERIFIED_EXISTING_PROJECTION")
             results = {}
             for name in consumers:
                 result = json.loads(subprocess.check_output(
@@ -515,6 +538,12 @@ class ContextR2Tests(unittest.TestCase):
             self.assertEqual(git("status", "--porcelain"), "")
             self.assertEqual(mod["verify_first_ledger_migration"](root, fixture_head), gate)
             self.assertEqual((ROOT / mod["PATHS"]["ledger"]).read_bytes(), raw)
+            print("TIANWEN_LEDGER_BOOTSTRAP_PROBE " + json.dumps({
+                "status": "PASS_FIXED_PATH_BOOTSTRAP_FIXTURE_NOT_MIGRATED",
+                "old_action": old_bootstrap["action"], "new_action": bootstrap["action"],
+                "pinned_recovery_equal": True, "faults_rejected": 4,
+                "legacy_path_not_tracked": True, "fixture_clean": True,
+            }, separators=(",", ":")), flush=True)
             print("TIANWEN_LEDGER_FIRST_MIGRATION_PROBE " + json.dumps({
                 **gate, "status": "PASS_STORAGE_ONLY_FIXTURE_NOT_MIGRATED",
                 "transition_faults_rejected": 4, "fixture_clean": True,

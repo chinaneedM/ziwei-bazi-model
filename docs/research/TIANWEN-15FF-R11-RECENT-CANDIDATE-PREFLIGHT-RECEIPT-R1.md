@@ -104,3 +104,9 @@
 基线 `700839a066837684c2c81f44329790fd141dbbf0` / tree `88f6c4e4bc75d031f8f83ee74829c1f88d5789d0`；[continuity run47062048220](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47062048220) job144099683385 SUCCESS，63风险+20 R2通过。实际 TIANWEN_LEDGER_PINNED_STORAGE_PROBE：逻辑ledger blob67958b394cdc6d58f08a4d6c276f6c48e78f93dc、manifest blob542e0a104490317a74462db4d4621f65e4cfacde、7种已提交坏布局全部拒绝、浮动ref拒绝、dirty工作树隔离、fixture干净。独立读取合同在隔离环境实证，不是正式迁移。
 
 本轮新增只读verify_first_ledger_migration：固定完整commit、恰一可用父提交、父仅单体、子仅分片，必须重建与父原字节完全一致；其余五权威输入及R2派生view的Git绑定6/6不变；全树diff只允许删除旧ledger并新增固定storage绑定及完整parts。研究准入、算法、工作流、代码及无关修改不得捆绑首次存储切换，兼容代码必须事先通过门禁。扩展已验收五消费者fixture为真实两提交迁移，另构造四项拒绝（自洽重算摘要但删除历史checkpoint、同步外的state改动、无关文件、后续分片提交冒充首次），保留原7坏布局及隔离测试。尚待实际CI。正式树单体权威及四候选状态不变；下一步验收首次迁移gate并实现受校验的bootstrap和后续写入合同，再进行无单体全量回归，不能把此fixture当生产切换。1630/314、60 OPEN五P0、222/222、819/581、CLOSED保持。
+
+## 12. 首次迁移门禁验收与固定路径启动兼容（2026-12-03）
+
+基线 `ceef2637908641d020cf9aa8fc5b885e26143673` / tree `a8fdf5e14638ffa4d74795b016747ec18651bd4a`；[continuity run47062346130](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47062346130) job144100694206 SUCCESS，63风险+20 R2通过。实际 TIANWEN_LEDGER_FIRST_MIGRATION_PROBE：4,221,497字节逻辑ledger blob67958b394cdc6d58f08a4d6c276f6c48e78f93dc，22 storage paths、其余5权威和view共6项不变、4种越界迁移拒绝，隔离fixture干净。非正式迁移。
+
+新增固定路径bootstrap-ledger --head FULL_SHA（项目R2既有CLI；无命令执行参数、任意目标路径、stage/commit/push功能）。核对实际checkout HEAD、tracked clean、正规文件/目录；单体模式必须与固定Git字节一致，仅校验；分片模式严格由固定Git树及绑定恢复逻辑台账，拒绝index内旧路径、symlink或异字节现存文件，仅用xb创建未跟踪旧路径，同字节重复调用只校验。read_revision_ledger及pinned recover同时支持明确的单体/分片布局，startup绑定使用重建逻辑SHA而非不存在的旧路径；有任何分片路径时必须成功验证分片，禁止自动回退。复用真实五消费者fixture，实测前后恢复等价、旧/新bootstrap、重复调用及4项拒绝测试；尚待实际CI。生产checkout和workflow不自动调用新入口，未正式分片切换。NEXT：验收后适配父提交默认入口、R2 startup精确fixture、实际workflow启动/触发及后续写入合同，再做无旧单体全量回归；正式来源1630/314、60 OPEN五P0、222/222、819/581、CLOSED不变，四候选未准入。

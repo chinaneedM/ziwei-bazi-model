@@ -172,6 +172,12 @@ def read_pinned_ledger(root, blobs, *, ledger_shadow_parts=None):
 
 def read_revision_ledger(root, commit, *, ledger_shadow_parts=None):
     tree = commit_tree(root, commit)
+    if git(root, "ls-tree", "-z", tree, "--", LEDGER_STORAGE_BINDING, LEDGER_STORAGE_PARTS):
+        raw = read_sharded_revision_ledger(root, commit)
+        if ledger_shadow_parts is not None:
+            reader = runpy.run_path(str(Path(__file__).resolve().with_name("ledger-storage-probe-r1.py")))
+            return reader["verify_shadow_bytes"](raw, Path(ledger_shadow_parts))
+        return raw
     blobs = tree_blobs(root, tree, (PATHS["ledger"],))
     return read_pinned_ledger(root, blobs, ledger_shadow_parts=ledger_shadow_parts)
 
@@ -281,15 +287,58 @@ def verify_first_ledger_migration(root, commit):
     }
 
 
+def ledger_storage_mode(root, tree):
+    return ("SHARDED" if git(root, "ls-tree", "-z", tree, "--",
+                             LEDGER_STORAGE_BINDING, LEDGER_STORAGE_PARTS) else "MONOLITHIC")
+
+
+def bootstrap_ledger(root, commit):
+    """Fixed-path checkout compatibility projection, not a migration writer.
+
+    Refuse mismatched checkout or tracked edits. The old file is created
+    exclusively from verified pinned objects; never overwrite existing
+    content and never stage, commit, push or select a caller-supplied path.
+    """
+    tree = commit_tree(root, commit)
+    need(git(root, "rev-parse", "HEAD").decode("ascii").strip() == commit,
+         "bootstrap requires checkout at exact commit")
+    need(not git(root, "status", "--porcelain", "--untracked-files=no"),
+         "bootstrap refuses tracked checkout changes")
+    mode = ledger_storage_mode(root, tree)
+    raw = read_revision_ledger(root, commit)
+    target = root / PATHS["ledger"]
+    need(target.parent.is_dir() and not target.parent.is_symlink(),
+         "invalid ledger projection parent")
+    need(not target.is_symlink(), "invalid ledger projection file")
+    if mode == "MONOLITHIC":
+        need(target.is_file() and target.read_bytes() == raw,
+             "worktree ledger differs from pinned monolithic authority")
+        action = "VERIFIED_TRACKED_MONOLITH"
+    else:
+        need(not git(root, "ls-files", "--", PATHS["ledger"]),
+             "legacy projection must not be indexed")
+        if target.exists():
+            need(target.is_file() and target.read_bytes() == raw,
+                 "existing legacy projection differs; refuse overwrite")
+            action = "VERIFIED_EXISTING_PROJECTION"
+        else:
+            with target.open("xb") as output:
+                output.write(raw)
+            action = "CREATED_UNTRACKED_PROJECTION"
+    return {"status": "PASS", "mode": mode, "action": action,
+            "commit": commit, "ledger_blob_sha": blob_sha(raw), "ledger_bytes": len(raw)}
+
+
 def recover_commit(root, commit, *, ledger_shadow_parts=None):
     tree = commit_tree(root, commit)
     blobs = tree_blobs(root, tree, PATHS.values())
-    raw = {key: (read_pinned_ledger(root, blobs, ledger_shadow_parts=ledger_shadow_parts)
-                 if key == "ledger" and ledger_shadow_parts is not None
-                 else read_git_blob(root, blobs, path))
+    raw = {key: (read_revision_ledger(root, commit, ledger_shadow_parts=ledger_shadow_parts)
+                 if key == "ledger" else read_git_blob(root, blobs, path))
            for key, path in PATHS.items()}
+    if ledger_storage_mode(root, tree) == "SHARDED":
+        blobs[PATHS["ledger"]] = blob_sha(raw["ledger"])
     view = project_bytes(raw)
-    need(view["bindings"] == blobs, "canonical bytes differ from Git tree")
+    need(view["bindings"] == blobs, "canonical bytes differ from Git tree or verified logical ledger")
     return view
 
 def startup_plan(root, commit, previous=None, retained_paths=()):
@@ -314,6 +363,8 @@ def startup_plan(root, commit, previous=None, retained_paths=()):
     current.update(tree_blobs(root, tree, evidence))
     selected_blobs = {p: snapshot_sha(current, p) for p in selected}
     need(current.get(VIEW) == blob_sha(raw), "recovery view differs from Git tree")
+    if ledger_storage_mode(root, tree) == "SHARDED":
+        current[PATHS["ledger"]] = blob_sha(read_sharded_revision_ledger(root, commit))
     need(view["bindings"] == {p: snapshot_sha(current, p) for p in PATHS.values()},
          "stale recovery view bindings")
 
@@ -421,6 +472,8 @@ def main():
     sub = parser.add_subparsers(dest="action", required=True)
     sub.add_parser("build")
     sub.add_parser("verify")
+    bootstrap = sub.add_parser("bootstrap-ledger", help="verify pinned checkout and prepare only the legacy ledger path")
+    bootstrap.add_argument("--head", required=True)
     recover = sub.add_parser("recover", help="project the canonical inputs without using the stored view")
     recover.add_argument("--head", help="read canonical blobs at this full commit SHA")
     startup = sub.add_parser("startup", help="check recovery bindings and plan reads against a pinned Git tree")
@@ -440,6 +493,8 @@ def main():
             result = verify_view(args.root)
         elif args.action == "verify":
             result = verify_view(args.root)
+        elif args.action == "bootstrap-ledger":
+            result = bootstrap_ledger(args.root, args.head)
         elif args.action == "recover":
             view = make_view(args.root) if args.head is None else recover_commit(args.root, args.head)
             sys.stdout.buffer.write(encode(view))
