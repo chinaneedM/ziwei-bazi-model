@@ -40,3 +40,23 @@
 4. 重新核《古今图书集成》艺术典630 l231–233，保留已/己/巳及日于/日干旧异文；此次HY5912和独立维基转录的可见抽取未检出子平目标段，不否定11月29日已记录的历史受读，亦不新建独立证人。1647馆目原链仍不可达具体书端；四库提要仍为后世转引，非宋代作者及师承实证。
 
 本轮仅向现有专题追加证据检查点、替换固定查询请求（20个唯一检索词，manifest绑定当前efcee258…）；保持六权威、正式来源、图谱、台账、状态及R2 view不变。全库查重尚未执行，不报告零命中。NEXT：领取精确CI字面查询结果并读全部命中记录；优先尝试公开CBM1244第7册末部图像及1939影印，区分实际物件与后世影印，核日干/日于及三徐字样。若公开影像暂不可取得，不阻断独立早期紫微安星及宋元日主术式广度研究。无新增历史裁决或算法变更，不终验。
+
+
+## 6. 2026-12-03：全库查重收据与1618年孙幼安刊本子目定位
+
+精确HEAD 1b7049027d9c1f8d2d1896b2115650e1a9511ed7 / tree 82b8a703a94172c9be569d1dcf1266c7fdad6510；[连续性run47139685370](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47139685370) job144371418998 success，63+21测试，SHARDED逻辑blob 6622b5416bdedb5bcbff6584ad71b4d4823125f1 / 4238941 bytes。21 Actions中20 success，主CI仍运行，未见失败；不宣告全套验收。真实查重收据：
+
+```json
+{"query_id":"15FF-R11-liu-yu-baicheng-copy-20261203","checkpoint_id":"TW-CHECKPOINT-15FF-R11-CATALOG-WENSHAN-RECEPTION-BOUNDED-ADMISSION-20261203","request_blob_sha":"f600c0f44b8f486add99a489fcecd8f72da7d242","registry_manifest_blob_sha":"efcee258167af6023e4453f77a28576ebc093f7d","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":317,"records":1639,"matching_files":2,"per_term_matching_files":{"371132":1,"371133":0,"857928":0,"12905570":0,"CBM1244":0,"SSID-12905570":0,"稗乘":1,"黃昌齡":0,"黄昌龄":0,"孫幼安":0,"孙幼安":0,"BB21037032":0,"303584k":0,"NGJ892001938762316282":0,"1lr7tifojox0m":0,"已瘧編":1,"己瘧編":0,"巳瘧編":0,"15226-1449":1,"BA63412764":1},"hits":[{"path":"docs/research/TIANWEN-15EX-EUROPE-EARLY-ZIWEI-SOURCE-SHARD-R1.json","blob_sha":"a3880b2029c28f3d77a87039f0173809abd75210","terms":["371132"]},{"path":"docs/research/TIANWEN-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-SOURCE-SHARD-R1.json","blob_sha":"7098d26c6f64b24cbb9e531905a1673ce0397285","terms":["稗乘","已瘧編","15226-1449","BA63412764"]}],"truncated":false}
+```
+
+实际核读两个命中分片：15EX的371132为FRBNF37113260（Nguyen Ngoc-Rao 1999）无关编号；R10三条刘玉受读及1647、1939馆目均为既有登记，不重复。CBM1244及SSID数字对象未见这些检索词对应既有记录；这是限域字面/对象消歧，不是未检索别名的全称否定。
+
+新增重要馆藏证据（候选）：
+- [国家图书馆《稗乘》15295总目](https://catalog.digitalarchives.tw/item/00/08/48/6d.html) l42–66：明万历戊午1618孙幼安刊，李维桢序跋，10册，匡20×13.1cm。
+- [国家图书馆《已瘧編》15295-0029子目](https://catalog.digitalarchives.tw/item/00/08/48/8a.html) l41–62：明确明刘玉、1618孙幼安刊；同一总目之子目，不作第二独立古本。原始资料链实际落于https://rbook.ncl.edu.tw/NCLSearch/Search/Index/1，访问失败；无目标叶、无原字裁决。
+- [同藏本目录前后篇目](https://catalog.digitalarchives.tw/Catalog/List.jsp?CID=6532&CShowPage=1&ShowPage=1119) l90–142：0024骖鸾录、0025吴船录、0026解酲录、0027万松阁记客言、0028凤凰台記事、0029已瘧編、0030殉身錄；与CBM1244第7册至第8册同序。题名解酲录/解酲语不同，馆藏册数10/12不同，故仅支持共同编排与版本比较候选，不认定同一印次或同一实物，不将1618精确日期移植给CBM1244。
+- [傅斯年图书馆数字化目录156801](https://dap.ihp.sinica.edu.tw/digitization/58/) l303–309：黄昌龄辑《稗乘》三十三种三十六卷，万历间刊，标已数字化；未核子目有无目标作品，不据题名归并。此次仅登记目录线索，不增正式来源。
+- [CBM1244第7册Commons](https://commons.wikimedia.org/wiki/File:NLC892-CBM1244-371132_稗乘_四十七卷_第7冊.pdf) l124–141、181再次实际查看；原文件再次访问失败，不声称读到45幅原页。既有两种目标数字载体均未取得真实PDF，因此无截图、hash或原字。
+
+1618馆目较1647早29年，但不等于作品创作于1618，亦不能证明日干中心论的宋代起源。总目、子目及邻接索引是同一馆藏证据链，限定一个目标对象候选。新增17词请求固定当前manifest；未领取结果不准入。正式state1.1626.0、1639来源/316分片、222/222、819/581、60 OPEN五P0、core CLOSED均不变。NEXT领取新查重，限定候选准入或保留待查；暂停重复外围目录扩张，转独立早期紫微实际安星及宋元日干机制。历史版本的原页、日于/日干及三徐身份仍未决；无直接传承、预测或排盘修改，不终验。
