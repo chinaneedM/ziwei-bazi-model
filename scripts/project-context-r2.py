@@ -154,10 +154,35 @@ def read_git_blob(root, blobs, path):
     except subprocess.CalledProcessError as err:
         raise SnapshotBlobError(path, sha) from err
 
-def recover_commit(root, commit):
+def read_pinned_ledger(root, blobs, *, ledger_shadow_parts=None):
+    """Read exact historical ledger bytes, independent of the worktree.
+
+    Shadow parts can only be tested against the pinned regular Git blob.
+    This is a compatibility contract, not a new authority or fallback.
+    """
+    path = PATHS["ledger"]
+    raw = read_git_blob(root, blobs, path)
+    need(blob_sha(raw) == snapshot_sha(blobs, path),
+         "historical ledger bytes differ from Git tree")
+    if ledger_shadow_parts is not None:
+        reader = runpy.run_path(str(Path(__file__).resolve().with_name("ledger-storage-probe-r1.py")))
+        return reader["verify_shadow_bytes"](raw, Path(ledger_shadow_parts))
+    return raw
+
+
+def read_revision_ledger(root, commit, *, ledger_shadow_parts=None):
+    tree = commit_tree(root, commit)
+    blobs = tree_blobs(root, tree, (PATHS["ledger"],))
+    return read_pinned_ledger(root, blobs, ledger_shadow_parts=ledger_shadow_parts)
+
+
+def recover_commit(root, commit, *, ledger_shadow_parts=None):
     tree = commit_tree(root, commit)
     blobs = tree_blobs(root, tree, PATHS.values())
-    raw = {key: read_git_blob(root, blobs, path) for key, path in PATHS.items()}
+    raw = {key: (read_pinned_ledger(root, blobs, ledger_shadow_parts=ledger_shadow_parts)
+                 if key == "ledger" and ledger_shadow_parts is not None
+                 else read_git_blob(root, blobs, path))
+           for key, path in PATHS.items()}
     view = project_bytes(raw)
     need(view["bindings"] == blobs, "canonical bytes differ from Git tree")
     return view

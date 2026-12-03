@@ -149,7 +149,11 @@ def read_shadow_ledger(root: Path, destination: Path) -> bytes:
     a missing/corrupt legacy file. No fallback and no writes.
     """
     canonical = root / "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json"
-    raw = canonical.read_bytes()
+    return verify_shadow_bytes(canonical.read_bytes(), destination)
+
+
+def verify_shadow_bytes(raw: bytes, destination: Path) -> bytes:
+    """Require exact independently obtained bytes; no self-trusted digest."""
     need(destination.is_dir() and not destination.is_symlink(),
          "invalid shadow directory")
     recovered = reconstruct(destination, digest(raw))

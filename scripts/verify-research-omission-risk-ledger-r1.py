@@ -468,7 +468,12 @@ def check_forward_only(old,new):
   if x["status"]=="RESOLVED_WITH_EVIDENCE":
    require(y["resolution_evidence"][:len(x["resolution_evidence"])]==x["resolution_evidence"],"historical resolution evidence removed: "+k)
  return {"status":"PASS","old_issues_preserved":len(before)}
-def parent_revision():
+def parent_revision(*, ledger_shadow_parts=None):
+ if ledger_shadow_parts is not None:
+  import runpy
+  context=runpy.run_path(str(Path(__file__).resolve().with_name("project-context-r2.py")))
+  parent=context["git"](ROOT,"rev-parse","--verify","HEAD^").decode("ascii").strip()
+  return json.loads(context["read_revision_ledger"](ROOT,parent,ledger_shadow_parts=ledger_shadow_parts))
  p=subprocess.run(["git","show",f"HEAD^:{LEDGER.as_posix()}"],cwd=ROOT,capture_output=True,text=True)
  if p.returncode:
   # Initial installation only: ensure it was actually added this commit.
@@ -476,9 +481,10 @@ def parent_revision():
   require(check.returncode==0 and any(s.startswith("A") for s in check.stdout.splitlines()),"cannot compare parent ledger; fetch at least 2 commits")
   return None
  return json.loads(p.stdout)
-def verify(check_parent=False, *, ledger_shadow_parts=None):
+def verify(check_parent=False, *, ledger_shadow_parts=None, parent_ledger_shadow_parts=None):
  # Shadow mode is an explicit internal compatibility test, not a CLI input
  # or authority selector. Default reads and historical parent gate are unchanged.
+ require(parent_ledger_shadow_parts is None or check_parent,"parent shadow requires parent check")
  if ledger_shadow_parts is None:
   data=read(LEDGER)
  else:
@@ -487,7 +493,7 @@ def verify(check_parent=False, *, ledger_shadow_parts=None):
   data=json.loads(reader["read_shadow_ledger"](ROOT, Path(ledger_shadow_parts)))
  result=validate(data,read(STATE),(ROOT/PROTOCOL).read_text(encoding="utf-8"),lambda x:(ROOT/x).is_file())
  if check_parent:
-  previous=parent_revision()
+  previous=parent_revision(ledger_shadow_parts=parent_ledger_shadow_parts)
   result["parent_check"]=check_forward_only(previous,data) if previous is not None else {"status":"INITIAL_LEDGER_COMMIT"}
  return result
 if __name__=="__main__":

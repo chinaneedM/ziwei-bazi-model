@@ -245,7 +245,36 @@ class ContextR2Tests(unittest.TestCase):
                 self.assertEqual(reconstructed_forward["status"], "PASS")
                 self.assertEqual(risk["verify"](check_parent=True),
                                  risk["verify"](check_parent=True, ledger_shadow_parts=destination))
+                parent_parts = Path(temp) / "parent-parts"
+                parent_manifest = probe["split"](parent_bytes, parent_parts)
+                parent_sha = parent_ref.stdout.strip()
+                self.assertEqual(mod["read_revision_ledger"](ROOT, parent_sha,
+                                 ledger_shadow_parts=parent_parts), parent_bytes)
+                self.assertEqual(risk["parent_revision"](ledger_shadow_parts=parent_parts), parent)
+                self.assertEqual(risk["verify"](check_parent=True),
+                                 risk["verify"](check_parent=True, ledger_shadow_parts=destination,
+                                                parent_ledger_shadow_parts=parent_parts))
+                self.assertEqual(mod["recover_commit"](ROOT, parent_sha, ledger_shadow_parts=parent_parts),
+                                 mod["recover_commit"](ROOT, parent_sha))
+                parent_part = parent_parts / parent_manifest["parts"][0]["file"]
+                old_parent_part = parent_part.read_bytes()
+                parent_part.write_bytes(old_parent_part + b" ")
+                try:
+                    for shadow in (parent_parts, Path(temp) / "missing-parent"):
+                        with self.assertRaises((ValueError, OSError)):
+                            risk["verify"](check_parent=True, parent_ledger_shadow_parts=shadow)
+                finally:
+                    parent_part.write_bytes(old_parent_part)
+                with self.assertRaises(ValueError):
+                    risk["verify"](parent_ledger_shadow_parts=parent_parts)
                 parent_status = "PASS"
+                print("TIANWEN_LEDGER_HISTORICAL_PARENT_PROBE " + json.dumps({
+                    "status": "PASS_PINNED_HISTORICAL_SHADOW_NOT_MIGRATED",
+                    "parent_commit": parent_sha,
+                    "parent_blob_sha": mod["blob_sha"](parent_bytes),
+                    "parent_verifier_equal": True, "historical_recovery_equal": True,
+                    "entrypoint_faults_rejected": 3,
+                }, separators=(",", ":")), flush=True)
             self.assertEqual(canonical.read_bytes(), raw)
             print("TIANWEN_LEDGER_CONSUMER_PROBE " + json.dumps({
                 "status": "PASS_CENTRAL_ENTRYPOINT_SHADOW_NOT_MIGRATED",
@@ -271,6 +300,53 @@ class ContextR2Tests(unittest.TestCase):
                 "byte_equal":True, "object_equal":True, "canonical_unchanged":True,
                 "faults_rejected":faults,
             },ensure_ascii=False,separators=(",",":")),flush=True)
+
+    def test_pinned_ledger_shadow_rejects_wrong_revision_and_worktree(self):
+        import subprocess
+        import tempfile
+        probe = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp) / "repo"
+            root.mkdir()
+            def git(*args):
+                return subprocess.check_output([
+                    "git", "-C", str(root), "-c", "user.name=Context Test",
+                    "-c", "user.email=context-test@example.invalid", *args
+                ]).decode().strip()
+            def commit(label):
+                git("add", ".")
+                git("commit", "--no-gpg-sign", "-qm", label)
+                return git("rev-parse", "HEAD")
+            git("init", "-q")
+            ledger = root / mod["PATHS"]["ledger"]
+            ledger.parent.mkdir(parents=True)
+            before = probe["encode"]({"issues": [{"id": "one", "history": [{"v": 1}]}],
+                                      "checkpoint_log": [{"id": "first"}]})
+            after = probe["encode"]({"issues": [{"id": "one", "history": [{"v": 1}, {"v": 2}]}],
+                                     "checkpoint_log": [{"id": "first"}, {"id": "second"}]})
+            ledger.write_bytes(before)
+            old = commit("old ledger")
+            ledger.write_bytes(after)
+            new = commit("new ledger")
+            old_parts = Path(temp) / "old"
+            new_parts = Path(temp) / "new"
+            probe["split"](before, old_parts)
+            probe["split"](after, new_parts)
+            ledger.write_bytes(b"dirty worktree is not historical evidence")
+            self.assertEqual(mod["read_revision_ledger"](root, old), before)
+            self.assertEqual(mod["read_revision_ledger"](root, old, ledger_shadow_parts=old_parts), before)
+            self.assertEqual(mod["read_revision_ledger"](root, new, ledger_shadow_parts=new_parts), after)
+            with self.assertRaises(ValueError):
+                mod["read_revision_ledger"](root, old, ledger_shadow_parts=new_parts)
+            with self.assertRaises(ValueError):
+                mod["read_revision_ledger"](root, new, ledger_shadow_parts=old_parts)
+            with self.assertRaises(ValueError):
+                mod["read_revision_ledger"](root, "HEAD", ledger_shadow_parts=old_parts)
+            ledger.unlink()
+            missing = commit("remove ledger")
+            with self.assertRaises(mod["SnapshotBlobError"]):
+                mod["read_revision_ledger"](root, missing, ledger_shadow_parts=old_parts)
+            self.assertEqual(mod["read_revision_ledger"](root, old, ledger_shadow_parts=old_parts), before)
 
     def test_current_view_reproduces_canonical_inputs(self):
         result = mod["verify_view"](ROOT)

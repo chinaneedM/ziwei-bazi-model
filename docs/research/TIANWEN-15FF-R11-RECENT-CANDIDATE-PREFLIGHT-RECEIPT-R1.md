@@ -78,3 +78,9 @@
 精确HEAD `d488714bbc154e165d9de395c22e7a582659039b` / tree `b6b56062041544207905280c7417500b9bd4679d`；[continuity run47059526663](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47059526663) job144091223660 SUCCESS，63风险专项+18 R2测试通过。实际日志 TIANWEN_LEDGER_G893_GROUP1_PROBE：三个真实validator均PASS，完整输入与结果等价，6项坏片/缺目录拒绝，零跨版数值裁决，canonical_unchanged=true。既有两中央入口及父提交检查PASS。当前ledger 4,221,497 bytes，SHA256 61e5ba83503e646d3950440221bb400ce8d9c4c98adf555271b47ec195a456b9，60 issue/899 history/1055 checkpoints，19片，最大262077 bytes，8项基础故障全部拒绝。此为只读实证，不是权威迁移。
 
 余下12YA–12YK十一真实load入口复用同一read_shadow_json_inputs，只加显式keyword-only参数，保留原默认读取、validator及可选原始archive重放逻辑。复用既有测试分片，按各历史validator返回字段分别校验零跨版裁决或D16未决边界；新增22项入口级拒绝检查。连续性workflow补精确路径触发，权限不变。新提交仍需真实CI验收。十四个已审计入口均已实施兼容，但目前仅前三个已有新合同实证；12XW及中央入口为此前已验收独立组。未穷尽其他主CI和历史消费者，不宣称正式迁移或四候选准入。NEXT：验收第二组后审计历史父提交读取及剩余直接消费者，保留原子事务和六权威绑定。正式1630/314、60 OPEN五P0、222/222、819/581、core CLOSED不变。
+
+## 8. 第二组实际验收及历史父提交分片兼容（2026-12-03）
+
+基线 `88691c1457755439b7a62e1eb88e037714b32569` / tree `33be7dac27209b634c993956e28032ec14b46ed5`。[continuity run47059928567](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47059928567) job144092580242 SUCCESS；实际 TIANWEN_LEDGER_G893_GROUP2_PROBE 十一入口全部PASS，完整输入和validator结果等价、22项拒绝、原单体不变；63风险+18 R2专项通过，中央入口父提交比较PASS。此前14个已审计G893读者现均实际验收（不含其余未审计读者）。中间提交的括号生成缺陷已在本精确成功HEAD修复，不将中间提交当通过。
+
+本轮复用R2固定提交/tree/regular blob读取，增加read_pinned_ledger与read_revision_ledger；历史shadow须由指定Git对象的原字节独立绑定并检查Git SHA，不能用当前工作树、分片自身摘要、浮动ref或缺失blob替代。现有probe字节校验共享，R2 recover_commit及risk parent_revision/verify只增加显式内部shadow参数，缺省路径、历史compare语义与CLI保持；没有写入权限、自动回退或新权威。真实父提交测试分别重建父片、比较完整历史recover及风险校验，拒绝缺目录、坏片、未要求父比较；另用两个不同台账提交、污染工作树及删除台账的隔离Git测试验证错版本拒绝。实际CI待验。NEXT：验收历史读取合同，继续实际消费者分类及迁移写入/存储方案，不得以只读shadow当作正式分片。四候选依旧未准入，正式1630/314、60 OPEN五P0、222/222、819/581、CLOSED不变。
