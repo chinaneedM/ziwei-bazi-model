@@ -389,8 +389,17 @@ class ContextR2Tests(unittest.TestCase):
                 baselines[name] = json.loads(subprocess.check_output(
                     [sys.executable, str(ROOT / path)], cwd=ROOT))
                 self.assertEqual(baselines[name].get("status", baselines[name].get("result")), "PASS")
-            parts = root / "ledger-parts"
+            parts = root / mod["LEDGER_STORAGE_PARTS"]
             manifest = probe["split"](raw, parts)
+            binding_path = root / mod["LEDGER_STORAGE_BINDING"]
+            binding = {
+                "schema": mod["LEDGER_STORAGE_SCHEMA"],
+                "manifest_blob_sha": mod["blob_sha"]((parts / "manifest.json").read_bytes()),
+                "ledger_blob_sha": mod["blob_sha"](raw),
+                "ledger_sha256": expected,
+                "ledger_bytes": len(raw),
+            }
+            binding_path.write_bytes(probe["encode"](binding))
             git("add", ".")
             git("commit", "--no-gpg-sign", "-qm", "isolated sharded ledger fixture")
             fixture_head = git("rev-parse", "HEAD")
@@ -400,8 +409,16 @@ class ContextR2Tests(unittest.TestCase):
             self.assertEqual(git("status", "--porcelain"), "")
             # Test only: the source digest comes from outside this fixture.
             # Never take it from the sharded fixture itself.
-            recovered = probe["reconstruct"](parts, expected)
+            recovered = mod["read_sharded_revision_ledger"](root, fixture_head)
             self.assertEqual(recovered, raw)
+            # Worktree tampering cannot change the pinned Git read.
+            first = parts / manifest["parts"][0]["file"]
+            original_part = first.read_bytes()
+            first.write_bytes(original_part + b" ")
+            try:
+                self.assertEqual(mod["read_sharded_revision_ledger"](root, fixture_head), raw)
+            finally:
+                first.write_bytes(original_part)
             with legacy.open("xb") as output:
                 output.write(recovered)
             results = {}
@@ -416,7 +433,42 @@ class ContextR2Tests(unittest.TestCase):
             self.assertEqual(legacy.read_bytes(), raw)
             legacy.unlink()
             self.assertEqual(git("status", "--porcelain"), "")
+            # Test bad *committed* layouts, not only dirty files.
+            def reject_change(label, edit):
+                edit()
+                git("add", "-A")
+                git("commit", "--no-gpg-sign", "-qm", label)
+                bad = git("rev-parse", "HEAD")
+                with self.assertRaises(ValueError):
+                    mod["read_sharded_revision_ledger"](root, bad)
+                git("reset", "--hard", fixture_head)
+                self.assertEqual(git("status", "--porcelain"), "")
+            reject_change("damaged part", lambda: first.write_bytes(original_part + b" "))
+            reject_change("missing part", first.unlink)
+            reject_change("extra part", lambda: (parts / "extra.json").write_bytes(b"[]"))
+            reject_change("dual storage", lambda: legacy.write_bytes(raw))
+            reject_change("wrong manifest binding", lambda: binding_path.write_bytes(
+                probe["encode"](dict(binding, manifest_blob_sha="0" * 40))))
+            reject_change("wrong logical binding", lambda: binding_path.write_bytes(
+                probe["encode"](dict(binding, ledger_blob_sha="0" * 40))))
+            def symlink_part():
+                first.unlink()
+                first.symlink_to("manifest.json")
+            reject_change("symlink part", symlink_part)
+            self.assertEqual(mod["read_sharded_revision_ledger"](root, fixture_head), raw)
+            with self.assertRaises(ValueError):
+                mod["read_sharded_revision_ledger"](root, "HEAD")
             self.assertEqual((ROOT / mod["PATHS"]["ledger"]).read_bytes(), raw)
+            print("TIANWEN_LEDGER_PINNED_STORAGE_PROBE " + json.dumps({
+                "status": "PASS_PINNED_SINGLE_STORAGE_FIXTURE_NOT_MIGRATED",
+                "fixture_head": fixture_head,
+                "logical_ledger_blob_sha": binding["ledger_blob_sha"],
+                "manifest_blob_sha": binding["manifest_blob_sha"],
+                "committed_layout_faults_rejected": 7,
+                "floating_ref_rejected": True,
+                "dirty_worktree_ignored": True,
+                "fixture_clean": True,
+            }, separators=(",", ":")), flush=True)
             print("TIANWEN_LEDGER_LEGACY_PROJECTION_PROBE " + json.dumps({
                 "status": "PASS_ISOLATED_GENERATED_LEGACY_PATH_NOT_MIGRATED",
                 "source_blob_sha": mod["blob_sha"](raw),

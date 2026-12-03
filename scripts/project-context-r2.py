@@ -176,6 +176,69 @@ def read_revision_ledger(root, commit, *, ledger_shadow_parts=None):
     return read_pinned_ledger(root, blobs, ledger_shadow_parts=ledger_shadow_parts)
 
 
+# Proposed fixed storage layout, exercised only in isolated Git fixtures.
+# Neither the current recovery path nor the production authority is switched.
+LEDGER_STORAGE_BINDING = "docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json"
+LEDGER_STORAGE_PARTS = "docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1"
+LEDGER_STORAGE_SCHEMA = "TIANWEN-LEDGER-STORAGE-BINDING-R1"
+
+
+def read_sharded_revision_ledger(root, commit):
+    """Experimental pinned-tree reconstruction without the legacy blob.
+
+    The separate binding record commits the manifest and logical ledger
+    identity. Every input is a regular blob from one exact Git tree.
+    This does not by itself authorize a change of ledger contents: the
+    migration must separately prove equality/forward-only against its parent.
+    """
+    import tempfile
+    tree = commit_tree(root, commit)
+    legacy = PATHS["ledger"]
+    need(not git(root, "ls-tree", "-z", tree, "--", legacy),
+         "dual ledger storage is forbidden")
+    paths = (LEDGER_STORAGE_BINDING, LEDGER_STORAGE_PARTS)
+    blobs = {}
+    for row in filter(None, git(root, "ls-tree", "-rz", tree, "--", *paths).split(b"\0")):
+        metadata, path = row.decode("utf-8").split("\t", 1)
+        mode, kind, sha = metadata.split()
+        need(mode in {"100644", "100755"} and kind == "blob",
+             "non-regular ledger storage entry")
+        need(path not in blobs, "duplicate ledger storage entry")
+        blobs[path] = sha
+
+    def checked(path):
+        raw = read_git_blob(root, blobs, path)
+        need(blob_sha(raw) == blobs[path], "ledger storage Git blob mismatch")
+        return raw
+
+    probe = runpy.run_path(str(Path(__file__).resolve().with_name("ledger-storage-probe-r1.py")))
+    binding = probe["decode"](checked(LEDGER_STORAGE_BINDING))
+    need(set(binding) == {"schema", "manifest_blob_sha", "ledger_blob_sha", "ledger_sha256", "ledger_bytes"}
+         and binding["schema"] == LEDGER_STORAGE_SCHEMA, "ledger storage binding schema")
+    for key in ("manifest_blob_sha", "ledger_blob_sha"):
+        need(isinstance(binding[key], str) and re.fullmatch(r"[0-9a-f]{40}", binding[key]),
+             "invalid ledger Git binding")
+    need(isinstance(binding["ledger_sha256"], str) and re.fullmatch(r"[0-9a-f]{64}", binding["ledger_sha256"])
+         and type(binding["ledger_bytes"]) is int and binding["ledger_bytes"] > 0, "invalid logical ledger binding")
+    prefix = LEDGER_STORAGE_PARTS + "/"
+    manifest_path = prefix + "manifest.json"
+    manifest_raw = checked(manifest_path)
+    need(blob_sha(manifest_raw) == binding["manifest_blob_sha"], "manifest differs from independent binding")
+    manifest = probe["decode"](manifest_raw)
+    need(isinstance(manifest.get("parts"), list), "invalid ledger part list")
+    names = ["manifest.json"] + [f"part-{n:04d}.json" for n in range(len(manifest["parts"]))]
+    need(set(blobs) == {LEDGER_STORAGE_BINDING, *(prefix + name for name in names)},
+         "missing or unexpected tracked ledger storage entry")
+    with tempfile.TemporaryDirectory(prefix="tianwen-pinned-parts-") as temp:
+        destination = Path(temp)
+        for name in names:
+            (destination / name).write_bytes(checked(prefix + name))
+        raw = probe["reconstruct"](destination, binding["ledger_sha256"])
+    need(len(raw) == binding["ledger_bytes"] and blob_sha(raw) == binding["ledger_blob_sha"],
+         "reconstructed ledger differs from independent logical binding")
+    return raw
+
+
 def recover_commit(root, commit, *, ledger_shadow_parts=None):
     tree = commit_tree(root, commit)
     blobs = tree_blobs(root, tree, PATHS.values())

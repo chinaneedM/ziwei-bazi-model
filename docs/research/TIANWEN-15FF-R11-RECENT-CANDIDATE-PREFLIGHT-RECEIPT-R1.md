@@ -92,3 +92,9 @@
 同一精确日志的全库字面清单：ledger路径/schema命中440文件，非docs数据427（304脚本、93 workflows、30测试）。实际主ci.yml命令去重207个Python脚本，其中166个在路径/schema命中清单中；这是静态交集而非166个已证活跃读者。此前已验收14+12XW及两中央入口；逐个扩展全部脚本可能产生不必要的重复维护。实际核读12YL/12YM/12YN/12YO/12YP五个不同历史主题的直接读者及13IE的条件读者，前五均为简单JSON读取，13IE仍需单独分析执行分支。基于R2 §20兼容bootstrap边界，新增一个隔离Git fixture实验：将实际台账拆成已验证的临时分片并与真实state/五个证据及未改写校验脚本一起提交到临时仓库，旧台账路径不在其Git tree；从外部原台账SHA256重建旧路径，跑五个原脚本并比较完整结果，证明临时生成物未被跟踪、没有tracked修改，随后移除并确认fixture干净，正式原台账字节不变。实验待CI，不是生产bootstrap、更非权威切换。未向历史生产脚本新增重复适配，亦未加入任意写入或路径权限。
 
 后续方案决策：若该实证通过，优先以单一权威分片+显式受校验的旧路径临时投影兼容同型直接读取者，而非逐个改300余脚本；必须先定义固定路径/manifest的独立Git绑定、旧commit兼容与生产bootstrap/触发、写入事务及无旧单体checkout完整回归，原有风险门禁不能依赖未经验证的生成物。正式迁移前仍以R1单体为唯一权威，四候选待发布，1630/314、60 OPEN五P0、222/222、819/581、CLOSED保持。NEXT：领取隔离投影真实测试结果，核查活跃workflow入口与写入者，决定正式迁移合同，不重复只读探针。
+
+## 10. 统一兼容实证及独立Git绑定合同（2026-12-03）
+
+基线 `d73e16291f34b6e711ff6070653614317259b2e6` / tree `65597aaeb6f551b44a9ca2e3d4030c8d54f23ba6`；[continuity run47061257645](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47061257645) job144097039547 SUCCESS；63风险+20 R2测试通过。实际 TIANWEN_LEDGER_LEGACY_PROJECTION_PROBE 五原校验入口全部PASS，临时Git fixture旧路径不跟踪、移除后干净，19片无损重建，正式单体不变。确认统一兼容方向可行，尚未证明全CI或正式迁移。
+
+本轮在R2现有Git读取工具上新增仅实验使用的read_sharded_revision_ledger：固定分片目录docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1、独立绑定docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json（schema/manifest Git blob/逻辑ledger Git blob/SHA256/长度）；固定完整commit、同一tree的正规Git blob，拒绝旧路径双存储、缺失/额外文件、非正规对象及错误绑定。复用既有严格reconstruct，不从未验证工作树读取分片。独立绑定不能自行证明合法历史修改；正式首次切换必须另与父提交原字节比对，未来事务须继续forward-only。五旧脚本fixture改用此真实Git reader，在未跟踪旧路径投影前验证完整逻辑字节；另加入7种已提交坏布局、浮动ref及dirty worktree边界测试。未改变生产R2 recover/startup/verify或风险门禁，未在正式树添加分片或新权威文件，待CI。NEXT：领取实际回执后设计首次切换父提交等价门禁、统一bootstrap和写入合同，完整回归前不切换。四候选仍待准入，1630/314、60 OPEN五P0、222/222、819/581、CLOSED不变。
