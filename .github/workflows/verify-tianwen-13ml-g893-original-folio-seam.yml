@@ -8,6 +8,8 @@ on:
       - docs/research/TIANWEN-13ML-G893-ORIGINAL-FOLIO-SEAM-D9-D19-HEADER-GEOMETRY-R1.json
       - docs/PROJECT-CURRENT-STATE-R1.json
       - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - .github/workflows/verify-tianwen-13ml-g893-original-folio-seam.yml
   workflow_dispatch:
 permissions: {contents: read}
@@ -19,6 +21,8 @@ jobs:
         with: {fetch-depth: 2}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python scripts/verify-tianwen-13ml-g893-folio-seam.py
       - run: python scripts/verify-goryeosa-waseda-d18-d20-13bj.py
       - run: python scripts/verify-research-omission-risk-ledger-r1.py --check-parent

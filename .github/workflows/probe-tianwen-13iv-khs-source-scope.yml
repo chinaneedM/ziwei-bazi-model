@@ -6,6 +6,8 @@ on:
       - 'docs/research/TIANWEN-13IV-*'
       - 'docs/PROJECT-CURRENT-STATE-R1.json'
       - 'docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - 'scripts/probe-tianwen-13iv-khs-heritage-xml.py'
       - 'scripts/verify-tianwen-13iv-khs-source-scope.py'
       - 'tests/test_tianwen_13iv_khs_source_scope.py'
@@ -19,6 +21,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python scripts/verify-tianwen-13iv-khs-source-scope.py
       - run: python -m unittest discover -s tests -p 'test_tianwen_13iv_khs_source_scope.py' -v
       - run: python scripts/probe-tianwen-13iv-khs-heritage-xml.py

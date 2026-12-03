@@ -5,6 +5,8 @@ on:
     paths:
       - docs/PROJECT-CURRENT-STATE-R1.json
       - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - docs/research/TIANWEN-13KW-*
       - scripts/verify-tianwen-13kw-mingshi-source-attribution-erratum.py
       - tests/test_tianwen_13kw_mingshi_source_attribution_erratum.py
@@ -20,6 +22,8 @@ jobs:
         with: {fetch-depth: 2}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python scripts/verify-tianwen-13kw-mingshi-source-attribution-erratum.py
       - run: python -m unittest discover -s tests -p 'test_tianwen_13kw_mingshi_source_attribution_erratum.py' -v
       - run: python scripts/verify-tianwen-13kv-mingshi-synodic-remainder-variants.py

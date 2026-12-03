@@ -6,6 +6,9 @@ on:
       - 'docs/research/TIANWEN-13IK-*'
       - 'docs/PROJECT-CURRENT-STATE-R1.json'
       - 'docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
+      - '.github/workflows/verify-tianwen-13ik-journal-boundary.yml'
       - 'scripts/verify-tianwen-13ik-journal-boundary.py'
       - 'tests/test_tianwen_13ik_journal_boundary.py'
   workflow_dispatch:
@@ -17,5 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python scripts/verify-tianwen-13ik-journal-boundary.py
       - run: python -m unittest discover -s tests -p 'test_tianwen_13ik_journal_boundary.py' -v

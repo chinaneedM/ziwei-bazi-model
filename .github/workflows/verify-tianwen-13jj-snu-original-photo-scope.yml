@@ -6,6 +6,8 @@ on:
       - 'docs/research/TIANWEN-13JJ-SNU-GK5553-ORIGINAL-12-29-PHOTO-COLLATION-R1.*'
       - 'docs/PROJECT-CURRENT-STATE-R1.json'
       - 'docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - 'tests/test_tianwen_13jg_gk5554_direct_original_headings.py'
       - 'tests/test_tianwen_13jj_snu_original_photo_scope.py'
       - '.github/workflows/verify-tianwen-13jj-snu-original-photo-scope.yml'
@@ -19,6 +21,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python -m unittest discover -s tests -p 'test_tianwen_13jj_snu_original_photo_scope.py' -v
       - run: python -m unittest discover -s tests -p 'test_tianwen_13jg_gk5554_direct_original_headings.py' -v
       - run: python scripts/verify-research-omission-risk-ledger-r1.py

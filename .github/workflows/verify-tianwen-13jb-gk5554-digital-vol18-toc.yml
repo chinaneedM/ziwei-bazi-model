@@ -6,6 +6,8 @@ on:
       - 'docs/research/TIANWEN-13JB-*'
       - 'docs/PROJECT-CURRENT-STATE-R1.json'
       - 'docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - 'scripts/verify-tianwen-13jb-gk5554-digital-vol18-toc.py'
       - 'tests/test_tianwen_13jb_gk5554_digital_vol18_toc.py'
       - '.github/workflows/verify-tianwen-13jb-gk5554-digital-vol18-toc.yml'
@@ -18,5 +20,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python scripts/verify-tianwen-13jb-gk5554-digital-vol18-toc.py
       - run: python -m unittest discover -s tests -p 'test_tianwen_13jb_gk5554_digital_vol18_toc.py' -v

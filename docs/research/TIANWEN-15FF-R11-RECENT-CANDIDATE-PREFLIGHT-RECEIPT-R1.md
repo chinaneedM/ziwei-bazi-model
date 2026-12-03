@@ -169,3 +169,11 @@
 | manifest.json | 542e0a104490317a74462db4d4621f65e4cfacde | 3230 |
 
 独立binding `docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json` blob0d816d8db28686a9993eaf4d3a77423ff666eccf（276 bytes）。本轮先更新R2启动规则为双布局兼容，独立文档提交不改变任何权威数据；实际迁移必须另作storage-only commit，原单体删除+21固定对象新增（22 paths），父提交必须为已验收精确HEAD；旧ledger逻辑字节、其余五权威与view不改。后续可先创建不指向正式分支的候选树及commit、核对diff/全部绑定，待本协议准备提交精确CI成功且远端HEAD lease未变，再正式切换；迁移后独立CI成功方可发布锁定候选。不得以准备对象当实际发布。四来源仍未准入，正式1630/314、60 OPEN五P0、222/222、819/581、CLOSED不变。
+
+## 19. 正式存储切换与遗留专项启动故障修复（2026-12-03）
+
+准备基线c8f871b4ee0ce7140c8cd75f7d4fb640e08438ab精确21/21 Actions SUCCESS（主run47083350867/job144172780700）；已用非强制lease将正式ref从该基线切换到a301f9aa567593256076790cfd4b4be9097533e7/tree de4d19b6cbf2667c46d64c0ed0f83d4cfe5e91ed，回读确认。仅22个存储路径：删除单体并新增19片+manifest+binding，逻辑blob67958b394cdc6d58f08a4d6c276f6c48e78f93dc、4221497 bytes不变，其余五权威及view全不变。迁移实际continuity run47086391453/job144183484704 SUCCESS。旧单体保留在历史commit，不再为当前tracked权威。
+
+真实迁移触发113项（REST两页，不止默认100）。当前结果 {"failure":92,"success":20,"in_progress":1}；92项失败与精确旧路径依赖交集完全相等；抽查13LI/13LB/13KS/13LD四个真实日志，均FileNotFoundError旧ledger路径，而非原文或算法判定失败。此前主CI全量回归未覆盖独立workflow各自启动，是明确的迁移验收遗漏，不将存储切换写成全门禁成功。逐一核对92个单checkout、单setup-python、单旧ledger路径触发的workflow，统一添加已验收固定bootstrap及新binding/parts触发，另11个无自身路径触发的workflow补自身路径，保证本次修复推送真正运行所有受影响入口。保持原有命令、条件、权限、历史证据及旧路径触发；一次原子修复提交，修改范围92 workflows+本回执，正式权威内容不变。该修复须新精确CI验收。
+
+四候选锁定事务已在暂存分支staging/tianwen-r11-recent-candidates-ledger-20261203（8754abdd421178eaadd44ebba81a66ebc865dbd3/tree4a9b2d9cf7a2c88fe6468e55271825fe3db1645b）主run47084530366/job144176910490 SUCCESS，尚未正式准入。其逻辑五SHA与§2全匹配，分片候选manifest25a854e7b594e865153593c7f8b0d968df7fb1fc、binding47511215af85fd26818fc4257c522fcfd186cb82、part0000 06f0331bf95299668e0b7e027e984f06a0db0558、part0018 ef8e1ec632326e47b9ccb19d647d8e8556ffb7f7，余17片复用。修复后原候选父提交已不再是最新正式HEAD，禁止直接覆盖/强推；必须将这8个锁定变更在新基线重新构造原子候选并核对精确门禁。正式1630/314、60 OPEN五P0、222/222、819/581、CLOSED不变。NEXT：领取92修复后的完整分页Actions及精确continuity/main；若失败查日志修复；全门禁通过后才重新构造并发布四来源事务。

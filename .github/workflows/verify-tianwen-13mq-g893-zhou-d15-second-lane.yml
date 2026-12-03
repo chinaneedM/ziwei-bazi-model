@@ -17,6 +17,8 @@ on:
       - tests/test_tianwen_13mp_g893_archive_pixel_replay.py
       - docs/PROJECT-CURRENT-STATE-R1.json
       - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - .github/workflows/verify-tianwen-13mq-g893-zhou-d15-second-lane.yml
   workflow_dispatch:
 permissions: {contents: read}
@@ -28,6 +30,8 @@ jobs:
         with: {fetch-depth: 2}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python scripts/verify-tianwen-13mq-g893-zhou-d15-second-lane.py
       - run: python -m unittest discover -s tests -p 'test_tianwen_13mq_g893_zhou_d15_second_lane.py' -v
       - run: python scripts/verify-tianwen-13mr-zhou-operator-scope.py

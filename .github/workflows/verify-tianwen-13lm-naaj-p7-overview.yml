@@ -5,6 +5,8 @@ on:
     paths:
       - docs/PROJECT-CURRENT-STATE-R1.json
       - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - docs/research/TIANWEN-13LM-*
       - scripts/replay-tianwen-13lm-naaj-p7-overview.py
       - scripts/verify-tianwen-13lm-naaj-p7-overview.py
@@ -21,6 +23,8 @@ jobs:
         with: {fetch-depth: 2}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python scripts/verify-tianwen-13lm-naaj-p7-overview.py
       - run: python -m unittest discover -s tests -p 'test_tianwen_13lm_naaj_p7_overview.py' -v
       - run: python -m py_compile scripts/replay-tianwen-13lm-naaj-p7-overview.py scripts/acquire-tianwen-13lm-naaj-p7-native-controls.py

@@ -5,6 +5,8 @@ on:
     paths:
       - docs/PROJECT-CURRENT-STATE-R1.json
       - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - docs/research/TIANWEN-13KT-*
       - scripts/verify-tianwen-13kt-mingshi-v35-original.py
       - tests/test_tianwen_13kt_mingshi_v35_original.py
@@ -20,6 +22,8 @@ jobs:
         with: {fetch-depth: 2}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python scripts/verify-tianwen-13kt-mingshi-v35-original.py
       - run: python -m unittest discover -s tests -p 'test_tianwen_13kt_mingshi_v35_original.py' -v
       - run: python scripts/verify-tianwen-13ks-mingshi-v35-rounding.py

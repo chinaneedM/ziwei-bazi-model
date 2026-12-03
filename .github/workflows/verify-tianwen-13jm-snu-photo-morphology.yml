@@ -6,6 +6,8 @@ on:
       - 'docs/research/TIANWEN-13JM-GK5553-8-26-MANUSCRIPT-NEIGHBOR-SIX-ORIGINAL-IMAGE-SCOPE-R1.*'
       - 'docs/PROJECT-CURRENT-STATE-R1.json'
       - 'docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
+      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - 'tests/test_tianwen_13jj_snu_original_photo_scope.py'
       - 'tests/test_tianwen_13jm_snu_gk5553_photo_morphology.py'
       - '.github/workflows/verify-tianwen-13jm-snu-photo-morphology.yml'
@@ -19,6 +21,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - name: Verify or project pinned research ledger before consumers
+        run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
       - run: python -m unittest discover -s tests -p 'test_tianwen_13jm_snu_gk5553_photo_morphology.py' -v
       - run: python -m unittest discover -s tests -p 'test_tianwen_13jj_snu_original_photo_scope.py' -v
       - run: python -m unittest discover -s tests -p 'test_tianwen_13jg_gk5554_direct_original_headings.py' -v
