@@ -73,3 +73,7 @@
 实际读全部命中：根registry的15295是《明实录》CTEXT chapter=152950，与目标无关；15EX的371132为法国现代著作FRBNF37113260；R10命中三条既有来源，已据§6消歧。当前manifest下三候选未见目标物件/数字替身编号重复。再次实际打开1618国家图书馆子目、CBM1244第7册Commons文件页、SSID-12905570文件页。两次点击实际PDF原文件链接仍被访问工具拒绝，未取得PDF，不能核读截图、目标字形或哈希。
 
 冻结[三项候选分片](TIANWEN-15FF-R11-LIU-YU-BAICHENG-HOLDINGS-SOURCE-SHARD-R1.json)：1618目标子目作为馆藏书目；CBM1244第7册作为具体数字册次定位；SSID作为既有1939版数字替身定位，非新增独立古本。全部BIBLIOGRAPHIC_METADATA_ONLY、physical_glyph_authority=false。京都十三种、傅斯年三十三种、顾修目录及其他二手线索暂不扩张来源，不把独立馆藏未判定当作同一物件。旧1647/1939馆目和传本文字不重复计数。三项正式准入仍需同一原子事务及真实分片只读预检；不提前增加正式来源数。无宋代师承、古籍原字、算法或预测裁决。NEXT先领取预检结果，再有限准入或排查失败；收束本专题外围，转独立早期紫微安星及宋元日干参照机制；原叶、日于/日干及三徐身份未决均保留，第一阶段不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Liu Yu/Baicheng bibliography records (1618 NCL holding, Wanli fascicle digital locator, 1939 surrogate locator); 1642 sources/317 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, independent ancient witness or direct lineage claim, no final breadth acceptance.
