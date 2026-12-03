@@ -8,7 +8,7 @@ def load(*, ledger_shadow_parts=None):
     if ledger_shadow_parts is not None:
         import runpy
         reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
-        return reader["read_shadow_json_inputs"](ROOT, (DOC,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json","docs/research/TIANWEN-12YA-G893-D16-SOLAR-HEADER-AND-EXTERNAL-ARITHMETIC-R1.json",
+        return reader["read_shadow_json_inputs"](ROOT, (DOC,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json","docs/research/TIANWEN-12YA-G893-D16-SOLAR-HEADER-AND-EXTERNAL-ARITHMETIC-R1.json"),
             ledger_shadow_parts=ledger_shadow_parts)
     return tuple(json.loads((ROOT/p).read_text(encoding="utf8")) for p in (DOC,"docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json","docs/research/TIANWEN-12YA-G893-D16-SOLAR-HEADER-AND-EXTERNAL-ARITHMETIC-R1.json"))
 def need(v,msg):

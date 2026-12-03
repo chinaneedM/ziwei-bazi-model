@@ -12,7 +12,7 @@ def load(*, ledger_shadow_parts=None):
     if ledger_shadow_parts is not None:
         import runpy
         reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
-        return reader["read_shadow_json_inputs"](ROOT, (DOC,"docs/research/TIANWEN-12XU-G893-L8-L132-SOURCE-GLYPH-AND-SYMMETRIC-LOCATORS-R1.json","docs/research/TIANWEN-12YB-G893-L35-L159-SAME-COPY-LOSSGAIN-POLARITY-R1.json","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json",
+        return reader["read_shadow_json_inputs"](ROOT, (DOC,"docs/research/TIANWEN-12XU-G893-L8-L132-SOURCE-GLYPH-AND-SYMMETRIC-LOCATORS-R1.json","docs/research/TIANWEN-12YB-G893-L35-L159-SAME-COPY-LOSSGAIN-POLARITY-R1.json","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json"),
             ledger_shadow_parts=ledger_shadow_parts)
     return tuple(json.loads((ROOT/p).read_text(encoding="utf-8")) for p in (DOC,"docs/research/TIANWEN-12XU-G893-L8-L132-SOURCE-GLYPH-AND-SYMMETRIC-LOCATORS-R1.json","docs/research/TIANWEN-12YB-G893-L35-L159-SAME-COPY-LOSSGAIN-POLARITY-R1.json","docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json","docs/PROJECT-CURRENT-STATE-R1.json"))
 def verify(d,xu,yb,ledger,state):

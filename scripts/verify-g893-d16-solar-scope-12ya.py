@@ -18,7 +18,7 @@ def load(*, ledger_shadow_parts=None):
     if ledger_shadow_parts is not None:
         import runpy
         reader = runpy.run_path(str(ROOT / "scripts/ledger-storage-probe-r1.py"))
-        return reader["read_shadow_json_inputs"](ROOT, (EVIDENCE,LEDGER,STATE,XY,XZ,VARIANT,
+        return reader["read_shadow_json_inputs"](ROOT, (EVIDENCE,LEDGER,STATE,XY,XZ,VARIANT),
             ledger_shadow_parts=ledger_shadow_parts)
     return tuple(json.loads((ROOT/p).read_text(encoding="utf-8")) for p in (EVIDENCE,LEDGER,STATE,XY,XZ,VARIANT))
 PAGES={"001a":"8b07513ca8aad42ae167a93f22c39f14850c8cd1c345db9ce98c1e0e769226a5","002a":"31d0452e9350e32ff73549f49d894ab26f6e588654926d45b3a603ae4da9a914","002b":"f9812e8c6a357eb6cd1117bb2af58d816e01030d5b93f34e7094bddb766b2b55"}
