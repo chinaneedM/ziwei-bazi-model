@@ -160,14 +160,14 @@ def preflight_sharded(root, sp):
         dst.parent.mkdir(parents=True,exist_ok=True)
         dst.write_bytes(raw)
     git("add","-A","--",*sorted(allowed))
-    actual=set(filter(None,git("diff","--cached","--name-only","-z").decode().split("\\0")))
+    actual=set(filter(None,git("diff","--cached","--name-only","-z").decode().split(chr(0))))
     need(actual==set(changed)|deleted, "unexpected staged paths")
     need(not git("ls-files","--",ledger), "legacy projection must remain untracked")
     git("-c","user.name=R11 admission rehearsal","-c","user.email=admission-rehearsal@example.invalid","commit","--no-gpg-sign","-m","Local isolated R11 sharded admission rehearsal")
     candidate=git("rev-parse","HEAD").decode().strip()
     candidate_tree=ctx["commit_tree"](root,candidate)
     need(git("rev-parse",candidate+"^").decode().strip()==head, "unexpected candidate parent")
-    need(set(filter(None,git("diff","--name-only","-z",head,candidate).decode().split("\\0")))==actual, "candidate changed paths drift")
+    need(set(filter(None,git("diff","--name-only","-z",head,candidate).decode().split(chr(0))))==actual, "candidate changed paths drift")
     need(ctx["read_revision_ledger"](root,candidate)==repl[ledger], "candidate ledger reconstruction mismatch")
     need(ctx["recover_commit"](root,candidate)==json.loads(repl[ctx["VIEW"]]), "candidate view mismatch")
     need(ctx["tree_blobs"](root,candidate_tree,tuple(sorted(physical)))=={p:ctx["blob_sha"](raw) for p,raw in physical.items()}, "physical Git blob mismatch")
@@ -181,7 +181,7 @@ def preflight_sharded(root, sp):
     # It is not a Git ref, authorization, or a substitute for independent SHA checks.
     out=Path(os.environ["RUNNER_TEMP"])/"tianwen-r11-catalogwenshan-prepared"
     out.mkdir(exist_ok=False)
-    (out/"receipt.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    (out/"receipt.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
     for p,raw in changed.items():
         dst=out/"payload"/p
         dst.parent.mkdir(parents=True,exist_ok=True)
