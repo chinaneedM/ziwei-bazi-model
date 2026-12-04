@@ -16,3 +16,7 @@
 
 ## 4. NEXT
 新query 15FF-R11-wen-xiangfeng-four-pillars-time-resolution-20261204绑定已正式准入的五代漏刻checkpoint与当前manifest；全根及318分片的字面匹配/语义消歧尚待执行，不报零命中或新增正式来源。优先核明末NCL具体item、NA13453底本原叶、Harvard页图及陆俨山原书来源；若不可获取不绕过，不申请付费。再回到宋元实际日干参照及早期独立紫微术式。transmission_impact=NONE；无新图谱边、物理证人、原字、运行算法、风险关闭或阶段终验。
+
+## 5. 2026-12-04 查询参数前向修复
+
+精确失败HEAD 3e5312d6b512fc3381c5ae6bea3a891a7a338e21：连续性run47259391423/job144794803490与中央run47259391419/job144794803558均失败，原因同为R2 request limit=40超出现行1..20；中央全量6299项仅此1 error、4 skip，连续性在request之前已报view PASS。原失败请求blob cf25f46bfcf078495aa7c91c589b942235c5bfcc保留于Git历史。仅将limit恢复20，24个查询词、query_id、checkpoint、manifest、权威数据及严格验证器不变；limit限制返回命中文件列表而非扫描范围，若truncated=true须分批取得实际命中，绝不视为全量命中清单。提交前依现有validate_request逐字段检查。未做本地执行，不把静态参数检查等同精确HEAD CI通过。13GY独立检查在无关研究提交未触发，但当次中央CI失败，故其双案例验收仍未完成；不扩围。
