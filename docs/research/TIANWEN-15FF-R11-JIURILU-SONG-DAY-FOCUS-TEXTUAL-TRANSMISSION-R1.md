@@ -17,3 +17,15 @@ HEAD `bf2d1805feac4ec85d82b36bf847d715cd04fd26` / tree `f9b9845e0661ca28e023e155
 - [俞琰《席上腐談》卷下](https://zh.wikisource.org/zh/席上腐談_(四庫全書本)/卷下) 受讀鐵牛道人敘事末標趙灌園就日録，支持作品及姓號候選、不是引用日取用段。 [《陸楫及其〈古今說海〉研究》第七章PDF](https://irlib.pccu.edu.tw/retrieve/48144/ch7gsweb.pdf) 提取印頁269（l674–686）說明不同叢書題署有宋趙□□號灌園耐得翁、元耐得翁、元虞集；作者據余嘉錫及其他書目判南宋趙氏、名字仕履未詳；並主張說郛七則、古今說海六則由前者節出。p45 screenshot失败，僅現代研究提取文本，傳承假說未由原件獨立重放。不可將趙灌園、虞集等異署直接合併。
 - [《五行精紀》受讀](https://zh.wikisource.org/wiki/五行精紀) l193–203 載岳珂序署紹定元年戊子清明（1228），與就日錄「近」刊廖氏命書的說法構成相對年代候選。序日≠刊刻日，岳總卿同岳珂的身份/職名仍須同期資料與原序核實，不能以1228作確定成書或日干法首證。注意岳序借畏影論「日」為譬喻，並非日主機械定義；仍復用已有五行精紀13ZM/14U/15CG影像證據。
 - 現行24詞查重請求固定當前checkpoint與manifest，待領取全部根+320分片回執再作同本/異名/版本語義去重。未執行前不宣稱零命中或新來源。既有研究1650/320，Matrix222/222、graph819/581、60 OPEN五P0、core CLOSED不變。NEXT：領取查重結果、優先明嘉靖本原葉與較早說郛底本、岳珂序與職名；並行獨立早期紫微安星原文，無須重覆醫籍或既有原頁。第一階段不終驗。
+
+## 4. 完整查重、年代交叉核對及三項限域候選（2026-12-04）
+
+精確基線 b8f985c6298b51def5fb1bffe54bf5537404c157 / tree c679fb47e2e8c34dd7927037d67471de6565318b；[連續性run47278395650](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47278395650) job144857675339成功，SHARDED原邏輯blob及60項父保留PASS。原治理提交主CI run47276285157已success；本HEAD主CI仍執行，未作全綠宣告。實際全庫回執：
+
+```json
+{"query_id":"15FF-R11-jiurilu-song-day-focus-20261204","checkpoint_id":"TW-CHECKPOINT-15FF-R11-XIAOYUN-NANJING-COMMENTARY-ADMISSION-20261204","request_blob_sha":"18eb804836365d33a00e25ef3ab571356fceefe4","registry_manifest_blob_sha":"991afdaeb480edb3dd564b89f402044ccba4012b","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":321,"records":1650,"matching_files":0,"per_term_matching_files":{"297225":0,"就日錄":0,"就日録":0,"就日录":0,"耐得翁":0,"灌園":0,"灌园":0,"專取於日":0,"專取于日":0,"专取于日":0,"二元九氣":0,"三元九氣":0,"二元九气":0,"三元九气":0,"岳總卿":0,"岳总卿":0,"SSID-11387346":0,"SSID-12406336":0,"GBZX0301015676":0,"1m18fep72wkz6":0,"NGJ89241199901659332882":0,"ch7gsweb.pdf":0,"席上腐談":0,"席上腐谈":0},"hits":[],"truncated":false}
+```
+
+24詞根及320分片零字面命中、不截斷；不是語義無重複或古籍獨立性結論。實讀[四庫古今說海卷108](https://zh.wikisource.org/zh-hant/古今說海_(四庫全書本)/卷108) l112–118，題闕名、二元九氣、或專取於日；[四庫說郛卷34上](https://zh.wikisource.org/zh-hant/説郛_(四庫全書本)/卷034上) 搜索可見題耐得翁及同段，易數前古今作依、說郛作寓；兩者只分文本承載範圍，不視為兩件宋原本或獨立歷史投票。[席上腐談卷下](https://zh.wikisource.org/zh/席上腐談_(四庫全書本)/卷下) l171實見趙灌園就日録引文，僅支持書名及姓號的交叉見證，不是日取用段的獨立重述。以上三傳文候選限定RECEIVED_TEXT_VERIFIED、physical_glyph_authority=false。
+
+[宋史卷41](https://www.hanyuguoxue.com/zh-hant/book/songshi/41) l87–108寶慶三年（1227）五月壬子記岳珂任戶部侍郎、仍淮東總領兼制置使，與[五行精紀序](https://ctext.org/wiki.pl?chapter=81208&if=en)所載1228岳珂序及就日錄東淮岳總卿刊書敘述可相互支持岳氏身份候選；尚不能由職銜、序年或「近」確定刊年、原始篇章寫成日期。宋史受讀及五行精紀序先復用既有書系，新增URL若有需要另查重；不在此三條計數。[CiNii BB02937659](https://ci.nii.ac.jp/ncid/BB02937659) 劉國忠2009書目及其可能相關論證需另查重，不以付費書或第三方不明授權下載為依賴。1544青海館20冊另見[次級館目874561zf](https://www.guoxuedashi.com/shumu/gj-874561zf.html)（列存就日錄），另待查重，不與天津40冊本合併。本次舊1909 PDF及現代論文重開失敗，保留前次目驗/提取記錄，不新增圖片或版本裁決；不納入本輪三項正式候選。二元/三元原字、宋元古本、日干/日柱/日支作用域、成書與直接傳承仍未裁，不作預測有效性判斷。下一步受限準備器預檢，實際精確回執核對後才能正式准入；60 OPEN五P0、222/222、819/581、CLOSED與第一階段未終驗不變。
