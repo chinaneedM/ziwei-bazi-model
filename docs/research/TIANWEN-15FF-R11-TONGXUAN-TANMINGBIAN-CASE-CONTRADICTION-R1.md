@@ -32,3 +32,9 @@
 ## 六、查重请求边界修复（2026-12-04）
 
 基线 82ed00372e458a9b9ce2ef7365077e729eadaa95，run47345530221/job145084093185在query校验处FAIL invalid request terms；其余连续性、来源、风险及6745字节view均已通过。scripts/project-context-r2.py validate_request现行合同为1..24个非重复非空词（各≤256 codepoints），limit1..20，请求身份≤120 codepoints及总字节≤8192。上一节42词请求超限，未产生任何有效查重结果。保留上一有效24词全零回执（run47344828261/job145081678458；request05284a36409551002c488be178ecfdc6cb675c24），两请求的checkpoint与manifest相同，逐项确认前24词完全相同。此次仅补查余18词，limit20；在工具层预校验真实字段集合、长度、词数、重复、limit、SHA及checkpoint绑定，不改验证器、预算、六权威或正式状态。新请求尚待独立CI；须合并两份同绑定且无截断的真实回执才覆盖42词，不重算旧回执为新结果。后续每次构造请求先做此合同校验，超过24词依同一manifest/checkpoint分批，不再直接提交超限配置。
+
+## 七、2026-12-04｜两批查重闭合与四条限域候选
+
+精确HEAD 80f804e0da95376fb9b35b3a09866a53d8b4774e / tree eff636294352d65d7d534dec0718f6386324e90e；连续性47345865312/job145085266762成功，63风险、23 R2测试、6745字节view通过。补查request b91acc05c5070d26be7bff4f8904f3ada3d2a348、manifest ef396308ac0528ec2ddc0ff0324fa0227126b898、checkpoint TW-CHECKPOINT-15FF-R11-ZHANGXUAN-CAOZIYE-ADMISSION-20261204，331文件1692记录，18词仅“明英宗睿皇帝實錄”命中根registry ea2ab50479450c39ce3fc7a00ea91cd713bf4a60，无截断。实际解析六条EXT-NLC-YINGZONG-SHILU-V16-1447-NANJING59、EXT-CTEXT-YINGZONG-SHILU-V160-1447-NANJING59、EXT-NLC-WIKIMEDIA-YINGZONG-SHILU-V18-186-1449、EXT-CTEXT-MINGSHILU-YINGZONG-V187-JINGTAI1-ECLIPSE-CLOCK-ERROR、EXT-IHP-MINGSHILU-YINGZONG-V187-CATALOG、EXT-NLC-WIKIMEDIA-YINGZONG-SHILU-V19-P10-JINGTAI1-ECLIPSE-PHYSICAL，皆非卷311高榖卒目标。复用原24词零命中回执（§5），同checkpoint及manifest，合计42词覆盖，不宣称穷尽语义同源。实录目标仍未实读，不纳入候选。全量主CI尚运行，未作全绿声明。
+
+冻结四条受读：童轩《谈命辨》、清修《明史》高谷传、李贤神道碑铭的后出文集传文、清辑进士题名录。四条文献来源不等于四份独立证实同命、生卒或古代原物；《明史》与碑铭可能同源，进士名单不证明出生时辰。高穀年龄七十较有文献支持，八十二仍为受读冲突，不裁原字、作者故意与四人身份。不添加未实读的实录、地方志、镜像、原碑或所谓同盘案例。准入脚本只重放现行18词请求，历史24词回执另由§5精确绑定及其CI保留，不冒称脚本自动重放两批。新候选待只读预检；62 OPEN五P0不变，核心CLOSED，转回独立早期紫微安星和宋元日干机制。
