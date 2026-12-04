@@ -20,3 +20,19 @@
 ## 5. 2026-12-04 查询参数前向修复
 
 精确失败HEAD 3e5312d6b512fc3381c5ae6bea3a891a7a338e21：连续性run47259391423/job144794803490与中央run47259391419/job144794803558均失败，原因同为R2 request limit=40超出现行1..20；中央全量6299项仅此1 error、4 skip，连续性在request之前已报view PASS。原失败请求blob cf25f46bfcf078495aa7c91c589b942235c5bfcc保留于Git历史。仅将limit恢复20，24个查询词、query_id、checkpoint、manifest、权威数据及严格验证器不变；limit限制返回命中文件列表而非扫描范围，若truncated=true须分批取得实际命中，绝不视为全量命中清单。提交前依现有validate_request逐字段检查。未做本地执行，不把静态参数检查等同精确HEAD CI通过。13GY独立检查在无关研究提交未触发，但当次中央CI失败，故其双案例验收仍未完成；不扩围。
+
+## 6. 查重回执、馆目实物定位与三项限定候选（2026-12-04）
+
+精确HEAD cb290ec8c8ef0db1f5969c85a61ae252d4ad0c2c / tree fa53ea73026befe88b45718a091ed8bbef56fcc7；连续性run47264557399/job144811905084 success，63+21项（R2 1 skip）；当时19/20 Actions success，主CI未完成。全量扫描319文件/1644来源，6命中，不截断。实际回执如下：
+
+```json
+{"query_id":"15FF-R11-wen-xiangfeng-four-pillars-time-resolution-20261204","checkpoint_id":"TW-CHECKPOINT-15FF-R11-WUDAI-TIMEKEEPING-BOUNDED-ADMISSION-20261204","request_blob_sha":"ce86ca7a0435747081981536b6a3ceeb249936fc","registry_manifest_blob_sha":"4c559b2767ef1ee7c504667edf811427a5d9d85e","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":319,"records":1644,"matching_files":6,"per_term_matching_files":{"54134764":0,"文翔鳳":0,"文翔凤":0,"文天瑞集":0,"雲夢藥溪談":0,"云梦药溪谈":0,"NA13453":0,"1m4a9wdh8jc4y":0,"15332-0445":0,"四柱同而禍福異":0,"四柱同而祸福异":0,"有四柱無五柱":0,"有四柱无五柱":0,"倘湖樵書":0,"倘湖樵书":0,"西圃叢辨":0,"西圃丛辨":0,"HY1343":0,"1l3w9bds68e9r":0,"己瘧編":0,"已瘧編":2,"已疟编":0,"古今圖書集成":4,"GJTS17":2},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["古今圖書集成","GJTS17"]},{"path":"docs/research/TIANWEN-15BZ-XINGXUE-GUJIN-NCL-SOURCE-SHARD-R1.json","blob_sha":"911ad8538d5d321d3f50373b672bb5bc2f5366b4","terms":["古今圖書集成"]},{"path":"docs/research/TIANWEN-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-SOURCE-SHARD-R1.json","blob_sha":"7098d26c6f64b24cbb9e531905a1673ce0397285","terms":["已瘧編"]},{"path":"docs/research/TIANWEN-15FF-R11-YUZHAO-SOURCE-SHARD-R1.json","blob_sha":"61850e9d2cc89545b4b80ecc9141b8548c461107","terms":["古今圖書集成"]},{"path":"docs/research/TIANWEN-15FF-R11-GUOLAO-HOLDINGS-AND-CASE-PREFACES-SOURCE-SHARD-R1.json","blob_sha":"29e3e0ae35e16dc5886d323692a5e4480b72ea36","terms":["古今圖書集成","GJTS17"]},{"path":"docs/research/TIANWEN-15FF-R11-LIU-YU-BAICHENG-HOLDINGS-SOURCE-SHARD-R1.json","blob_sha":"0d44f1686a119071a89adb9ea762702310a1c856","terms":["已瘧編"]}],"truncated":false}
+```
+
+六个命中文件已逐记录核对：刘玉HY5912、1647馆目、1939 CiNii、1618 NCL、1939 SSID既有登记不重复；《集成》命中卷565/568/584/585/597及另一历法典同名控制，不是卷630本段。卷630文翔鳳引文可作为新目标段落受读比较，非新独立古本；文翔鳳本名、NA13453、15332-0445、原文关键句均零字面命中，不等于完全排除异名语义重复。
+
+识典卷13 l73–74及维基文库艺术典630 l230–233本次重新实读。前者为甲巳、内寅，后者为甲己、丙寅；前者首个户数千四五百万，后者四千五百万。两者核心时/刻、四柱/五柱及518400一致；户数及干支异文必须原叶校勘，五虎遁内部算术相容性不能替代原字。识典同卷l12的紫微垣是天官/都城比附，不是紫微斗数安星证据。不得将同卷词汇混同为紫微术式。
+
+联合目录列表入口本次可打开，l28–32点击进入[具体物件542454](https://catalog.digitalarchives.tw/item/00/08/46/f6.html)，l36–53确认国图书号15332-0445、文翔鳳、善本原件，版别仍显示明末{216B22}本，制作时间1567–1644仅馆目字段，不解码、不当精确刊年或生卒。馆方原始链接转至rbook.ncl.edu.tw/NCLSearch/Search/Index/1，本次不可访问；尚未取到册叶、书端、目标影像，不能判定与NA13453同物件。前两节其他Harvard/HY1343线索未提高证据等级，暂不纳入本轮准入候选。
+
+三项候选固定在 docs/research/TIANWEN-15FF-R11-WEN-XIANGFENG-TIME-RESOLUTION-SOURCE-SHARD-R1.json，两项RECEIVED_TEXT_VERIFIED、一项BIBLIOGRAPHIC_METADATA_ONLY；均physical_glyph_authority=false。未改manifest、state、ledger、图谱或算法；当前仍1644来源/318片、60 OPEN五P0、core CLOSED。下一轮以此精确文档/候选blob、现行query回执接入既有R11受限准入预检；正式增加来源前必须取得真实预检及原子发布验收。13GY不扩大试验范围。
