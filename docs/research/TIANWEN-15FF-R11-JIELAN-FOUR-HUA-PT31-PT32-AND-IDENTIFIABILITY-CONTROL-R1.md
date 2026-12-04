@@ -20,3 +20,7 @@
 ## 三、工程回执及下一步
 
 精确基线 2f27fb48aa6d6fafcea73a04ea9eff53e30cd534 / tree 4036a317c75ebbc66141508baa362cfb9f764f08。连续性47341891282/job145071591348实际成功：1692来源/330分片、63风险测试、23 R2测试、6745字节视图、62旧事项及5 P0保留、旧query按设计STALE_CHECKPOINT；主CI47341883827状态in_progress/pending，不冒称全绿。新16词查询绑定当前checkpoint和manifest，待实际330片加根查重，尤其短词PT31/PT32/M02可能有无关命中，必须消歧；不将现代研究计为古本或正式来源。仅保存新定位和独立负控。后续公开零成本取得目标原页才提高等级，否则转独立早期术式/宋元日干机制，不反复探同一失败路径。Matrix222/222、graph819/581、62 OPEN五P0、core CLOSED；transmission_impact=NONE，不终验。
+
+## 四、全库回执及收束（2026-12-04）
+
+精确HEAD 13773101fdb004f05acfb7079ea4c119c6101c18 / tree b37ac00139e6183597bcef94121f099e74311ae8，[连续性47343695902](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47343695902)/job145077765628 success；上一HEAD2dab42d的run47343188221/job145076032409因query limit=40违反1..20而失败，修复提交仅改limit=20，16词不变，不削弱门禁。新query blob03ce616ce4c245305c014e78878662a985e1f6db，manifest ef396308ac0528ec2ddc0ff0324fa0227126b898，checkpoint TW-CHECKPOINT-15FF-R11-ZHANGXUAN-CAOZIYE-ADMISSION-20261204，331文件1692条、1匹配文件、无截断；仅rZRcCwAAQBAJ、子4051、l611spx62774srpb命中根registry ea2ab50479450c39ce3fc7a00ea91cd713bf4a60，实际解析6条：EXT-ZIWEI-JIELAN-1581、EXT-SHANGHAI-LIB-JIELAN-1581、EXT-GOOGLE-BOOKS-JIELAN-WENCHENGTANG-COLLATION-INDEX、EXT-GOOGLE-BOOKS-JIELAN-LIANYUANGE-QUANJI-INDEX、EXT-GOOGLE-BOOKS-JIELAN-PT49-INCLEMENT-BIRTH-TIME-INDEX、EXT-GOOGLE-PLAY-JIELAN-PT49-PREVIEW-BOUNDARY。既有Google reader PT49证据边界不得当作PT31/32已取得，复用同件物品记录。现代模型入口无字面命中，但仅现代研究及定位，无新增古证；本轮不正式计源，不再次探相同失败入口。63风险、23 R2测试、6745字节view通过，主CI尚运行。保留原页目标、五P0及全部未决，转独立史料。
