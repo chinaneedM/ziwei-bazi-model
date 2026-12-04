@@ -118,3 +118,18 @@ TRANSMISSION_IMPACT=NONE：本批只是已有见证之间的新**函数级差异
 ### 3. NEXT与风险边界
 
 本节作为两处具体异文的早期耐久待核检查点，非台账关闭或新增古证；优先与现有规则/未决事项去重后决定台账归属。新候选来源发起绑定现有checkpoint的全库查询，未领取回执不计正式source。原来南阳堂24点的证据等级校正已明确，不重写前节、不重开排盘。状态1.1633.0、1666/323、60 OPEN五P0、222/222、819/581、CLOSED不变，transmission_impact=NONE。避免再次探测相同失败JPEG，若无新原页路线转独立早期紫微与宋元日干参照，不终验。
+
+
+## 八、2026-12-04｜两项限定传文及专项校勘风险冻结
+
+基线 `bcf5caf63b0823d5d6a5cef8a4e27bcb2cb1da66` / tree `54f176c3e0ae69161e7db1ec9e588bd0a9503ba2`。[连续性47310800994](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47310800994) job144965334014，实际SHARDED逻辑ledger4312672 bytes、父60事项保持、63+21测试和9112 bytes view通过；20项中19 success、主CI47310800897仍运行。此前两主CI47309795732/47308845287尚未结束。只读候选预检，不作全CI验收。实际第二轮全库回执：
+
+```json
+{"query_id":"15FF-R11-five-bureau-received-variant-control-20261204","checkpoint_id":"TW-CHECKPOINT-15FF-R11-ZIPING-YISHU-BOUNDED-ADMISSION-20261204","request_blob_sha":"d4fc6a5043ff40c6256ee9b5efeb4447b565061b","registry_manifest_blob_sha":"66e96545912b82ae31a1b814f24e8106b22e318f","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":324,"records":1666,"matching_files":0,"per_term_matching_files":{"xingge.tw":0,"anming-tu":0,"chenshupaipan.com":0,"books/1/3244":0,"紫微金宮四歲花":0,"紫微金宫四岁花":0,"初三初九":0,"木三局寅宮":0,"木三局寅宫":0,"金四局缺":0,"退三進四逆尋跡":0,"退三進四逆尋踪":0},"hits":[],"truncated":false}
+```
+
+复核星格正文l27/187–210、金局表及校勘，明确两处校改是网站现代编者已经提出的判断，不能宣称天问首次发现；本项目贡献为独立逐日复算及校勘风险追踪。辰枢l4–13的口诀不是独立全表或原叶见证。前次镜像12词零命中但同件且原图不可复查，暂不正式新增镜像记录；复用既有南阳堂身份。两站确切电子文本入口经限定字面查重可作为传文登记候选，不提高古字或谱系等级。
+
+全读ledger两issue分片的60条现行事项标题、范围，未见专门覆盖木三/金四原字的独立事项；TW-OPEN-0017为越南其他物件及TW-OPEN-0059为上游跨文明源流，均不宜混并。冻结 **TW-OPEN-0061（P1 OPEN，HPA-ZIWEI-006）**：星格电子表木三局缺初五、初九重见寅辰，金四局缺三十；该站已明确提出两项校勘，项目独立重放147/150唯一相符、148/149出现值相符。辰枢受读口诀不能独立证实图表异文。南阳堂原图无法重新取得，先前24点原图声明已暂停证据效力。校改后150/150仅数学相容，不是明刊原字或运行时缺陷。 所需证据及关闭条件见预检配置；尚未正式计入ledger，现有60项全部保留。
+
+冻结两条RECEIVED_TEXT_VERIFIED来源候选（非古代原字证人）、一个固定的新P1事项，按现有R11只读sharded preflight 同事务校验，既有所有事项及历史不改；不新增workflow，不给远端写权限。正式计数仍1666/323、60 OPEN五P0、222/222、819/581、core CLOSED。下一步领取实际预检，核全部物理blob及父事项保全后安全发布；不重复查失败原图，转宋元日干机制与早期独立紫微术式。transmission_impact=NONE，不终验。

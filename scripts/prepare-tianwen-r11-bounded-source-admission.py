@@ -29,7 +29,8 @@ def load_case(case):
     config=json.loads((ROOT/CONFIG).read_bytes())
     need(set(config)=={"schema","cases"} and config["schema"]=="TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1","config schema")
     sp=config["cases"][case]
-    need(set(sp) in (CASE_FIELDS, CASE_FIELDS|{"expected_blobs"}),"case fields")
+    need(set(sp)-{"expected_blobs","new_issue"} == CASE_FIELDS,"case fields")
+    need("new_issue" not in sp or case=="fivebureau", "only the fixed fivebureau risk registration is authorized")
     return sp
 
 def prepare(root, sp):
@@ -83,14 +84,20 @@ def prepare(root, sp):
     ha["external_source_registry_extension_count"]=m["extension_source_count"]
     ha["external_source_registry_total_unique_count"]=m["combined_source_count"]
     ha["current_focus"].append(focus)
-    ha["research_omission_guard"].update(reviewed_state_version=sp["version"],open_issues=sp["open_issues"])
+    new_issue=sp.get("new_issue")
+    if new_issue is not None:
+        need(sp["checkpoint"]=="TW-CHECKPOINT-15FF-R11-FIVE-BUREAU-RECEIVED-ADMISSION-20261204" and new_issue["id"]=="TW-OPEN-0061" and new_issue["priority"]=="P1" and new_issue["status"]=="OPEN", "unexpected new risk scope")
+        need(new_issue["source_refs"]==[doc,shard] and new_issue["matrix_rule_ids"]==["HPA-ZIWEI-006"] and new_issue["resolution_evidence"]==[] and len(new_issue["history"])==1 and new_issue["history"][0]["event"]=="REGISTERED_UNRESOLVED", "new risk evidence contract")
+        need(new_issue["id"] not in {x["id"] for x in l["issues"]}, "already registered")
+        l["issues"].append(new_issue)
+    ha["research_omission_guard"].update(reviewed_state_version=sp["version"],open_issues=sp["open_issues"]+int(new_issue is not None))
     rs["next_deliverable"]=nxt
     rs["breadth_first_progress"]+="\n"+focus
     l["updated_at"]=sp["date"]
     l["binding"].update(reviewed_state_version=sp["version"],source_focus_count=len(ha["current_focus"]))
-    l["checkpoint_log"].append({**l["checkpoint_log"][-1],"id":sp["checkpoint"],"date":sp["date"],"state_version":sp["version"],"reviewed_issue_ids":[x["id"] for x in l["issues"]],"result":focus,"evidence_refs":[doc,shard,QUERY],"unresolved_breadth_leads":[{"scope":i,"status":"OPEN","next_evidence":nxt} for i in ("TW-OPEN-0059","TW-OPEN-0060")]})
+    l["checkpoint_log"].append({**l["checkpoint_log"][-1],"id":sp["checkpoint"],"date":sp["date"],"state_version":sp["version"],"reviewed_issue_ids":[x["id"] for x in l["issues"]],"result":focus,"evidence_refs":[doc,shard,QUERY],"unresolved_breadth_leads":[{"scope":i,"status":"OPEN","next_evidence":nxt} for i in ("TW-OPEN-0059","TW-OPEN-0060")+((new_issue["id"],) if new_issue is not None else ())]})
     old=json.loads(raw[paths["ledger"]])
-    need(l["issues"]==old["issues"],"issue drift")
+    need(l["issues"]==old["issues"]+([new_issue] if new_issue is not None else []),"issue drift")
     risk["check_forward_only"](old,l)
     repl={paths[k]:encode(data[k],compact=k=="ledger") for k in ("state","ledger","manifest")}
     bindings={p:blob(repl.get(p,raw[p])) for p in paths.values()}
@@ -192,7 +199,7 @@ def preflight_sharded(root, sp, case="catalogwenshan"):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan","liuyubaicheng","wudaitimekeeping","wenxiangfeng","xiaoyunnanjing","jiurilu","taipingqinghua","zipingyishu"))
+    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan","liuyubaicheng","wudaitimekeeping","wenxiangfeng","xiaoyunnanjing","jiurilu","taipingqinghua","zipingyishu","fivebureau"))
     parser.add_argument("--historical-root",type=Path)
     a=parser.parse_args()
     sp=load_case(a.case)
@@ -204,7 +211,7 @@ def main():
         print("TIANWEN_R11_BOUNDED_HISTORICAL_EQUIVALENCE="+json.dumps({"case":a.case,"status":"PASS","blobs":actual},separators=(",",":")))
     else:
         need("expected_blobs" not in sp,"consumed historical case")
-        if a.case in ("catalogwenshan", "liuyubaicheng", "wudaitimekeeping", "wenxiangfeng", "xiaoyunnanjing", "jiurilu", "taipingqinghua", "zipingyishu"):
+        if a.case in ("catalogwenshan", "liuyubaicheng", "wudaitimekeeping", "wenxiangfeng", "xiaoyunnanjing", "jiurilu", "taipingqinghua", "zipingyishu", "fivebureau"):
             preflight_sharded(ROOT,sp,a.case)
         else:
             preflight(ROOT,sp)
