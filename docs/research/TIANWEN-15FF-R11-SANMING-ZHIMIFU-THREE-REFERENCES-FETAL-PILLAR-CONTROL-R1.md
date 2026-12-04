@@ -92,3 +92,7 @@ NEXT：精确PID/馆号/1968 NCID全库查重；若可获得免费公开图像�
 - [CiNii BB20062500](https://ci.nii.ac.jp/ncid/BB20062500) 再次实读，京都大学附属图书馆10-02||ト||1||6 9102t、清代后期刊本、己集第7，题署珞琭子撰岳珂补注。另检索[BA73330826](https://ge.nii.ac.jp/ncid/BA73330826?l=ja) 与[BB11680382](https://ci.nii.ac.jp/ncid/BB11680382)有第47册题名，但本轮未确认馆藏物件，暂不展开。
 
 结论：1939印本甲申时注木，已有可能更早载体的OCR定位线索，不足以判定异文产生于清刊以前；不能更改原注48/50工作复算，或将OCR认作新的古本表决。下一轮仅在免费原叶图像确实可得时进行目标字校勘；否则保留精确定位、优先完成本专题限域准入，再转独立早期紫微实际术式与宋元日干机制，避免继续扩大无关馆目。正式1671/325、61 OPEN五P0、Matrix222/222、graph819/581、core CLOSED；无新谱系及算法裁决。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six scoped Zhimifu sources (three received-text/modern print carriers, three catalogue records); 1677 sources/326 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Register TW-OPEN-0062 for the two Nayin variants, day/hour mismatch and Qing copy controls; no ancient original glyph, verified lineage, predictive validity or algorithm change.
