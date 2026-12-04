@@ -199,7 +199,7 @@ def preflight_sharded(root, sp, case="catalogwenshan"):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan","liuyubaicheng","wudaitimekeeping","wenxiangfeng","xiaoyunnanjing","jiurilu","taipingqinghua","zipingyishu","fivebureau","liqin","zhimifu","zhidaolu","luwengui","tongshuwucheng"))
+    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan","liuyubaicheng","wudaitimekeeping","wenxiangfeng","xiaoyunnanjing","jiurilu","taipingqinghua","zipingyishu","fivebureau","liqin","zhimifu","zhidaolu","luwengui","tongshuwucheng","zhangxuancao"))
     parser.add_argument("--historical-root",type=Path)
     a=parser.parse_args()
     sp=load_case(a.case)
@@ -211,7 +211,7 @@ def main():
         print("TIANWEN_R11_BOUNDED_HISTORICAL_EQUIVALENCE="+json.dumps({"case":a.case,"status":"PASS","blobs":actual},separators=(",",":")))
     else:
         need("expected_blobs" not in sp,"consumed historical case")
-        if a.case in ("catalogwenshan", "liuyubaicheng", "wudaitimekeeping", "wenxiangfeng", "xiaoyunnanjing", "jiurilu", "taipingqinghua", "zipingyishu", "fivebureau", "liqin", "zhimifu", "zhidaolu", "luwengui", "tongshuwucheng"):
+        if a.case in ("catalogwenshan", "liuyubaicheng", "wudaitimekeeping", "wenxiangfeng", "xiaoyunnanjing", "jiurilu", "taipingqinghua", "zipingyishu", "fivebureau", "liqin", "zhimifu", "zhidaolu", "luwengui", "tongshuwucheng","zhangxuancao"):
             preflight_sharded(ROOT,sp,a.case)
         else:
             preflight(ROOT,sp)

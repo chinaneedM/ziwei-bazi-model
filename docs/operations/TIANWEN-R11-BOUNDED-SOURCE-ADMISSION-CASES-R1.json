@@ -3854,6 +3854,84 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "zhangxuancao": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "680c4a942db342013d9294109b4f8dc95d5aec58",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "b92b3b72f82664780aec4870004fb1c4a1d102ff",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "cd3f1bfa9fafb0f71d8ee2a10bfad56a2d396eb6",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-ZHANG-XUAN-CAO-ZIYE-SOURCE-SHARD-R1.json",
+      "shard_sha": "e6494702fcd0230478b6d7758419e4ad5699e3f8",
+      "doc": "docs/research/TIANWEN-15FF-R11-ZHANG-XUAN-CAO-ZIYE-DAY-KE-WITNESS-R1.md",
+      "doc_sha": "0f2bdb8222edbdc6adef0e5ecf3d93e6418d6f41",
+      "query_sha": "8737db88f55bc0e7f8dc5b76c7a0052d10133ad5",
+      "receipt": {
+        "query_id": "15FF-R11-zhang-xuan-cao-ziye-day-ke-20261204",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-TONGSHU-WUCHENG-ADMISSION-20261204",
+        "request_blob_sha": "8737db88f55bc0e7f8dc5b76c7a0052d10133ad5",
+        "registry_manifest_blob_sha": "cd3f1bfa9fafb0f71d8ee2a10bfad56a2d396eb6",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 330,
+        "records": 1690,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "637672": 0,
+          "曹子野": 0,
+          "贈曹子野": 0,
+          "赠曹子野": 0,
+          "西園存稿": 0,
+          "西园存稿": 0,
+          "西園詩稿": 0,
+          "西园诗稿": 0,
+          "沙滌經": 0,
+          "沙涤经": 0,
+          "沙滌": 0,
+          "沙涤": 0,
+          "談命主日": 0,
+          "谈命主日": 0,
+          "獨於刻數": 0,
+          "独于刻数": 0,
+          "NGJ89241199900462282986": 0,
+          "1lr8uvt5kciea": 0,
+          "733119ho": 0,
+          "3570167ph": 0,
+          "張萱": 1,
+          "张萱": 0,
+          "西園全集": 0,
+          "西园全集": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "張萱"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1639.0",
+      "old_manifest_version": "1.309.0",
+      "old_sources": 1690,
+      "old_shards": 329,
+      "open_issues": 62,
+      "version": "1.1640.0",
+      "manifest_version": "1.310.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-ZHANGXUAN-CAOZIYE-ADMISSION-20261204",
+      "date": "2026-12-04",
+      "focus": "13CU CURRENT ACTION 15FF-R11: two scoped Zhang Xuan Cao Ziye witnesses, one received text and one secondary holding catalogue; 1692 sources/330 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Day-reference, ke subdivision and Shadijing title candidate; no original glyph, full algorithm, Shadimingjing identity, direct lineage or predictive validity.",
+      "next": "15FF-R11：三辰卷30西天聿斯经正文、数字底本与2016影印479–747、明刊洞微飞限原表子女财帛差值及秤星原叶、西夏1796/6382及聿斯传承、独立早期紫微文献；子海珍本编海外卷日本479–747页及三辰通载卷30/四卷争议、黑水城6382及聿斯传承、独立早期紫微文献；文武星案1616/1620及清初本原叶、卷六同八字五星异、郑杜卷十原图及72张/40案、现代郑氏与张哲嘉候选；詹氏早期方志、苏伯衡1442本、徐进善、草木子早刊、应天歌郭氏原序及四卷/十一卷、费衮及程大昌黄戴原叶；叶氏赠序、秦氏赵本、张翥生时、文天祥月宿、张之翰十二曜、王迈池师惠、纪元历、明清七政台历、邹淮、苏绎及望斗版本、CBM1252、CBM0565、南圃1831、乙亥十二变曜、吴曾蔡氏、洪迈1212、珞琭子清刊、0012/0059/0060及五P0保留，不终验。 明代目录继续核澹生堂上下栏、万卷堂1570序与后出传本、红雨楼107264目标叶及北海1146498原页；八卷/六卷/一卷不归并。 聿斯经：高山寺T2174A底本目标叶及撰者再考、玉海5.39b/1987印110原图、楚衍及刘熙古书目异读、日本卷908引文原页；宋元传记与实际术式分层。 大集经宿直：独立核P.4071生辰黑白月日及原栏；8085/X37星历原页、赵2022及靳2021全文、5722/6382原件；维持现代复算与原文分层。 P.4071历日及盈月现代控制完成有限登记，古原叶、历史距星、地方时及黑白月术式未裁；下一单元优先独立早期紫微文献、目录原叶与实际排盘文本分层，保留既有全部未决。 六卷本：阅清楼卷二与经国堂北大目录有限登记，卷二末/卷三首原页及馆号仍待核；2012精钞本公开目录及韩国105图导航待新查重，不等同清刻原叶。 戴冠沈诚：另入口年月日时反例、陆粲1547序及京都馆目有限登记；日字原叶、两底本身份、沈诚原稿及宋元实际日主术式待核。 朱松及四家注六项有限准入后，仍待影印页字节与原字、四家注题署及本主目标原叶、06580/06581/北京影元抄本物件关系；转独立早期紫微实际术式与宋元日主参照机制，保留其余全部未决。 何汝檉及俞樾：1859序、1883序、1925本及春在堂馆目限域登记后，清钞原页及身份仍未裁；暂停外围身份扩展，转早期斗数实际术式与宋元日主参照，全部未决保持。 五行精紀：复用13ZM/14U/15CG原叶，韩国三馆目及现代凡例有限准入后，卷10主本、卷32引书题名及日本本馆号仍待核；转独立早期紫微实际术式与宋元日干机制，不重复现有原页，保留全部未决。 明书与照胆经：后出目录及1946档案馆目、选择性迁运说明、2019论文有限登记后，4757现藏及原文、明书与一统赋补依赖仍未证；转独立早期紫微实际安星术式，全部未决保留。 醒世姻缘传：1933局部命例、两馆目及两现代版本研究限域登记后，清刻61回、星曜异文、天杖组与安身仍待证；暂收束小说外围，转独立早期紫微实际术式及宋元规则，不重复旧证据，全部未决保持。 百川十八格书目、静嘉堂正续目录、阿藤现代接受及文山后出排印限域登记；十八格原成员、静嘉堂目标藏本、文山己巳与期数、五曜源流及乙亥十二变曜原叶保持未决；优先早期紫微独立术式与宋元日主参照，不重复既有物件。 刘玉1618馆目、CBM1244第7册及SSID1939数字替身限域收束；原叶、日于/日干、三徐身份未决，转早期独立紫微安星及宋元日干机制。 五代漏刻WYG15a–16a及0607册543幅受读有限登记，原图、时正语义与子时归属未裁；继续独立古叶及宋元机制。 文翔鳳卷13、国图15332-0445及集成630限域登记后，甲巳/甲己、内寅/丙寅、户数及馆藏底本关系待原叶；Harvard/HY1343外围线索暂缓，继续独立早期紫微实际术式及宋元日干机制。 小运医籍三项受读及合校限域登记后，故观014078–81馆号互置、七/十岁与十四岁巳/未、杨虞注年代和左右坐标仍待原叶；不扩大医籍或日本外围，回到独立早期紫微安星与宋元日干取用。 就日錄三傳文限域登記後，1544/1909原葉、二/三元、岳總卿原序及宋元日干機制仍待證；轉獨立早期紫微安星，保留全部未決。 《太平清话》限域三项入库后，1595序与明刊引文、哈佛及国图分册目标叶、清代重复关系仍待核；暂停重复原页获取探针，转独立早期紫微实际术式和宋元日干机制，全部未决保留。 《子平遗书》十项限域准入后，原跋及目标叶、1483纸本关系、前定数异名与同名异术、同柱异述、阴年大运和起运岁数仍未证；暂收束本专题，转独立早期紫微实际安星与宋元日干机制，全部未决保留。 五局表两条受读及0061专项正式登记后，木三初五/初九、金四三十日原叶及具体底本身份仍待证；不再扩大现代镜像，回到独立早期紫微实际术式与宋元日干参照，全部未决保持。 李欽/李欽夫三条限域版本学来源准入后，1591署衔、1307/1326原叶、实际底本链仍未证；暂停外围目录重复探针，优先宋元可定年日干实际术式与独立早期紫微安星，全部未决保留。 《三命指迷赋》六项有限准入后，TW-OPEN-0062保留甲申时木、甲寅日木与辛亥日癸亥时及清刊原叶；暂停外围版本搜索，转独立早期紫微安星和宋元日干参照，全部未决保留。 《直道录》六条限域准入后，保留明刻星命原叶及合集、单册刊年疑点；停止外围探针，转宋元独立日干术式及早期紫微安星。 陆文圭三条限域准入后，保留目标原叶、校勘记、财官／财君及主日参照未决；转宋元独立术式或早期斗数安星。 同恕吴澄四条限域准入后，保留焦荣墓志与赠序原叶、两卷次底本及南北差宿坐标未决；转独立早期斗数安星和宋元日干实际术式，不扩大星禽外围。 张萱曹子野两条限域准入后，保留原叶、刻数制度、沙涤经与沙涤命经异名关系未决；转独立早期斗数安星与宋元日干实际术式，不再扩大该外围。",
+      "manifest_key": "additional_research_evidence_15ff_r11_zhangxuancao",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
