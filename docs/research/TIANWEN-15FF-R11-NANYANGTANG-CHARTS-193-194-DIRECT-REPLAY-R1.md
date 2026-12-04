@@ -93,3 +93,28 @@
 基线 bd80a5353a940b000fa4781cb3eb4c12765d2874 / tree 47a0204bf3cc4fe539b79ae81a749a516ee16a08，六权威binding 6/6，21 Actions中20 success、主CI run46259186345运行。[连续性run46259186342](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/46259186342) job141334698365 success，63风险+15上下文测试通过。query_id=15FF-R11-nanyangtang-natal-and-bureau-image-identity-20261129，request blob 95139ccef82c26f2f97f076f5af9104a4774ebac，checkpoint TW-CHECKPOINT-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-ADMISSION-20261129，manifest f61fe51d6f6beacf14d75482ffa691d90b84c570。实际 PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，283文件/1519记录、matching_files=2、truncated=false。1078787、子060-0001、15856各1；4468520为2；其余12词各0（nanyang-085.jpg、086/087/193/194同前缀、ziwei-nanyang-ming-20261112、nanyang-ming-selected-readings-20261112、4469314、lhttjdr.github.io/calendar/docs/folk/ziwei、孔仲尼、顏亞聖、颜亚圣）。
 
 实际读取两个命中文件：根 ea2ab50479450c39ce3fc7a00ea91cd713bf4a60 内 EXT-NAJ-ZWDSQS-MING-1078787（馆目）、EXT-NDL-NAIKAKU-KANSEKI-BUNRUI-MOKUROKU-1971（旧目录），13ZZ shard ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82 内 EXT-TIANWEN-13ZZ-NAJ-NANYANGTANG-IIIF-CANVASES、EXT-TIANWEN-13ZZ-NANYANGTANG-OPENING-J3-VISUAL（目录和此前有限页证）。4469314零字面命中并不意味着下册未登记（13ZZ同件说明已含129+137画幅）。五幅新图URL未在正式registry字面命中，但同馆藏候选已经登记；保留新页证及镜像路径作为原物补证，不能增加独立古物或把原有8幅限定页证说成已经覆盖本题。现代第三方复算报告在检查点已有提及，仍只作现代比较/定位线索，不冒充本轮独立实测。此次已完成限定身份查询和重复处置，未做正式新来源准入、未取得馆方图像SHA、未提高既有条目物理见证等级。待与其他R11新页证合并有限准入，保留根/shard及旧记录，避免为了一个馆藏多镜像重复登记。下一步转其他可得早期紫微、宋元命例与实质P0缺口；连续性覆盖整改详R2§20。
+
+
+## 2026-12-04｜长生顺逆的同本命图直接控制
+
+基线 `bf985c679c673627cf30078947a9c06a769f31d3` / tree `1e6d9cb37b2f6515bc4c1b755b3f2d5390c3b9d6`。精确HEAD连续性 [47282322244](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47282322244) success；20项push run中19 success，主CI 47282322371 in_progress，未判通过。复用此前13ZZ馆藏子060-0001及本专题193/194幅证据，不新计物件。
+
+### A. 先分开文字传本
+
+实际核[识典SDZJ0170七卷本目录](https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1l8c31cc86psj) l37–53，安长生在卷三；[卷三电子受读](https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh) l104–108列长生至养及火寅、木亥、土申、金巳、水申，目标段未明确方向；同卷l75–79博士段明确阴阳男女方向，l144–146大限亦另列阴阳男女，不能直接代入长生段。[三卷电子本的另一入口](https://sndmp.com/library/quanshu) l17–34明确其卷二来自维基固定修订1963110，古刻底本未指明；[目标段](https://sndmp.com/library/quanshu/v2-01)男顺女逆，不是另一古刻独立票。该站[七卷原刊查看器](https://sndmp.com/library/quanshu/scan)明确两册266幅独立于三卷转录。尝试直接0078–0080 JPEG及scan/79均失败，未得目标口诀原叶，不能由电子转录缺字证明明刊无此句。
+
+### B. 以实际命图检验方向
+
+从[卷六命图选读](https://changxianyi.com/guji/ziwei/nanyang-ming-selected-readings-20261112/charts/) l49–88实际点击两张JPEG：[193](https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-193.jpg)、[194](https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-194.jpg)。可见第193幅左孔图题阳男土五局；194右子路、左颜图皆题阴男木三局，与网页转录“阳男”冲突，按可见图字取值。四阶段取右半连续四格所见长、沐、冠、临（简称归一）。按方盘通常支标，以命宫独立月时控制：孔图十一月子时命子，子路九月寅时命申，颜图四月卯时命寅；与图中命宫位置相容。图中并非每格均另印支名，故坐标是有月时和宫名交叉控制的解读，不声称逐格实见支字。
+
+| 原图 | 所刻性别/局 | 长生 | 沐浴 | 冠带 | 临官 |
+|---|---|---|---|---|---|
+| 193左孔仲尼 | 阳男土五 | 申 | 酉 | 戌 | 亥 |
+| 194右子路 | 阴男木三 | 亥 | 戌 | 酉 | 申 |
+| 194左颜亚圣 | 阴男木三 | 亥 | 戌 | 酉 | 申 |
+
+实际枚举三图×四阶段，固定各图所刻局的长生起点a，子=0、k=0..3，比较(a+d*k) mod12：阴阳性别法12/12匹配；仅男顺女逆6/12（孔4、子路1、颜1）。两个阴男的六个非起点均排除男顺假设；阳男四项非鉴别性控制。仅三图、十二阶段观测，不夸大全册，不推广至未核阴女/阳女；两个阴男同一图幅/同一刻本不算独立版本投票。颜图原局与紫微定位的旧不一致保留：本题长生匹配的是所刻木三局，不借紫微重新定局；孔图长生匹配所刻土五而非由纳音校订为火六。无真实出生事实或预测有效性主张。
+
+### C. 裁决范围
+
+HPA-ZIWEI-019及1581捷览既有明确阴阳性别顺逆证据继续成立。南阳堂同本命图提供与阴男逆排相容的操作证据，强于仅据现代转录推测该版本方向，但不证明目标口诀古字、所有南阳堂命图或女性方向，也不排除其他真实版本的男顺女逆方法。三卷本电子文字不得倒填七卷本，越南R.293初读仍待高清。原图馆方字节/hash未得，复用已登记物件不升级来源grade、不新增source/graph；本批属既有物件范围内增补，60 OPEN五P0、1653来源/321分片、Matrix222/222、图819/581、core CLOSED不变，transmission_impact=NONE。NEXT 优先可读的古刻长生目标叶及阴女图，获取失败则回早期紫微与宋元日干主线，保留电子本异文，不终验。
