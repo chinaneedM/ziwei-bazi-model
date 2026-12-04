@@ -3,6 +3,19 @@ on:
   push:
     branches:
       - agent/fusion-chart-core-r1-20260822
+    paths:
+      - '.github/workflows/verify-tianwen-13gy-heading-numeric-overlap.yml'
+      - '.github/workflows/ci.yml'
+      - 'scripts/verify-tianwen-13gy-header-numeric-overlap.py'
+      - 'tests/test_tianwen_13gy*'
+      - 'docs/research/TIANWEN-13GY-D14-HEADER-NUMERIC-ROI-OVERLAP-R1.json'
+      - 'docs/research/TIANWEN-13GR-NLC-P74-D12-D14-ORIGINAL-PIXEL-CONTROL-R1.json'
+      - 'docs/research/TIANWEN-13GS-NLC-P74-D14-GEOMETRIC-LANE-CONTINUITY-R1.json'
+      - 'docs/research/TIANWEN-13GW-NLC-P74-D14-PAIR-PRINTED-COLUMN-HEADERS-R1.json'
+      - 'docs/research/TIANWEN-13GX-FOURFEN-CHUDU-UNKNOWN-IDENTITY-ERRATUM-R1.json'
+      - 'docs/research/TIANWEN-13GY-D14-HEADER-NUMERIC-ROI-OVERLAP-R1.md'
+      - 'docs/research/TIANWEN-13GQ-P74-D14-NATIVE-JOINT-CONTEXT.png'
+      - 'pyproject.toml'
   workflow_dispatch:
 permissions:
   contents: read
