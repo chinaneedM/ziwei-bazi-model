@@ -48,3 +48,7 @@ NEXT：领取以现行checkpoint和manifest绑定的20词查重回执，逐一�
 精确HEAD 61843887cbb10c7c28383c33e0a50ae1c649d627 / tree f37537fc494305ecb36d85337e0618453e72b3ad，连续性run47324026820/job145010457257实读全库327文件1677记录、旧20词零命中无截断，request 6a0e08f0970d557d9f3d05833c42e245228ec1a9、manifest 244c1a321ba12fb5f21d58585a84a2643c7e839e、62风险保持、63测试通过及21项R2测试含1跳过。正式发布8592f53主CI现已成功，先前279项成功加主CI通过，280项全部通过。当前HEAD主CI仍运行。
 
 冻结6个候选：docs/research/TIANWEN-15FF-R11-ZHIDAOLU-RECEIVED-AND-EDITION-SOURCE-SHARD-R1.json；两项受读/现代研究、四项馆目。电子镜像合并为一个受读家族，佛教大学父子目录不重复计本，东京大学合集及圆光学报（依赖同一受读）保留在专题、此次不独立登记。仅对实际已核材料入候选，无古原字权限。新20词覆盖补充单册、论文及题名异体；新回执未取得，不预报零命中。无权威语义、风险、算法、谱系变动。R2视图9845/12000 bytes，正式准入时控制NEXT增长，不删旧史料及P0。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six scoped Zhidaolu witnesses, two received/modern research and four catalogue records; 1683 sources/327 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Ming-attributed 1614 preface and day-stem-centred seven-character account; no verified Ming target folio, Song original technique, direct transmission, predictive validity or runtime change.
