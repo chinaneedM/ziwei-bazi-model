@@ -81,3 +81,16 @@ NEXT：将1483题名事件与三组物件、辽宁善60006、口诀平行及日�
 ### C. 候选收束及下一步
 
 本轮以具体旧回执冻结既有待准入候选范围：三个国图数字物件馆目、三路具体电子受读、48048印79事件、辽宁04655馆目、罗氏1929补跋及俞樾转引，分级合批；前定数、罗氏载体编号及相关异名另发一次限定查重，尚无回执不先准入。暂停反复探测已失败原PDF、拍卖书影及付费路径。次轮在适用门禁通过后按既有原子事务准备来源分片，不因单条现代文献新建一次性工作流；优先回归独立早期紫微与宋元日干机制。未解决原跋、1483具体纸本关系、全部卷册数、原字、传承边或算法；1656/322、60 OPEN五P0、222/222、819/581、CLOSED不变，不终验。
+
+
+## 七、2026-12-04：异名查重、同名异术防火墙与十项限域候选冻结
+
+精确HEAD `bfc5d7caba77cbf3c4055b8b5ec84e5960e4ec62` / tree `275e54e8033b95021651fac00d7a5ea71b804692`，[连续性47304345853](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47304345853) job144943439545实核，分片4300765字节、父60事项、63+21测试通过。20项中19 success，主CI47304345996 in_progress；未作全CI验收。真实查重：
+
+```json
+{"query_id":"15FF-R11-ziping-qiandingshu-luo-colophon-20261204","checkpoint_id":"TW-CHECKPOINT-15FF-R11-TAIPING-QINGHUA-BOUNDED-ADMISSION-20261204","request_blob_sha":"793bf1bd5fd94b375a8046aca5ad072f4be81f3d","registry_manifest_blob_sha":"3b601401043b43ee11dc5603a4ea1789eec5a9b2","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":323,"records":1656,"matching_files":2,"per_term_matching_files":{"919655":1,"13369514":0,"13369529":0,"13373286":0,"25890890":0,"前定數":1,"前定数":0,"遼居稿":0,"辽居稿":0,"遼居稾":0,"橋西雜記":0,"桥西杂记":0,"CADAL02097500":0,"1lb41htxtety2":0,"葉名澧":0,"叶名澧":0,"葉潤臣":0,"叶润臣":0,"稷山縣":0,"子平遺集跋":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["前定數"]},{"path":"docs/research/TIANWEN-15FF-R11-GUOLAO-HOLDINGS-AND-CASE-PREFACES-SOURCE-SHARD-R1.json","blob_sha":"29e3e0ae35e16dc5886d323692a5e4480b72ea36","terms":["919655"]}],"truncated":false}
+```
+
+实际读全部两命中文件：15FF-R11-GUOLAO-HOLDINGS-AND-CASE-PREFACES内919655为日本张果星宗卷十01793919655的子串，无关；根EXT-TIME-YONGLE-DADIAN-18764-QIANDINGSHU-SIZIJING与EXT-NCC-QIANDINGSHU-SIZIJING-2010-RECEIVED确属同名既有对象，复用，不重复登记。[永乐大典18764全文受读](https://wk.100ke.info/zh-hant/永樂大典/卷18764) l123–147检数起例以年干、时干、时支检索，甲甲至癸癸100对；鬼谷分定经序另明年时为主，康节序自署绍兴二十六年而真撰未证，l151–174另有四字经序、郭璞数及卦象诗诀。既有[第3幅未校对受读](https://zh.wikisource.org/wiki/Page:永樂大典18764.pdf/3) l103–135复核，点击3840px图失败，不升原字等级。以100干对×12时支枚举1200抽象标签，合法时柱干支同阴阳600标签，分男女1200，非实际全文条目总数或真实历法全集；与子平遗书四柱日干财官/运序样本不同，不能从同名、罗氏异名报告或题署1156推定直接传承、作品等同。两条根既有记录仍维持自身范围，2010整理本不作古证。三次查重累计只限各实际词项，不作全称排重。
+
+冻结[十项来源候选](./TIANWEN-15FF-R11-ZIPING-YISHU-SOURCE-SHARD-R1.json)：四项馆目，六项受读（含1483后印事件、罗氏补跋提取及俞樾转引）；三数字馆目与三电子文本不是六件独立古物，叶氏引文及补跋亦不新增独立古物票。明确physical_glyph_authority=false，未核原跋、原叶、确切抄年及现存纸本与1483活动关系。候选准备采用既有R11 sharded preflight，不增独立工作流、不动六权威、不发布正式来源；新case只增加固定受限入口，不开放任意写权限。原有60 OPEN五P0、222/222、819/581、1656/322、core CLOSED保持。NEXT：领精确只读预检回执并独立核候选物理blob，再走既有安全非force发布；不再扩展本专题外围，回早期紫微实际安星和宋元日主机制，保持全部未决，不终验。

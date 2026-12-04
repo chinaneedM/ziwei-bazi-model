@@ -3287,6 +3287,95 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "zipingyishu": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "a45a713ebed0d4acb48e5e9eead8956610b19f85",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "51acfcbe9923e3ba939493adf039df62691ee2c5",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "3b601401043b43ee11dc5603a4ea1789eec5a9b2",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-ZIPING-YISHU-SOURCE-SHARD-R1.json",
+      "shard_sha": "1e8a856ebcc25e95c8c0e4b6c6088ca2bf877881",
+      "doc": "docs/research/TIANWEN-15FF-R11-ZIPING-YISHU-COPY-AND-DAY-STEM-CONTROL-R1.md",
+      "doc_sha": "8e1d7999ba14ffaacebc1b5cae06b8c3a2373875",
+      "query_sha": "793bf1bd5fd94b375a8046aca5ad072f4be81f3d",
+      "receipt": {
+        "query_id": "15FF-R11-ziping-qiandingshu-luo-colophon-20261204",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-TAIPING-QINGHUA-BOUNDED-ADMISSION-20261204",
+        "request_blob_sha": "793bf1bd5fd94b375a8046aca5ad072f4be81f3d",
+        "registry_manifest_blob_sha": "3b601401043b43ee11dc5603a4ea1789eec5a9b2",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 323,
+        "records": 1656,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "919655": 1,
+          "13369514": 0,
+          "13369529": 0,
+          "13373286": 0,
+          "25890890": 0,
+          "前定數": 1,
+          "前定数": 0,
+          "遼居稿": 0,
+          "辽居稿": 0,
+          "遼居稾": 0,
+          "橋西雜記": 0,
+          "桥西杂记": 0,
+          "CADAL02097500": 0,
+          "1lb41htxtety2": 0,
+          "葉名澧": 0,
+          "叶名澧": 0,
+          "葉潤臣": 0,
+          "叶润臣": 0,
+          "稷山縣": 0,
+          "子平遺集跋": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "前定數"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-GUOLAO-HOLDINGS-AND-CASE-PREFACES-SOURCE-SHARD-R1.json",
+            "blob_sha": "29e3e0ae35e16dc5886d323692a5e4480b72ea36",
+            "terms": [
+              "919655"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1632.0",
+      "old_manifest_version": "1.302.0",
+      "old_sources": 1656,
+      "old_shards": 322,
+      "open_issues": 60,
+      "version": "1.1633.0",
+      "manifest_version": "1.303.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-ZIPING-YISHU-BOUNDED-ADMISSION-20261204",
+      "date": "2026-12-04",
+      "focus": "13CU CURRENT ACTION 15FF-R11: ten scoped Ziping Yishu/Yiji records (four holding metadata, six received-text witnesses); 1666 sources/323 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no Ming target glyph, independent ancient witness increment, verified case outcome, 1483 physical copy attribution, or direct lineage; Qiandingshu titles remain separated.",
+      "next": "15FF-R11：三辰卷30西天聿斯经正文、数字底本与2016影印479–747、明刊洞微飞限原表子女财帛差值及秤星原叶、西夏1796/6382及聿斯传承、独立早期紫微文献；子海珍本编海外卷日本479–747页及三辰通载卷30/四卷争议、黑水城6382及聿斯传承、独立早期紫微文献；文武星案1616/1620及清初本原叶、卷六同八字五星异、郑杜卷十原图及72张/40案、现代郑氏与张哲嘉候选；詹氏早期方志、苏伯衡1442本、徐进善、草木子早刊、应天歌郭氏原序及四卷/十一卷、费衮及程大昌黄戴原叶；叶氏赠序、秦氏赵本、张翥生时、文天祥月宿、张之翰十二曜、王迈池师惠、纪元历、明清七政台历、邹淮、苏绎及望斗版本、CBM1252、CBM0565、南圃1831、乙亥十二变曜、吴曾蔡氏、洪迈1212、珞琭子清刊、0012/0059/0060及五P0保留，不终验。 明代目录继续核澹生堂上下栏、万卷堂1570序与后出传本、红雨楼107264目标叶及北海1146498原页；八卷/六卷/一卷不归并。 聿斯经：高山寺T2174A底本目标叶及撰者再考、玉海5.39b/1987印110原图、楚衍及刘熙古书目异读、日本卷908引文原页；宋元传记与实际术式分层。 大集经宿直：独立核P.4071生辰黑白月日及原栏；8085/X37星历原页、赵2022及靳2021全文、5722/6382原件；维持现代复算与原文分层。 P.4071历日及盈月现代控制完成有限登记，古原叶、历史距星、地方时及黑白月术式未裁；下一单元优先独立早期紫微文献、目录原叶与实际排盘文本分层，保留既有全部未决。 六卷本：阅清楼卷二与经国堂北大目录有限登记，卷二末/卷三首原页及馆号仍待核；2012精钞本公开目录及韩国105图导航待新查重，不等同清刻原叶。 戴冠沈诚：另入口年月日时反例、陆粲1547序及京都馆目有限登记；日字原叶、两底本身份、沈诚原稿及宋元实际日主术式待核。 朱松及四家注六项有限准入后，仍待影印页字节与原字、四家注题署及本主目标原叶、06580/06581/北京影元抄本物件关系；转独立早期紫微实际术式与宋元日主参照机制，保留其余全部未决。 何汝檉及俞樾：1859序、1883序、1925本及春在堂馆目限域登记后，清钞原页及身份仍未裁；暂停外围身份扩展，转早期斗数实际术式与宋元日主参照，全部未决保持。 五行精紀：复用13ZM/14U/15CG原叶，韩国三馆目及现代凡例有限准入后，卷10主本、卷32引书题名及日本本馆号仍待核；转独立早期紫微实际术式与宋元日干机制，不重复现有原页，保留全部未决。 明书与照胆经：后出目录及1946档案馆目、选择性迁运说明、2019论文有限登记后，4757现藏及原文、明书与一统赋补依赖仍未证；转独立早期紫微实际安星术式，全部未决保留。 醒世姻缘传：1933局部命例、两馆目及两现代版本研究限域登记后，清刻61回、星曜异文、天杖组与安身仍待证；暂收束小说外围，转独立早期紫微实际术式及宋元规则，不重复旧证据，全部未决保持。 百川十八格书目、静嘉堂正续目录、阿藤现代接受及文山后出排印限域登记；十八格原成员、静嘉堂目标藏本、文山己巳与期数、五曜源流及乙亥十二变曜原叶保持未决；优先早期紫微独立术式与宋元日主参照，不重复既有物件。 刘玉1618馆目、CBM1244第7册及SSID1939数字替身限域收束；原叶、日于/日干、三徐身份未决，转早期独立紫微安星及宋元日干机制。 五代漏刻WYG15a–16a及0607册543幅受读有限登记，原图、时正语义与子时归属未裁；继续独立古叶及宋元机制。 文翔鳳卷13、国图15332-0445及集成630限域登记后，甲巳/甲己、内寅/丙寅、户数及馆藏底本关系待原叶；Harvard/HY1343外围线索暂缓，继续独立早期紫微实际术式及宋元日干机制。 小运医籍三项受读及合校限域登记后，故观014078–81馆号互置、七/十岁与十四岁巳/未、杨虞注年代和左右坐标仍待原叶；不扩大医籍或日本外围，回到独立早期紫微安星与宋元日干取用。 就日錄三傳文限域登記後，1544/1909原葉、二/三元、岳總卿原序及宋元日干機制仍待證；轉獨立早期紫微安星，保留全部未決。 《太平清话》限域三项入库后，1595序与明刊引文、哈佛及国图分册目标叶、清代重复关系仍待核；暂停重复原页获取探针，转独立早期紫微实际术式和宋元日干机制，全部未决保留。 《子平遗书》十项限域准入后，原跋及目标叶、1483纸本关系、前定数异名与同名异术、同柱异述、阴年大运和起运岁数仍未证；暂收束本专题，转独立早期紫微实际安星与宋元日干机制，全部未决保留。",
+      "manifest_key": "additional_research_evidence_15ff_r11_ziping_yishu",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
