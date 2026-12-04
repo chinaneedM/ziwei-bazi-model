@@ -21,3 +21,26 @@
 [NAJDA-212-0264《善庵随笔》卷1](https://upload.wikimedia.org/wikipedia/commons/9/9b/NAJDA-212-0264_%E5%96%84%E5%BA%B5%E9%9A%8F%E7%AD%861.pdf#page=11) PDF提取l185–190明确引用《通俗编》的三/四/五命解释与小运起寅申说，并结合日本故事、佛教因果展开；提取层有卷十二/卷二十一、文海抜抄等可疑读法，不能据此宣称原字差异或另一版本。实际p10截图失败。Commons类别有212-0263及212-0264两套数字物件，原始实物身份、印次和原页未核。日本国会图书馆[000007300037](https://ndlsearch.ndl.go.jp/books/R100000002-I000007300037) l12–40、77–97为朝川鼎、1850嘉永三年刊2册、146-129；[台东区图书馆2016_WA_005](https://adeac.jp/taito-lib/catalog/mp000590-100010) l11–50另有229页入口、嘉永三年七月奥付著录、藏印。两馆物件不得与NAJDA合并；早稻田文庫01 01840实为附录（非目标卷），不计独立目标证据。仅证后世文献接受候选，非日本古代实占法、唐宋独立证人或紫微传播关系。
 
 《文献通考》NCL-04478_54 p5提取层可定位林开，截图实际失败，不作原页；此前已考林开目录，不重复准入。优先下一轮核医籍集注早期刊本、署注身份与原字，区分左右及七/十、十四/十六；日本只作为单一受读传播补证，不继续外围扩展。复用旧史料、未增正式来源、未改图谱、算法、风险或P0。新查询限24词、limit20，绑定当前manifest与checkpoint；尚待实际全库结果，不报无重或正式准入。日干机制、独立紫微术式仍为主线。
+
+## 5. 实际全库查重及版本增量（2026-12-04）
+
+基线 da3e0b7c51fd2291e29cace2585438f9ea4c18e6 / tree 0e727c16b5991de0ec16010d8cf3ff94f5e1f60d；连续性run47270130280/job144830425886 success，63+21项（1 skip），19/20成功、中央CI尚未完成。旧查询实际回执：
+
+```json
+{"query_id":"15FF-R11-xiaoyun-yinyang-direction-textual-layers-20261204","checkpoint_id":"TW-CHECKPOINT-15FF-R11-WEN-XIANGFENG-TIME-RESOLUTION-ADMISSION-20261204","request_blob_sha":"2ecfd8a4e8de68e4acd07f6d24e3a99446da00c9","registry_manifest_blob_sha":"90c109f646d7711729cc74ed284642cee8c62dbe","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":320,"records":1647,"matching_files":2,"per_term_matching_files":{"411592":0,"難經集註":0,"難經集注":0,"难经集注":0,"十九難":0,"CADAL01036322":0,"1lckems30zxgi":0,"演繁露":1,"SK1796":1,"NGJ89241199902250644399":0,"NGJ892411999005198106255":0,"通俗編":0,"JDLS0278":1,"通典/卷059":0,"男左行十月":0,"男從巳右行至寅":0,"善庵隨筆":0,"善庵随筆":0,"朝川鼎":0,"212-0264":0,"212-0263":0,"000007300037":0,"2016_WA_005":0,"文海披沙":0},"hits":[{"path":"docs/research/TIANWEN-13ZW-TANG-SONG-NATAL-SOURCE-SHARD-R1.json","blob_sha":"35ba14024d22fd90c948bb5daf37c4dbc2710773","terms":["JDLS0278"]},{"path":"docs/research/TIANWEN-15FF-R11-SONG-NATAL-TIME-RECEPTION-SOURCE-SHARD-R1.json","blob_sha":"02db034737ff69a166c0826fabb38a9bba6c0dea","terms":["演繁露","SK1796"]}],"truncated":false}
+```
+
+两命中分片已逐记录核对，复用 EXT-TIANWEN-13ZW-ZHAI-HAO-TONGSUBIAN（JDLS0278）及 EXT-TIANWEN-15FF-R11-CHENGDACHANG-YANFAN-XIAOYUN（SK1796）；不以另一电子入口重复加源。其余旧检索词零字面命中不等于无语义重复。
+
+### 5.1 注释分层与既有校者反例
+
+- [四部叢刊跋](https://zh.wikisource.org/zh-hans/難經集註_(四部叢刊本)/跋) l114–149 明署景涵芬楼藏日本活字本；跋称明王九思等汇录吴吕广、唐杨玄操、宋丁德用、虞庶、杨康侯，晁、陈、马书目各注卷数不同，并将叶盛目录同名与王九思本分开，推测金纪天锡另本。此为后出跋者版本判断，不是唐宋原叶，也不以跋中推测断定同名书身份。前轮程大昌杨操的时代表述仅为待核归属；不能把现行集注的小运句直接定为隋/唐原文。
+- [识典SBCK074_5](https://www.shidianguji.com/zh/book/SBCK074/chapter/SBCK074_5) l501 实见女七岁在亥、十四岁在巳；同段女二十天癸至等受读异常亦须校核。[识典CADAL01036322繁体入口](https://www.shidianguji.com/zh/book/CADAL01036322/chapter/1lckems30zxgi) l0–6 题署清钱熙祚集注、明王九思撰，与四部丛刊系统分开，底本不能仅凭网页标题认定；简繁入口行号不固定。
+- [中医笈成合校本](https://jicheng.tw/tcm/book/難經集註/index.html) l13–14 列中华书局据守山阁本、故宫慶安五年本、北大扫描及Kanripo四部丛刊；l752读女十岁亥、十四岁巳，并附校语指出按该说十四岁应在未。校语与上一轮复算相符，但不是新增独立古代证人，也不确定校语最早出自何人。校语明确保留正文，故仍须区分古注与后校。l763–765图说区分男女朝向，可作观察者坐标候选，不能直接证明《演繁露》与医籍左右反向缘由。此为文本算术对照，非临床或预测效力。
+- [SSID-12368522](https://upload.wikimedia.org/wikipedia/commons/7/71/SSID-12368522_難經集注_1.pdf#page=125) PDF提取l1997–2015呈男、女十岁及女十四岁巳，并有校语；p124、125截图均失败，未取图像字节，不裁原字。后出聚珍数字替身与CADAL等同源关系待查；不计独立投票。
+
+### 5.2 物件锚点（只作目录及数字替身线索）
+
+[故宫聯合目錄6364870](https://catalog.digitalarchives.tw/item/00/61/1e/c6.html) l39–94 确认故观014078–014079，1652日本慶安五年武村市兵卫刊，2册，20×15厘米，有小岛尚质1816年手校题记（卷一、三、五），多枚藏印。同印年不等于同物件；[6364871](https://catalog.digitalarchives.tw/item/00/61/1e/c7.html) l39–64另为故观014080–014081日本影写古钞本，2册、年代未详。共同排架1468不是同一件书；影写古钞本并不能据名称直接定为古代原写。未目验卷二目标叶，不裁注家或左右异文。[Commons NAJDA-300-0190第1册](https://commons.wikimedia.org/wiki/File:NAJDA-300-0190_王翰林集註黄帝八十一難経1.pdf) l121–144列同年刊本、号300-0190、原馆item4218740；原馆访问失败。Commons类别另列第2册及WUL-ya09 00207、NCL-05889；均未核第十九难原页。其馆目/文件描述称吕广宋与旧跋吴不相容，不在此裁作者年代。[CiNii BA42332135](https://ci.nii.ac.jp/ncid/BA42332135) l90–145是1955商务印书馆本，非早期刊本；[国图 NCL-002452042](https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-002452042)检索为聚珍仿宋本第二册，未直接目验目标页。新物件号先查重，不把同版各件当古代独立术式证人。
+
+下一轮领取更新的24词查重（保留本节旧查询完整回执，不丢旧候选）；优先按有限证据组收束医籍原文/馆目和礼书上游，暂缓日本外围接受史。原始文字、古注成书与独立源流尚未确定。仍1647来源/319片、60 OPEN五P0、222/222、819/581、core CLOSED；无新正式来源、风险关闭、图谱边或算法。
