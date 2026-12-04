@@ -17,3 +17,21 @@
 ## 3. NEXT
 
 与现有checkpoint及manifest绑定24词全registry查询；等真实exact HEAD回执后做同物件/异名语义排重。优先UBC/台北国图/日本同版的卷一真实叶与序、版心、藏本绑定，后出文本有重复关系则分层。暂不做正式来源准入、原字升级、直接传承或算法裁决；Matrix222/222、1653来源321分片、图819/581、60 OPEN五P0、core CLOSED不变，transmission_impact=NONE，第一阶段不终验。
+
+
+## 4. 2026-12-04｜精确HEAD全库回执及明刻目标分册
+
+基线 `fbaeac9c3874d07527e5f82202a42253d394618b` / tree `9184de5111c3368bfa33df43a9e7e858a5077d45`。[连续性47285211736](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47285211736) job144880127763 实际读取日志，成功重建SHARDED逻辑ledger blob c7c931a681e9172a2c760886577a8e87729278f3、4289368 bytes，63及21项测试；六权威绑定6/6，20项push run中19 success、主CI47285211773 in_progress，不宣称全绿。实际回执：
+
+```json
+{"query_id":"15FF-R11-taiping-qinghua-ziwei-external-quotation-20261204","checkpoint_id":"TW-CHECKPOINT-15FF-R11-JIURILU-DAY-FOCUS-ADMISSION-20261204","request_blob_sha":"57933a77d029b02fb97232d546a9539a1708bbb9","registry_manifest_blob_sha":"e0621c28891fe08377fba07b6b0d1a42d3302e43","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":322,"records":1653,"matching_files":0,"per_term_matching_files":{"206956":0,"1177653":0,"太平清話":0,"太平清话":0,"太公望":0,"陳繼儒":0,"陈继儒":0,"CADAL02060106":0,"1lmqgfwe37ksm":0,"NLC416-06jh008355-16943":0,"SSID-12905449":0,"15309-0073":0,"2f/fd/25":0,"BB20049772":0,"BB20177116":0,"1.0362493":0,"南村隨筆":0,"南村随笔":0,"CADAL02056932":0,"四書逸箋":0,"四书逸笺":0,"湖樓筆談":0,"湖楼笔谈":0,"涉聞梓舊":0},"hits":[],"truncated":false}
+```
+
+24词零字面命中，不等于语义排重完成；以下新增编号不在原请求范围，不冒称已全库查重。
+
+- [哈佛燕京T 9100 3092 (96–97)书目镜像](https://commons.wikimedia.org/wiki/File:Harvard_drs_428495888_寶顏堂秘籍_v.91-100_v.92_(seq._111-217).pdf) l381–410 书目明确太平淸話四卷、尚白斋、祕集（眉公杂著）1606刊、2016数字化、馆藏两册96–97。相应[第96册579–695序号](https://commons.wikimedia.org/wiki/File:Harvard_drs_428495888_寶顏堂秘籍_v.91-100_v.96_(seq._579-695).pdf) l101–132 为117幅/107.66MB，另第97册696–835序号。镜像各册反复呈整套书目，不能以第92册说明误判该册即目标。实际点击[馆方目录](https://id.lib.harvard.edu/alma/990079207450203941/catalog)、[珍本项目](https://id.lib.harvard.edu/curiosity/chinese-rare-books/49-990079207450203941)、[IIIF manifest](https://iiif.lib.harvard.edu/manifests/view/drs:428495888) 均失败。1606为该集书目著录，不是已目验目标叶或确切印刷年。
+- [国图312002067767第1册402977](https://commons.wikimedia.org/wiki/File:NLC892-312002067767-402977_陳眉公太平清話_四卷_第1冊.pdf) l123–136、176，明万历间刻本、8行18字白口左右双边单鱼尾，86数字幅54.86MB，含序、卷一及卷二。实际点击卷一定位数字第6幅，页预览目录取得，但1280px图及原PDF访问失败，第11幅目录亦失败；不称卷一正文已见。
+- [国图312001191200第78册386129](https://commons.wikimedia.org/wiki/File:NLC892-312001191200-386129_寶顏堂秘笈_六集_第78冊.pdf) l123–135 著录明刻、8行18字小字双行同白口四周单边，含卷一、卷二；第79册386113馆目列卷三。实际取得[第2幅960px](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/NLC892-312001191200-386129_寶顏堂秘笈_六集_第78冊.pdf/page2-960px-NLC892-312001191200-386129_寶顏堂秘笈_六集_第78冊.pdf.jpg)显示空白跨页，非正文或标题页。第3、8幅候选缩图及原PDF未成功。版框目录差异提示应区别物件及版式，不证明文本异本或独立古代传承。
+- 台湾联合典藏15309-0073原资料链接实际跳转国图检索首页而非该藏本详情。UBC等既有目录线索保留。已确认两个国图数字分册及哈佛具体书号；仍未取得任何明刻目标正文、PDF原始字节或SHA。禁止据1936页反填明刻。1936直接页证与1595序署、1606集刊著录保持三个不同证据等级。
+
+NEXT：先将旧24词回执覆盖的1936印页及馆目候选依现有受限准入流程做语义核对（不混入未查重新编号）；新编号合批查重，若明刊单叶渠道仍不可达，暂收束外围，不再反复探测相同失败URL，回独立早期紫微实际术式及宋元日干技术。1653来源/321分片、222/222、819/581、60 OPEN五P0、core CLOSED不变。未正式准入、无新原字、直传谱系或算法裁决，不终验。
