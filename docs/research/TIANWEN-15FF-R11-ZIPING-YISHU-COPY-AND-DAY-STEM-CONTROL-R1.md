@@ -94,3 +94,7 @@ NEXT：将1483题名事件与三组物件、辽宁善60006、口诀平行及日�
 实际读全部两命中文件：15FF-R11-GUOLAO-HOLDINGS-AND-CASE-PREFACES内919655为日本张果星宗卷十01793919655的子串，无关；根EXT-TIME-YONGLE-DADIAN-18764-QIANDINGSHU-SIZIJING与EXT-NCC-QIANDINGSHU-SIZIJING-2010-RECEIVED确属同名既有对象，复用，不重复登记。[永乐大典18764全文受读](https://wk.100ke.info/zh-hant/永樂大典/卷18764) l123–147检数起例以年干、时干、时支检索，甲甲至癸癸100对；鬼谷分定经序另明年时为主，康节序自署绍兴二十六年而真撰未证，l151–174另有四字经序、郭璞数及卦象诗诀。既有[第3幅未校对受读](https://zh.wikisource.org/wiki/Page:永樂大典18764.pdf/3) l103–135复核，点击3840px图失败，不升原字等级。以100干对×12时支枚举1200抽象标签，合法时柱干支同阴阳600标签，分男女1200，非实际全文条目总数或真实历法全集；与子平遗书四柱日干财官/运序样本不同，不能从同名、罗氏异名报告或题署1156推定直接传承、作品等同。两条根既有记录仍维持自身范围，2010整理本不作古证。三次查重累计只限各实际词项，不作全称排重。
 
 冻结[十项来源候选](./TIANWEN-15FF-R11-ZIPING-YISHU-SOURCE-SHARD-R1.json)：四项馆目，六项受读（含1483后印事件、罗氏补跋提取及俞樾转引）；三数字馆目与三电子文本不是六件独立古物，叶氏引文及补跋亦不新增独立古物票。明确physical_glyph_authority=false，未核原跋、原叶、确切抄年及现存纸本与1483活动关系。候选准备采用既有R11 sharded preflight，不增独立工作流、不动六权威、不发布正式来源；新case只增加固定受限入口，不开放任意写权限。原有60 OPEN五P0、222/222、819/581、1656/322、core CLOSED保持。NEXT：领精确只读预检回执并独立核候选物理blob，再走既有安全非force发布；不再扩展本专题外围，回早期紫微实际安星和宋元日主机制，保持全部未决，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: ten scoped Ziping Yishu/Yiji records (four holding metadata, six received-text witnesses); 1666 sources/323 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no Ming target glyph, independent ancient witness increment, verified case outcome, 1483 physical copy attribution, or direct lineage; Qiandingshu titles remain separated.
