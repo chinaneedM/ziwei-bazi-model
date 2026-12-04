@@ -40,3 +40,7 @@ NEXT：先将旧24词回执覆盖的1936印页及馆目候选依现有受限准�
 ## 5. 2026-12-04｜三项限域准入候选与只读预检
 
 基线 `8acb0433947138b1978b75c205681d07c2bba179`，精确HEAD [连续性47285649406](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47285649406) job144881588652实读，SHARDED逻辑ledger c7c931a681e9172a2c760886577a8e87729278f3 / 4289368 bytes，63+21项测试通过，重复查询322文件1653记录24词零命中。实际再次渲染16943 PDF零基8及89，核卷一引文与1936六月商务初版版权页；实开台湾联合目录l39–64、CADAL02060106 l5–11序文，后者find紫微未命中，故只准入序文署年和题署，不把检索缺失作正文否证。三记录分别限后出印本传文、明刊馆目、序文传文，均非古原字、独立古本投票、具体斗数术式或预测效验。台湾馆目与CADAL底本关系未证，不互相绑定；1936印本不提前为1595证据。排除SSID重复候选及未覆盖新编号的哈佛、两个国图明刻，清代后传的直接依赖和目标叶仍待核。固定候选分片 `docs/research/TIANWEN-15FF-R11-TAIPING-QINGHUA-SOURCE-SHARD-R1.json` / blob `c41d078d84ceae33976e1405701f1da00c7ae142`，使用既有R11 sharded只读准备器，待真实预检回执才允许原子正式发布。此次不改六权威对象、正式计数、风险、谱系或排盘，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Taiping Qinghua records (1936 printed quotation, NCL 15309-0073 Ming holding metadata and CADAL02060106 preface received text); 1656 sources/322 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no Ming target glyph, independent ancient witness increment, exact quotation date, named Ziwei system, direct lineage or predictive validity.
