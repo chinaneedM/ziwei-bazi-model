@@ -33,3 +33,7 @@ NEXT：根据真实查重结果消歧，核焦荣墓志底本及吴澄目标篇�
 - 邻篇《送李雁塔序》四库受读l142–143记乙亥四人年月日时问命及作者自述三验一不验，引用韩愈李虚中；可为命术外部接受史候选，不据作者后验叙述证明预测能力、不定具体乙亥或日干机制。暂不扩展本专题范围，后续如独立研究需另查重。
 
 冻结4个候选（2受读、2馆目），文件 docs/research/TIANWEN-15FF-R11-TONGSHU-WUCHENG-XINGQIN-SOURCE-SHARD-R1.json；将四库与识典吴澄同篇合计一个受读记录，保留两种卷次定位，未核底本独立性。新增24词查询覆盖补充作品名、馆号及相关物件；待回执，不预报零命中。此次不改变六权威输入、风险、历史边、算法，正式1686/328、62 OPEN五P0、222/222、819/581、core CLOSED。NEXT：有限准入并在1.1639.0实测R2.2，转独立早期斗数或宋元日干机制，保留目标叶缺环，不再重复外围版本探针。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Tong Shu and Wu Cheng xingqin witnesses, two received texts and two edition catalogues; 1690 sources/329 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Yuan occupational and one-mansion school difference evidence; no verified early folio, direction, direct Ziwei transmission, predictive validity or runtime change. First R2.2 bounded next projection.
