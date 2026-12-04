@@ -4,6 +4,7 @@ on:
     branches: [agent/fusion-chart-core-r1-20260822]
     paths:
       - 'scripts/prepare-tianwen-r11-bounded-source-admission.py'
+      - 'tests/test_project_context_r2.py'
       - 'docs/operations/TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1.json'
       - '.github/workflows/verify-tianwen-r11-bounded-admission-replay.yml'
 permissions:

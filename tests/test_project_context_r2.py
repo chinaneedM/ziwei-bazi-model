@@ -440,8 +440,11 @@ class ContextR2Tests(unittest.TestCase):
             startup = mod["startup_plan"](root, fixture_head, original_head)
             self.assertEqual(startup["status"], "LOCAL_BINDINGS_MATCH")
             self.assertEqual(startup["view"], view)
-            self.assertEqual(set(startup["unchanged_paths"]),
-                             set(mod["GOVERNING_PATHS"]) | set(refs))
+            expected_paths = set(mod["GOVERNING_PATHS"]) | set(refs)
+            if "next_deliverable_projection" in view:
+                expected_paths.add(mod["PATHS"]["state"])
+                self.assertIn(mod["PATHS"]["state"], startup["read_paths"])
+            self.assertEqual(set(startup["unchanged_paths"]), expected_paths)
             with self.assertRaisesRegex(ValueError, "exact commit"):
                 mod["bootstrap_ledger"](root, original_head)
             # Worktree tampering cannot change the pinned Git read.
@@ -752,6 +755,10 @@ class ContextR2Tests(unittest.TestCase):
             write(mod["VIEW"], mod["encode"](view))
             before = commit("before")
             changed = [paths[1], paths[-1]]
+            # R2.2 requires the canonical state read for a bounded preview.
+            # Do not replace its fixture bytes with the generic test marker.
+            if "next_deliverable_projection" in view:
+                paths = (*paths, mod["PATHS"]["state"])
             for path in changed:
                 write(path, b"new tracked content")
             after = commit("after")
