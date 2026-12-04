@@ -62,3 +62,7 @@
 ```
 
 唯一命中12TL分片实际为EXT-TOYO-BUNKO-1976-WEIWEN-MINGJI-YEHUOBIAN-CATALOG-12TL，1976《明季史料集珍》之《万历野获编》，II-5-1318；仅共享馆方检索脚本路径，与1600命书景照及本轮三件目标不相同，不据通用URL词作语义重复。第一轮13ZX四库目录继续复用。综合两轮实际回执及物件层审核，冻结三条限定来源：一条现代目录论述提取受读、两条机构馆目；不计独立古籍原叶、不核定1591签署、不确立元明人物同一或底本关系。1956/1984责任项与SSID具体版次仍分开。两汇编索引同源，保留负向导航结果不独立准入；微片索引、东洋文库搜索回显、另一SSID及未开PDF仅待查，不纳入。未得原图，停止重复目标获取探针。沿用现有只读sharded preflight，不改风险、图谱、算法，不新增workflow或写权限。候选1671/325、61 OPEN五P0、222/222、819/581、core CLOSED；预检成功前不计入正式状态。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Li Qin/Li Qinfu attribution controls (one modern received bibliography argument, two institutional catalogue records); 1671 sources/325 shards, 61 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no authenticated 1591 signature, Yuan target glyph, new independent ancient witness, direct lineage, or algorithm change.
