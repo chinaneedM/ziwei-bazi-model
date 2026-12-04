@@ -43,3 +43,7 @@ NEXT：领取全库回执，复用已有同本或诗文记录；争取同一目�
 ## 六、三项限域候选冻结及补充查重（2026-12-04）
 
 精确HEAD b11360f2e6c3d2c616b1ca0f801df93c20ea8701 / tree 92e3baaeafed360624d0017604ae5e144460f2fe；连续性run47329664138/job145029755513成功，24词全库回执request 6de1deb74209ee05ee058c1f52655c6881ee2d3c、manifest bb6da0c739a0b0d0aeb12d33b5e6f70038b55ae6、checkpoint TW-CHECKPOINT-15FF-R11-ZHIDAOLU-ADMISSION-20261204，328文件1683记录、零字面命中、无截断。63风险测试通过、21项R2测试含1跳过、62旧事项保留；20项Actions中19成功、主CI尚运行。再次实读维基卷20 l134–140、京都CiNii BD0913727X l125–202、1971影印CiNii BA77623633 l118–168及175–203；后者明确影清光绪武进盛氏本、六册、19cm、台北出版、父BN12281795，复核目录而非纸本。冻结三项候选（一受读家族、二版本目录）docs/research/TIANWEN-15FF-R11-LU-WENGUI-DAY-WEALTH-OFFICER-SOURCE-SHARD-R1.json。东洋文库等仅索引及未核目标图不另登记；国图提取层不增加古字权限。新增22词覆盖现代刊目及异体、金武祥与可能已登记的紫微仙，待实际回执并消歧。正式1683/327、62 OPEN五P0、222/222、819/581、core CLOSED，未改六权威输入。下一步候选准入后转宋元独立术式或早期斗数，原叶、财官／财君及日参照边界继续保留。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Lu Wengui witnesses, one received text and two edition catalogues; 1686 sources/328 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Yuan-attributed poem distinguishes Ziping and xingqin and day-centred wealth/officer; no verified early folio, exact day-stem reference, direct transmission, predictive validity or runtime change.
