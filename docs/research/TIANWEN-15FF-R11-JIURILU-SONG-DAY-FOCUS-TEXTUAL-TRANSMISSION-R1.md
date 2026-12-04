@@ -29,3 +29,7 @@ HEAD `bf2d1805feac4ec85d82b36bf847d715cd04fd26` / tree `f9b9845e0661ca28e023e155
 24詞根及320分片零字面命中、不截斷；不是語義無重複或古籍獨立性結論。實讀[四庫古今說海卷108](https://zh.wikisource.org/zh-hant/古今說海_(四庫全書本)/卷108) l112–118，題闕名、二元九氣、或專取於日；[四庫說郛卷34上](https://zh.wikisource.org/zh-hant/説郛_(四庫全書本)/卷034上) 搜索可見題耐得翁及同段，易數前古今作依、說郛作寓；兩者只分文本承載範圍，不視為兩件宋原本或獨立歷史投票。[席上腐談卷下](https://zh.wikisource.org/zh/席上腐談_(四庫全書本)/卷下) l171實見趙灌園就日録引文，僅支持書名及姓號的交叉見證，不是日取用段的獨立重述。以上三傳文候選限定RECEIVED_TEXT_VERIFIED、physical_glyph_authority=false。
 
 [宋史卷41](https://www.hanyuguoxue.com/zh-hant/book/songshi/41) l87–108寶慶三年（1227）五月壬子記岳珂任戶部侍郎、仍淮東總領兼制置使，與[五行精紀序](https://ctext.org/wiki.pl?chapter=81208&if=en)所載1228岳珂序及就日錄東淮岳總卿刊書敘述可相互支持岳氏身份候選；尚不能由職銜、序年或「近」確定刊年、原始篇章寫成日期。宋史受讀及五行精紀序先復用既有書系，新增URL若有需要另查重；不在此三條計數。[CiNii BB02937659](https://ci.nii.ac.jp/ncid/BB02937659) 劉國忠2009書目及其可能相關論證需另查重，不以付費書或第三方不明授權下載為依賴。1544青海館20冊另見[次級館目874561zf](https://www.guoxuedashi.com/shumu/gj-874561zf.html)（列存就日錄），另待查重，不與天津40冊本合併。本次舊1909 PDF及現代論文重開失敗，保留前次目驗/提取記錄，不新增圖片或版本裁決；不納入本輪三項正式候選。二元/三元原字、宋元古本、日干/日柱/日支作用域、成書與直接傳承仍未裁，不作預測有效性判斷。下一步受限準備器預檢，實際精確回執核對後才能正式准入；60 OPEN五P0、222/222、819/581、CLOSED與第一階段未終驗不變。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Jiurilu received-text records (Gujin Shuohai j108, Shuofu j34a and Xishang Futan j2 citation); 1653 sources/321 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient glyph, independent Song witness increment, day-stem rule, definitive authorship/date, direct lineage or predictive validity.
