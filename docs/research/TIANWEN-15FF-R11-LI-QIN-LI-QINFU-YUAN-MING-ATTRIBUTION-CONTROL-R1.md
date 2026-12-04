@@ -51,3 +51,14 @@
 **四、另一个同本关系反向控制。** 东洋文库[公开数据库列表145页](https://www.toyo-bunko.org/open/KansekiQueryResult10.php?ORDERBY1=&UNIT=200&andor=&iPage=145&iTotal=80868&navizonestart=15&searchtype=&sw1=)搜索回显LCNo.2206为北平旧藏1600本景照，著者字段元李欽夫增补；此为搜索回显而非实际馆目详情或原书。海交史[甲库善本丛书目录转载](https://www.haijiaoshi.com/archives/913)搜索回显1259号、513册、明李欽辑。先按既有13ZG底本/影印关系隔离：不得把影印、旧藏和今日不同馆目当三古本，也不能据现代元数据一致与否裁定作者。两入口是否已登记另做绑定查重。
 
 **五、门禁及NEXT。** 前19词已查重，复用命中13ZX；目前候选至少两个已实读独立证据载体（现代目录提取及台北官方馆目），另名大1984书目为新候选。其余汇编转载及搜索回显只保留获取边界，不扩大为多个正式source。下一次领取第二轮查重后优先准入真正新且具独立证据价值的现代文献层、馆目层，不宣称古代新见证；若无新的1591原页获取路径则收束专题，转宋元可定年日干实际操作材料及早期独立紫微。保持1668/324、61 OPEN五P0、222/222、819/581、CLOSED，未提高原叶等级、未改图谱/运行时，transmission_impact=NONE，不终验。
+
+
+## 6. 2026-12-04｜第二轮查重及三条有限准入冻结
+
+基线 `775eb7c8c8b9ece5b62b97c33b18e3917bda3117` / tree `cfa51c4df3aa378981c1e5018901632e541fc633`。[连续性47315210487](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47315210487) job144980374312实际通过，SHARDED 4332451 bytes、父61事项保持、63+21测试、9319字节view通过。精确HEAD 19 success/1主CI运行，正式状态仍1.1634.0；本次仅候选预检，不宣告全CI通过。真实第二轮回执：
+
+```json
+{"query_id":"15FF-R11-liqin-datong-bibliography-secondary-controls-20261204","checkpoint_id":"TW-CHECKPOINT-15FF-R11-FIVE-BUREAU-RECEIVED-ADMISSION-20261204","request_blob_sha":"b14b767a3202e636b95c2cd726afac603793b9a8","registry_manifest_blob_sha":"989911fef7868f461e76d7254d493c911a6d5d49","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":325,"records":1668,"matching_files":1,"per_term_matching_files":{"1213493":0,"11559803":0,"11568313":0,"12529226":0,"13990656":0,"20025807":0,"20025808":0,"n004-20230901-06149":0,"BA73010519":0,"BXIv2":0,"四部總錄天文編":0,"四部总录天文编":0,"平圖006904":0,"NCL-06320":0,"MingCalendar_index":0,"11405736807":0,"FB.108.15(7)":0,"FB.108.15(8)":0,"LCNo.2206":0,"LCNo. 2206":0,"KansekiQueryResult10":1,"haijiaoshi.com/archives/913":0,"1m3o0mx34e1pu":0,"NA05379":0},"hits":[{"path":"docs/research/MING-DATONG-YEHUOBIAN-12TL-IHP174009-1976-SOURCE-SHARD-R1.json","blob_sha":"7232b28df051ff5cdcfd07455991b766ad01a326","terms":["KansekiQueryResult10"]}],"truncated":false}
+```
+
+唯一命中12TL分片实际为EXT-TOYO-BUNKO-1976-WEIWEN-MINGJI-YEHUOBIAN-CATALOG-12TL，1976《明季史料集珍》之《万历野获编》，II-5-1318；仅共享馆方检索脚本路径，与1600命书景照及本轮三件目标不相同，不据通用URL词作语义重复。第一轮13ZX四库目录继续复用。综合两轮实际回执及物件层审核，冻结三条限定来源：一条现代目录论述提取受读、两条机构馆目；不计独立古籍原叶、不核定1591签署、不确立元明人物同一或底本关系。1956/1984责任项与SSID具体版次仍分开。两汇编索引同源，保留负向导航结果不独立准入；微片索引、东洋文库搜索回显、另一SSID及未开PDF仅待查，不纳入。未得原图，停止重复目标获取探针。沿用现有只读sharded preflight，不改风险、图谱、算法，不新增workflow或写权限。候选1671/325、61 OPEN五P0、222/222、819/581、core CLOSED；预检成功前不计入正式状态。
