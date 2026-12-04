@@ -58,3 +58,7 @@
 **前向修正§5.2的物件绑定。** [联合目录6364870](https://catalog.digitalarchives.tw/item/00/61/1e/c6.html) 本次l39–41、80–94实读故观014078–014079、庆安五年刊本，列小岛质文化十三年(1816)卷1/3/5校读题记、森氏与小岛等藏印；目录列表 [医家类第52页](https://catalog.digitalarchives.tw/Catalog/List.jsp?CID=6559&CShowPage=1&ShowPage=52) 将014080–014081列另一物件，6364871直页本次访问失败，旧§5.2记录保留。[真柳誠等故宮博物院所蔵の医薬古典籍](https://square.umin.ac.jp/mayanagi/paper01/TaiwanKokyu.html) l204–205、212–213实读反而将故观14080/81配庆安刊本、14078/79配日本影写古钞本，并记录与6364870对应的1816卷1/3/5校记细节。两种标识书写去前导零仅供比较，不能据相似号直接定物件，题记匹配亦不足以排除馆号迁移、元数据互置或研究录误。记录者还描述该影写本为明治日本人精写、抄年未详；非古代原写。l201–202另述无故观号的日本活字佚存丛书本有玄字疑避讳改元，这是研究者报告，不据此裁杨注原字或时代。本次馆方图像入口跳回首页，北大CTP res2825无法访问，未取得目标原叶。暂停两件故宫馆藏正式准入与底本绑定；馆目冲突作为未决线索，不新增P0或关闭任何既有事项。新研究者全文未列本次查询，未来单独查重，不计正式来源。
 
 三项候选仅限SBCK074传文、CADAL01036322平行传文和中医笈成现代合校控制，均RECEIVED_TEXT_VERIFIED、physical_glyph_authority=false；后者为合校和算术控制，不是古代独立见证。固定候选分片 docs/research/TIANWEN-15FF-R11-XIAOYUN-NANJING-COMMENTARY-SOURCE-SHARD-R1.json。不纳入馆号冲突两件、未核截图的PDF、其他同版物件或现代接受外围；礼书《通典》上游保持候选，不以本次查重代替上一回执。下一步以真实回执与精确候选blob进入现有R11预检，不改权威状态、算法、图谱或风险，不作历史终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Nanjing commentary records (SBCK074 j2, CADAL01036322 j2, modern composite collation); 1650 sources/320 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, independent ancient witness increment, commentator dating, disputed holding identity, clinical/predictive validity, or algorithm change.
