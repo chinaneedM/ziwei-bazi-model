@@ -133,3 +133,7 @@ TRANSMISSION_IMPACT=NONE：本批只是已有见证之间的新**函数级差异
 全读ledger两issue分片的60条现行事项标题、范围，未见专门覆盖木三/金四原字的独立事项；TW-OPEN-0017为越南其他物件及TW-OPEN-0059为上游跨文明源流，均不宜混并。冻结 **TW-OPEN-0061（P1 OPEN，HPA-ZIWEI-006）**：星格电子表木三局缺初五、初九重见寅辰，金四局缺三十；该站已明确提出两项校勘，项目独立重放147/150唯一相符、148/149出现值相符。辰枢受读口诀不能独立证实图表异文。南阳堂原图无法重新取得，先前24点原图声明已暂停证据效力。校改后150/150仅数学相容，不是明刊原字或运行时缺陷。 所需证据及关闭条件见预检配置；尚未正式计入ledger，现有60项全部保留。
 
 冻结两条RECEIVED_TEXT_VERIFIED来源候选（非古代原字证人）、一个固定的新P1事项，按现有R11只读sharded preflight 同事务校验，既有所有事项及历史不改；不新增workflow，不给远端写权限。正式计数仍1666/323、60 OPEN五P0、222/222、819/581、core CLOSED。下一步领取实际预检，核全部物理blob及父事项保全后安全发布；不重复查失败原图，转宋元日干机制与早期独立紫微术式。transmission_impact=NONE，不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped received Five Bureau table/verse records and register P1 TW-OPEN-0061 for the missing/repeated date variants; 1668 sources/324 shards, 61 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient glyph, new independent physical witness, direct lineage or algorithm defect.
