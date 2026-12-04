@@ -38,3 +38,7 @@
 精确HEAD 80f804e0da95376fb9b35b3a09866a53d8b4774e / tree eff636294352d65d7d534dec0718f6386324e90e；连续性47345865312/job145085266762成功，63风险、23 R2测试、6745字节view通过。补查request b91acc05c5070d26be7bff4f8904f3ada3d2a348、manifest ef396308ac0528ec2ddc0ff0324fa0227126b898、checkpoint TW-CHECKPOINT-15FF-R11-ZHANGXUAN-CAOZIYE-ADMISSION-20261204，331文件1692记录，18词仅“明英宗睿皇帝實錄”命中根registry ea2ab50479450c39ce3fc7a00ea91cd713bf4a60，无截断。实际解析六条EXT-NLC-YINGZONG-SHILU-V16-1447-NANJING59、EXT-CTEXT-YINGZONG-SHILU-V160-1447-NANJING59、EXT-NLC-WIKIMEDIA-YINGZONG-SHILU-V18-186-1449、EXT-CTEXT-MINGSHILU-YINGZONG-V187-JINGTAI1-ECLIPSE-CLOCK-ERROR、EXT-IHP-MINGSHILU-YINGZONG-V187-CATALOG、EXT-NLC-WIKIMEDIA-YINGZONG-SHILU-V19-P10-JINGTAI1-ECLIPSE-PHYSICAL，皆非卷311高榖卒目标。复用原24词零命中回执（§5），同checkpoint及manifest，合计42词覆盖，不宣称穷尽语义同源。实录目标仍未实读，不纳入候选。全量主CI尚运行，未作全绿声明。
 
 冻结四条受读：童轩《谈命辨》、清修《明史》高谷传、李贤神道碑铭的后出文集传文、清辑进士题名录。四条文献来源不等于四份独立证实同命、生卒或古代原物；《明史》与碑铭可能同源，进士名单不证明出生时辰。高穀年龄七十较有文献支持，八十二仍为受读冲突，不裁原字、作者故意与四人身份。不添加未实读的实录、地方志、镜像、原碑或所谓同盘案例。准入脚本只重放现行18词请求，历史24词回执另由§5精确绑定及其CI保留，不冒称脚本自动重放两批。新候选待只读预检；62 OPEN五P0不变，核心CLOSED，转回独立早期紫微安星和宋元日干机制。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Tong Xuan and Gao Gu received witnesses; 1696 sources/331 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Contemporary-attributed Li Xian inscription supports age 70 versus received age 82; no original glyph, full birth time, four-person same-chart verification, intent adjudication or predictive validity.
