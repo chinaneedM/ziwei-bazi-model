@@ -36,3 +36,7 @@
 联合目录列表入口本次可打开，l28–32点击进入[具体物件542454](https://catalog.digitalarchives.tw/item/00/08/46/f6.html)，l36–53确认国图书号15332-0445、文翔鳳、善本原件，版别仍显示明末{216B22}本，制作时间1567–1644仅馆目字段，不解码、不当精确刊年或生卒。馆方原始链接转至rbook.ncl.edu.tw/NCLSearch/Search/Index/1，本次不可访问；尚未取到册叶、书端、目标影像，不能判定与NA13453同物件。前两节其他Harvard/HY1343线索未提高证据等级，暂不纳入本轮准入候选。
 
 三项候选固定在 docs/research/TIANWEN-15FF-R11-WEN-XIANGFENG-TIME-RESOLUTION-SOURCE-SHARD-R1.json，两项RECEIVED_TEXT_VERIFIED、一项BIBLIOGRAPHIC_METADATA_ONLY；均physical_glyph_authority=false。未改manifest、state、ledger、图谱或算法；当前仍1644来源/318片、60 OPEN五P0、core CLOSED。下一轮以此精确文档/候选blob、现行query回执接入既有R11受限准入预检；正式增加来源前必须取得真实预检及原子发布验收。13GY不扩大试验范围。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Wen Xiangfeng time-resolution records (NA13453 j13 received text, NCL 15332-0445 holding catalog, Gujin Tushu Jicheng art vol630 later quotation); 1647 sources/319 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, independent Ming witness increment, fifth-pillar rule, predictive validity, or late-Zi adjudication.
