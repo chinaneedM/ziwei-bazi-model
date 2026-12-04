@@ -76,10 +76,66 @@ def inspect(path, raw):
             "has_dynamic_expressions": "${{" in command_text or any("${{" in x for x in actions + reusable),
             "dependency_status": "STATIC_HINTS_ONLY_NOT_TRANSITIVE_OR_GATE_EQUIVALENCE"}
 
+
+def grep_paths(revision, terms, scopes=()):
+    # Search immutable tracked text, never the worktree; no match is distinct from error.
+    command = ["git", "-C", str(ROOT), "grep", "-I", "-l", "-z", "-F"]
+    for term in terms:
+        command.extend(("-e", term))
+    command.extend((revision, "--", *scopes))
+    p = subprocess.run(command, capture_output=True, check=False)
+    if p.returncode not in (0, 1) or p.stderr or (p.returncode == 1 and p.stdout):
+        raise RuntimeError("git grep failed: " + p.stderr.decode("utf-8", "replace")[:500])
+    prefix = revision.encode("ascii") + b":"
+    found = []
+    for item in p.stdout.split(b"\0"):
+        if not item:
+            continue
+        if not item.startswith(prefix):
+            raise ValueError("unexpected git grep revision binding")
+        found.append(item[len(prefix):].decode("utf-8"))
+    return sorted(set(found))
+
+def audit_contracts(revision, expected_tree, output):
+    if not all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (revision, expected_tree)):
+        raise ValueError("invalid contract scan identity")
+    tree = git("rev-parse", revision + "^{tree}").decode().strip()
+    if tree != expected_tree:
+        raise ValueError("contract scan tree mismatch")
+    tracked = git("ls-tree", "-r", "-z", revision).split(b"\0")
+    tracked = [x for x in tracked if x]
+    blob_count = sum(x.split(b" ", 2)[1] == b"blob" for x in tracked)
+    if blob_count != len(tracked):
+        raise ValueError("non-blob tracked entry; audit scope needs expansion")
+    terms = ["13gy-heading-numeric-overlap", "source-preserving-overlap-guard",
+             "verify-tianwen-13gy-header-numeric-overlap.py", "test_tianwen_13gy",
+             "13GY_PASS_ORIGINAL_HEADER_NUMERIC_OVERLAP_NO_PROMOTION"]
+    literal = grep_paths(revision, terms)
+    generic_terms = [".github/workflows", "workflows", "required_status_checks",
+                     "check-runs", "workflow_runs", "workflow_dispatch"]
+    generic = grep_paths(revision, generic_terms, ("scripts", "tests", "src", ".github"))
+    executable = [p for p in literal if p.startswith(("scripts/", "tests/", "src/", ".github/"))]
+    summary = {"head": revision, "tree": tree, "tracked_blobs": blob_count,
+               "literal_matching_files": len(literal), "literal_executable_paths": executable,
+               "generic_contract_candidate_files": len(generic),
+               "scope": "TRACKED_TEXT_LITERAL_SCAN_AND_GENERIC_HINTS_NOT_GATE_EQUIVALENCE"}
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps({"summary": summary, "literal_terms": terms,
+                                  "literal_paths": literal, "generic_terms": generic_terms,
+                                  "generic_paths": generic}, ensure_ascii=False, indent=2) + "\n",
+                      encoding="utf-8")
+    print("TIANWEN_CI_CONTRACT_SCAN=" + json.dumps(summary, sort_keys=True))
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--output", required=True, type=Path)
+    p.add_argument("--contract-head")
+    p.add_argument("--contract-tree")
+    p.add_argument("--contract-output", type=Path)
     args = p.parse_args()
+    contract_args = (args.contract_head, args.contract_tree, args.contract_output)
+    if any(contract_args) and not all(contract_args):
+        p.error("contract scan requires head, tree and output together")
     baseline = json.loads(BASELINE.read_bytes())
     revision = baseline["head"]
     if not re.fullmatch(r"[0-9a-f]{40}", revision):
@@ -128,6 +184,8 @@ def main():
     print("TIANWEN_CI_DEPENDENCY_INVENTORY=" + json.dumps(summary, sort_keys=True))
     if errors:
         raise SystemExit("incomplete inventory; inspect errors before any policy change")
+    if all(contract_args):
+        audit_contracts(*contract_args)
 
 if __name__ == "__main__":
     main()

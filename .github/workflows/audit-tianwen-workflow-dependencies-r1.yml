@@ -15,18 +15,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 4
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install PyYAML==6.0.2
-      - name: Inventory pinned historical workflow definitions without running them
-        run: python scripts/audit-tianwen-workflow-dependencies-r1.py --output "$RUNNER_TEMP/tianwen-workflow-inventory.json"
+      - name: Inventory pinned historical workflows and scan exact 13GY contract references
+        run: |
+          set -euo pipefail
+          for sha in bfb9ddd3e3f3ce4228c5819eae6d15772193262e f8bb5bfc70b0bf85f5556b23d21807babae0a34e; do
+            git cat-file -e "$sha^{commit}" 2>/dev/null || git fetch --no-tags --depth=1 origin "$sha"
+          done
+          python scripts/audit-tianwen-workflow-dependencies-r1.py --output "$RUNNER_TEMP/tianwen-workflow-inventory.json" \
+            --contract-head f8bb5bfc70b0bf85f5556b23d21807babae0a34e \
+            --contract-tree 601f02afa667adcbe27c20490b75b731d18153e1 \
+            --contract-output "$RUNNER_TEMP/tianwen-workflow-contract-scan.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: tianwen-ci-dependency-inventory
-          path: ${{ runner.temp }}/tianwen-workflow-inventory.json
+          path: |
+            ${{ runner.temp }}/tianwen-workflow-inventory.json
+            ${{ runner.temp }}/tianwen-workflow-contract-scan.json
           retention-days: 1
           if-no-files-found: error
