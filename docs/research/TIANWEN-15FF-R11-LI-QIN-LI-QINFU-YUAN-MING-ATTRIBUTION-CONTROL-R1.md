@@ -30,3 +30,24 @@
 | 明初1384 | 清目转述寸金跋和六格内容 | 全部正文同年成书及日干独占 |
 
 本次没有取得宋元实际术式新原叶，不能把书目考据冒充规则考据。先发全库字面查重，请求绑定当前正式checkpoint与manifest；既有书目与1600受读复用，未领取回执前不声明新增唯一来源。只保存耐久候选；不改正式来源数、61风险、五P0、Matrix、graph、算法或传承裁决，transmission_impact=NONE。NEXT：领取查重回执，优先1591签署栏、经眼录作者书端及具体版次，若无法获得则停止外围同题搜索，转其他宋元可定年的实际日干取用文本。
+
+
+## 5. 2026-12-04｜真实查重回执、1956/1984书目身份与1591原签署栏的有限查证
+
+基线 `cbebd24d9bb49523f7edda5d43cc25c5ec15425a` / tree `532e05864ed391514fb092df86e2886d3e33f9ba`；[连续性47314701565](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47314701565) job144978638746实际成功，SHARDED 4332451 bytes、逻辑blob cf5b319e0bc875e8dd04b5d649803f6bb264dd22、父61事项保持、63+21 tests及9319 bytes view通过；精确HEAD Actions 20项，{"success":19,"in_progress":1}，不冒称完整CI验收。实际第一轮全库回执：
+
+```json
+{"query_id":"15FF-R11-liqin-liqinfu-edition-attribution-20261204","checkpoint_id":"TW-CHECKPOINT-15FF-R11-FIVE-BUREAU-RECEIVED-ADMISSION-20261204","request_blob_sha":"0e73f48ee467f6ce2f4c648670eec4998abfda78","registry_manifest_blob_sha":"989911fef7868f461e76d7254d493c911a6d5d49","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":325,"records":1668,"matching_files":1,"per_term_matching_files":{"315438":0,"317637":0,"367086":0,"1213493":0,"11568313":0,"12529226":0,"善本書籍經眼錄":0,"善本书籍经眼录":0,"刻京臺增補淵海子平大全六卷跋":0,"1kgsnqwe36ivj":1,"NGJ8922642210287":0,"1lnh0qifvq0j2":0,"平圖006904":0,"平图006904":0,"NCL-06320":0,"承德郎春官正李欽":0,"承德郎春官正李钦":0,"唐錦池":0,"唐锦池":0},"hits":[{"path":"docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-SOURCE-SHARD-R1.json","blob_sha":"dbbe350718fd8e704eb82c5f82781407a353e280","terms":["1kgsnqwe36ivj"]}],"truncated":false}
+```
+
+实读命中分片及EXT-TIANWEN-13ZX-SIKU-111-NATAL-CATALOGS，既有记录已包含识典同一locator、1307/1326/1384题年及六格摘要；复用该ID，不重复登记浙本/同四库目录目标段为独立古代见证。
+
+**一、现代目录学著作的物件层。** 本轮实际重读[SSID12529226](https://upload.wikimedia.org/wikipedia/commons/8/8a/SSID-12529226_%E5%9B%9B%E9%83%A8%E7%B8%BD%E9%8C%84%E5%A4%A9%E6%96%87%E7%B7%A8_%E4%B8%80.pdf#page=171) l8597–8617，明确目录作者本人承认明代李欽身份的证据并称元李欽夫底本说是假设；同段两栏串行严重，不能把相邻《大明清類天文分野之書》段落归给《淵海》。p170/171两次截图实际失败，仍为文字提取层，不认书叶原字。另一SSID11568313 p176–177搜索回显同段，不计两个独立现代论证。[名古屋大学第一方馆目](https://da.adm.thers.ac.jp/item/n004-20230901-06149) l21–59：丁福保、周雲青同编，羅福頤校；1984年6月文物出版社重印1956年商务印书馆本；陈遵嬀1956序，周1955年12月编者的话，NCID BA73010519、物件20025807–20025808、分类BXIv2；馆方明确无图。该书目足以为全书编校及重印层立证，不直接确定补遗单篇署名、实际写作时间或所检SSID属于哪个印次，也不将1956序年当作古籍成书年。另东海大学馆讯搜索回显为民国间版，未核该馆目标物件或刊记，不作与1956首次出版断言的冲突裁决。
+
+**二、1591《大統曆》的独立获取路径。** 实际打开[台北联合馆目1213493](https://catalog.digitalarchives.tw/item/00/12/84/35.html) l41–60再核平圖006904、明欽天監刊、一册、责任机构；原始资源链接实际转到[故宫检索首页](https://rarebooks-maps.npm.edu.tw/index.php)；馆方公告线上图像无需账号，但该入口未提供目标物件页或签署栏，不能说需付费、需登录或馆藏不存在。Commons[代管原平图微片文件清单](https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/Rare_Books_%26_Special_Collections,_National_Central_Library/國圖代管原平圖古籍微片) l1347实际见NCL-06320同题文件名，尝试对应File详情失败，仍为清单线索、未绑定平圖006904与微片号。国学大师186655u/186656c两个目标馆目搜索回显不同版本字段，实际打开均失败；不能据搜索摘要认定不同实体。北平善本书目NA05379卷三1m3o0mx34e1pu搜索回显目标，实际find三个繁体词未命中，保留提取差异、不算全文否定；未取得赵万里原书目目标栏。
+
+**三、重要的负向导航结果而非缺藏证据。** 实读2009年公开[《国家图书馆藏明代大统历日汇编》目录转载](https://luckysafe.pixnet.net/blog/posts/11405736807) l92–113，第4册第67项1590印195页、68项1592印227页，未列1591。[现代历算研究者所列汇编索引](https://ytliu0.github.io/ChineseCalendar/MingCalendar_index.html) l69–91同样由FB.108.15(7)1590跳到(8)1592，两列表存在同源目录关系，不能当两件古代独立负证。结论仅限**这两份公开汇编目录未列目标**，不能推出北京图书馆原藏失散、1591年未颁历或跋文虚构；其余相邻历年签署若将来取得可为职衔变更旁证，但不据年份猜测李欽何年在职。现代《明代版刻综录》SSID11559803 p14及《中国古籍善本书目》SSID13990656 p120搜索回显目标（前者己卯/辛卯疑OCR），尚未打开目标PDF/截图，不计核实原字。本轮暂收束失败原页探针，不重复漫查。
+
+**四、另一个同本关系反向控制。** 东洋文库[公开数据库列表145页](https://www.toyo-bunko.org/open/KansekiQueryResult10.php?ORDERBY1=&UNIT=200&andor=&iPage=145&iTotal=80868&navizonestart=15&searchtype=&sw1=)搜索回显LCNo.2206为北平旧藏1600本景照，著者字段元李欽夫增补；此为搜索回显而非实际馆目详情或原书。海交史[甲库善本丛书目录转载](https://www.haijiaoshi.com/archives/913)搜索回显1259号、513册、明李欽辑。先按既有13ZG底本/影印关系隔离：不得把影印、旧藏和今日不同馆目当三古本，也不能据现代元数据一致与否裁定作者。两入口是否已登记另做绑定查重。
+
+**五、门禁及NEXT。** 前19词已查重，复用命中13ZX；目前候选至少两个已实读独立证据载体（现代目录提取及台北官方馆目），另名大1984书目为新候选。其余汇编转载及搜索回显只保留获取边界，不扩大为多个正式source。下一次领取第二轮查重后优先准入真正新且具独立证据价值的现代文献层、馆目层，不宣称古代新见证；若无新的1591原页获取路径则收束专题，转宋元可定年日干实际操作材料及早期独立紫微。保持1668/324、61 OPEN五P0、222/222、819/581、CLOSED，未提高原叶等级、未改图谱/运行时，transmission_impact=NONE，不终验。
