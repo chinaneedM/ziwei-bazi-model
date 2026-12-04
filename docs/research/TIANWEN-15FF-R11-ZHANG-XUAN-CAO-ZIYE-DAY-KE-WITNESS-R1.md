@@ -25,3 +25,7 @@
 - [2020华龄第五辑书目](https://books.google.com/books/about/%E5%AD%90%E5%B9%B3%E9%81%97%E4%B9%A6.html?id=tHXizQEACAAJ) l16–25实际读现代简介称《子平遗书》又名《沙涤命经》；与诗注《沙涤经》仅为可能简称/异名，非同书裁定，未见明抄原题。复用已登记ZIPING-YISHU十条分片，尤其A00899/A00900/A00901及1483征抄事件；不另收现代商业介绍为古证，不重复计数。未取得任何目标原叶。
 
 冻结两个范围受限候选（1传世受读、1二手书目），不据作者传承叙事上推唐宋技术，不扩大刻数推算或改算法。下一步准入预检；古原叶、异名身份、具体刻数体系未决。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped Zhang Xuan Cao Ziye witnesses, one received text and one secondary holding catalogue; 1692 sources/330 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Day-reference, ke subdivision and Shadijing title candidate; no original glyph, full algorithm, Shadimingjing identity, direct lineage or predictive validity.
