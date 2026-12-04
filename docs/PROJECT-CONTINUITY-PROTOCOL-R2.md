@@ -277,3 +277,7 @@ Chat 在工具层按同一规则，取精确 tree 中 blob 相同且正文当前
 ## R2.2｜待办长字段预防性容量治理（2026-12-04）
 
 基线HEAD `554d674b935c702b24bbccee0ef1be342e4354fc` / tree `31d316c4e77180c71c40eae4e703a3bcd667ce74`，连续性47331954322/job145037562447实际成功：view10163/12000 UTF-8字节、ledger4394036字节、62旧事项、63风险测试、21 R2测试含1跳过、1686/328、Matrix222/222、graph819/581、五P0。280项工作流分页实查279成功、主CI运行。恢复视图中next_deliverable字符串JSON长度2288码点且持续追加；并非平台实际上下文剩余容量。此次仅改project-context-r2.py、对应回归测试及本协议；不改六权威文件、现存view或历史版本、规则、史料及风险。新版本门槛1.1639.0，早于门槛的project等价输出不变；800码点预算含首320末480，分隔标记及元数据明确非完整文本。全量待办仍由原state及历史checkpoint承载，无新数据库，无任务删除。测试覆盖版本界限、短字段、长Unicode字段、完整摘要、原对象不变、P0和计数不变及预算失败保留；本次为预防性实现与待验收回归，不宣称已真实降低当前view大小。下次真实准入必须用权威完整next字段追加，不准把预览当配置next；首个新版本经预检实际复算后才正式启用。若门禁失败前向修复，不跳过原测试。下一阶段继续独立宋元术式及早期紫微史料。
+
+
+### R2.2 首次验收故障与前向修复（2026-12-04）
+精确HEAD d0dfc61f485ad245ce779bd9d41135f9acb0730e / tree d3357e9b161180c8e172edd3870d2974e9d44da6，连续性run47333766049/job145043780370实际失败：63风险测试PASS；23 R2 tests中21通过、1既有跳过、1 ERROR，test_future_view_bounds_next_without_mutating_authorities_or_p0 在project的root registry binding处被拒。独立next_projection版本边界测试PASS。原因：测试把全部未改JSON重新序列化构造假定blob，违反真实根registry字节绑定；不是放宽生产校验的理由。仅修复测试：保留未变root/manifest/matrix/graph原始字节绑定，仅为state/ledger两个实际修改的测试对象重新计算blob，并新增错误root绑定必拒断言。未改生产投影代码、现行view、六权威、风险、容量门禁。新HEAD需独立CI；首次真实1.1639.0准入仍待，当前不可宣称R2.2已终验。此前陆文圭正式发布主CI在该轮查询仍运行，不冒称全验。

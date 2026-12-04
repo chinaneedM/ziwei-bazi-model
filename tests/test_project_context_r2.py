@@ -877,8 +877,19 @@ class ContextR2Tests(unittest.TestCase):
         full = future["state"]["research_execution_strategy"]["next_deliverable"] + "历史待办𠮷。" * 5000
         future["state"]["research_execution_strategy"]["next_deliverable"] = full
         before = copy.deepcopy(future)
-        future_bindings = {p: mod["blob_sha"]((json.dumps(future[k], ensure_ascii=False) + "\n").encode("utf-8"))
-                           for k, p in mod["PATHS"].items()}
+        # Preserve exact original Git byte identities for all unchanged inputs.
+        # Re-encoding an unchanged JSON object can alter its blob identity.
+        future_bindings = dict(bindings)
+        for key in ("state", "ledger"):
+            raw = (json.dumps(future[key], ensure_ascii=False) + "\n").encode("utf-8")
+            future_bindings[mod["PATHS"][key]] = mod["blob_sha"](raw)
+        for key in ("root", "manifest", "matrix", "graph"):
+            self.assertEqual(future[key], data[key])
+            self.assertEqual(future_bindings[mod["PATHS"][key]], bindings[mod["PATHS"][key]])
+        invalid = dict(future_bindings)
+        invalid[mod["PATHS"]["root"]] = "0" * 40
+        with self.assertRaisesRegex(ValueError, "root registry binding"):
+            mod["project"](future, invalid)
         view = mod["project"](future, future_bindings)
         self.assertEqual(future, before)
         self.assertEqual(view["bindings"], future_bindings)
