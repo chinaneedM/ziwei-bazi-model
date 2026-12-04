@@ -4,7 +4,8 @@ on:
     branches: [agent/fusion-chart-core-r1-20260822]
     paths:
       - .github/workflows/verify-yehuobian-12xb-registry-snapshot-growth.yml
-      - docs/PROJECT-CURRENT-STATE-R1.json
+      # Generic state-only growth is covered by clean-training-system (full unittest)
+      # and verify-research-omission-continuity; retain the topic paths and manual replay.
       - docs/research/MING-DATONG-YEHUOBIAN-12XB-*
       - scripts/verify-yehuobian-four-era-paratext-12wk.py
       - scripts/verify-yehuobian-cadal-first-fascicle-dual-original-12wm.py
