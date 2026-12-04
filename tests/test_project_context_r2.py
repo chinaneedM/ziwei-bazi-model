@@ -843,6 +843,53 @@ class ContextR2Tests(unittest.TestCase):
         with self.assertRaises(ValueError):
             mod["project"](data, bindings)
 
+    def test_next_projection_version_boundary_and_lossless_pointer(self):
+        import hashlib
+        full = "首要研究任务。" + "历史待办及未决原叶𠮷。" * 3000 + "本轮优先行动。"
+        for version in ("1.1625.0", "1.1638.0"):
+            self.assertEqual(mod["next_projection"](version, full), {"next_deliverable": full})
+        self.assertEqual(mod["next_projection"]("1.1639.0", "短任务"), {"next_deliverable": "短任务"})
+        self.assertEqual(mod["next_projection"]("1.1639.0", "甲" * 800), {"next_deliverable": "甲" * 800})
+        bounded = mod["next_projection"]("1.1639.0", full)
+        self.assertEqual(bounded, mod["next_projection"]("1.1640.0", full))
+        meta = bounded["next_deliverable_projection"]
+        self.assertEqual(meta["canonical_path"], mod["PATHS"]["state"])
+        self.assertEqual(meta["field"], "research_execution_strategy.next_deliverable")
+        self.assertEqual(meta["mode"], "HEAD_TAIL_PREVIEW")
+        self.assertEqual(meta["full_codepoints"], len(full))
+        self.assertEqual(meta["full_utf8_bytes"], len(full.encode("utf-8")))
+        self.assertEqual(meta["full_sha256"], hashlib.sha256(full.encode("utf-8")).hexdigest())
+        self.assertEqual(meta["omitted_codepoints"], len(full) - 800)
+        self.assertEqual(bounded["next_deliverable"], full[:320] + mod["NEXT_PREVIEW_SEPARATOR"] + full[-480:])
+        self.assertLess(len(mod["encode"](bounded)), 3500)
+
+    def test_future_view_bounds_next_without_mutating_authorities_or_p0(self):
+        import copy
+        data = {k: json.loads((ROOT / p).read_bytes()) for k, p in mod["PATHS"].items()}
+        bindings = {p: mod["blob_sha"]((ROOT / p).read_bytes()) for p in mod["PATHS"].values()}
+        current = mod["project"](data, bindings)
+        future = copy.deepcopy(data)
+        version = "1.1639.0"
+        future["state"]["schema_version"] = version
+        future["state"]["historical_audit"]["research_omission_guard"]["reviewed_state_version"] = version
+        future["ledger"]["binding"]["reviewed_state_version"] = version
+        future["ledger"]["checkpoint_log"][-1]["state_version"] = version
+        full = future["state"]["research_execution_strategy"]["next_deliverable"] + "历史待办𠮷。" * 5000
+        future["state"]["research_execution_strategy"]["next_deliverable"] = full
+        before = copy.deepcopy(future)
+        future_bindings = {p: mod["blob_sha"]((json.dumps(future[k], ensure_ascii=False) + "\n").encode("utf-8"))
+                           for k, p in mod["PATHS"].items()}
+        view = mod["project"](future, future_bindings)
+        self.assertEqual(future, before)
+        self.assertEqual(view["bindings"], future_bindings)
+        self.assertEqual(view["p0"], current["p0"])
+        self.assertEqual(view["counts"], current["counts"])
+        self.assertEqual(view["focus"], current["focus"])
+        self.assertEqual(view["checkpoint"], current["checkpoint"])
+        self.assertEqual(view["next_deliverable_projection"]["full_codepoints"], len(full))
+        self.assertLessEqual(len(mod["encode"](view)), mod["MAX_VIEW_BYTES"])
+        self.assertNotIn("next_deliverable_projection", mod["next_projection"]("1.1638.0", full))
+
     def test_budget_fails_closed(self):
         with self.assertRaises(ValueError):
             mod["encode"]({"next": "X" * 13000})

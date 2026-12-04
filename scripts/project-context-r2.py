@@ -22,6 +22,10 @@ PATHS = {
 }
 VIEW = "docs/PROJECT-RECOVERY-VIEW-R2.json"
 MAX_VIEW_BYTES = 12000
+NEXT_PREVIEW_VERSION = (1, 1639, 0)
+NEXT_PREVIEW_HEAD = 320
+NEXT_PREVIEW_TAIL = 480
+NEXT_PREVIEW_SEPARATOR = "\n[... PREVIEW ONLY: consult full canonical next_deliverable ...]\n"
 MAX_STARTUP_BYTES = 16000
 GOVERNING_PATHS = (
     "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md",
@@ -48,6 +52,29 @@ def need(condition, message):
 
 def blob_sha(raw):
     return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
+
+def next_projection(version, full):
+    """Preserve all historical projection bytes; bound only the future view.
+    The state field itself is never modified by this function.
+    """
+    need(isinstance(full, str), "next_deliverable must be a string")
+    version_parts = tuple(map(int, version.split(".")))
+    if version_parts < NEXT_PREVIEW_VERSION or len(full) <= NEXT_PREVIEW_HEAD + NEXT_PREVIEW_TAIL:
+        return {"next_deliverable": full}
+    return {
+        "next_deliverable": full[:NEXT_PREVIEW_HEAD] + NEXT_PREVIEW_SEPARATOR + full[-NEXT_PREVIEW_TAIL:],
+        "next_deliverable_projection": {
+            "mode": "HEAD_TAIL_PREVIEW",
+            "canonical_path": PATHS["state"],
+            "field": "research_execution_strategy.next_deliverable",
+            "full_codepoints": len(full),
+            "full_utf8_bytes": len(full.encode("utf-8")),
+            "full_sha256": hashlib.sha256(full.encode("utf-8")).hexdigest(),
+            "head_codepoints": NEXT_PREVIEW_HEAD,
+            "tail_codepoints": NEXT_PREVIEW_TAIL,
+            "omitted_codepoints": len(full) - NEXT_PREVIEW_HEAD - NEXT_PREVIEW_TAIL,
+        },
+    }
 
 def project(data, bindings):
     s, l, m, root, x, g = (data[k] for k in PATHS)
@@ -83,7 +110,7 @@ def project(data, bindings):
             "open_issues": len(opened), "p0": len(p0),
         },
         "phase": rs["phase"],
-        "next_deliverable": rs["next_deliverable"],
+        **next_projection(s["schema_version"], rs["next_deliverable"]),
         "latest_matrix_batch": ha["latest_batch_doc"],
         "latest_breadth_batch": rs["latest_breadth_batch_doc"],
         "checkpoint": {"id": cp["id"], "evidence_refs": cp["evidence_refs"]},
@@ -387,7 +414,16 @@ def startup_plan(root, commit, previous=None, retained_paths=()):
     need(isinstance(refs, list) and all(isinstance(p, str) for p in refs), "invalid checkpoint references")
     need(all(isinstance(p, str) and p.startswith("docs/") for p in batches), "invalid batch paths")
     evidence = (*batches, *(p.partition("#")[0] for p in refs if p.startswith("docs/")))
-    selected = tuple(dict.fromkeys((*GOVERNING_PATHS, *evidence)))
+    # A preview explicitly requires a canonical state-field read; do not
+    # silently consider it the complete backlog. Full input stays pinned.
+    projected = view.get("next_deliverable_projection")
+    if projected is not None:
+        need(projected.get("mode") == "HEAD_TAIL_PREVIEW"
+             and projected.get("canonical_path") == PATHS["state"]
+             and projected.get("field") == "research_execution_strategy.next_deliverable",
+             "invalid next_deliverable projection")
+    selected = tuple(dict.fromkeys((*GOVERNING_PATHS, *evidence,
+                                    *((PATHS["state"],) if projected is not None else ()))))
     current.update(tree_blobs(root, tree, evidence))
     selected_blobs = {p: snapshot_sha(current, p) for p in selected}
     need(current.get(VIEW) == blob_sha(raw), "recovery view differs from Git tree")
