@@ -4,7 +4,7 @@ on:
     branches: [agent/fusion-chart-core-r1-20260822]
     paths:
       - .github/workflows/verify-yehuobian-12xa-tokyo-item-image-link.yml
-      - docs/PROJECT-CURRENT-STATE-R1.json
+      # Generic state updates: full unittest and continuity gates retain coverage.
       - docs/research/MING-DATONG-YEHUOBIAN-12XA-*
       - scripts/verify-yehuobian-tokyo-seven-item-image-link-12xa.py
       - tests/test_yehuobian_tokyo_seven_item_image_link_12xa.py
