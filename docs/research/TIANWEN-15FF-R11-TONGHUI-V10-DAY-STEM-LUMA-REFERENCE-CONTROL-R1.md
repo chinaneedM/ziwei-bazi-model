@@ -32,3 +32,46 @@
 ## 3. 史綱作用域及NEXT
 
 《五行精紀》三財、生日取妻，與此後出《三命通會》明示日干月令的文獻段落形成正反對照。結論限於現存受讀的可區分機械結構，不證中間直接承襲或子平創法年代。不重開排盤算法、不新增預測、傳承邊或古本票。全庫字面查重已提出19詞（待精確CI回執），先核語義同本，再轉獨立早期紫微安星或宋元實際術式，不延伸同一明代卷十其他格局。1709來源/336片、62 OPEN五P0、222/222、819/581、core CLOSED；TRANSMISSION_IMPACT=NONE，不終驗。
+
+## 4. 2026-12-06｜精確全庫查重收束
+
+HEAD 5a50b8aaa6b9ce1160f16070f3e4741664fd602c / tree 545b25d549517603c34a267df294621fc9a3eb6f；continuity run47636938279/job146042205609 success，實際SHARDED bootstrap PASS，邏輯ledger 401316cfc71d32611cc91d5fcc0724e8e7cdcbcc / 4516645 bytes；63+25測試。19/20 Actions success，主CI未完成，不宣稱全驗收。五個非ledger tree綁定核對相符；storage/parts身份不變。實際回執：
+
+```json
+{
+  "query_id": "15ff-r11-tonghui-v10-day-stem-luma-20261206",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XUDAOZANG-KANRIPO-ADMISSION-20261206",
+  "request_blob_sha": "bce55e637cecc986accefc52e83f6b8d0c7ea384",
+  "registry_manifest_blob_sha": "885af75bc4ccc5cd60f3bed9528156800f4ddd54",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 337,
+  "records": 1709,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "1kf5v8c6r5ik3": 0,
+    "1lvorgdb6ll3a": 0,
+    "1knwepv1ztq1f": 0,
+    "7426853297551671333": 0,
+    "7622788731703214107": 0,
+    "祿元": 0,
+    "禄元": 0,
+    "馬元": 0,
+    "马元": 0,
+    "官星為祿": 0,
+    "官星为禄": 0,
+    "財星為馬": 0,
+    "财星为马": 0,
+    "沖壞祿元": 0,
+    "冲坏禄元": 0,
+    "干支納音有無戰鬥": 0,
+    "干支纳音有无战斗": 0,
+    "藝術典/第620卷": 0,
+    "艺术典/第620卷": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+
+19詞零字面命中，並非新古本證明，維持既有通會來源，無正式准入。暫停同卷擴展；下一檢查點 [捷覽三台八座方向異例](./TIANWEN-15FF-R11-JIELAN-SANTAI-BAZUO-DIRECTION-VARIANT-R1.md)。
