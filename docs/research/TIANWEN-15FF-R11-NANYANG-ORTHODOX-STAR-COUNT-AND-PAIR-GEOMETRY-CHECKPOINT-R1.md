@@ -34,3 +34,79 @@
 ## 4. 續接
 
 20詞全庫查重 `15ff-r11-nanyang-orthodox-star-count-20261206` 已綁定當前checkpoint及manifest。含廣泛星名「禄存/祿存」可能導致truncated，回執若截斷不得作完整查重判定，應按物件/篇章固定標識收窄重查。未得實際回執前不新增來源。下一步優先查明SDZJ0170館藏/頁圖及《全集》獨立早期物件，不重複擴大現代同源轉錄。五P0及全部62未決保留；無源數、圖譜、算法、原字權威或風險結案變動，transmission_impact=NONE，第一階段未終驗。
+
+## 5. 全庫查重回執、既有來源復用及十八條目辨析（2026-12-06）
+
+精確HEAD 1d64f50e4cc4f6efcf10713be704a263d45ae564，連續性run47632048616/job146026605108 success，63項風險測試及25項R2測試已執行；當時20項Actions中19 success、主CI仍in_progress。全庫回執：
+
+```json
+{
+  "query_id": "15ff-r11-nanyang-orthodox-star-count-20261206",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XUDAOZANG-KANRIPO-ADMISSION-20261206",
+  "request_blob_sha": "71310cd166448cda58263ae800afd14dddb0a3d9",
+  "registry_manifest_blob_sha": "885af75bc4ccc5cd60f3bed9528156800f4ddd54",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 337,
+  "records": 1709,
+  "matching_files": 3,
+  "per_term_matching_files": {
+    "4468520": 2,
+    "SDZJ0170": 1,
+    "1jvzooy7dkbhh": 1,
+    "1l8c31cc86psj": 0,
+    "7356346222820753458": 0,
+    "一十八星": 0,
+    "十八正曜": 0,
+    "十八星俱": 0,
+    "南北斗正曜": 0,
+    "南北斗正矅": 0,
+    "紫微至輔弼": 0,
+    "紫微至辅弼": 0,
+    "禄存": 0,
+    "祿存": 1,
+    "紫微辰戌遇破軍": 0,
+    "紫微辰戌遇破军": 0,
+    "安南北斗諸星訣": 0,
+    "安南北斗星訣": 0,
+    "子060-0001": 1,
+    "新鋟希夷陳先生": 1
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "SDZJ0170",
+        "1jvzooy7dkbhh",
+        "子060-0001",
+        "4468520",
+        "新鋟希夷陳先生"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-SOURCE-SHARD-R1.json",
+      "blob_sha": "ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82",
+      "terms": [
+        "4468520"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15BR-SEONTAEKGIYO-1867-NLK-SOURCE-SHARD-R1.json",
+      "blob_sha": "a09d9be32f439dcb930bc96e79491982040e2065",
+      "terms": [
+        "祿存"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+三命中逐項消歧：根登記ea2ab50479450c39ce3fc7a00ea91cd713bf4a60中EXT-SHIDIAN-ZWDSQS-FOUR-TRANSFORMATIONS已明確指向SDZJ0170同卷三1jvzooy7dkbhh，原作用域為四化訣；本節使用同一已登記電子來源的其他段落，復用原source_id，不新增來源。EXT-NAJ-ZWDSQS-MING-1078787及13ZZ分片ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82已有子060-0001及4468520等館藏、IIIF及影像控制；不重新計數。15BR分片a09d9be32f439dcb930bc96e79491982040e2065的EXT-TIANWEN-15BR-WIKISOURCE-SEONTAEKGIYO-YUNYEON為《選擇紀要》九星同名，非本書或安星函數的重複，亦不建立傳承邊。
+
+本輪重新開啟[識典卷三](https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh) l192–232逐行核對：l194–228共18個分類段（現代電子段落），依次紫微、天機、禄存、太陽、天同、廉貞、武曲、天府、太陰、貪狼、巨門、天相、天梁、七殺、破軍、文昌、文曲、輔弼二星。末段明言輔弼二星。工具實計18段、展開19個不同星名。l230總結一十八星及魁鉞天馬不入正曜。故追加候選解釋：十八可能按列舉條目（輔弼合項）而非展開星數計；但原文明稱星而非條目，現代分段不等於古版原始分類，**不能確定作者有意採此口徑**。十四主星群、四輔星與禄存的分類仍待原葉和獨立異本，未證禄存應排除、未證原文錯誤。l321–332再次核對辰戌天相同宮與遇破軍語句，先前對宮候選保持，不改解盤或算法。現代[白話命理版本說明](https://baihuamingli.com/ziwei/sources/)也指出展開19星，故不宣稱本工程首次提出該計數疑點；只作已有問題的獨立重算。
+
+《全集》原葉路徑：實讀[sndmp書目說明](https://sndmp.com/library/quanji)，l8、14、23標明105張影像、東洋文庫Ⅶ-3-157、未轉錄全文；原館[viewer UCI](https://kostma.korea.ac.kr/viewer/viewerDes?uci=RIKS%2BCRMA%2BKSM-WZ.0000.0000-20140423.TOYO_1646)實際開啟失敗。已在根登記EXT-TOYO-BUNKO-ZWDSQJ-VII-3-157與EXT-KOSTMA-TOYO1646-ZIWEI-QUANJI-MANUSCRIPT核對相同物件。105張屬第三方閱讀器說明，不等於105原葉；原先館目100葉、鈔本/寫本保留。未得新目標原葉，不與金陵益軒唐謙梓或連元閣印本合併，不登同一物件新入口。既有EXT-XINYITANG-JIELAN-LIANYUANGE-QUANJI-COLLATION及EXT-GOOGLE-BOOKS-JIELAN-LIANYUANGE-QUANJI-INDEX只證清連元閣本校勘/補配使用，不能代替全集原葉。
+
+**收束**：本輪為既有來源增量考據與查重回執存檔，0新增正式來源、0新增獨立古本、0新傳承邊、0算法變動。全部62 OPEN五P0保留，1709來源336分片、222/222、819/581、core CLOSED。下一工作單元優先獨立《全集》印本或《捷覽》目標葉及宋元日干實際術式；不重複無效原館viewer或累加同源轉錄。第一階段不終驗。
