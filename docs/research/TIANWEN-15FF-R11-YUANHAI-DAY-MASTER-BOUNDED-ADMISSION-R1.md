@@ -25,3 +25,7 @@
 ## 3. NEXT
 
 預計1728來源340片，62 OPEN五P0、222/222、819/581、core CLOSED，TRANSMISSION_IMPACT=NONE。先精確sharded preflight與獨立核對正式發布，之後轉獨立宋元日干術式及早期紫微安星；五卷本論日為主／寶法原葉、六卷本底本、句讀與異文均留待原刻校核。不得把不同論命方法轉寫為排盤演算法，或提前終驗。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: seven scoped Yuanhai five- and six-juan records (six received passages, one holding catalogue); 1728 sources/340 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Distinguish six affairs, five relation pairs, six grids and auxiliary calculation versus use; reuse known NTL/06593/CBM2206/Pingtu witnesses. No independent ancient copy increment, glyph adjudication, direct lineage, natal algorithm or prediction change.
