@@ -97,7 +97,7 @@ def prepare(root, sp):
     m["extension_source_count"]+=count
     m["combined_source_count"]+=count
     focus=sp["focus"]
-    nxt=sp.get("next",rs["next_deliverable"])
+    nxt=sp.get("next",s["research_execution_strategy"]["next_deliverable"])
     need(isinstance(nxt,str) and nxt,"invalid next deliverable")
     m[sp["manifest_key"]]=focus+" "+doc
     s["schema_version"],s["updated_at"]=sp["version"],sp["date"]
