@@ -20,3 +20,6 @@
 ## 3. NEXT
 
 已提交命書序、作者與物件標識全庫查重。待精確CI回執後核同物件；優先可讀吳序實際圖像及宋元獨立日干參照，避免泛論術士市場。未證直接師承、不新增圖譜邊，不裁日干規則。上輪台賬逐片Chat完整重建受工具限額中止，現不改六權威輸入；正式來源准入待具備原子驗證條件。1709來源/336片、62 OPEN五P0、222/222、819/581、core CLOSED；TRANSMISSION_IMPACT=NONE，不終驗。
+
+## 4. 2026-12-06 精確查重閉環
+基線 e2d12a1c9e4facf66a652f2afd0effdcd21f922d，continuity 47639291065/job146049706353 success，19/20成功，主CI未結束。request 21c344843e843a47ec2cf6409590d6470415a159，manifest 885af75bc4ccc5cd60f3bed9528156800f4ddd54，query_id=15ff-r11-zheng-gangzhong-wu-dexian-li-xuzhong-20261206，PASS ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，337文件1709記錄，18詞均零命中，未截斷。字面零不等同同物件不存在。實際重核四庫卷5和全覽、同治本CTP檢索返回及四庫本提要，確認受讀文本定位；CTP直開失敗，不升為原葉。原葉/實物身份仍未證。與新吳萊候選並行保存，待具備原子准入條件再處理。
