@@ -482,3 +482,50 @@ NEXT：优先回到可定年独立宋元日干取用文本及早期紫微术式�
 ### 3. 收束及下一步
 
 三財是多層參照的正面文本證據；前一簽判江例的局限已進一步明確。並不證明某宋元作者首創日干術，也不宣稱所有古法皆取年。保留三財模型納音所屬柱、原圖、壺中子引文範圍、廣信異文及同本關係，提交23詞全庫請求（待實際回執）。本輪決定不繼續擴展同卷婚姻細目，下一步轉可斷代的獨立日干明示或早期紫微安星原葉。無正式來源/新獨立古本、傳承邊、算法、權威語義狀態變動；1709來源336片、62 OPEN五P0、222/222、819/581、core CLOSED，TRANSMISSION_IMPACT=NONE，不終驗。
+
+## 2026-12-06｜三財全庫查重收束
+
+基線 caf0db1f64ea5a6eae085c439e57fdc60b7e1280 / tree 61f2d2503bb8ed80fb3084eca85678dd9a0db855；continuity run47636289597/job146040118320 success；實際SHARDED bootstrap PASS，邏輯ledger blob 401316cfc71d32611cc91d5fcc0724e8e7cdcbcc、4516645 bytes，63+25測試。19/20 Actions success、主CI未完成。復用本會話已核驗的不變六權威綁定，全部62 OPEN及五P0保留。實際回執：
+
+```json
+{
+  "query_id": "15ff-r11-jingji-three-wealth-reference-20261206",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XUDAOZANG-KANRIPO-ADMISSION-20261206",
+  "request_blob_sha": "efd1cce35dc88a6ec69203abf2469be1dccc35fd",
+  "registry_manifest_blob_sha": "885af75bc4ccc5cd60f3bed9528156800f4ddd54",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 337,
+  "records": 1709,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "祿命身三財": 0,
+    "禄命身三财": 0,
+    "祿財": 0,
+    "禄财": 0,
+    "命財": 0,
+    "命财": 0,
+    "身財": 0,
+    "身财": 0,
+    "歲干所尅": 0,
+    "歲干所克": 0,
+    "岁干所克": 0,
+    "歲支所尅": 0,
+    "歲支所克": 0,
+    "岁支所克": 0,
+    "妻命所尅": 0,
+    "妻命所克": 0,
+    "1l9qoav4zlr7u": 0,
+    "1lnvyw6dczgv7": 0,
+    "本年幫生日": 0,
+    "本年尅生日": 0,
+    "本年克生日": 0,
+    "三命鶴": 0,
+    "三命鹤": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+
+23詞零字面命中，不等於既有《五行精紀》新來源。結束本卷擴展，續用既有受讀來源。下一個實質檢查點 [通會卷十日干祿馬參照](./TIANWEN-15FF-R11-TONGHUI-V10-DAY-STEM-LUMA-REFERENCE-CONTROL-R1.md)。不改六權威或正式來源、圖譜及算法。
