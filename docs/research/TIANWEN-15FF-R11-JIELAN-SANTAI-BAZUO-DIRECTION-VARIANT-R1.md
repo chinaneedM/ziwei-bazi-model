@@ -17,3 +17,48 @@
 ## 4. 邊界和NEXT
 
 沿用既有受讀來源，提交13詞完整查重請求，待實際回執、語義同本核對；不新增正式來源，不改圖譜、風險、算法或六權威。不將例子內部矛盾直接升級為歷史原刻錯誤；未取得明刻圖頁、整理者具體校勘底本及玄藪原頁。NEXT優先早期獨立紫微術式或宋元日干原始證據，不因同一現代文本大量可算而長期滯留。1709/336、62 OPEN五P0、222/222、819/581、core CLOSED；TRANSMISSION_IMPACT=NONE，不終驗。
+
+## 2026-12-06｜精確全庫查重收束
+
+基線 6a5bc1e10f369e1ad9b63e761d0153a817113c75 / tree 7a5cae1bcf1bc565b3d5224b0569b430e8e6f1f1；continuity run47637289844/job146043306508 success，實際SHARDED bootstrap PASS，邏輯ledger 401316cfc71d32611cc91d5fcc0724e8e7cdcbcc / 4516645 bytes，63+25測試。19/20 Actions success，主CI未完成。精確回執：
+
+```json
+{
+  "query_id": "15ff-r11-jielan-santai-bazuo-direction-20261206",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XUDAOZANG-KANRIPO-ADMISSION-20261206",
+  "request_blob_sha": "fd26979ea24283775854898f4f4b68046a8ab009",
+  "registry_manifest_blob_sha": "885af75bc4ccc5cd60f3bed9528156800f4ddd54",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 337,
+  "records": 1709,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "安三台八座星诀": 0,
+    "安三台八座星訣": 0,
+    "安三台八座二星訣": 0,
+    "安三臺八座": 0,
+    "逆数至午宫": 0,
+    "逆數至午宮": 0,
+    "逆数至戌宫": 0,
+    "逆數至戌宮": 0,
+    "八座右弼逆初一": 0,
+    "ziwei-jielan/33": 0,
+    "1jvzooy7dkbhh": 1,
+    "SANTAI": 0,
+    "BAZUO": 0
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "1jvzooy7dkbhh"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+唯一命中根表 EXT-SHIDIAN-ZWDSQS-FOUR-TRANSFORMATIONS（SDZJ0170同章，實際核對登記正文），復用既有來源，不增獨立見證。其他字面零命中不能證明新古本。暫收束午戌例，轉朝鮮獨立載體及現代研究論證索引；未取得原葉，不裁明刻原字。
