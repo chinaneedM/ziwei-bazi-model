@@ -27,3 +27,7 @@
 **纠正上节搜索漏检，不删除原记录：** 2026-12-06 实际打开识典 NGJ892411999008254108352 卷六 l65–77，以及 CADAL02095777 l27，均明确保存曹子野十年干支合用及作者不验的评语。检索函数无命中不等于正文不存在。维基文库 l114–122亦相合。三路电子受读记录保留不同载体标识，不宣称是三份独立明刻实物。NGJ本「擅名」与维基「揚名」，CADAL「夫千」与其余「夫干／幹」仅列转录差异，不裁原字。CBM0347/368026镜像目录 l124–151 确为万历范围刻本、卷六、39幅PDF；与NGJ411999008254号不可因国图同馆归并；本轮未取得目标页原图。
 
 本次仅冻结上述三路受读及一条馆藏镜像书目，供既有R11受限准入预检。另见 [CADAL02114775卷六](https://www.shidianguji.com/zh/book/CADAL02114775/chapter/1lmspjegtyyhf) l10–18也有同段，网页作者字段不详而正文署谢氏；未纳入本次四项，因为新物件号未在固定请求中检索，不追加未经查重的来源。无需再为现代转录重复扩展；如需早期版本判定，优先明刻目标叶。各载体刊年、抄承、曹氏身份、完整运法均未裁；不将“十年合用”偷换为每年等权或完整岁运推算，不修改确定性核心。未终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Wuzazu records, three received texts and one catalogue; 1700 sources/332 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Ten-year combined stem-branch luck-cycle account, no original glyph, independent ancient witness, confirmed Cao identity, predictive validity or algorithm change.
