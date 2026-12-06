@@ -69,3 +69,83 @@ NEXT：不再扩展同一宋濂段的后出目录；回到元代实际术式见�
 明初作者的禄命傳承追述、星命西域來源說與同時異命批判，現獲同一既有受讀物件影印的有限正面圖像控制。日干/日主作為財官等實際運算參照，不能僅由徐子平名字、年月日時720計數或宋濂史述推出；宋元同代原件尚缺。沒有新算法、預測證據或直接傳承邊，不將星命泛稱等同紫微十四星。原來15CF source entry不可覆寫；本候選後續若獲字節/版本綁定與正式准入，才按append-only證據層另行登記。
 
 提交全庫字面查重 `15ff-r11-songlian-sibu-page-20261206`，在既有1709來源/336分片的同一manifest及checkpoint下查頁檔名、原篇異體、館號與特定語句。未取得實際回執前不新增正式來源或覆寫原記錄；NEXT 領取回執、釐清是否已有相同影像，若無法取得更強原件不長期卡在本篇，轉宋元獨立日干實際術式或早期紫微。Matrix222/222、graph819/581、62 OPEN五P0、core CLOSED，廣度不終驗，TRANSMISSION_IMPACT=NONE。
+
+## 6. 精確全庫查重回執（2026-12-06）
+
+HEAD 1e915f7363d66351a4ce5838d179cc4284adb3b4 / tree 4333028785369ca700a790b91ebe04b64899d84f；continuity run47635427780/job146037343695 success，SHARDED bootstrap PASS 同4516645 bytes/邏輯blob 401316cfc71d32611cc91d5fcc0724e8e7cdcbcc，63+25測試。19項成功，主CI尚在運行，不稱全部通過。實際回執：
+
+```json
+{
+  "query_id": "15ff-r11-songlian-sibu-page-20261206",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XUDAOZANG-KANRIPO-ADMISSION-20261206",
+  "request_blob_sha": "b1877bd949a6ff129976852afd17812035885f77",
+  "registry_manifest_blob_sha": "885af75bc4ccc5cd60f3bed9528156800f4ddd54",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 337,
+  "records": 1709,
+  "matching_files": 5,
+  "per_term_matching_files": {
+    "11115": 2,
+    "Sibu_Congkan1506": 0,
+    "Sibu Congkan1506": 0,
+    "SONGLIAN-LUMINGBIAN": 1,
+    "祿命辨": 1,
+    "禄命辨": 2,
+    "鑾坡集": 1,
+    "觀槿齋": 1,
+    "都利聿思經": 0,
+    "都利聿斯經": 1,
+    "五十一万八千四百": 0,
+    "五十一萬八千四百": 1,
+    "虛中之後唯徐子平": 0,
+    "虚中之后唯徐子平": 0,
+    "SBCK258_219": 0
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "11115"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15AZ-SAGAJIP-PIRWONJAPGI-1467-RECEIVED-AND-HOLDINGS-SOURCE-SHARD-R1.json",
+      "blob_sha": "c010cfb58be7fefdb1d73c9bf73ea03fe69fcda2",
+      "terms": [
+        "五十一萬八千四百"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15CF-SONGLIAN-LUMINGBIAN-SOURCE-SHARD-R1.json",
+      "blob_sha": "7ef1cbb4039bbc3c75435c5f0b13685657ec988e",
+      "terms": [
+        "SONGLIAN-LUMINGBIAN",
+        "祿命辨",
+        "禄命辨",
+        "鑾坡集",
+        "觀槿齋",
+        "11115"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-SANCHEN-YUSI-COMPILATION-SOURCE-SHARD-R1.json",
+      "blob_sha": "3cd7d6d0707676db36e3b2354bcee9cc52fe318b",
+      "terms": [
+        "禄命辨"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-YUSI-JAPAN-SONG-SOURCE-SHARD-R1.json",
+      "blob_sha": "dfd25b2ab3ca3fb52e2b00e95ec4266116709325",
+      "terms": [
+        "都利聿斯經"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+五個命中檔案均已按基線讀取。15CF原卷十六受讀及館目已登記；15AZ朝鮮受讀、15FF三辰/聿斯旁證是其他證據載體，根11115字面命中不等於相同物件。頁檔名零命中不作新物件或獨立古本證明。三頁有限影印觀察暫留原文書證增強候選，未取得字節、未新增正式來源。NEXT轉卷29五行精紀生日取妻的實際參照，避免擴展同一宋濂目錄。六權威不改，TRANSMISSION_IMPACT=NONE。
