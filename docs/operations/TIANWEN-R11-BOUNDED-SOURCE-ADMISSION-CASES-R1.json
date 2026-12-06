@@ -4526,6 +4526,109 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "pojun_joseon_tongshu": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "cb0fc09873e46c05ef1d088435aced521c776009",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "cc1045ddd0622bd51938a826aedaa4c26fd3d583",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9702762782a913274a4ccecfd14a64c5a5c487db",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-POJUN-JOSEON-TONGSHU-SOURCE-SHARD-R1.json",
+      "shard_sha": "04380b441e2b70327829dce18c4646537ef49815",
+      "doc": "docs/research/TIANWEN-15FF-R11-POJUN-JOSEON-TONGSHU-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "af69e29729fd73ccdc3eaaabb56f948674da37de",
+      "query_sha": "0ec10956c976948e2e222fd850fd7345a65e103e",
+      "receipt": {
+        "query_id": "15ff-r11-ming-tongshu-joseon-copy-20261206",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONG-COUNTERWITNESS-BALANCE-ADMISSION-20261206",
+        "request_blob_sha": "0ec10956c976948e2e222fd850fd7345a65e103e",
+        "registry_manifest_blob_sha": "9702762782a913274a4ccecfd14a64c5a5c487db",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 339,
+        "records": 1715,
+        "matching_files": 4,
+        "per_term_matching_files": {
+          "47981879": 0,
+          "SDZJ0731": 1,
+          "1lcugy5t5h5og": 0,
+          "類編曆法通書大全": 1,
+          "类编历法通书大全": 0,
+          "06622": 0,
+          "GK04984_00": 0,
+          "奎4984": 0,
+          "kva_11903016_002": 0,
+          "E0063486": 0,
+          "弘齋全書": 0,
+          "弘斋全书": 0,
+          "象吉通書": 2,
+          "象吉通书": 0,
+          "協紀辨方書": 1,
+          "协纪辨方书": 1,
+          "斗臨時方": 0,
+          "斗臨時法": 0,
+          "謝蓬軒": 0,
+          "谢蓬轩": 0,
+          "三元備要": 0,
+          "協吉通義": 1
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "SDZJ0731",
+              "類編曆法通書大全",
+              "協紀辨方書",
+              "协纪辨方书"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-13ZU-JOSEON-ZIWEI-BAZI-SOURCE-SHARD-R1.json",
+            "blob_sha": "2e2f1d364b2d3239f9fb2ebf98385ed14f0faea4",
+            "terms": [
+              "協吉通義"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15A-JOSEON-INSTITUTION-SILLOK-SHARD-R1.json",
+            "blob_sha": "e7494f28484725172f63c1a62d810df604d19410",
+            "terms": [
+              "象吉通書"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15AY-JOSEON-1458-1791-AUTHORSHIP-EXAM-AND-2013-RECEPTION-SOURCE-SHARD-R1.json",
+            "blob_sha": "ffa2d043d31657e390692414e128f3c7a01c639e",
+            "terms": [
+              "象吉通書"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1648.0",
+      "old_manifest_version": "1.318.0",
+      "old_sources": 1715,
+      "old_shards": 338,
+      "open_issues": 62,
+      "version": "1.1649.0",
+      "manifest_version": "1.319.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-POJUN-JOSEON-TONGSHU-ADMISSION-20261206",
+      "date": "2026-12-06",
+      "focus": "13CU CURRENT ACTION 15FF-R11: six scoped Pojun and Joseon Tongshu records (five received-text passage/event/compilation records, one first-party holding catalogue); 1721 sources/339 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse known Ming vol1 and Korean sources; no original glyph, independent ancient copy increment, direct passage lineage, natal algorithm or predictive validity.",
+      "manifest_key": "additional_research_evidence_15ff_r11_pojun_joseon_tongshu",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }

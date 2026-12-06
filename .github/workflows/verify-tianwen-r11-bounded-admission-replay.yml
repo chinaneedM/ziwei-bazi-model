@@ -125,11 +125,11 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -e .
       - name: Verify current R11 sharded candidate without publishing
-        run: python scripts/prepare-tianwen-r11-bounded-source-admission.py --case song_counterwitness_balance
+        run: python scripts/prepare-tianwen-r11-bounded-source-admission.py --case pojun_joseon_tongshu
       - name: Retain verified candidate delta for independent publication checks
         uses: actions/upload-artifact@v4
         with:
-          name: tianwen-r11-song_counterwitness_balance-prepared
-          path: ${{ runner.temp }}/tianwen-r11-song_counterwitness_balance-prepared
+          name: tianwen-r11-pojun_joseon_tongshu-prepared
+          path: ${{ runner.temp }}/tianwen-r11-pojun_joseon_tongshu-prepared
           retention-days: 1
           if-no-files-found: error
