@@ -4629,6 +4629,105 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "yuanhai_day_master": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "823a42ebb8e4063f190b0f168947645f3fb8f733",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "315316d483884b2911c516aadf4c9e6bfcc2082c",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "170073fcc151d90e0879c13b1cff0d864d193945",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-YUANHAI-DAY-MASTER-SOURCE-SHARD-R1.json",
+      "shard_sha": "ddc2cdfc9b4f7be4ec9ddc10801a2b839834b40d",
+      "doc": "docs/research/TIANWEN-15FF-R11-YUANHAI-DAY-MASTER-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "4e31ff72f157717fc2219da0e6f7e23f5ef96ef9",
+      "query_sha": "04dceaacfc33b0f06cec5ce4629559ffba13d0c5",
+      "receipt": {
+        "query_id": "15ff-r11-jingtai-six-juan-day-master-auxiliary-20261206",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-POJUN-JOSEON-TONGSHU-ADMISSION-20261206",
+        "request_blob_sha": "04dceaacfc33b0f06cec5ce4629559ffba13d0c5",
+        "registry_manifest_blob_sha": "170073fcc151d90e0879c13b1cff0d864d193945",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 340,
+        "records": 1721,
+        "matching_files": 3,
+        "per_term_matching_files": {
+          "210287": 1,
+          "SDZJ0626": 0,
+          "1lhnc3bvvh5bo": 0,
+          "1lctusy1u8lcr": 0,
+          "1lctut4t92tri": 0,
+          "NGJ8922642210287": 0,
+          "CBM2206": 2,
+          "刻京臺增補淵海子平大全": 2,
+          "刻京台增补渊海子平大全": 0,
+          "詳觧定真論": 0,
+          "詳解定真論": 1,
+          "實法第一": 0,
+          "实法第一": 0,
+          "寶法第一": 0,
+          "西川易鑑": 0,
+          "西山易鑑": 0,
+          "不用胎元": 0,
+          "論起胎法": 0,
+          "論起小運法": 0,
+          "喬山堂": 2,
+          "劉大易": 0,
+          "411999032112": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "詳解定真論"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-14T-CHUOGENG-YUANHAI-SOURCE-SHARD-R1.json",
+            "blob_sha": "dd4bee57d7f5ef54f881d4e718aca6c30863bfaf",
+            "terms": [
+              "210287",
+              "CBM2206",
+              "刻京臺增補淵海子平大全",
+              "喬山堂"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SHUDI-YAOXIANG-SOURCE-SHARD-R1.json",
+            "blob_sha": "85874cd75faf292af3c413b81e4fdca75eaa0b95",
+            "terms": [
+              "CBM2206",
+              "刻京臺增補淵海子平大全",
+              "喬山堂"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1649.0",
+      "old_manifest_version": "1.319.0",
+      "old_sources": 1721,
+      "old_shards": 339,
+      "open_issues": 62,
+      "version": "1.1650.0",
+      "manifest_version": "1.320.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-YUANHAI-DAY-MASTER-ADMISSION-20261206",
+      "date": "2026-12-06",
+      "focus": "13CU CURRENT ACTION 15FF-R11: seven scoped Yuanhai five- and six-juan records (six received passages, one holding catalogue); 1728 sources/340 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Distinguish six affairs, five relation pairs, six grids and auxiliary calculation versus use; reuse known NTL/06593/CBM2206/Pingtu witnesses. No independent ancient copy increment, glyph adjudication, direct lineage, natal algorithm or prediction change.",
+      "manifest_key": "additional_research_evidence_15ff_r11_yuanhai_day_master",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
