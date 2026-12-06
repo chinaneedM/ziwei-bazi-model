@@ -86,3 +86,7 @@
 重新打開卷107（第30–42行）：貞素齋文集八卷、附錄一卷、附北莊遺稿一卷，1371自序、趙春嘉靖庚子（1540）序、胡富正德戊寅（1518）序、胡文彬1540序。這是清人書目對序跋的受讀著錄，不是房景星序作年、版本實物年或該篇明刊字形。頁面「百朱樓藏畫志」是OCR異讀，不採作書名。復核14T分片既登NCL06593及NLC2642/CBM2206，復用已登物件與書端/刊記原葉，不將同題四冊再登。故宮平圖020000–020003是另館著錄識別，1215610聯合目錄第41–60行明李欽、明萬曆庚子劉龍田喬山堂刊四冊；只作館藏書目，不宣稱與06593/2642不同版片或目標賦原葉相同。R11李欽三來源另有1591曆書及現代署名論爭，不重登。
 
 兩識典頁本輪均重新打開：7590514328623038473第8–16行與7600154314443227187第9行，均先取日干、其次月令、年時共表；取/詳，妖祥/妖神，寅申巳亥/寅中己亥等只為受讀異文。第一頁未直接見篇題，與第二頁有連續語段對應，故歸為妖祥賦對應受讀，而非確認第一底本題署或物理篇目。兩頁未取原圖，不將異文校定、古法正確性、兩位古代作者或獨立傳承作結論。只準備四條限域記錄（兩術式受讀、卷107書目受讀、一館藏目錄），巴伐利亞館目與其餘定位線索留待獨立核查，不重複擴張。原葉仍OPEN，日干中心術式的宋元確切年代仍未證。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped records (Shu collection catalogue locus, two Yaoxiang received-text loci, NPM holding metadata); reuse prior Shu passages and NCL06593/2642. 1708 sources/335 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve day-stem then month-command ordering and unresolved glyph/date/author/edition identity; no independent ancient witness increment, full algorithm, direct lineage or predictive claim.
