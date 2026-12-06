@@ -20,3 +20,69 @@
 ## 3. 查重及NEXT
 
 提交20詞全庫字面查重請求 15ff-r11-shudi-fangjingxing-yaoxiang-20261206；manifest c2d403627489df0f510d3b3ec02a00305a20d42d，checkpoint TW-CHECKPOINT-15FF-R11-LUSHEN-ADMISSION-20261206。未取實際PASS回執前不主張新來源、零重複或正式准入。對命中舒頔與李欽舊資料優先逐項消歧；若已登記則保留精確篇章/異文定位作補證，不重複准入。優先免費可核的目標原葉，不增加付費、登入依賴。舒氏序作年未定，妖祥賦底本及原字未裁。全部62 OPEN、五P0、圖譜、算法、正式來源計數不變；transmission_impact=NONE，不終驗。保持獨立早期紫微安星與宋元日干實際術式為後續主線。
+
+## 4. 實際全庫查重回執與證據消歧（2026-12-06）
+
+精確HEAD 3378ff47c373f2dffc216ab0416f78e8044face5，連續性run47628612320/job146015710867 success。63項風險測試、25項R2測試執行完成。實際回執：
+
+```json
+{
+  "query_id": "15ff-r11-shudi-fangjingxing-yaoxiang-20261206",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LUSHEN-ADMISSION-20261206",
+  "request_blob_sha": "f5ccf6aaf1f2dc5a998daee8afd63933117729fe",
+  "registry_manifest_blob_sha": "c2d403627489df0f510d3b3ec02a00305a20d42d",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 335,
+  "records": 1704,
+  "matching_files": 2,
+  "per_term_matching_files": {
+    "774093": 0,
+    "舒頔": 1,
+    "舒颐": 0,
+    "房景星": 1,
+    "貞素齋集": 1,
+    "贞素斋集": 0,
+    "贈星者房景星序": 1,
+    "赠星者房景星序": 0,
+    "SK2845": 0,
+    "百朱樓藏畫志": 0,
+    "CADAL02091390": 1,
+    "妖祥賦": 0,
+    "妖祥赋": 0,
+    "先要取其日干": 0,
+    "7590514328623038473": 0,
+    "7600154314443227187": 0,
+    "NGJ8922642210287": 0,
+    "平圖020000": 0,
+    "tracy30015978": 0,
+    "NGJ892411999032112149610": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-SOURCE-SHARD-R1.json",
+      "blob_sha": "5300290c2edb2fb8bfa2855e12c58179d475a813",
+      "terms": [
+        "舒頔",
+        "房景星",
+        "貞素齋集",
+        "贈星者房景星序"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-SANCHEN-YUSI-COMPILATION-SOURCE-SHARD-R1.json",
+      "blob_sha": "3cd7d6d0707676db36e3b2354bcee9cc52fe318b",
+      "terms": [
+        "CADAL02091390"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+命中一：15CM分片5300290c2edb2fb8bfa2855e12c58179d475a813的EXT-TIANWEN-15CM-SHU-ZHENSUZHAI-V2與EXT-TIANWEN-15CM-SHU-ZHENSUZHAI-PREFACE，已登記相同房景星序及1371自序，完全復用，不另計。命中二：SANCHEN-YUSI分片3cd7d6d0707676db36e3b2354bcee9cc52fe318b的EXT-TIANWEN-15FF-R11-SANCHEN-LU-OLD-CATALOG-V51，同一CADAL02091390數位載體但為卷51三辰通載條，與卷107舒氏集不同書目作用域；後者可單獨作一條有限書目受讀記錄，不能增加獨立物理底本或元明證言數。
+
+重新打開卷107（第30–42行）：貞素齋文集八卷、附錄一卷、附北莊遺稿一卷，1371自序、趙春嘉靖庚子（1540）序、胡富正德戊寅（1518）序、胡文彬1540序。這是清人書目對序跋的受讀著錄，不是房景星序作年、版本實物年或該篇明刊字形。頁面「百朱樓藏畫志」是OCR異讀，不採作書名。復核14T分片既登NCL06593及NLC2642/CBM2206，復用已登物件與書端/刊記原葉，不將同題四冊再登。故宮平圖020000–020003是另館著錄識別，1215610聯合目錄第41–60行明李欽、明萬曆庚子劉龍田喬山堂刊四冊；只作館藏書目，不宣稱與06593/2642不同版片或目標賦原葉相同。R11李欽三來源另有1591曆書及現代署名論爭，不重登。
+
+兩識典頁本輪均重新打開：7590514328623038473第8–16行與7600154314443227187第9行，均先取日干、其次月令、年時共表；取/詳，妖祥/妖神，寅申巳亥/寅中己亥等只為受讀異文。第一頁未直接見篇題，與第二頁有連續語段對應，故歸為妖祥賦對應受讀，而非確認第一底本題署或物理篇目。兩頁未取原圖，不將異文校定、古法正確性、兩位古代作者或獨立傳承作結論。只準備四條限域記錄（兩術式受讀、卷107書目受讀、一館藏目錄），巴伐利亞館目與其餘定位線索留待獨立核查，不重複擴張。原葉仍OPEN，日干中心術式的宋元確切年代仍未證。

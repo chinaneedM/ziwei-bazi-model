@@ -4231,6 +4231,91 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "shudi_yaoxiang": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "58fed46bcc2eafc3a4242512b42283cac715bf69",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "4fd735b1ed184066bb5ed7c77404e7511902ae90",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "c2d403627489df0f510d3b3ec02a00305a20d42d",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-SHUDI-YAOXIANG-SOURCE-SHARD-R1.json",
+      "shard_sha": "85874cd75faf292af3c413b81e4fdca75eaa0b95",
+      "doc": "docs/research/TIANWEN-15FF-R11-SHU-DI-FANG-JINGXING-YAOXIANG-DAY-STEM-CHECKPOINT-R1.md",
+      "doc_sha": "f73bc1f20b5e89607c05c2e57bfd3cbfeaedb367",
+      "query_sha": "f5ccf6aaf1f2dc5a998daee8afd63933117729fe",
+      "receipt": {
+        "query_id": "15ff-r11-shudi-fangjingxing-yaoxiang-20261206",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LUSHEN-ADMISSION-20261206",
+        "request_blob_sha": "f5ccf6aaf1f2dc5a998daee8afd63933117729fe",
+        "registry_manifest_blob_sha": "c2d403627489df0f510d3b3ec02a00305a20d42d",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 335,
+        "records": 1704,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "774093": 0,
+          "舒頔": 1,
+          "舒颐": 0,
+          "房景星": 1,
+          "貞素齋集": 1,
+          "贞素斋集": 0,
+          "贈星者房景星序": 1,
+          "赠星者房景星序": 0,
+          "SK2845": 0,
+          "百朱樓藏畫志": 0,
+          "CADAL02091390": 1,
+          "妖祥賦": 0,
+          "妖祥赋": 0,
+          "先要取其日干": 0,
+          "7590514328623038473": 0,
+          "7600154314443227187": 0,
+          "NGJ8922642210287": 0,
+          "平圖020000": 0,
+          "tracy30015978": 0,
+          "NGJ892411999032112149610": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-SOURCE-SHARD-R1.json",
+            "blob_sha": "5300290c2edb2fb8bfa2855e12c58179d475a813",
+            "terms": [
+              "舒頔",
+              "房景星",
+              "貞素齋集",
+              "贈星者房景星序"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SANCHEN-YUSI-COMPILATION-SOURCE-SHARD-R1.json",
+            "blob_sha": "3cd7d6d0707676db36e3b2354bcee9cc52fe318b",
+            "terms": [
+              "CADAL02091390"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1644.0",
+      "old_manifest_version": "1.314.0",
+      "old_sources": 1704,
+      "old_shards": 334,
+      "open_issues": 62,
+      "version": "1.1645.0",
+      "manifest_version": "1.315.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-SHUDI-YAOXIANG-ADMISSION-20261206",
+      "date": "2026-12-06",
+      "focus": "13CU CURRENT ACTION 15FF-R11: four scoped records (Shu collection catalogue locus, two Yaoxiang received-text loci, NPM holding metadata); reuse prior Shu passages and NCL06593/2642. 1708 sources/335 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve day-stem then month-command ordering and unresolved glyph/date/author/edition identity; no independent ancient witness increment, full algorithm, direct lineage or predictive claim.",
+      "manifest_key": "additional_research_evidence_15ff_r11_shudi_yaoxiang",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
