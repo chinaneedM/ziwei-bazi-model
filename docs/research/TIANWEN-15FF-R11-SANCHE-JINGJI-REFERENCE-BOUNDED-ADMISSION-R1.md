@@ -22,3 +22,7 @@
 
 ## NEXT
 如预检通过，预期1734来源341片，62 OPEN五P0不变。前期候选的还家四额外项、阎氏东冬、辛癸酉、书目及原叶仍需正式风险交叉核查；不以准入关闭未决。之后转独立早期紫微术式及宋元日干参照，停止反复复算已证的同一表。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six scoped Sanche, Jingji and Sanming received passages; 1734 sources/341 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Distinguish year/day anchors, Nayin tomb seal and stem-branch officer; no new independent ancient copy, glyph adjudication, direct lineage, algorithm change or prediction validation.
