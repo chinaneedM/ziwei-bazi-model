@@ -43,9 +43,11 @@ class ContextR2Tests(unittest.TestCase):
             "terms": ["NLC416-06jh006350-1153", "1146498"],
             "limit": 20,
         }
-        raw = (json.dumps(request, ensure_ascii=False, indent=2) + "\\n").encode("utf-8")
+        raw = (json.dumps(request, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
         checkpoint = "TW-CHECKPOINT-15FF-R11-BEIPING-REPORT-20261206"
-        updated = json.loads(repin(raw, checkpoint, "b" * 40))
+        repinned = repin(raw, checkpoint, "b" * 40)
+        self.assertEqual(repinned[-1:], bytes([10]))
+        updated = json.loads(repinned)
         self.assertEqual(updated["query_id"], "15ff-r11-beiping-report-20261206-post-admission")
         self.assertEqual(updated["checkpoint_id"], checkpoint)
         self.assertEqual(updated["manifest_blob_sha"], "b" * 40)

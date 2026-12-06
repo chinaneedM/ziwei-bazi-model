@@ -49,7 +49,7 @@ def repin_query_request(raw, checkpoint, manifest_sha):
     q["checkpoint_id"]=checkpoint
     q["manifest_blob_sha"]=manifest_sha
     need(len(q["query_id"])<=120, "registry query id budget")
-    return (json.dumps(q,ensure_ascii=False,indent=2)+"\\n").encode("utf-8")
+    return (json.dumps(q,ensure_ascii=False,indent=2)+"\n").encode("utf-8")
 
 
 def prepare(root, sp):
