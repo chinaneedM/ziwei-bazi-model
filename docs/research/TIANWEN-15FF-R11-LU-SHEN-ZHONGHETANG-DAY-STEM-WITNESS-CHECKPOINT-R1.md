@@ -29,3 +29,57 @@ NGJ识典標識與16474系列文件同含411999027793，為同系列候選，不
 ## 4. 查重及NEXT
 
 R2全庫字面查重請求 `15ff-r11-lu-shen-zhonghetang-day-stem-20261206` 綁定manifest 59c32e93733b21e3ef0b3e8decc11d39db88371e、現行checkpoint TW-CHECKPOINT-15FF-R11-BEIPING-REPORT-20261206。實際回執未得前不得主張新增或零重複。對命中資料檢查同題異名、轉錄載體、版本與既有引用範圍。若原頁免費可得，優先以卷27原葉/卷22四庫葉定位，停止重複失敗的整冊截圖。若仍未取得原葉，僅可有限登記受讀及書目，並保留日字差異；本單元不新增圖譜edge、算法、風險結案或正式來源數。既有62事項/五P0完整保留。明人旁證不能替代宋元可定年實際日干術式；繼續追查獨立早期紫微安星文獻與宋元證據，不將旁證擴展成新的主線。transmission_impact=NONE，第一階段未終驗。
+
+## 5. 實際查重回執、重新核讀與准入候選（2026-12-06）
+
+精確HEAD 97af3a06cd0bc488afea0158b1aeaa9826901f0f 的連續性run 47627377782/job 146011809980 success；63項風險測試、25項R2測試執行完成。實際請求結果：
+
+```json
+{
+  "query_id": "15ff-r11-lu-shen-zhonghetang-day-stem-20261206",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-BEIPING-REPORT-20261206",
+  "request_blob_sha": "18db64433f2e853f3e08a62ecba4e6c26f3e21fa",
+  "registry_manifest_blob_sha": "59c32e93733b21e3ef0b3e8decc11d39db88371e",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 334,
+  "records": 1702,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "15371": 1,
+    "16474": 0,
+    "46739": 0,
+    "207325": 0,
+    "儼山外集": 0,
+    "俨山外集": 0,
+    "陸深": 0,
+    "陆深": 0,
+    "中和堂隨筆": 0,
+    "中和堂随笔": 0,
+    "日干最爲重": 0,
+    "日干最为重": 0,
+    "NGJ89241199902779346638": 0,
+    "1lvmri6r7as5v": 0,
+    "SK1943": 0,
+    "1jurktna3q0iu": 0,
+    "411999027793-46739": 0,
+    "NLC892-1353-207325": 0,
+    "06063379": 0,
+    "目前集": 0
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "15371"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+唯一命中15371來自根登記 `EXT-BEITU-1959-V7-QUDONATION-MARK-CONTROL` 的 locator_workflow_run_id=36015371114，與陸深、俨山外集、館藏編號無關。20詞完整查重無截斷；這是字面控制，不等於保證所有異名文本都不重複。
+
+重新核讀識典SK1943卷22第53行與NGJ89241199902779346638卷27第54行，日干最爲重讀法一致；前者「歸重於日主」，後者「歸重於主」，原葉未裁。四庫提要再核[三十四卷與舊刻四十卷](https://zh.wikisource.org/zh-hans/俨山外集_(四库全书本))：明確刪六種。Wikimedia [俨山外集分類](https://commons.wikimedia.org/wiki/Category:儼山外集) 可確認46739數位載體45頁、15.06MB，單檔描述入口本輪仍不可訪問；207325亦未重新取得。本輪不重試相同大PDF路徑，不增加館藏原葉權威。另找到[CiNii BA55201559](https://ci.nii.ac.jp/ncid/BA55201559) 的1967年《百陵學山》景印《中和堂隨筆》書目（37館藏）；屬後續可比對的叢書版本定位，不在本批正式准入範圍，待獨立查重與目標頁。兩條候選只登記已重新核讀的識典明刊系統及四庫傳文，並不增加獨立明代實物證言或直接師承，不裁定日字、完整日主體系起源或算法。

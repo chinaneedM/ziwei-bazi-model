@@ -4158,6 +4158,79 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "lushen": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "3423f04d7c14eefb496c0fb62f98cd5849bcaa8b",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "22f5af7fadff8fc0142ef3a40e430ae0dece2aba",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "59c32e93733b21e3ef0b3e8decc11d39db88371e",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-LUSHEN-SOURCE-SHARD-R1.json",
+      "shard_sha": "c1e9b34e5ad89ec356b48368626530f48c6e7864",
+      "doc": "docs/research/TIANWEN-15FF-R11-LU-SHEN-ZHONGHETANG-DAY-STEM-WITNESS-CHECKPOINT-R1.md",
+      "doc_sha": "aae65cb3f2a10efd79bc2696d8cc821ea6ac853a",
+      "query_sha": "18db64433f2e853f3e08a62ecba4e6c26f3e21fa",
+      "receipt": {
+        "query_id": "15ff-r11-lu-shen-zhonghetang-day-stem-20261206",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-BEIPING-REPORT-20261206",
+        "request_blob_sha": "18db64433f2e853f3e08a62ecba4e6c26f3e21fa",
+        "registry_manifest_blob_sha": "59c32e93733b21e3ef0b3e8decc11d39db88371e",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 334,
+        "records": 1702,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "15371": 1,
+          "16474": 0,
+          "46739": 0,
+          "207325": 0,
+          "儼山外集": 0,
+          "俨山外集": 0,
+          "陸深": 0,
+          "陆深": 0,
+          "中和堂隨筆": 0,
+          "中和堂随笔": 0,
+          "日干最爲重": 0,
+          "日干最为重": 0,
+          "NGJ89241199902779346638": 0,
+          "1lvmri6r7as5v": 0,
+          "SK1943": 0,
+          "1jurktna3q0iu": 0,
+          "411999027793-46739": 0,
+          "NLC892-1353-207325": 0,
+          "06063379": 0,
+          "目前集": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "15371"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1643.0",
+      "old_manifest_version": "1.313.0",
+      "old_sources": 1702,
+      "old_shards": 333,
+      "open_issues": 62,
+      "version": "1.1644.0",
+      "manifest_version": "1.314.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-LUSHEN-ADMISSION-20261206",
+      "date": "2026-12-06",
+      "focus": "13CU CURRENT ACTION 15FF-R11: two scoped Lu Shen Zhonghetang received-text carriers (Ming-edition system j27 and Siku j22); 1704 sources/334 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Both attest day-stem emphasis in received text; preserve 日主/主 difference, no original glyph, independent early physical witness, Song-Yuan origin, full algorithm, direct lineage or predictive validity. Return to independently dated early Ziwei mechanics and Song-Yuan day-stem use.",
+      "manifest_key": "additional_research_evidence_15ff_r11_lushen",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }

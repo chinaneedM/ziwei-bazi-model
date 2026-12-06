@@ -125,11 +125,11 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -e .
       - name: Verify current R11 sharded candidate without publishing
-        run: python scripts/prepare-tianwen-r11-bounded-source-admission.py --case beiping_report
+        run: python scripts/prepare-tianwen-r11-bounded-source-admission.py --case lushen
       - name: Retain verified candidate delta for independent publication checks
         uses: actions/upload-artifact@v4
         with:
-          name: tianwen-r11-beiping_report-prepared
-          path: ${{ runner.temp }}/tianwen-r11-beiping_report-prepared
+          name: tianwen-r11-lushen-prepared
+          path: ${{ runner.temp }}/tianwen-r11-lushen-prepared
           retention-days: 1
           if-no-files-found: error
