@@ -17,3 +17,22 @@ D [北斗本命延生經注DZ0752卷中](https://www.shidianguji.com/zh/book/DZ0
 
 ## 3. NEXT
 提出精確查重，先排既有北斗九星及同本受讀；待回執後核可定年館目和過宮/未過宮原文，避免將擇日、內丹與出生排盤混成同法。不擴入奇門或其他產品。正式1715/338、222/222、819/581、62 OPEN五P0保持，TRANSMISSION_IMPACT=NONE，不終驗。
+
+## 4. 2026-12-06 前向補證：交氣與太陽過宮不能直接合併（候選，尚未准入）
+
+基線 `a688f7fa6f1fb341adb531709115a84da12186a2` / `e5ef2ecf378e6198364c5f2db8252f6aa17e90e8`。精確 continuity [47644051408](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47644051408) job146064797073 success，實際日志 SHARDED bootstrap PASS，邏輯 ledger cc1045ddd0622bd51938a826aedaa4c26fd3d583 / 4547878 bytes；五非ledger bindings符合完整tree，storage/manifest摘要相合，20正規片另有manifest，無舊單體權威。五P0（0001/0002/0005/0006/0007）保持；未另在Chat重建原字節。發布前20項Actions狀態 {"in_progress":1,"success":19}，未把運行項當成功。上一輪精確查重同HEAD，request 41512d32f88a7c945b44c65b3f0f56ecc945f60d / manifest 9702762782a913274a4ccecfd14a64c5a5c487db，339文件1715記錄，PASS、不截斷，僅選擇紀要命中15BQ shard c216740a67710ffec4c57ec33662d132035b6550。實讀 EXT-TIANWEN-15BQ-SEUNGJEONGWON-1867-JULY11-SEONTAEK-GIYO：復用1867農曆七月十一日命課考試改用《選擇紀要》奏准，不重計；不是〈斗臨時方〉原葉。
+
+### 4.1 兩時界及操作對象
+
+- [三天秘法〈逢用天罡真訣〉](https://www.shidianguji.com/zh/book/7577278733665435657/chapter/1lysw7leqr7e6) l20–22，同書不同章，非新增獨立古本：節內戌起，交氣改亥；正月雨水後四日例寅位起亥、辰落未。明分天罡所在與所指，取寅之所指而非未之所在。與前段正月十八午時例並列，不據無年例強判交氣時刻。
+- [道統大成參同契段](https://www.shidianguji.com/zh/book/CADAL01032868/chapter/1me8t5ah1gnjq) l382–384：太陽未過宮以亥起、已過宮以戌起，已交中氣而未過宮亦用亥。正月斗建子午例未過宮地盤酉卯、已過宮申寅。這是斗建時間與天地子午的對應，區分下段尋天罡/九宮飛布。與三天秘法節內/交氣之戌亥先後表面相反，不能直接同一化；古文太陽過宮實際曆算口徑未裁，不可強以現代黃經或農曆日期替代。
+- [道法會元卷72](https://www.shidianguji.com/zh/book/LSDZ1171/chapter/1mbjmh0dwuyw4) l139–143 同列月將加時、破軍前位，引武威經中氣前戌時指月建，另列月建四衝固定魁罡；不同對象不混算。受讀轉錄，不給所引武威經獨立年代或實物權威。
+- 版本候選：[CTP道統大成目錄](https://ctext.org/wiki.pl?if=en&res=179936) 題光緒千頃堂本，[第06冊](https://ctext.org/wiki.pl?chapter=695816&if=en) 第62段定位同一技術段，OCR多誤，不裁字形。[陝西二手館目](https://www.guoxuedashi.com/shumu/gj-747548bi.html)、[新疆二手館目](https://www.guoxuedashi.com/shumu/gj-1032034ez.html) 均標光緒26年(1900)千頃堂書局刻本、汪啟濩輯；僅線索，不將CADAL01032868與兩館實物強行綁定。韓國選擇紀要出版/考試身份復用15BQ，另查[韓國學中央研究院條目](https://dh.aks.ac.kr/sillokwiki/index.php/선택기요(選擇紀要))、[2014研究摘要 ART001923152](https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART001923152)，均述1867年，待查重及具體原葉對照。
+
+### 4.2 機械復算
+
+月建支b、時支h以子0至亥11表示，戌起P10=(b+h-10) mod12，亥起P11=(b+h-11) mod12。JS實際遍歷b,h各0..11共144對：十二辰位置144/144異，套用上一節八方映射48/144同宮、96/144異宮（組合計數非現實頻率）。五月午P10寅/P11丑皆艮8，相同九宮圖不能反證起點無異。正月辰P10申/P11未，合三天秘法兩辰所在例，不是所有天罡所指方算法。道統大成斗建子午另以實際地盤時支t=(target+anchor-b) mod12重放：正月未過宮anchor11，子午酉卯；已過宮anchor10，子午申寅，四項合受讀例。九宮映射僅為條件比較，不將未過宮分支當原文明載完整九星排盤規則。
+
+### 4.3 NEXT
+
+新增候選原文定位、版本線索與可復算反例；無直接原葉核讀、無獨立物理見證增量。保留兩時界及所在/所指，未裁古今曆法等同。共享北斗名與九宮飛布不構成紫微直接傳承。新查重固定同一checkpoint/manifest，待精確CI回執再准入；先對照15BQ已登記書目、確認目標葉與同本異名。1715來源/338片、62 OPEN五P0、222/222、819/581、core CLOSED不變；TRANSMISSION_IMPACT=NONE，非廣度終驗。
