@@ -83,3 +83,7 @@ R2全庫字面查重請求 `15ff-r11-lu-shen-zhonghetang-day-stem-20261206` 綁�
 唯一命中15371來自根登記 `EXT-BEITU-1959-V7-QUDONATION-MARK-CONTROL` 的 locator_workflow_run_id=36015371114，與陸深、俨山外集、館藏編號無關。20詞完整查重無截斷；這是字面控制，不等於保證所有異名文本都不重複。
 
 重新核讀識典SK1943卷22第53行與NGJ89241199902779346638卷27第54行，日干最爲重讀法一致；前者「歸重於日主」，後者「歸重於主」，原葉未裁。四庫提要再核[三十四卷與舊刻四十卷](https://zh.wikisource.org/zh-hans/俨山外集_(四库全书本))：明確刪六種。Wikimedia [俨山外集分類](https://commons.wikimedia.org/wiki/Category:儼山外集) 可確認46739數位載體45頁、15.06MB，單檔描述入口本輪仍不可訪問；207325亦未重新取得。本輪不重試相同大PDF路徑，不增加館藏原葉權威。另找到[CiNii BA55201559](https://ci.nii.ac.jp/ncid/BA55201559) 的1967年《百陵學山》景印《中和堂隨筆》書目（37館藏）；屬後續可比對的叢書版本定位，不在本批正式准入範圍，待獨立查重與目標頁。兩條候選只登記已重新核讀的識典明刊系統及四庫傳文，並不增加獨立明代實物證言或直接師承，不裁定日字、完整日主體系起源或算法。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped Lu Shen Zhonghetang received-text carriers (Ming-edition system j27 and Siku j22); 1704 sources/334 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Both attest day-stem emphasis in received text; preserve 日主/主 difference, no original glyph, independent early physical witness, Song-Yuan origin, full algorithm, direct lineage or predictive validity. Return to independently dated early Ziwei mechanics and Song-Yuan day-stem use.
