@@ -110,3 +110,23 @@
 《全集》原葉路徑：實讀[sndmp書目說明](https://sndmp.com/library/quanji)，l8、14、23標明105張影像、東洋文庫Ⅶ-3-157、未轉錄全文；原館[viewer UCI](https://kostma.korea.ac.kr/viewer/viewerDes?uci=RIKS%2BCRMA%2BKSM-WZ.0000.0000-20140423.TOYO_1646)實際開啟失敗。已在根登記EXT-TOYO-BUNKO-ZWDSQJ-VII-3-157與EXT-KOSTMA-TOYO1646-ZIWEI-QUANJI-MANUSCRIPT核對相同物件。105張屬第三方閱讀器說明，不等於105原葉；原先館目100葉、鈔本/寫本保留。未得新目標原葉，不與金陵益軒唐謙梓或連元閣印本合併，不登同一物件新入口。既有EXT-XINYITANG-JIELAN-LIANYUANGE-QUANJI-COLLATION及EXT-GOOGLE-BOOKS-JIELAN-LIANYUANGE-QUANJI-INDEX只證清連元閣本校勘/補配使用，不能代替全集原葉。
 
 **收束**：本輪為既有來源增量考據與查重回執存檔，0新增正式來源、0新增獨立古本、0新傳承邊、0算法變動。全部62 OPEN五P0保留，1709來源336分片、222/222、819/581、core CLOSED。下一工作單元優先獨立《全集》印本或《捷覽》目標葉及宋元日干實際術式；不重複無效原館viewer或累加同源轉錄。第一階段不終驗。
+
+## 6. 《捷覽》受讀互證：斜對、普通對宮與完整星群實例（2026-12-06）
+
+本輪精確基線 HEAD 35cb61eeb033dd62a2afb2cdf581d39e36e9d4cf、tree 48695e284f09523379b7343f06a2f795582d418a。連續性 run 47632593887 success；當次20項 Actions 19 success、clean-training-system 47632593926 in_progress，未作全CI通過聲明。恢復視圖五個非台賬綁定與精確tree相符；storage manifest 7a87036a720398a80c4fb4acebe5ce7ab62ef5c1、全部20分片逐片實讀、Git blob與SHA-256及長度核對，按manifest無損重建4516645字節，邏輯Git SHA 401316cfc71d32611cc91d5fcc0724e8e7cdcbcc、SHA-256 688bb195a4d5ed26a5b0f138d434a9f3057cc9e867b1ad02ff69f60e251d13d6；62 issues、901 history、1077 checkpoints。全部P0 0001/0002/0005/0006/0007保持原狀。
+
+### 受讀與物件範圍
+
+實讀[拾星集《捷覽》卷一](https://tool.shixingji.club/library/ziweidoushujielan) l107–181、241–315，以及卷二 l1028–1037；現代編校電子文本，非1581原葉。根registry已有 EXT-ZIWEI-JIELAN-SHIXINGJI-RECEIVED-RINGS（舊入口 shixingji.club/public/ziweidoushujielan）、EXT-ZIWEI-JIELAN-1581（Tianji）及 EXT-SHANGHAI-LIB-JIELAN-1581（子4051、萬曆九年刻本館目）；復用其身分與證據邊界，不因新URL計入獨立古本。現代頁的導讀有五卷敘述而弁言及既有館目稱四卷，不能用網站章節代替原書卷數，暫不採用導讀斷代/傳承說法。未取得印本目標原葉；同一現代編校鏈、連元閣校語、文誠堂校語均非獨立古本投票。新入口是否已列分片須以精確全庫查重回執確認；本節暫為既有來源延伸候選。
+
+### 機械互證
+
+令子=0，地支順行取模12。卷一 l283–300 提供紫府位置口訣與具體示例。由其例子抽取五個有名錨點：寅→寅、申→申、丑→卯、卯→丑、子→辰；均與 F=(4−Z) mod12 相符。前段口訣稱對宮，緊接示例稱斜對；卷一 l168–174 則明列普通對沖為子午等六對，卷二 l1035 亦將正照解作對宮。故此處紫府斜對不可誤套通常對宮 F=(Z+6) mod12；以具體例子約束歧義，非擅改原字或裁決古作者語義。保持12錨點為受讀公式推演，五個是明示例而非12個原圖逐格。
+
+兩個金四局日期例子：初三紫微丑、天府卯；初八紫微卯、天府丑。按現行補數式 Z=(2+q−1+(-1)^c*c) mod12，q=ceil(d/k)，c=q*k−d，k=4，兩例一致；不因兩例宣稱全150格原表校驗。卷一 l295–300 另直接列寅宮兩組完整逐星示例：紫微組寅、丑、亥、戌、酉、午；天府組寅、卯、辰、巳、午、未、申、子，順序同現行六星/八星組。工具按精確blob 704471632b4d91a0c7a54a9c9e313d220ae5cfd7 的實作常數復算，五個錨點、兩個生日例、十四個位置逐一相符。此為21項有限機械相容控制（部分同一結構重合），不是21個獨立證據。與前節南陽堂受讀相容；不證明兩本直接承襲，也不裁定十八正曜計數。
+
+另保留此受讀所見普通對宮/斜對詞義及卷數表述差異作下一次原葉校勘的候選問題。本輪不擴展庙陷、命主、火鈴等其他規則。優先完成全庫查重、核對已登記《捷覽》具體章節，只有存在新的獨立材料才正式增登；原葉未得則保留待查並轉宋元獨立日干機制。不更新六權威輸入、不增來源、無新傳承邊，TRANSMISSION_IMPACT=NONE；1709來源/336分片、62 OPEN五P0、222/222、819/581、core CLOSED、廣度階段不終驗。
+
+### 待取回精確全庫查重回執
+
+query_id=15ff-r11-jielan-ziwei-tianfu-diagonal-20261206；checkpoint 綁定 TW-CHECKPOINT-15FF-R11-XUDAOZANG-KANRIPO-ADMISSION-20261206，manifest blob 885af75bc4ccc5cd60f3bed9528156800f4ddd54。等待該提交的成功 job 真實回執；未完成不作零命中或新來源准入。
