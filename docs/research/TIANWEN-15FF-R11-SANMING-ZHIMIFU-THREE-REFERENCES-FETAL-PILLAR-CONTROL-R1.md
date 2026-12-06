@@ -96,3 +96,12 @@ NEXT：精确PID/馆号/1968 NCID全库查重；若可获得免费公开图像�
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: six scoped Zhimifu sources (three received-text/modern print carriers, three catalogue records); 1677 sources/326 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Register TW-OPEN-0062 for the two Nayin variants, day/hour mismatch and Qing copy controls; no ancient original glyph, verified lineage, predictive validity or algorithm change.
+
+## 2026-12-06｜既存1939排印本新增印13–14頁直接圖像控制：偏官參照與重數矛盾
+基線 6246fff9fb3d1eb7a111b7fd4b110f7227797d12 / 39c4c69fefbc0f83d4e607c6a6b6918992e4def9；exact continuity 47641171786/job146055678450 success，19/20 success、主CI未完；上一正式a76445981ecda91aeade2ae38138e21bc73d2c73的280項已279 success、主CI未完。精確CI已重建ledger d315d1e48a6e7421649263c64f6c46bd54115eea，4532248字節，五非ledger bindings一致，62 OPEN五P0保持。
+
+復用既有國圖物件[NLC416-06jh007406-18263](https://upload.wikimedia.org/wikipedia/commons/c/c9/NLC416-06jh007406-18263_%E4%B8%89%E5%91%BD%E6%8C%87%E8%BF%B7%E8%B3%A6_%E7%AC%AC1%E5%8D%B7.pdf)，此次實際目驗零基17、18（印13、14），不同於本專題既有零基0/3/4/5/21–25/29/39。不是新物理物件，亦未自行取得完整PDF字節雜湊。印13頁偏官注明甲人以辛為官、庚為偏官，且有一位/重遇變官為鬼的限制。下接格例圖像實見甲子年（金）、庚午月（土）、庚午日（土）、庚辰時（金）、辛酉胎（木）。PDF抽取曾將庚午月標水、夾禄識灰禄，圖像直接排除該局部OCR讀數；不將印本之字形裁決延伸至宋本。印14續拱庫拱印、八敗、陽刃；可見八敗以水土長生申、卯死位為例，陽刃訓祿前一位，並及流年與大運。待另做具體規則核讀，不默改現行產品。
+
+實際JS逐一校驗五組六十甲子合法、納音金土土金木與圖像一致，甲年寅起丙推午至庚、庚日子起丙推辰至庚、月庚午加干1支3得辛酉胎，均合。作年干甲基準：三個庚皆偏官、胎辛正官；日干庚基準：年甲偏財、月時庚比肩、胎辛劫財，柱面無丙偏官/丁正官。不聲稱日干系統連藏干亦無官（午藏丁）；本測試明確限定透干及題下注例。同一命例的年干與日干模型可區分，偏官名目支持年干參照；三庚重數與注言只可一位表面衝突，未證如何計入月日時或胎元，不能擅自設權重或把例名當作真實人物效驗。兩個庚午是否另有重柱計數約定保留未決。四庫輯本[SK1606正文](https://www.shidianguji.com/book/SK1606/chapter/1kghpl439ynfo)僅有賦句，提要稱大抵子平但不認岳珂確撰、反對單據月建胎元；不能把1939注例移給四庫輯本或宋作者。維基文庫全覽後接星命總括，分篇邊界須嚴守，後書星經等不能誤歸指迷賦。
+
+結論：同物件新增2頁原影控制、1個可區分透干參照的例，非新增來源、獨立古本、直接傳承或預測有效性。1713/337、222/222、819/581、62 OPEN五P0、core CLOSED，TRANSMISSION_IMPACT=NONE。NEXT: 對同題原刻與四庫所據版本保持分離，優先不同年代/獨立原葉、或新增可區分日干/年干案例；不重做已有頁。
