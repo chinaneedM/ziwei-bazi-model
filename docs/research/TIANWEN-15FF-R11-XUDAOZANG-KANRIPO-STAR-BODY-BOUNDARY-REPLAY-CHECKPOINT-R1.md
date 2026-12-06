@@ -97,3 +97,7 @@
 兩個命中已核：14I分片f8c877975061c4c1519a2e13426931a842e65daf為同一NLC原頁物件，完整復用。XINGSHI-YINYUAN分片d530ab14fc5ac3bf7e2919d682aa514498c48e53的「天杖」位於頂層transmission_impact.remaining_questions，而非sources條目；指向既有小說與道藏不同天杖星群的未決研究，不是Kanripo數位載體重複。已復讀小說專題8049b4be86c7ad1466b47afc73ce236ad9869be6：男命10/12、女命條件8/8年支星同位，杖群分歧、紫庫互換、陰陽異文仍未決。道藏寅年安紫、正月起杖與小說兩例復算已做；本次不重計18/20為新發現。小說專題已引識典DZ1485_4，該引用非此次新Git固定文本，保留相依性、不作獨立古代見證。
 
 本輪重新經GitHub讀取兩固定文件，SHA分別e2163ff8dd9d6b722c46fe8b8e63dc3df122590b及9f8b1250860d626e609a33b3b151f38ef255f6e4。精確從「凶十八星於十二宫歌」至「論大小限」前截取，剝除pb/md頁標、¶○、空白（不作字形映射或異文訂正），兩段各485 Unicode codepoints，逐字符完全相同。故採一條共享電子底層來源，兩個固定Git版本作其子載體，不登兩個獨立古本。原葉及1445題記年代邊界完全沿用14I；既有15AM/AT/AU機械對照不重做。安身六日12例是同一文本條件復算，非古書12獨立命例。印/申、虛實/虛貴、王及陰陽反置、十八/十九星計數仍OPEN；不把古書疑點輸入現行十四主星或換日機制。只準備一條RECEIVED_TEXT_VERIFIED，待預檢，尚未增加正式數量。NEXT回歸獨立早期物件，不繼續累加同源轉錄。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one dependent Kanripo KR5h0055 received-text record with two pinned HFL/ZTDZ revisions; 1709 sources/336 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Target 485 normalized characters identical; reuse 14I original image controls, preserve glyph/polarity ambiguity and conditional six body-palace boundaries, no independent ancient witness, lineage or algorithm change.
