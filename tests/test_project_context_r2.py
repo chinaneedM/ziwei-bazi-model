@@ -32,6 +32,26 @@ class ContextR2Tests(unittest.TestCase):
                     monolithic.assert_called_once_with(ROOT, {"case": "fixture"})
                     sharded.assert_not_called()
 
+    def test_post_admission_registry_request_rebinds_checkpoint_and_manifest(self):
+        preparer = runpy.run_path(str(ROOT / "scripts/prepare-tianwen-r11-bounded-source-admission.py"))
+        repin = preparer["repin_query_request"]
+        request = {
+            "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+            "query_id": "before-admission",
+            "checkpoint_id": "TW-CHECKPOINT-OLD",
+            "manifest_blob_sha": "a" * 40,
+            "terms": ["NLC416-06jh006350-1153", "1146498"],
+            "limit": 20,
+        }
+        raw = (json.dumps(request, ensure_ascii=False, indent=2) + "\\n").encode("utf-8")
+        checkpoint = "TW-CHECKPOINT-15FF-R11-BEIPING-REPORT-20261206"
+        updated = json.loads(repin(raw, checkpoint, "b" * 40))
+        self.assertEqual(updated["query_id"], "15ff-r11-beiping-report-20261206-post-admission")
+        self.assertEqual(updated["checkpoint_id"], checkpoint)
+        self.assertEqual(updated["manifest_blob_sha"], "b" * 40)
+        self.assertEqual(updated["terms"], request["terms"])
+        self.assertEqual(updated["limit"], request["limit"])
+
     def test_consumed_state_writers_remain_read_only(self):
         retired = (
             "sync-batch12at-state-once.yml",

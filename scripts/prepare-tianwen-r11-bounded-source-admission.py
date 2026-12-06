@@ -35,6 +35,23 @@ def load_case(case):
     need("new_issue" not in sp or case in ("fivebureau","zhimifu"), "only fixed scoped risk registrations are authorized")
     return sp
 
+def repin_query_request(raw, checkpoint, manifest_sha):
+    """Carry the registry request forward with the exact prepared checkpoint."""
+    q=json.loads(raw)
+    need(set(q)=={"schema","query_id","checkpoint_id","manifest_blob_sha","terms","limit"}
+         and q["schema"]=="TIANWEN-REGISTRY-QUERY-REQUEST-R2"
+         and isinstance(q["terms"],list) and type(q["limit"]) is int,
+         "registry query request schema")
+    need(re.fullmatch(r"TW-CHECKPOINT-15FF-R11-[A-Z0-9-]+",checkpoint),
+         "registry query checkpoint")
+    need(re.fullmatch(r"[0-9a-f]{40}",manifest_sha), "registry query manifest pin")
+    q["query_id"]=checkpoint.replace("TW-CHECKPOINT-","").lower()+"-post-admission"
+    q["checkpoint_id"]=checkpoint
+    q["manifest_blob_sha"]=manifest_sha
+    need(len(q["query_id"])<=120, "registry query id budget")
+    return (json.dumps(q,ensure_ascii=False,indent=2)+"\\n").encode("utf-8")
+
+
 def prepare(root, sp):
     helper=runpy.run_path(str(root/"scripts/prepare-tianwen-r11-case-risk.py"))
     encode=helper["encode"]
@@ -106,11 +123,7 @@ def prepare(root, sp):
     repl={paths[k]:encode(data[k],compact=k=="ledger") for k in ("state","ledger","manifest")}
     bindings={p:blob(repl.get(p,raw[p])) for p in paths.values()}
     repl[ctx["VIEW"]]=ctx["encode"](ctx["project"](data,bindings))
-    post_q=json.loads((root/QUERY).read_bytes())
-    post_q["query_id"]=sp["checkpoint"].replace("TW-CHECKPOINT-","").lower()+"-post-admission"
-    post_q["checkpoint_id"]=sp["checkpoint"]
-    post_q["manifest_blob_sha"]=bindings[paths["manifest"]]
-    repl[QUERY]=encode(post_q)
+    repl[QUERY]=repin_query_request((root/QUERY).read_bytes(),sp["checkpoint"],bindings[paths["manifest"]])
     repl[doc]=(root/doc).read_bytes()+("\n## 正式有限准入\n\n"+focus+"\n").encode()
     need(set(repl)=={paths["state"],paths["ledger"],paths["manifest"],ctx["VIEW"],QUERY,doc} and len(repl)==6 and all(len(v)<=5000000 for v in repl.values()),"bounded output")
     return repl
