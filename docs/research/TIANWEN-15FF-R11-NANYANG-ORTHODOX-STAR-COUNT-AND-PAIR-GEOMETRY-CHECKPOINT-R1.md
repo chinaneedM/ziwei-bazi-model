@@ -130,3 +130,60 @@
 ### 待取回精確全庫查重回執
 
 query_id=15ff-r11-jielan-ziwei-tianfu-diagonal-20261206；checkpoint 綁定 TW-CHECKPOINT-15FF-R11-XUDAOZANG-KANRIPO-ADMISSION-20261206，manifest blob 885af75bc4ccc5cd60f3bed9528156800f4ddd54。等待該提交的成功 job 真實回執；未完成不作零命中或新來源准入。
+
+## 7. 精確全庫回執及《捷覽》現代編校層防混淆（2026-12-06）
+
+基線 HEAD 929c4dc39e2d20b6f3e59b36656f6e767b704c96、tree 44723be016a3dda9d2acfde796bc48c84df53fe3；20/20 Actions success（現場按head_sha核對），continuity run47633716105/job146031875137 success。實際日志SHARDED bootstrap PASS、邏輯ledger blob 401316cfc71d32611cc91d5fcc0724e8e7cdcbcc/4516645 bytes；63風險及25 R2測試執行，與本會話已完成的同綁定原字節重建相符。源數1709/336分片，五P0和62 OPEN不變。實際全庫回執如下：
+
+```json
+{
+  "query_id": "15ff-r11-jielan-ziwei-tianfu-diagonal-20261206",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XUDAOZANG-KANRIPO-ADMISSION-20261206",
+  "request_blob_sha": "fa91fbdfaba29feb59cde03790196457e5e71cef",
+  "registry_manifest_blob_sha": "885af75bc4ccc5cd60f3bed9528156800f4ddd54",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 337,
+  "records": 1709,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "tool.shixingji.club/library/ziweidoushujielan": 0,
+    "shixingji.club/public/ziweidoushujielan": 1,
+    "ziwei-jielan": 1,
+    "l611spx62774srpb": 1,
+    "子4051": 1,
+    "安紫微天府訣": 0,
+    "安紫微天府诀": 0,
+    "安紫府圖": 0,
+    "安紫府图": 0,
+    "斜對互安": 0,
+    "斜对互安": 0,
+    "局定生日逆布紫": 0,
+    "子宮安紫": 0,
+    "子宫安紫": 0,
+    "布南北二斗諸星訣": 0,
+    "布南北二斗诸星诀": 0
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "shixingji.club/public/ziweidoushujielan",
+        "ziwei-jielan",
+        "l611spx62774srpb",
+        "子4051"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+命中根登記的既有拾星集、Tianji及上圖子4051身份；新入口字面零命中不等於新來源。重新實讀兩入口，[舊入口](https://shixingji.club/public/ziweidoushujielan) l279–296 與[新入口](https://tool.shixingji.club/library/ziweidoushujielan) l283–300，同一安紫微天府、安紫府圖、布南北二斗諸星三段均具相同金四局初三/初八、斜對、寅申同宮及十四星位置例；可復用 EXT-ZIWEI-JIELAN-SHIXINGJI-RECEIVED-RINGS，保留21項相容結論，不稱逐字全文同一或兩個物理見證。
+
+### 編校分層的額外實證
+
+重新核讀舊入口 l41–76 的弁言和簽跋，以及[心一堂官方出版說明](https://publish.sunyata.hk/product/972.html) l64–87、89–96。官方商品ISBN9789888317127、2016，上冊影印與下冊點校明確不同；復用既有EXT-XINYITANG-JIELAN-LIANYUANGE-QUANJI-COLLATION、EXT-XINYITANG-ZWDSQS-WENCHENGTANG-COLLATION（原source id）及拾星集來源，不另計。編校者自述初稿綜合《捷覽》《全書》《全集》，並以現代電腦盤替代命盤；後續2015整理以文誠堂和連元閣本參校，稱保留原文並標明異文，2025再修訂。尾部缺頁據連元閣本補入，異體字規範化、標點為現代整理；現代排印內容不能一律視作萬曆九年原文。校記第九項特別列舉《太微賦并注解》《談星要論》《撮要六問斷》《百字千金訣》為原書未有、由另兩書補入的內容。四項在本次檢索只定位至校記聲明，未逐項確定實際補入段落、其具體底本或原刊全書缺失；不把校記擴大為原葉負證。這四項不能僅因見於名為《捷覽》的現代整理本便直接取得1581年見證等級。網站導讀稱五卷，而弁言、簽跋和既有上圖書目為四卷，仍依館目保留四卷物件身份，五卷數僅為電子分段/導讀，具體分卷及補配關係未裁。簽跋對陳希夷署名、羅序的疑議僅記為後出受讀意見，不反推具體作者或成立時代。
+
+本輪形成可復核的編校證據防火牆：明刊實物/影印原頁、整理者聲明、點校正文、跨書補配和現代命盤須分級；具體早期機械規則以原葉為升級門檻，不憑出版者的先後斷言建立直接傳承。前節安星受讀相容仍有效，無新增原葉、無正式新來源或傳承邊，不動Matrix、圖譜、算法、台賬狀態與權威版本。查重候選已收束為既有來源增量核讀。NEXT 暫停同源網站擴展，回到宋元獨立日干實際術式及早期紫微獨立原頁；五P0與所有未決保留，廣度階段不終驗。TRANSMISSION_IMPACT=NONE。
