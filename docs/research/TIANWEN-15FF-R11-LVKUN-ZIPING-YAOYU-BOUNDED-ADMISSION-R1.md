@@ -10,3 +10,7 @@
 
 ## 准入界限
 仅拟增两条 RECEIVED_TEXT_VERIFIED 段落级证据，独立物理古本增量0，图谱新边0，运行规则变更0，不关风险，不终验。下一步完成限定事务后回归独立早期紫微实际安星及宋元日干参照机制，不继续扩大吕坤外围书目。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped Lv Kun same-carrier received passages; 1736 sources/342 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve 1587 narrated occupational teaching versus edition/preface dates, same-author dependence, no original glyph, direct lineage, algorithm change or prediction validation; return to early Ziwei and Song-Yuan day-stem mechanisms.
