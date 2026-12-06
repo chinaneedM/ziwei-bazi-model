@@ -24,3 +24,7 @@
 ## 3. NEXT
 
 先完成同一準備器精確sharded preflight、核實受限delta與遠端發布；其後優先查現有NLC嘉靖30年及其他明刊本卷16，定位奎章閣木本卷七原葉，並分開圖譜編纂證詞與篇章同文。停止將相同候選反覆登記。排盤核心不重開。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six scoped Pojun and Joseon Tongshu records (five received-text passage/event/compilation records, one first-party holding catalogue); 1721 sources/339 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse known Ming vol1 and Korean sources; no original glyph, independent ancient copy increment, direct passage lineage, natal algorithm or predictive validity.
