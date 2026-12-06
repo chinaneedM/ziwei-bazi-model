@@ -197,6 +197,20 @@ def preflight_sharded(root, sp, case="catalogwenshan"):
     target.unlink()
     need(not git("status","--porcelain"), "candidate checkout not clean after projection removal")
 
+def dispatch_current_preflight(root, sp, case):
+    """Select the pinned checkout layout, not a growing case-name allowlist."""
+    ctx = runpy.run_path(str(root / "scripts/project-context-r2.py"))
+    head = ctx["git"](root, "rev-parse", "HEAD").decode("ascii").strip()
+    tree = ctx["commit_tree"](root, head)
+    mode = ctx["ledger_storage_mode"](root, tree)
+    if mode == "SHARDED":
+        preflight_sharded(root, sp, case)
+    elif mode == "MONOLITHIC":
+        preflight(root, sp)
+    else:
+        raise ValueError("unknown ledger storage mode")
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan","liuyubaicheng","wudaitimekeeping","wenxiangfeng","xiaoyunnanjing","jiurilu","taipingqinghua","zipingyishu","fivebureau","liqin","zhimifu","zhidaolu","luwengui","tongshuwucheng","zhangxuancao","tongxuangaogu","wuzazu"))
@@ -211,10 +225,7 @@ def main():
         print("TIANWEN_R11_BOUNDED_HISTORICAL_EQUIVALENCE="+json.dumps({"case":a.case,"status":"PASS","blobs":actual},separators=(",",":")))
     else:
         need("expected_blobs" not in sp,"consumed historical case")
-        if a.case in ("catalogwenshan", "liuyubaicheng", "wudaitimekeeping", "wenxiangfeng", "xiaoyunnanjing", "jiurilu", "taipingqinghua", "zipingyishu", "fivebureau", "liqin", "zhimifu", "zhidaolu", "luwengui", "tongshuwucheng","zhangxuancao","tongxuangaogu"):
-            preflight_sharded(ROOT,sp,a.case)
-        else:
-            preflight(ROOT,sp)
+        dispatch_current_preflight(ROOT, sp, a.case)
 
 if __name__=="__main__":
     main()

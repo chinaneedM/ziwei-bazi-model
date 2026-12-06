@@ -8,6 +8,30 @@ ROOT = Path(__file__).resolve().parents[1]
 mod = runpy.run_path(str(ROOT / "scripts/project-context-r2.py"))
 
 class ContextR2Tests(unittest.TestCase):
+    def test_current_preflight_dispatch_uses_pinned_layout_not_case_name(self):
+        from unittest.mock import Mock, patch
+        preparer = runpy.run_path(str(ROOT / "scripts/prepare-tianwen-r11-bounded-source-admission.py"))
+        dispatch = preparer["dispatch_current_preflight"]
+        head = "a" * 40
+        tree = "b" * 40
+        for mode, expected in (("SHARDED", "preflight_sharded"), ("MONOLITHIC", "preflight")):
+            with self.subTest(mode=mode):
+                ctx = {"git": Mock(return_value=(head + "\n").encode()),
+                       "commit_tree": Mock(return_value=tree),
+                       "ledger_storage_mode": Mock(return_value=mode)}
+                sharded, monolithic = Mock(), Mock()
+                with patch.dict(dispatch.__globals__, {"preflight_sharded": sharded, "preflight": monolithic}), patch("runpy.run_path", return_value=ctx):
+                    dispatch(ROOT, {"case": "fixture"}, "future_case_not_in_allowlist")
+                ctx["git"].assert_called_once_with(ROOT, "rev-parse", "HEAD")
+                ctx["commit_tree"].assert_called_once_with(ROOT, head)
+                ctx["ledger_storage_mode"].assert_called_once_with(ROOT, tree)
+                if expected == "preflight_sharded":
+                    sharded.assert_called_once_with(ROOT, {"case": "fixture"}, "future_case_not_in_allowlist")
+                    monolithic.assert_not_called()
+                else:
+                    monolithic.assert_called_once_with(ROOT, {"case": "fixture"})
+                    sharded.assert_not_called()
+
     def test_consumed_state_writers_remain_read_only(self):
         retired = (
             "sync-batch12at-state-once.yml",
