@@ -4316,6 +4316,87 @@
         "RECEIVED_TEXT_VERIFIED",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "xudaozang_kanripo": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "1ab0250b5226cf79926e47cac4ce2fcd9ff275cc",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "397efdef5f2bf47dd7764dd8eec3395dc240774c",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9ad610cbfbc94478d90a65e9399dd3cb5f8d30c9",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-SOURCE-SHARD-R1.json",
+      "shard_sha": "4b0a6d105957646a8bebae51f72db4c78dfb58f8",
+      "doc": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-STAR-BODY-BOUNDARY-REPLAY-CHECKPOINT-R1.md",
+      "doc_sha": "7d8c1c0ce1166d77b19c14f226fb1691ef7f17dc",
+      "query_sha": "1e918e7f9e02c2d5bdb724d7736117a1417064cc",
+      "receipt": {
+        "query_id": "15ff-r11-xudaozang-kanripo-body-boundaries-20261206",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SHUDI-YAOXIANG-ADMISSION-20261206",
+        "request_blob_sha": "1e918e7f9e02c2d5bdb724d7736117a1417064cc",
+        "registry_manifest_blob_sha": "9ad610cbfbc94478d90a65e9399dd3cb5f8d30c9",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 336,
+        "records": 1708,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "139580": 1,
+          "KR5h0055": 0,
+          "DZ1485": 0,
+          "adffd19e552c397cdb5484f91e61c4c0141d5ea2": 0,
+          "32e49d4c1cad591f963749d4ea089167e6270f90": 0,
+          "e2163ff8dd9d6b722c46fe8b8e63dc3df122590b": 0,
+          "9f8b1250860d626e609a33b3b151f38ef255f6e4": 0,
+          "360494a": 0,
+          "360494b": 0,
+          "午時不過宫": 0,
+          "午時不過宮": 0,
+          "午时不过宫": 0,
+          "兩日半五日二宫": 0,
+          "兩日之半行一宫": 0,
+          "两日半": 0,
+          "印時": 0,
+          "甲丙戊庚王屬隂": 0,
+          "天杖": 1,
+          "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS": 1,
+          "02608": 1
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+            "blob_sha": "f8c877975061c4c1519a2e13426931a842e65daf",
+            "terms": [
+              "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS",
+              "02608",
+              "139580"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-XINGSHI-YINYUAN-EDITION-SOURCE-SHARD-R1.json",
+            "blob_sha": "d530ab14fc5ac3bf7e2919d682aa514498c48e53",
+            "terms": [
+              "天杖"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1645.0",
+      "old_manifest_version": "1.315.0",
+      "old_sources": 1708,
+      "old_shards": 335,
+      "open_issues": 62,
+      "version": "1.1646.0",
+      "manifest_version": "1.316.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-XUDAOZANG-KANRIPO-ADMISSION-20261206",
+      "date": "2026-12-06",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one dependent Kanripo KR5h0055 received-text record with two pinned HFL/ZTDZ revisions; 1709 sources/336 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Target 485 normalized characters identical; reuse 14I original image controls, preserve glyph/polarity ambiguity and conditional six body-palace boundaries, no independent ancient witness, lineage or algorithm change.",
+      "manifest_key": "additional_research_evidence_15ff_r11_xudaozang_kanripo",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }

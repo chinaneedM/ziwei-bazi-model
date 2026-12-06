@@ -1,0 +1,30 @@
+{
+  "schema": "TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-SOURCE-SHARD-R1",
+  "sources": [
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ",
+      "title": "Kanripo KR5h0055《紫微鬥數》共享電子底層HFL/ZTDZ固定安星段",
+      "provider": "Kanripo / GitHub public repository",
+      "url": "https://github.com/kanripo/KR5h0055/blob/adffd19e552c397cdb5484f91e61c4c0141d5ea2/KR5h0055_000.txt",
+      "historical_period": "2015 electronic received-text edition of Daozang; historical physical copy date unbound",
+      "source_role": "PINNED_DEPENDENT_ELECTRONIC_TEXT_AND_BOUNDED_MECHANICAL_REPLAY",
+      "quality_notes": "HFL 000-012b–014b and ZTDZ SJB360494a/b share BASEEDITION HFL; stripped only page markers, paragraph markers and whitespace, both target sections exactly 485 identical Unicode codepoints. Count one source with two digital revision identities, not two ancient witnesses. Reuse 14I direct page evidence, preserve 印/申, 虛實/虛貴, 王/polarity and body-boundary conditional replays; no glyph authority, independent copy vote, lineage or modern algorithm change.",
+      "physical_glyph_authority": false,
+      "access_date": "2026-12-06",
+      "evidence": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-STAR-BODY-BOUNDARY-REPLAY-CHECKPOINT-R1.md",
+      "verification_status": "RECEIVED_TEXT_VERIFIED",
+      "digital_variants": [
+        {
+          "branch": "HFL",
+          "commit": "adffd19e552c397cdb5484f91e61c4c0141d5ea2",
+          "blob": "e2163ff8dd9d6b722c46fe8b8e63dc3df122590b"
+        },
+        {
+          "branch": "ZTDZ",
+          "commit": "32e49d4c1cad591f963749d4ea089167e6270f90",
+          "blob": "9f8b1250860d626e609a33b3b151f38ef255f6e4"
+        }
+      ]
+    }
+  ]
+}

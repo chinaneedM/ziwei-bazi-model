@@ -34,3 +34,66 @@
 ## 4. 範圍及續接
 
 既有14I明刊證據與此次同文重讀可支持「按年起紫、按月起杖、分別求命身」的技術結構；不能推出它是現行十四主星法的直接祖本、同一術式或借自某個外來占星體系。14I物件及原頁引用完全復用；僅對兩個Git固定電子文本、索引及相關詞發起精確查重，20詞請求 `15ff-r11-xudaozang-kanripo-body-boundaries-20261206` 綁定 9ad610cbfbc94478d90a65e9399dd3cb5f8d30c9、現有checkpoint TW-CHECKPOINT-15FF-R11-SHUDI-YAOXIANG-ADMISSION-20261206。未得實際結果前不主張新來源或零重複。保留62 OPEN五P0，尤其0006換日候選不因身宮日界而裁決；無圖譜邊、無排盤核心變更、無正式來源增量，transmission_impact=NONE，第一階段未終驗。NEXT：核對既有全書/全集及照膽經獨立物件的可定位安星術式；優先新原頁/獨立早期證人，不繼續疊加同源現代轉錄。
+
+## 5. 實際查重、電子依存性控制及有限准入（2026-12-06）
+
+精確HEAD c0308276c351010d1f6813454c7c3cd03e263dba，連續性run47630379374/job146021310496 success；63風險測試及25 R2測試執行完成；20項Actions中19 success、主CI in_progress。實際回執：
+
+```json
+{
+  "query_id": "15ff-r11-xudaozang-kanripo-body-boundaries-20261206",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SHUDI-YAOXIANG-ADMISSION-20261206",
+  "request_blob_sha": "1e918e7f9e02c2d5bdb724d7736117a1417064cc",
+  "registry_manifest_blob_sha": "9ad610cbfbc94478d90a65e9399dd3cb5f8d30c9",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 336,
+  "records": 1708,
+  "matching_files": 2,
+  "per_term_matching_files": {
+    "139580": 1,
+    "KR5h0055": 0,
+    "DZ1485": 0,
+    "adffd19e552c397cdb5484f91e61c4c0141d5ea2": 0,
+    "32e49d4c1cad591f963749d4ea089167e6270f90": 0,
+    "e2163ff8dd9d6b722c46fe8b8e63dc3df122590b": 0,
+    "9f8b1250860d626e609a33b3b151f38ef255f6e4": 0,
+    "360494a": 0,
+    "360494b": 0,
+    "午時不過宫": 0,
+    "午時不過宮": 0,
+    "午时不过宫": 0,
+    "兩日半五日二宫": 0,
+    "兩日之半行一宫": 0,
+    "两日半": 0,
+    "印時": 0,
+    "甲丙戊庚王屬隂": 0,
+    "天杖": 1,
+    "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS": 1,
+    "02608": 1
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+      "blob_sha": "f8c877975061c4c1519a2e13426931a842e65daf",
+      "terms": [
+        "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS",
+        "02608",
+        "139580"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-XINGSHI-YINYUAN-EDITION-SOURCE-SHARD-R1.json",
+      "blob_sha": "d530ab14fc5ac3bf7e2919d682aa514498c48e53",
+      "terms": [
+        "天杖"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+兩個命中已核：14I分片f8c877975061c4c1519a2e13426931a842e65daf為同一NLC原頁物件，完整復用。XINGSHI-YINYUAN分片d530ab14fc5ac3bf7e2919d682aa514498c48e53的「天杖」位於頂層transmission_impact.remaining_questions，而非sources條目；指向既有小說與道藏不同天杖星群的未決研究，不是Kanripo數位載體重複。已復讀小說專題8049b4be86c7ad1466b47afc73ce236ad9869be6：男命10/12、女命條件8/8年支星同位，杖群分歧、紫庫互換、陰陽異文仍未決。道藏寅年安紫、正月起杖與小說兩例復算已做；本次不重計18/20為新發現。小說專題已引識典DZ1485_4，該引用非此次新Git固定文本，保留相依性、不作獨立古代見證。
+
+本輪重新經GitHub讀取兩固定文件，SHA分別e2163ff8dd9d6b722c46fe8b8e63dc3df122590b及9f8b1250860d626e609a33b3b151f38ef255f6e4。精確從「凶十八星於十二宫歌」至「論大小限」前截取，剝除pb/md頁標、¶○、空白（不作字形映射或異文訂正），兩段各485 Unicode codepoints，逐字符完全相同。故採一條共享電子底層來源，兩個固定Git版本作其子載體，不登兩個獨立古本。原葉及1445題記年代邊界完全沿用14I；既有15AM/AT/AU機械對照不重做。安身六日12例是同一文本條件復算，非古書12獨立命例。印/申、虛實/虛貴、王及陰陽反置、十八/十九星計數仍OPEN；不把古書疑點輸入現行十四主星或換日機制。只準備一條RECEIVED_TEXT_VERIFIED，待預檢，尚未增加正式數量。NEXT回歸獨立早期物件，不繼續累加同源轉錄。
