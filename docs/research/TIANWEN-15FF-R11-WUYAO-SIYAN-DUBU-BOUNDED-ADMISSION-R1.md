@@ -12,3 +12,7 @@
 
 ## 事务范围
 三条 RECEIVED_TEXT_VERIFIED 段落/目录级证据；独立古本增量0、原字裁决0、图谱新边0、不关风险、算法不变。下一步预检并原子发布，保留待取原书及早期原叶；其后回归宋元独立实际术式与早期紫微安星，不无限扩展现代镜像。不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Wuyao catalogue and Siyan Dubu received controls; 1739 sources/343 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Catalogue reports five elements not stars; distinct year-root, day wealth-officer and month-command scope, preserve variants; no independent ancient copy, direct textual lineage, original glyph, algorithm change or prediction validation. Resume independent early Ziwei and Song-Yuan mechanisms.
