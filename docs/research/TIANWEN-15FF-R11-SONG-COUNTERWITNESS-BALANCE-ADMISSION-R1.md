@@ -16,3 +16,7 @@
 ## 3. 研究方向與邊界
 
 本輪對宋元日干為主、子平序跋及同時代外部文集作進一步搜索；返回主要為已研究《淵海子平》《三命通會》後出傳文、四庫總目1307/1326《子平三命淵源注》書目報告等。復用既有13ZX及李欽專題，不認明代追述為宋代同時期術式，不聲稱已發現獨立新技術證據。本批只登兩個不同宋作者的受讀外證，避免繼續堆積思想外围。預計1715來源338片，不改六權威、圖譜、算法或風險直至正式原子發布。下一步轉獨立早期紫微星群／可復算宋元實際命例。TRANSMISSION_IMPACT=NONE，不終驗。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped Song received-text external witnesses on natal/astral critique and five-element balance; 1715 sources/338 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Wang Ling ethical critique and Chen Wenwei practitioner testimony without precise composition date, ancient glyph, day-stem method, direct lineage, algorithm or prediction change.
