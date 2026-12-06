@@ -4397,6 +4397,71 @@
       "grades": [
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "songyuan_korean": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "e2d7d01b04952966b088d17093746f7f00c08ddd",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "401316cfc71d32611cc91d5fcc0724e8e7cdcbcc",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "885af75bc4ccc5cd60f3bed9528156800f4ddd54",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-SONGYUAN-KOREAN-SOURCE-SHARD-R1.json",
+      "shard_sha": "6c2d58323c461836ca405b14b574d6783a2bfb3a",
+      "doc": "docs/research/TIANWEN-15FF-R11-SONGYUAN-KOREAN-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "9b860ac4df2c0f7fca9b84ddc2fa3ddc08d5570d",
+      "query_sha": "580903010aa016403173072d800b5333c303a7b3",
+      "receipt": {
+        "query_id": "15ff-r11-wu-lai-fanwei-eleven-luminaries-20261206",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XUDAOZANG-KANRIPO-ADMISSION-20261206",
+        "request_blob_sha": "580903010aa016403173072d800b5333c303a7b3",
+        "registry_manifest_blob_sha": "885af75bc4ccc5cd60f3bed9528156800f4ddd54",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 337,
+        "records": 1709,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "674028": 0,
+          "王氏範圍要訣後序": 0,
+          "王氏范围要诀后序": 0,
+          "王氏𫈣圍要訣後序": 0,
+          "吳萊": 0,
+          "吴莱": 0,
+          "淵頴集": 0,
+          "淵穎集": 0,
+          "渊颖集": 0,
+          "HY0857": 0,
+          "1krd64gn4rqr6": 0,
+          "KR4d0501": 0,
+          "SBCK248": 0,
+          "李弼乾": 0,
+          "千百十零": 0,
+          "千百餘零": 0,
+          "都利蓋都頼": 0,
+          "都利蓋都賴": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1646.0",
+      "old_manifest_version": "1.316.0",
+      "old_sources": 1709,
+      "old_shards": 336,
+      "open_issues": 62,
+      "version": "1.1647.0",
+      "manifest_version": "1.317.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-SONGYUAN-KOREAN-ADMISSION-20261206",
+      "date": "2026-12-06",
+      "focus": "13CU CURRENT ACTION 15FF-R11: four scoped Song-Yuan received-text and modern Korean bibliographic records; 1713 sources/337 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Wu Dexian transmission claim versus proof, Wu Lai eleven/twelve variants and retrospective four time fields, 2005/2014 bibliography only, no ancient glyph, direct lineage, algorithm or prediction change.",
+      "manifest_key": "additional_research_evidence_15ff_r11_songyuan_korean",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
