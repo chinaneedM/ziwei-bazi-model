@@ -85,3 +85,7 @@ NDL1146498數位影印本的全文提取層l196–198也列本年度所收明抄
 ## 七、有限准入建議
 
 查重已確認兩個報告數位載體的精確檔案識別碼未在正式來源庫登記。建議僅登記兩條「受讀文本」來源：NLC416第十頁直接影像受讀；NDL1146498全文OCR載體受讀。兩者均 `physical_glyph_authority=false`，不宣稱獨立古代文本投票、原字SHA綁定、同一物理本或相同印次。徐氏目錄CText OCR仍只作目標頁導航，不在本次擴增來源；紅雨樓NLC892第二冊第43、47頁仍待可核驗頁級圖像。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two distinct 1929 report digital carriers (NLC416 printed p10 direct image and NDL1146498 OCR-only); 1702 sources/333 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. NLC416 image reads 寶文堂; NDL OCR reads 簽文堂, not glyph adjudication. Possible relation to the already registered 1929 NLC monthly 晁氏寶文堂書目 remains unproven; no graph edge or technique/lineage claim.
