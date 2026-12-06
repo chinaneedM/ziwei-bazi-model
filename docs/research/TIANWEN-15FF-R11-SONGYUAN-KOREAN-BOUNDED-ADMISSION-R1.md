@@ -20,3 +20,7 @@
 ## 3. 准入與驗收邊界
 
 候選四條：2 RECEIVED_TEXT_VERIFIED、2 BIBLIOGRAPHIC_METADATA_ONLY；全部physical_glyph_authority=false。不納未驗原葉、OCR異文為確定字、未驗全文、預測效驗或直接傳承；不新增圖譜邊、不改排盤。沿用既有只讀分片預檢：在隔離checkout重建邏輯ledger、準備新state/manifest/view/query/doc及物理分片，以現有門禁實測，保存payload和blob回執，尚未正式准入。預期1713來源/337片、62 OPEN五P0、222/222、819/581、core CLOSED。未決原葉、古本身份、日干機制與南印度傳承保留；先清理積壓，不無限追加候選。TRANSMISSION_IMPACT=NONE，不終驗。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Song-Yuan received-text and modern Korean bibliographic records; 1713 sources/337 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Wu Dexian transmission claim versus proof, Wu Lai eleven/twelve variants and retrospective four time fields, 2005/2014 bibliography only, no ancient glyph, direct lineage, algorithm or prediction change.
