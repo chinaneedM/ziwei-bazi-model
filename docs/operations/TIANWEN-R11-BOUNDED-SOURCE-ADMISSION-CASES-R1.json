@@ -4085,6 +4085,79 @@
         "RECEIVED_TEXT_VERIFIED",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "beiping_report": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "842ef69ef7c969f3a8a9c026ea4f326c154bed66",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "f097bf7a85be2c1057b4b138ed5f6e168c0bdc8d",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "4a8f1d78540135a82bbee3ed7c712c7fcd8629f0",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "5919e1b6bbc3c4b150507c41a13ccc9e13d20f17",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-BEIPING-REPORT-SOURCE-SHARD-R1.json",
+      "shard_sha": "a584a3e44b4242b6070b585712e24a525115465b",
+      "doc": "docs/research/TIANWEN-15FF-R11-BEITAI-NLC416-REPORT-P10-AND-XUSHI-CATALOGUE-QUERY-CHECKPOINT-R1.md",
+      "doc_sha": "625bbbcc0e3921ff5b94789e05d4e730997e1db3",
+      "query_sha": "324ae4737630a0e73be7cd25f32b5364283380f1",
+      "receipt": {
+        "query_id": "15FF-R11-beihai-nlc416-xushi-catalogue-20261206",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-WUZAZU-ADMISSION-20261206",
+        "request_blob_sha": "324ae4737630a0e73be7cd25f32b5364283380f1",
+        "registry_manifest_blob_sha": "4a8f1d78540135a82bbee3ed7c712c7fcd8629f0",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 333,
+        "records": 1700,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "93809": 0,
+          "107264": 0,
+          "170570": 0,
+          "1146498": 0,
+          "NLC416-06jh006350-1153": 0,
+          "06jh006350-1153": 0,
+          "3 0648 8384 0": 0,
+          "北平北海圖書館第三年度報告": 0,
+          "北平北海图书馆第三年度报告": 0,
+          "綠格本寶文堂書目": 0,
+          "綠格本寶文堂": 0,
+          "NDL1146498": 0,
+          "NLC892-411999007624-107264": 0,
+          "411999007624-107264": 0,
+          "徐氏家藏書目": 0,
+          "徐氏家藏书目": 0,
+          "紅雨樓書目": 0,
+          "红雨楼书目": 0,
+          "紫微斗數六卷": 1,
+          "紫徵斗數六卷": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15DX-REPUBLICAN-ZIWEI-CATALOGUES-SOURCE-SHARD-R1.json",
+            "blob_sha": "c7de908edcf65287734c1747d873e27974646b4c",
+            "terms": [
+              "紫微斗數六卷"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1642.0",
+      "old_manifest_version": "1.312.0",
+      "old_sources": 1700,
+      "old_shards": 332,
+      "open_issues": 62,
+      "version": "1.1643.0",
+      "manifest_version": "1.313.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-BEIPING-REPORT-20261206",
+      "date": "2026-12-06",
+      "focus": "13CU CURRENT ACTION 15FF-R11: two distinct 1929 report digital carriers (NLC416 printed p10 direct image and NDL1146498 OCR-only); 1702 sources/333 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. NLC416 image reads 寶文堂; NDL OCR reads 簽文堂, not glyph adjudication. Possible relation to the already registered 1929 NLC monthly 晁氏寶文堂書目 remains unproven; no graph edge or technique/lineage claim.",
+      "manifest_key": "additional_research_evidence_15ff_r11_beiping_report",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }

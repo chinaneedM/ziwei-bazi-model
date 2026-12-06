@@ -29,7 +29,9 @@ def load_case(case):
     config=json.loads((ROOT/CONFIG).read_bytes())
     need(set(config)=={"schema","cases"} and config["schema"]=="TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1","config schema")
     sp=config["cases"][case]
-    need(set(sp)-{"expected_blobs","new_issue"} == CASE_FIELDS,"case fields")
+    need(set(sp)-{"expected_blobs","new_issue","next"} == CASE_FIELDS-{"next"},"case fields")
+    if "next" in sp:
+        need(isinstance(sp["next"],str) and sp["next"],"invalid next deliverable")
     need("new_issue" not in sp or case in ("fivebureau","zhimifu"), "only fixed scoped risk registrations are authorized")
     return sp
 
@@ -77,7 +79,9 @@ def prepare(root, sp):
     m["shards"].append({"path":shard,"schema":sh["schema"],"blob_sha":blob(sr),"source_count":count})
     m["extension_source_count"]+=count
     m["combined_source_count"]+=count
-    focus,nxt=sp["focus"],sp["next"]
+    focus=sp["focus"]
+    nxt=sp.get("next",rs["next_deliverable"])
+    need(isinstance(nxt,str) and nxt,"invalid next deliverable")
     m[sp["manifest_key"]]=focus+" "+doc
     s["schema_version"],s["updated_at"]=sp["version"],sp["date"]
     ha,rs=s["historical_audit"],s["research_execution_strategy"]
@@ -102,8 +106,13 @@ def prepare(root, sp):
     repl={paths[k]:encode(data[k],compact=k=="ledger") for k in ("state","ledger","manifest")}
     bindings={p:blob(repl.get(p,raw[p])) for p in paths.values()}
     repl[ctx["VIEW"]]=ctx["encode"](ctx["project"](data,bindings))
+    post_q=json.loads((root/QUERY).read_bytes())
+    post_q["query_id"]=sp["checkpoint"].replace("TW-CHECKPOINT-","").lower()+"-post-admission"
+    post_q["checkpoint_id"]=sp["checkpoint"]
+    post_q["manifest_blob_sha"]=bindings[paths["manifest"]]
+    repl[QUERY]=encode(post_q)
     repl[doc]=(root/doc).read_bytes()+("\n## 正式有限准入\n\n"+focus+"\n").encode()
-    need(set(repl)=={paths["state"],paths["ledger"],paths["manifest"],ctx["VIEW"],doc} and len(repl)==5 and all(len(v)<=5000000 for v in repl.values()),"bounded output")
+    need(set(repl)=={paths["state"],paths["ledger"],paths["manifest"],ctx["VIEW"],QUERY,doc} and len(repl)==6 and all(len(v)<=5000000 for v in repl.values()),"bounded output")
     return repl
 
 def candidate_blobs(root, repl):
@@ -213,7 +222,7 @@ def dispatch_current_preflight(root, sp, case):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan","liuyubaicheng","wudaitimekeeping","wenxiangfeng","xiaoyunnanjing","jiurilu","taipingqinghua","zipingyishu","fivebureau","liqin","zhimifu","zhidaolu","luwengui","tongshuwucheng","zhangxuancao","tongxuangaogu","wuzazu"))
+    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan","liuyubaicheng","wudaitimekeeping","wenxiangfeng","xiaoyunnanjing","jiurilu","taipingqinghua","zipingyishu","fivebureau","liqin","zhimifu","zhidaolu","luwengui","tongshuwucheng","zhangxuancao","tongxuangaogu","wuzazu","beiping_report"))
     parser.add_argument("--historical-root",type=Path)
     a=parser.parse_args()
     sp=load_case(a.case)
