@@ -19,3 +19,43 @@
 
 ## 3. 形式化保留範圍
 漢土生午/壯戌/死寅；隋一般土生卯、衰病合位且墓議辰；高堂隆生未；五行書生巳；季土子卯午酉；紫微水土生申；八字戊寅己酉。這些參數屬不同文本對象、規則和年代，不視為同一個全域五行表。後續須尋獨立印本及早期命例實際使用，區別陰陽干分配與局數配性別方向。不另開新正式風險、不修產品、不修改Matrix/圖譜。TW-OPEN-0063、韓抄本反坐實例及五P0均未決。新查重請求鎖定現manifest和checkpoint，待精確HEAD回執；不把零命中當物件獨立。下一步優先早期原葉及宋元日干實際術式，避免無限擴展通論。transmission_impact=NONE。
+
+
+## 4. 精確HEAD查重回執與候選收束
+
+HEAD bf8826b895c85f94cf93aa7f268d9006792f90da / tree 25ac990b8de65e386616580c1d55149becf1b8c5；[continuity 47828747128/job146661745631](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47828747128/job/146661745631) success。五非ledger binding與精確樹一致，storage/manifest及21片布局核對；實際CI bootstrap重建4710225 bytes，logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，byte_equal/object_equal/canonical_unchanged true；父提交63 issue保留、63風險測試與26上下文測試通過。此為遠端受控checkout回執，不宣稱聊天端重建原字節。20項push runs末次觀察19成功、clean-training-system 47828747163仍運行，未作全綠宣告。
+
+```json
+{
+  "query_id": "15ff-r11-wuxing-earth-life-stage-historical-axes-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-NANYANGTANG-FEMALE-CHANGSHENG-EVIDENCE-REVISION-20261207",
+  "request_blob_sha": "498dbe9f3a900cf85ca369faf2def4500f3c74ea",
+  "registry_manifest_blob_sha": "5a64c1f08a0892a6ea4d05e41a7ffb0e1317b2fb",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 347,
+  "records": 1746,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "530461": 0,
+    "gogyo_gogyo_02_g.html": 0,
+    "CADAL01025957": 0,
+    "1l3dfs54eqsdl": 0,
+    "1l02f6sbjol60": 0,
+    "1mkrj87ze16a1": 0,
+    "node=3072": 0,
+    "土生於午": 0,
+    "土生于午": 0,
+    "水土共墓": 0,
+    "水土俱生": 0,
+    "洪範家": 0,
+    "洪范家": 0,
+    "土寄生於寅": 0,
+    "1kf5v6o9bvcj7": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+
+本次347文件、1746條、15個字面探針均零命中，查重未截斷；不能由此推定無同一古籍、無相同語義、無共同底本。已登《五行大義》卷五物件、淮南子和三命通會既有受讀線索不重複計票。本輪不新增來源、原葉或傳承關係，僅保存歷史分軸及查重回執；正式准入仍須選定獨立材料、查明物件及章頁身份後按原子事務驗證。土行「生」與「墓」、五行抽象方位、十干寄生及命局起宮屬不同參數；尤其四季土並非四個新日干，不能補寫成現代逐格長生表。維持TW-OPEN-0063及五P0未決，state1.1658.0、1746/346、63 OPEN、222/222、819/581、core CLOSED。NEXT：優先獨立早期斗數實際逆行命圖或宋元可定年日干實際術式，已核同本及通論不再反覆取源。transmission_impact=NONE。
