@@ -132,3 +132,55 @@
 **限定裁決**：至少一件後出明刊數字替身保留「二命」實際字形；其他受讀作三命依然保留，待其底本原葉。不能以電子多數決排除二命，亦不能反向宣布所有三命為訛。作者北宋生平及其回顧唐初，與後世刊刻、數字轉錄分開；「胡法」不等同印度特定地域或紫微斗數，不證三命/二命具體技術、日干主本、十四主星、直接師承。句讀中「二命」亦可能涉及後出刻誤或不同詞義，未定作者原文。
 
 凍結[局部頁證](TIANWEN-15FF-R11-CAI-XIANG-158731-FOLIO-EVIDENCE-R1.json)及[來源候選分片](TIANWEN-15FF-R11-CAI-XIANG-158731-FOLIO-SOURCE-SHARD-R1.json)，尚未納入正式manifest。前20詞全庫零命中回執仍有效；現以實測PDF及頁圖SHA、連續字串及替代入口做一次精確全庫literal query，領取回執後才執行既有direct-folio限域准入預檢。未變更六權威輸入、Matrix/graph、正式風險或運行時；transmission_impact=NONE。NEXT：領取查重，若無同物件重複則按既有只讀預檢和原子發布門禁准入；有可得三命原葉再對勘，不重複下載同件。
+
+
+## 2026-12-07｜第二次查重回執及原頁准入預檢（未發布）
+
+精確HEAD 75882f3ac37f24615b888d21d80e267a3b739733 / tree 335a5d556fb22080aee792f04b6d842db2135462；[continuity 47850964912/job146739217008](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47850964912/job/146739217008) success，20 runs中19 success，主CI47850964578仍運行。根及347分片、1747條、19詞實際查重，唯一命中16943在《太平清話》分片c41d078d84ceae33976e1405701f1da00c7ae142。實讀該條 EXT-TIANWEN-15FF-R11-TAIPING-QINGHUA-1936-NLC16943，物件NLC416-06jh008355-16943、1936商務印書館本，與NLC892-411999028525-158731不同；僅號碼字面碰撞。PDF及p15 SHA、作者/題名、目標文字及source ID未命中；不將字面結果等同全語義查重。保留原先凍結證據版本1963cbb7c60a7349bb29197f29fde28ecc96cc2e，追加實際第二回執及消歧，不改已目驗原字。固定來源分片3ac6f56df2717539593f11c6b360419795d4cca1不動。
+
+```json
+{
+  "query_id": "15ff-r11-cai-xiang-158731-folio-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LU-WENGUI-FOLIO-ADMISSION-20261207",
+  "request_blob_sha": "99371ebb785e6d74d548998c9698864416ce4b55",
+  "registry_manifest_blob_sha": "9a537a7a6e1f86ac8652de24748a4520b38f5746",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 348,
+  "records": 1747,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "16943": 1,
+    "158731": 0,
+    "196108": 0,
+    "411999028525": 0,
+    "6a14686095a6b32f3b6773c11024934939aae886d01c6b9f49fb0f8d72949acc": 0,
+    "4428a5b45af9c9a14828c439e3bd50130e1347945c82f68e3578ee8436674474": 0,
+    "蔡襄": 0,
+    "蔡忠惠": 0,
+    "宋端明殿學士": 0,
+    "端明集": 0,
+    "今之二命": 0,
+    "今之三命": 0,
+    "星算分為二門": 0,
+    "星筭分為二門": 0,
+    "善七曜": 0,
+    "多本胡法": 0,
+    "HY1105": 0,
+    "1kvmbx0ti1wdl": 0,
+    "EXT-TIANWEN-15FF-R11-CAI-XIANG-NLC158731-V34-FOLIO": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-TAIPING-QINGHUA-SOURCE-SHARD-R1.json",
+      "blob_sha": "c41d078d84ceae33976e1405701f1da00c7ae142",
+      "terms": [
+        "16943"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+沿用陸文圭已驗證的direct-folio限域門禁，新增固定case及精確六權威pin，現行工作流current-preflight僅切換候選case，不改准入程式或31項歷史比較合同。預檢預期state1.1660.0、1748來源/348片，仍63 OPEN五P0、222/222、819/581、core CLOSED；預期數字非正式發布結果。唯准入一件後出明刊數字替身p15之二命字形，不把三命候選裁為錯誤，不推作者原文、日干主本、具體外來地域或傳承邊。待只讀預檢實際PASS及artifact逐blob獨立核對後方可原子發布；本輪未修改六權威輸入或正式計數，transmission_impact=NONE。

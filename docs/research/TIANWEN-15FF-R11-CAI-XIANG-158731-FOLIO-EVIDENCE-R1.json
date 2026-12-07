@@ -196,45 +196,99 @@
     }
   },
   "registry_preflight": {
-    "head": "68f4430469685f93cebcc93b4c9dae8a00e3181b",
-    "run_id": 47850074029,
-    "job_id": 146736108053,
+    "head": "75882f3ac37f24615b888d21d80e267a3b739733",
+    "run_id": 47850964912,
+    "job_id": 146739217008,
     "receipt": {
-      "query_id": "15ff-r11-cai-xiang-sanming-qiyao-20261207",
+      "query_id": "15ff-r11-cai-xiang-158731-folio-20261207",
       "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LU-WENGUI-FOLIO-ADMISSION-20261207",
-      "request_blob_sha": "810e2357cadb4959e62cc5394e77f6b1bcdcb9fd",
+      "request_blob_sha": "99371ebb785e6d74d548998c9698864416ce4b55",
       "registry_manifest_blob_sha": "9a537a7a6e1f86ac8652de24748a4520b38f5746",
       "status": "PASS",
       "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
       "files": 348,
       "records": 1747,
-      "matching_files": 0,
+      "matching_files": 1,
       "per_term_matching_files": {
-        "158537": 0,
+        "16943": 1,
         "158731": 0,
-        "161066": 0,
-        "165345": 0,
-        "165393": 0,
+        "196108": 0,
+        "411999028525": 0,
+        "6a14686095a6b32f3b6773c11024934939aae886d01c6b9f49fb0f8d72949acc": 0,
+        "4428a5b45af9c9a14828c439e3bd50130e1347945c82f68e3578ee8436674474": 0,
         "蔡襄": 0,
         "蔡忠惠": 0,
-        "蔡君謨": 0,
-        "蔡君谟": 0,
-        "三命，星筭": 0,
-        "二命，星筭": 0,
+        "宋端明殿學士": 0,
+        "端明集": 0,
+        "今之二命": 0,
+        "今之三命": 0,
+        "星算分為二門": 0,
+        "星筭分為二門": 0,
         "善七曜": 0,
         "多本胡法": 0,
-        "星筭分": 0,
-        "1lqdt2bzdiwxf": 0,
-        "1lqa5dkh9w8i1": 0,
-        "1lqflvbu2bpja": 0,
-        "411999029492": 0,
-        "411999028525": 0,
-        "411999032622": 0
+        "HY1105": 0,
+        "1kvmbx0ti1wdl": 0,
+        "EXT-TIANWEN-15FF-R11-CAI-XIANG-NLC158731-V34-FOLIO": 0
       },
-      "hits": [],
+      "hits": [
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-TAIPING-QINGHUA-SOURCE-SHARD-R1.json",
+          "blob_sha": "c41d078d84ceae33976e1405701f1da00c7ae142",
+          "terms": [
+            "16943"
+          ]
+        }
+      ],
       "truncated": false
     },
-    "additional_hash_query_pending": true
+    "previous_preflight": {
+      "head": "68f4430469685f93cebcc93b4c9dae8a00e3181b",
+      "run_id": 47850074029,
+      "job_id": 146736108053,
+      "receipt": {
+        "query_id": "15ff-r11-cai-xiang-sanming-qiyao-20261207",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LU-WENGUI-FOLIO-ADMISSION-20261207",
+        "request_blob_sha": "810e2357cadb4959e62cc5394e77f6b1bcdcb9fd",
+        "registry_manifest_blob_sha": "9a537a7a6e1f86ac8652de24748a4520b38f5746",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 348,
+        "records": 1747,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "158537": 0,
+          "158731": 0,
+          "161066": 0,
+          "165345": 0,
+          "165393": 0,
+          "蔡襄": 0,
+          "蔡忠惠": 0,
+          "蔡君謨": 0,
+          "蔡君谟": 0,
+          "三命，星筭": 0,
+          "二命，星筭": 0,
+          "善七曜": 0,
+          "多本胡法": 0,
+          "星筭分": 0,
+          "1lqdt2bzdiwxf": 0,
+          "1lqa5dkh9w8i1": 0,
+          "1lqflvbu2bpja": 0,
+          "411999029492": 0,
+          "411999028525": 0,
+          "411999032622": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "additional_hash_query_pending": true
+    },
+    "disambiguation": {
+      "path": "docs/research/TIANWEN-15FF-R11-TAIPING-QINGHUA-SOURCE-SHARD-R1.json",
+      "blob_sha": "c41d078d84ceae33976e1405701f1da00c7ae142",
+      "source_id": "EXT-TIANWEN-15FF-R11-TAIPING-QINGHUA-1936-NLC16943",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC416-06jh008355-16943_太平清話.pdf",
+      "conclusion": "Different work and digital object; literal number collision, not duplicate Cai Xiang folio."
+    }
   },
   "limitations": [
     "Northern Song attributed author, later Ming print; no autograph or contemporaneous physical witness.",

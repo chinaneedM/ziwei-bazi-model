@@ -5226,6 +5226,81 @@
         "path": "docs/research/TIANWEN-15FF-R11-LU-WENGUI-309761-FOLIO-EVIDENCE-R1.json",
         "blob_sha": "f285dde6e7022ac2b215b0efe3965b96f23abb66"
       }
+    },
+    "cai_xiang_folio": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "6f2d9d46d85390a121db15513a4e3bc2f7ca939a",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "95e5f1c5f8cf4933312ac66736c4e2a0cc508471",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9a537a7a6e1f86ac8652de24748a4520b38f5746",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-CAI-XIANG-158731-FOLIO-SOURCE-SHARD-R1.json",
+      "shard_sha": "3ac6f56df2717539593f11c6b360419795d4cca1",
+      "doc": "docs/research/TIANWEN-15FF-R11-CAI-XIANG-SANMING-QIYAO-EXTERNAL-WITNESS-R1.md",
+      "doc_sha": "7c915f54dbab502f591dd6ce26ef5dd1f7678a2a",
+      "query_sha": "99371ebb785e6d74d548998c9698864416ce4b55",
+      "receipt": {
+        "query_id": "15ff-r11-cai-xiang-158731-folio-20261207",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LU-WENGUI-FOLIO-ADMISSION-20261207",
+        "request_blob_sha": "99371ebb785e6d74d548998c9698864416ce4b55",
+        "registry_manifest_blob_sha": "9a537a7a6e1f86ac8652de24748a4520b38f5746",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 348,
+        "records": 1747,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "16943": 1,
+          "158731": 0,
+          "196108": 0,
+          "411999028525": 0,
+          "6a14686095a6b32f3b6773c11024934939aae886d01c6b9f49fb0f8d72949acc": 0,
+          "4428a5b45af9c9a14828c439e3bd50130e1347945c82f68e3578ee8436674474": 0,
+          "蔡襄": 0,
+          "蔡忠惠": 0,
+          "宋端明殿學士": 0,
+          "端明集": 0,
+          "今之二命": 0,
+          "今之三命": 0,
+          "星算分為二門": 0,
+          "星筭分為二門": 0,
+          "善七曜": 0,
+          "多本胡法": 0,
+          "HY1105": 0,
+          "1kvmbx0ti1wdl": 0,
+          "EXT-TIANWEN-15FF-R11-CAI-XIANG-NLC158731-V34-FOLIO": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-TAIPING-QINGHUA-SOURCE-SHARD-R1.json",
+            "blob_sha": "c41d078d84ceae33976e1405701f1da00c7ae142",
+            "terms": [
+              "16943"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1659.0",
+      "old_manifest_version": "1.327.0",
+      "old_sources": 1747,
+      "old_shards": 347,
+      "open_issues": 63,
+      "version": "1.1660.0",
+      "manifest_version": "1.328.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-CAI-XIANG-FOLIO-ADMISSION-20261207",
+      "date": "2026-12-07",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one scoped Cai Xiang NLC158731 p15 Ming-catalogued direct folio witness, 1748 sources/348 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Actual 二命 and seven-luminary foreign-method wording; 三命 received variants remain unresolved. No Song autograph, exact edition identity, day-stem mechanism, specific South Indian origin, direct lineage or runtime change. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_cai_xiang_folio",
+      "grades": [
+        "DIRECT_SOURCE_IMAGE_GLYPH_COLLATED_EDITION_UNBOUND"
+      ],
+      "direct_evidence": {
+        "path": "docs/research/TIANWEN-15FF-R11-CAI-XIANG-158731-FOLIO-EVIDENCE-R1.json",
+        "blob_sha": "82adaf990054bfc1430c0f7b06a8c6adeb3624b3"
+      }
     }
   }
 }
