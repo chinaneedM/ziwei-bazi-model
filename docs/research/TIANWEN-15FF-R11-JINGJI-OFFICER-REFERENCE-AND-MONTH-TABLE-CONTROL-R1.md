@@ -262,3 +262,81 @@
 基線 ec512a35dd90f9b59d0ed33458c95c1629697950 / tree fc7effa75bf88b78b30dd2b7449430bccabc04ed；[精確HEAD continuity 47834690094/job146682360846](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47834690094/job/146682360846) success，SHARDED台帳4710225 bytes、logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，父63 issue保留、R2 view6742 bytes、26測試通過。20/21 Actions success、主CI47834690213運行，不宣稱全綠。state1.1658.0、1746/346、63 OPEN五P0、222/222、819/581、core CLOSED。
 
 [06857定位取源47834689401/job146682358106](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47834689401/job/146682358106) success，HTTP200，PDF36939143 bytes、109幅、SHA256 05bef9112e57b16fd23dde005b09703fa89ed95f1fdc5d2797c8d09b9c4d0014。artifact16067630028（9335560 bytes）實際下載解壓，19張JPEG逐一重算SHA256全部相等；無嵌入文字匹配不代表缺文。實際目讀atlas-37（37–42幅，38左見卷三開頭）與atlas-43（43–48幅，44左見十干發用定數及論發用，45右續例及五行晝夜氣象）。atlas-43 SHA256 c435f9af87e6b38e81df7b442db4684d7af7435d3601137006f34d9ff140e692。據標題、行序與2621對應段落，目標位於44左至45右，尚未以高清像素裁定壬午。新工作流固定同URL與實測PDF SHA、109幅控制、48MiB限額，只渲染43–46四幅（零基42–45），含前後文，不OCR、不保留原PDF、不提交圖像；僅自身修改觸發、contents:read、臨時artifact3日。待實際取得四幅影像並重算SHA後核字。此非第二本原字已判或新增獨立傳承，未改六權威輸入、正式來源/台帳/Matrix/graph/runtime。transmission_impact=NONE。
+
+
+### 2026-12-07｜06857與2621兩物件原葉對勘：壬午同讀
+
+基線 46a8fdbbecd3eaa53332a85b5e91fb943af1a7a5 / tree cce070fd513ca1244cc82c3e7c24683af041b044；[精確HEAD continuity 47835486900/job146685171892](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47835486900/job/146685171892) success，SHARDED台帳4710225 bytes、logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，父63 issue保留、R2 view6742 bytes、26上下文測試通過；主CI末次觀察仍運行，不宣稱全綠。state1.1658.0、1746/346、63 OPEN五P0、222/222、819/581、core CLOSED。
+
+[第二物件高清取源47835487217/job146685173469](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47835487217/job/146685173469) success；artifact16067365659（27374856 bytes）實際下載、解壓，四PNG字節SHA256逐一重算全等。PDF36939143 bytes、109幅、SHA256 05bef9112e57b16fd23dde005b09703fa89ed95f1fdc5d2797c8d09b9c4d0014 與定位件一致。實際目讀44左、45右，不用OCR，不聲稱其餘半葉全校。
+
+- 44左「十干發用定數」「論發用」，可見「凡看命先詳月干好弱既有好干即令日干貢助既日干好即令時干貢助」等；夾注第八位官印、第十位生氣及陰干第八、陽干第十，均屬古文自身計位語境，不直接改成現代日主十神。
+- **45右（PDF 1-based 45，zero-based 44）**，右起第二列末「如辛酉甲」接第三列首「午癸亥壬午水天干連珠壬癸生甲雜神貧困之命」。兩個午字同列，可比筆形，明確為午非戌。原圖3200×2772，右半頁目讀；另製作原像素裁片(x0=2600,y0=700,x1=2900,y1=2500)供復查。原圖SHA256 51d36d32a8505dd8164b3c6715b6789a6d19763c933a22d05f92d8cdab75c1bb；[原頁定位](https://upload.wikimedia.org/wikipedia/commons/8/87/NLC892-411999013122-114408_%E4%BA%94%E8%A1%8C%E7%B2%BE%E7%B4%80_%E7%AC%AC1%E5%86%8A.pdf#page=45)。
+
+|物件|原頁|四柱原字|後文關鍵字|
+|---|---|---|---|
+|2621|42右|辛酉 甲午 癸亥 壬午|壬癸生甲|
+|06857|45右|辛酉 甲午 癸亥 壬午|壬癸生甲|
+
+兩不同館藏抄本同讀，排除「僅電子轉錄誤識」與「2621物件獨有壬午異讀」（僅限已比較兩件），但未知抄本系譜、原始命例是否真實及宋元原編字樣；兩物件不是兩個已證獨立傳承。不能從壬午一例推導另一起時法，也不能以現代五鼠遁校改午為戌。兩本所見同一段另明示月干優先、日干及時干貢助，證實多參照操作，不等於日干唯一錨。依此前四例條件重放，現行五鼠遁與壬午例不合，另外三例相容；不將個案異文升格為通用規則。保留三個單字機械候選壬子、戊午、壬戌，原字仍壬午。
+
+本輪已取得第二既登物件的新頁證，未增加獨立來源數，不修改六權威輸入、Matrix/graph/runtime，不關閉63未決或五P0。此局部校勘暫收束；後續如有更早獨立原葉再核祖本，優先尋找可定年的日干實際術式及早期獨立紫微證據。不反覆取同頁、不保存整本PDF。transmission_impact=NONE。
+
+原始取源回執：
+```json
+{
+  "schema": "TIANWEN-JINGJI-V3-NLC06857-TARGET-R1",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/NLC892-411999013122-114408_%E4%BA%94%E8%A1%8C%E7%B2%BE%E7%B4%80_%E7%AC%AC1%E5%86%8A.pdf",
+  "expected_pdf_sha256": "05bef9112e57b16fd23dde005b09703fa89ed95f1fdc5d2797c8d09b9c4d0014",
+  "target_pdf_pages": [
+    43,
+    44,
+    45,
+    46
+  ],
+  "pdf_retained": false,
+  "visual_adjudication": false,
+  "ocr": false,
+  "pages": [
+    {
+      "pdf_page": 43,
+      "file": "page-043.png",
+      "width": 3200,
+      "height": 2772,
+      "bytes": 6851400,
+      "sha256": "66bdb339dc6986d2b47a05321b141aa0b6f7b020b4dacbcc83eb40d3b13c472b"
+    },
+    {
+      "pdf_page": 44,
+      "file": "page-044.png",
+      "width": 3200,
+      "height": 2772,
+      "bytes": 6869732,
+      "sha256": "f6bd4f2f69d27c1d149be586ccc9b4e7fc79a87ebfbf567ac7bb7585ad458eaa"
+    },
+    {
+      "pdf_page": 45,
+      "file": "page-045.png",
+      "width": 3200,
+      "height": 2772,
+      "bytes": 6867091,
+      "sha256": "51d36d32a8505dd8164b3c6715b6789a6d19763c933a22d05f92d8cdab75c1bb"
+    },
+    {
+      "pdf_page": 46,
+      "file": "page-046.png",
+      "width": 3200,
+      "height": 2772,
+      "bytes": 6846495,
+      "sha256": "e246c9e0d5b2c4551c3512e3004735ec9980af3b466e653c99405340b7fe107c"
+    }
+  ],
+  "http_status": 200,
+  "final_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/NLC892-411999013122-114408_%E4%BA%94%E8%A1%8C%E7%B2%BE%E7%B4%80_%E7%AC%AC1%E5%86%8A.pdf",
+  "content_type": "application/pdf",
+  "pdf_bytes": 36939143,
+  "pdf_sha256": "05bef9112e57b16fd23dde005b09703fa89ed95f1fdc5d2797c8d09b9c4d0014",
+  "pdf_pages": 109,
+  "result": "FOUR_PAGES_RENDERED_NOT_REVIEWED"
+}
+```
