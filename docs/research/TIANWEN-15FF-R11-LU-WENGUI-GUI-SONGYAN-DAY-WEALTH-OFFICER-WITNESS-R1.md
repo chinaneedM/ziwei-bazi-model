@@ -47,3 +47,10 @@ NEXT：领取全库回执，复用已有同本或诗文记录；争取同一目�
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: three scoped Lu Wengui witnesses, one received text and two edition catalogues; 1686 sources/328 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Yuan-attributed poem distinguishes Ziping and xingqin and day-centred wealth/officer; no verified early folio, exact day-stem reference, direct transmission, predictive validity or runtime change.
+
+
+## 2026-12-07｜主日財官已登受讀的原頁補證工作單元
+
+基線 257e471fe4c2074d8d86d613b40019194fd58578 / tree 09b53c6ed9e7c659fc67d058251b4d83031844b0；[精確HEAD continuity 47836423286/job146688450964](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47836423286/job/146688450964) success。SHARDED logical ledger e78ba8613079c629272a08b8ae4e11ee401eb7d1、4710225 bytes，父63事項保留，R2 view6742 bytes，26測試通過。state1.1658.0、1746來源/346片、63 OPEN五P0、222/222、819/581、core CLOSED。復查主CI未完成時不宣稱全綠；僅非權威的受控取源準備。
+
+按廣度優先現有待辦「陸文圭三條限域准入後，保留目標原葉、校勘記、財官／財君及主日參照未決」，直接復用三項正式已登來源（EXT-TIANWEN-15FF-R11-LU-WENGUI-SIKU-RECEIVED、KYOTO-BD0913727X、BA77623633），不重新選同一作品作新史料。此次[國圖309761第4冊提取](https://upload.wikimedia.org/wikipedia/commons/7/73/NLC892-411999012017-309761_%E7%89%86%E6%9D%B1%E9%A1%9E%E7%A8%BF_%E4%BA%8C%E5%8D%81%E5%8D%B7_%E7%AC%AC4%E5%86%8A.pdf#page=94) 實際讀l2807–2811與2873–2887；提取層明列卷二十但後段又作卷三十、十一支辰及桂松嚴，並見「此專主日論財官」。零基93實際截圖失敗，館目文件頁亦不可訪問；[Commons NLC備份列表](https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/NLC/數字古籍/06) 另見309758–309761四冊同作品題名。提取頁標與實物葉碼尚未綁定，不能據之校原字。先前全庫查重及三項准入已完成，此次只取既有候選公開物件的具體頁位，尚不加新來源。沿已成功的《五行精紀》雙本只讀取源方法，固定公有古籍數字替身URL，64MiB上限、PDF頭與至少95幅控制；限定PDF 92–95四幅（零基91–94）為卷端/目標/鄰詩定位，記實測SHA256及頁數，不預設已知PDF摘要；不OCR、不保留整PDF、不提交影像，臨時artifact三日，僅工作流自身修改觸發、contents:read。取得實際回執並重算影像SHA後再目讀；若不在四幅內則先記頁標偏差，不猜原字。若不可得則保留受讀層，轉獨立早期術式，不反覆同入口。即使讀得「專主日」，也不能自行增補「干」字，仍需日柱/日干/日納音區分、作者歸屬與四庫輯佚年代分層；不把詩句當現代十神完整算法。無六權威輸入/Matrix/graph/runtime變化，無新增正式史源或關閉事項，transmission_impact=NONE。
