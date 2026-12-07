@@ -35,3 +35,24 @@ transmission_impact:
 - edges_revised: none
 - edges_rejected_or_unproved: 1731《飛星斗數》≠已证1754《紫微斗數全書》同书；「飛星」同词≠同机械规则；1754目录≠1864幕府实物≠现藏内阁印本
 - unresolved_lineage_questions: NDL14973918与卷九十原始叶面对映；1731条与1754条原稿精确字形；1731实际输入版刻／内容；1804编纂与现存未断年抄本之间的传抄层
+
+
+## 2026-12-08｜同一海舶书目中1709—1754星命书名的并行输入控制
+
+基线 d12a077872bc0e05f129b94d130d31bf2fca7151 / tree 3eadeb905ecfc229a4517087543f4597e7d57012。精确HEAD20项Actions中19 success、clean-training-system in_progress，PR0；[continuity47865886272](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47865886272) job146791960355 success，实际日志同HEAD SHARDED PASS，逻辑ledger 94fad33c4cd9dc7d1c40731301d767bfab7d3ad9、4742778字节、63及26测试。五非ledger权威、storage、分片目录、view实际树绑定同前；未独立重构完整台账、未宣告主CI终验。1748来源/348片、63 OPEN五P0、222/222、819/581、core CLOSED。
+
+本轮重新实际打开[识典卷十](https://www.shidianguji.com/zh/book/NCL14973914/chapter/1mf4pt3qkv0gf) l40–48、279–285、466–505，及[卷九](https://www.shidianguji.com/zh/book/NCL14973914/chapter/1mf4pszym09wj) l854–876、955–1012。现时文本共916、1417行。find飛星斗數、飛星、紫微均零命中，但按实际正文行位重取可见；检索工具的漏命中不构成古书无文。以下是同一目录的受读定位，不是船货原账或古书正文：
+
+|年题及换算|书名受读|数量|卷、行|
+|---|---|---|---|
+|寶永六己丑 1709|星學綱正傳|一部二套|十 279–285|
+|豆保十六辛亥 1731（享保候选）|飛星斗數|一部|十 44–48|
+|享保十六辛亥 1731|星平會海|一部六本|十 472–480|
+|享保十七壬子 1732|授時曆經|一部一套|九 854–876|
+|寶曆四甲戌 1754|紫微斗數全書|一部二本|九 955–1012|
+
+1709、1731星平及1732历书是此专题新增行位，并非新独立古本或已确证全库首见。星學綱正傳按网页字面保留，不擅改《星學綱目正傳》等可能书名。豆保与同卷另一组享保十六辛亥相容，支持年题规范化候选，不代替原字。1731两条分处卷十不同编组，相同年度并不证明同船、同批、同人购入。部、本、套不能换算成卷数或物理册数。1754条电子受读有「之一部二本」；前有寶曆四年题、后接五年题，本次重读相容于既有定位。1709→1731为22年，1731→1754为23年；不由间隔推断实际传播首次或连续活动。
+
+实读固定HEAD 15Q、15P、14R三分片：EXT-TIANWEN-15Q-SHIDIAN-SHANGBO-V10-1731-FEIXING、EXT-TIANWEN-15P-SHIDIANGUJI-SHANGBO-1754-1804-ZIWEI 均复用；14R EXT-TIANWEN-14R-QIANQINGTANG-SHUMU-XINGPING-PAIR（千顷堂星平会海/总会）、EXT-TIANWEN-14R-NCL-HARVARD-XINGPING-ZONGHUI-1611、EXT-TIANWEN-14R-CINII-TSUKUBA-XINGPING-1877、EXT-TIANWEN-14R-TAIWAN-HERITAGE-XINGPING-1877 只提供异时版本节点；1731六本不能等同1611总会或1877六册。1732授时历经不等于G893授时历立成，不作为其数值证言或风险关闭。未扫描所有348分片，不宣告新增三条的全库查重完成，也不因同一入口增加物件计数。实际重开[NDL235-31馆目](https://ndlsearch.ndl.go.jp/books/R100000002-I000007297264) l72–170，仍著录向井富编、写本、五册、25cm、青山藏印；[IIIF分册manifest](https://dl.ndl.go.jp/api/iiif/14973918/manifest.json) 本轮访问失败，未得到目标叶及图像字节。1804编纂层、目录记事年与现存写本年代保持分离。不宣称书名即术式、星平即紫微与八字融合、飛星即现代飞星或直接师承。
+
+选择将其作为区域传播骨架的限域补位，同时在两史纲交叉索引，保持各体系独立。无新正式来源、权威数据、图谱边、风险或运行时修改，transmission_impact=NONE。下一步优先有明确原图的独立术式，避免继续循环不可访问的IIIF及付费目录；第一阶段不终验。
