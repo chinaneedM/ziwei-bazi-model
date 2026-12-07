@@ -67,3 +67,84 @@
 前两同向比较仅在锚点同位时全周期一致；相反方向比较的一般条件是2k≡起点差(mod12)，故差为奇数无解，差为偶数有两解。总命中相等是本受控域的聚合结果，不是每组路径相同。以正月初三午时k=0为例，A申、B子、C/D酉三种起点皆异；k=1时A未、B亥、C申、D戌。未时B亥而M申，A与命宫锚点初始偶合，不代表全年星曜路径相同。研究统计不是真实出生人口样本、流年预测准确率或历史流派判优。若小运小限原本不同层，亦不存在必须相等的前提；因此不按一致率选版本。
 
 本轮明确了争议字的可区分性以及午未边界对身宫锚点候选的影响，未获新的原页、年龄起点、版本异文定论、卷末完整布曜表。保持申支/身宫、命宫、顺逆作用域各自待校，后续优先不同版本原页或独立明代技术实证；不得重复无效原文件访问。无正式来源增量、图谱边、风险关闭、Matrix或运行时改动，五P0及0012/0059/0060保留；不终验。
+
+## 6. 2026-12-07｜固定HFL/ZTDZ兩表逐行校對及電子異讀的有限定位
+
+基線 4647c9e1521471b07663f443ed5354411aa08cc0 / tree 5ae51e1e7715c0d9ec3b5ed1cfcaf6ce07b6674d。正式准入後精確[continuity 47814172568](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47814172568/job/146611971621) success，恢復視圖6810 bytes；SHARDED台帳21片、4676126 bytes、邏輯blob b7ffee3e6422e8fdebdf7bb913cfd2a1378206b8、SHA256 98d45ad83a4fdbfd0ecd51b6988e8c0dbb9bbdad62fb19432318f5154a9a53d7，byte_equal/object_equal/canonical_unchanged均true。上一准入的後驗查重346文件1745記錄，兩命中恰為既有15EE及新增MODERN-ZIPING-CHRONOLOGY分片，無截斷。實際回執：
+```json
+{
+  "query_id": "15ff-r11-modern-ziping-chronology-admission-20261207-post-admission",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-MODERN-ZIPING-CHRONOLOGY-ADMISSION-20261207",
+  "request_blob_sha": "e1aa517b9b5bcaae0139a8353d927edecd089598",
+  "registry_manifest_blob_sha": "46306b4ab53a043885c566a611fd9db42c71bd07",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 346,
+  "records": 1745,
+  "matching_files": 2,
+  "per_term_matching_files": {
+    "107759": 0,
+    "ART002351844": 1,
+    "10.21318/TKF.2018.5.67.171": 1,
+    "황금옥": 1,
+    "Hwang keum-ok": 0,
+    "NODE07462495": 0,
+    "五行精氣": 1,
+    "張新智": 2,
+    "张新智": 0,
+    "子平學之理論研究": 1,
+    "子平学之理论研究": 0,
+    "090NCCU0045015": 0,
+    "f55bc057bbdefe8bf032062c9dc542ec": 1,
+    "10.29933/SHSS.201105.0005": 1,
+    "子平命學溯源": 1,
+    "子平命学溯源": 0,
+    "Shin-Chin Chang": 0,
+    "Shin-chih": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15EE-REGIONAL-PUBLICATION-TEACHING-SOURCE-SHARD-R1.json",
+      "blob_sha": "72e5177c7b89374f8f7cd3d49a4f6b8f2ba98902",
+      "terms": [
+        "張新智",
+        "子平學之理論研究",
+        "f55bc057bbdefe8bf032062c9dc542ec"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-MODERN-ZIPING-CHRONOLOGY-SOURCE-SHARD-R1.json",
+      "blob_sha": "c1e518b3d334816050911a184102a94542409e8a",
+      "terms": [
+        "ART002351844",
+        "10.21318/TKF.2018.5.67.171",
+        "황금옥",
+        "五行精氣",
+        "張新智",
+        "10.29933/SHSS.201105.0005",
+        "子平命學溯源"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+本HEAD三頁Actions初查278個唯一run，81 success、15 in_progress、182 queued；連續性隨後成功，不把此前待驗工作流當成成功。state1.1656.0、1745來源/345片、63 OPEN五P0、222/222、819/581、core CLOSED。沿已登14I原葉及15FF-R11-KANRIPO來源，不重計來源。
+
+### 固定文本校對
+
+此次實際讀[HFL固定文本](https://github.com/kanripo/KR5h0055/blob/adffd19e552c397cdb5484f91e61c4c0141d5ea2/KR5h0055_000.txt) blob e2163ff8dd9d6b722c46fe8b8e63dc3df122590b 及[ZTDZ固定文本](https://github.com/kanripo/KR5h0055/blob/32e49d4c1cad591f963749d4ea089167e6270f90/KR5h0055_000.txt) blob 9f8b1250860d626e609a33b3b151f38ef255f6e4，從骨肉三局賦至中局貴命前，僅剝除pb/md/img標籤、空白、¶與○，兩段均920 Unicode字符，逐字符相等。HFL頁標056a/056b至061b；ZTDZ載體SJB頁360508c、360509a/b/c、360510a/b。兩個固定修訂共享底層，不是獨立古本，不把內嵌img路徑當已見原圖。比較[維基受讀](https://zh.wikisource.org/zh/紫微斗數) l1528–1617、1627–1720，另[Libo受讀](https://libokang.com/zh-hant/classics/ziwei/purple-star-astrology-daozang-edition/) l2768–2895複現多處維基異讀，未證獨立底本。
+
+| 位置 | HFL/ZTDZ共同傳文 | 維基傳文 | 邊界 |
+|---|---|---|---|
+| A卯 | 去除五行括注後18字，貴重、貫缺 | 合併五行連寫，亦貴重 | 本次只抽星名，不裁原字 |
+| A未 | 禄，紅重且姚缺 | 綠，紅重且姚缺 | 禄/綠為電子異讀 |
+| A酉後一行 | 僅見峕(隂)，無支標 | 戌時陰 | 戌為順序與他本支持的候選，不補入固定文本 |
+| A子 | □、纖 | 猩、纖 | 方框未知，不把猩當已認星 |
+| B卯 | 異在毛前，無重刑 | 刑重、異缺 | 固定文本18名齊，維基17不同名 |
+| B丑 | 15字，缺紅異毛 | 同 | 缺文原因未知 |
+| B申 | 刑重、哭缺 | 同 | 不能據模型改字 |
+
+實際以B酉18個不同字符為參照集合，僅去A卯括注的木火土金水，對兩組24個列（第一組有一列未明時支）計數；不正規化禄/綠、□或纖。固定文本16/24列具18個完整相同集合；8列存在缺字、重字或額外字。維基此次僅比較排除A卯的23列，15/23集合完整；若抽取A卯星名亦不完整，但兩次數分母不同，不拿來評定版本優劣。第一表明示時支的11列按相差六支配對，實算4/11逐字全同；若將無支標一列暫作戌則該列與B辰全同，條件5/12。前文§2的維基5/11結果排除的是A卯而非缺標列，兩個分母雖均11，樣本不同；不能直接將4/11與5/11當古本不同算法的統計證明。兩表都含陰陽時，亦不是可直接標註的晝夜兩盤。這些結果只限定字符集合與移位規律，不認定歷史完整分組、星曜身份、安星位置或吉凶算法。
+
+新增的是固定文本層異讀與完整頁標、24列的結構性核對，不是首次發現對沖關係。前序已做5/11比較及半日界，不重複計入史料。未取得056b–061b原影；下一次如有可合法取得且可綁定版本的頁圖，定點查A未、A子、缺支標、B丑、B卯、B申，否則不反覆索取相同電子本，轉獨立可定年早期紫微或宋元日干操作證據。無新增正式來源、圖譜邊、風險關閉、算法變更或古字終裁；transmission_impact=NONE，不終驗。
