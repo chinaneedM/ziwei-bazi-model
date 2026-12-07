@@ -123,3 +123,7 @@ NEXT：领取全库回执，复用已有同本或诗文记录；争取同一目�
   "result": "FOUR_PAGES_RENDERED_NOT_REVIEWED"
 }
 ```
+
+### 2026-12-07｜原頁物件准入前置查重
+
+基線 621feae1f79f78392959a70cc649d452b7d2c90c / tree 516658ed5c54d45979ddcaf6caa6374042689ec8；[精確HEAD continuity 47837401696/job146691840414](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47837401696/job/146691840414) success，19/20 checks成功、主CI未完成。SHARDED ledger 4710225 bytes／logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，父63事項保留，R2 view6742 bytes及26測試通過。上一查重請求99d92bc310790a0192af078a0aab472c80c9f61e之實際回執已確認存於[祖師年代專題](TIANWEN-15FF-R11-ZIPING-FOUNDER-CHRONOLOGY-CONFLICT-R1.md)，允許替換為本次物件查重。新請求15詞包含館藏識別、整冊及頁圖SHA、題名異體與既有受讀source ID。待精確HEAD回執確認根及346片（1746條）實際命中，再逐條消歧；同一四庫受讀家族即使物件不同，不能算獨立元代見證。原頁所核文字已在四柱史綱前向增補並明示候選物件未准入；不改舊分片、不動六權威輸入、不增計數、不關風險或建傳承邊。NEXT：領取實際查重結果，若同物件已登則復用；若真實新物件則只作四庫輯本局部頁證審核，非新元代史源。transmission_impact=NONE。
