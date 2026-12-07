@@ -60,3 +60,7 @@
 ## 四、候選狀態
 
 四條限定來源等待現有R11只讀preflight；不變更六權威輸入，不提前計數，不開新寫權限。NEXT 領取精確候選驗證回執後按原有受限原子發布方式處理；轉獨立早期紫微及宋元日干機械術式，不重複失效PDF探針。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Lu Jiuyuan Song natal-method reception records (three received texts and one 1823 catalogue); 1743 sources/344 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Four natal time inputs and five-element method are explicit; day-stem exclusive reference, actual four stem-branch pillars, original glyphs, independent physical witness and direct transmission remain unproven. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
