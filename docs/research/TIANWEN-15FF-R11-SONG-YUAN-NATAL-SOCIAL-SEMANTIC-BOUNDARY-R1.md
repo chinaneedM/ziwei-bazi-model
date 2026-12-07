@@ -15,3 +15,55 @@
 
 ## 四、分層與下一步
 制度語義的歷史可變性是後續研究問題，不改 deterministic runtime；星命同名不等於紫微安星，年干起星不等於八字日主。保存以上候選與原頁限制，使用R2全庫字面查重請求，結果待精確新HEAD。既有來源/圖譜/Matrix/state未改；未新增獨立古葉、來源、正式新風險、傳承邊，transmission_impact=NONE。既有全部63 OPEN（五P0）、TW-OPEN-0063保留。NEXT：先收回本次完整查重回執，再優先早期斗數實際安星及宋元日干操作例；不將制度論延伸為預測或新演算法。
+
+## 五、查重回執
+精確HEAD c9da93f3bb3cbb4b0e2fbd9192e7f857a7cdfc3d / [continuity 47830107631/job146666462693](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47830107631/job/146666462693) success。全部347文件1746條字面查重，2個分片命中，未截斷。實讀15BZ與15CO分片：EXT-TIANWEN-15BZ-GUJIN-TUSHU-V568-ZHANGGUO-TEN-CHANGES已登同一藝術典卷568，這次科名/科甲是同載體另一段，不是新古本；EXT-TIANWEN-15CO-OUYANG-XUNZHAI-V9為卷九贈朱月窗序，本次卷十一贈羅陽卿序是另一篇、非另一獨立古代物件。熊禾及目標篇名零字面命中不證語義/物件無重合。暫不正式准入，保留原頁限制。
+```json
+{
+  "query_id": "15ff-r11-song-yuan-natal-social-semantic-boundary-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-NANYANGTANG-FEMALE-CHANGSHENG-EVIDENCE-REVISION-20261207",
+  "request_blob_sha": "a720e587d134dd794ae91272eeacd16d4ff87cf5",
+  "registry_manifest_blob_sha": "5a64c1f08a0892a6ea4d05e41a7ffb0e1317b2fb",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 347,
+  "records": 1746,
+  "matching_files": 2,
+  "per_term_matching_files": {
+    "12641901": 0,
+    "熊禾": 0,
+    "熊雲岫": 0,
+    "熊云岫": 0,
+    "勿軒集": 0,
+    "勿轩集": 0,
+    "CADAL01024556": 0,
+    "1l46qfwi8ivik": 0,
+    "歐陽守道": 1,
+    "欧阳守道": 0,
+    "巽齋文集": 1,
+    "巽斋文集": 0,
+    "羅陽卿": 0,
+    "罗阳卿": 0,
+    "第568卷": 1,
+    "科名科甲之星": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15BZ-XINGXUE-GUJIN-NCL-SOURCE-SHARD-R1.json",
+      "blob_sha": "911ad8538d5d321d3f50373b672bb5bc2f5366b4",
+      "terms": [
+        "第568卷"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-SOURCE-SHARD-R1.json",
+      "blob_sha": "cfbe1147def38b2bd340d59611c34902b4a6f8c9",
+      "terms": [
+        "歐陽守道",
+        "巽齋文集"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
