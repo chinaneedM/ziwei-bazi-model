@@ -70,3 +70,35 @@
 [《古愚叢書》第7冊NLC892-GBZX0301013913-270877 PDF](https://upload.wikimedia.org/wikipedia/commons/1/16/NLC892-GBZX0301013913-270877_%E5%8F%A4%E6%84%9A%E5%8F%A2%E6%9B%B8_%E5%85%AD%E5%8D%81%E5%85%AD%E5%8D%B7_%E7%AC%AC7%E5%86%8A.pdf#page=42) l896–908受讀提取，卷36《事物原會》相鄰段，傳說安帝時徐子平任華陰令、隆安二年戊戌飛升、唐一行與李虛中及徐大升共同尋得定真論、喜忌篇、繼善篇。zero-based41截圖不可訪問，無像素、SHA或原字權威，篇首引書名未核。實讀[CiNii BC05799005](https://ci.nii.ac.jp/ncid/BC05799005) l108–159：清汪汲錄40卷，嘉慶二年1797序，古愚山房藏板，東大東洋文化研究所藏卷33–40大木;子部:類書類:53-6/6403784454。該館目非國圖PDF物件身份證明，1797序非傳說首次出現之年。
 日期控制：[《舊唐書》卷191](https://zh.wikisource.org/wiki/舊唐書/卷191)受讀記一行開元十五年卒、年45（727）；[《別本韓文考異》卷28](https://zh.wikisource.org/zh-hant/別本韓文考異_(四庫全書本)/卷28)及[東雅堂韓昌黎集註卷28](https://zh.wikisource.org/zh/東雅堂韓昌黎集註_(四庫全書本)/卷28)同一韓愈墓誌記李虛中元和八年卒、年52（813）。以傳統虛歲推約762年出生，距一行卒約35年；即使採周歲或一年誤差亦不能同時在世。因此若清類書提取無誤且人物確指上述歷史一行、李虛中，「共同尋書」按字面不可能成立；此為條件性年代反證，不是對徐子平本人存在與否的裁決。唐代著作傳至後人與兩人親身同時活動是不同命題。復用既有李虛中史料，未新增獨立原葉。
 下一輪先收本次查重回執，既有祖師說與同物件原頁未得均保留，不再擴展晚出類書；以已登史源索引先查後取，優先獨立早期斗數命圖或宋元日干實際操作。未變六權威輸入/state1.1658.0，1746來源/346片、63 OPEN五P0、222/222、819/581、core CLOSED，transmission_impact=NONE。
+
+## F. 年代反證查重回執（專題暫收束）
+精確HEAD 7e0b630e3557c90a9fa76b2b785c1becbec12cd1 / [continuity 47831691670/job146671952518](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47831691670/job/146671952518) success。347文件1746條、12個詞零命中、未截斷；不證同文或物件完全獨立。未取得原葉，保持候選。以下為原始回執，下一工作單元不再擴展晚出祖師傳說。
+```json
+{
+  "query_id": "15ff-r11-founder-chronology-anachronism-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-NANYANGTANG-FEMALE-CHANGSHENG-EVIDENCE-REVISION-20261207",
+  "request_blob_sha": "99d92bc310790a0192af078a0aab472c80c9f61e",
+  "registry_manifest_blob_sha": "5a64c1f08a0892a6ea4d05e41a7ffb0e1317b2fb",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 347,
+  "records": 1746,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "270877": 0,
+    "12977469": 0,
+    "GBZX0301013913": 0,
+    "事物原會": 0,
+    "事物原会": 0,
+    "BC05799005": 0,
+    "汪汲": 0,
+    "隆安二年": 0,
+    "砂關潤": 0,
+    "朝聘古今類書": 0,
+    "別本韓文考異": 0,
+    "東雅堂韓昌黎集註": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
