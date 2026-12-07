@@ -155,3 +155,95 @@ TRANSMISSION_IMPACT=NONE：本批只是已有见证之间的新**函数级差异
 前序24点暂停证据效力的决定不因本批自动撤销。木三局局部读法得到可视支持，TW-OPEN-0061仍OPEN，尚缺金四局、星格底本及独立版本对校、hash；无新增物理实物见证、无图谱边、无算法修改、无新增正式source。另[农历的天文计算](https://lhttjdr.github.io/calendar/docs/folk/ziwei) l209–215、247–255、454–466 明示其现代算法比较及相同三格电子录入差异；只作现代兼容候选，不能以其选定的长生等缺省覆盖本项目已保留的候选或早期史实。
 
 NEXT：全库literal查重新入口及现代文献；旧源南阳堂身份复用，不重复计数。后续优先取得84幅及85幅字节、官方页映射，若不可得继续独立早期紫微文献，保持未决。正式1743来源/344片、63 OPEN五P0、222/222、819/581、CLOSED不变；transmission_impact=NONE。此为候选证据耐久检查点，非正式准入。
+
+## 十、2026-12-07｜金四三十日的跨物件旁证及原图访问收束
+
+基线 f11668152249bb47f5a3164c5d414e760e2f00d4 / tree 9c725c98a1d354f34d625209b2f2eeeaa4108bd2；精确[continuity run 47809202645](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47809202645/job/146594941921) success。实际全库345文件1743记录，恢复视图6917 bytes，63 OPEN五P0、222/222、819/581、CLOSED。此时Actions状态 {"success":19,"in_progress":1}，未将仍在运行的检查作成功。
+
+```json
+{
+  "query_id": "15ff-r11-nanyang-five-bureau-image-route-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LUJIUYUAN-NATAL-RECEPTION-ADMISSION-20261207",
+  "request_blob_sha": "a2f7ceacc8721699a85b02b20cbfa805d73f8818",
+  "registry_manifest_blob_sha": "516f81489e05a1b65cdddc1a6712bdd3b84e67f4",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 345,
+  "records": 1743,
+  "matching_files": 5,
+  "per_term_matching_files": {
+    "4468520": 2,
+    "4469314": 0,
+    "sndmp.com": 1,
+    "changxianyi.com": 0,
+    "nanyang-ming-20261112": 0,
+    "nanyang-085.jpg": 0,
+    "nanyang-086.jpg": 0,
+    "nanyang-087.jpg": 0,
+    "C102812178400": 0,
+    "M2019050811103249305": 0,
+    "lhttjdr.github.io/calendar": 0,
+    "CNTS-00047996572": 1,
+    "NLC892-411999007380": 1,
+    "NLC416-12jh004539-48693": 2
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "4468520",
+        "CNTS-00047996572"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-SOURCE-SHARD-R1.json",
+      "blob_sha": "ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82",
+      "terms": [
+        "sndmp.com",
+        "4468520"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-14E-FEIXING-ZIWEI-SOURCE-SHARD-R1.json",
+      "blob_sha": "d30d9b042e3f111ffad02deb76565c6fbb18ab3f",
+      "terms": [
+        "NLC416-12jh004539-48693"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+      "blob_sha": "f8c877975061c4c1519a2e13426931a842e65daf",
+      "terms": [
+        "NLC892-411999007380"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15DH-REPUBLICAN-ZIWEI-GUANCELU-SOURCE-SHARD-R1.json",
+      "blob_sha": "727629df90ab505ff4f3ec33ecae7aefc11ae09d",
+      "terms": [
+        "NLC416-12jh004539-48693"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+查重命中13ZZ正式登记的SNDMP镜像及官方4468520 IIIF，根登记同馆藏，其他命中14E、14I、15DH为既有另件。常先及现代算法比较站虽在正式registry字面零命中，已见于既有[15FF-R11命图报告](TIANWEN-15FF-R11-NANYANGTANG-CHARTS-193-194-DIRECT-REPLAY-R1.md)及本15AM第六节，故上一轮「新影像入口」改释为已知入口复核。85–87幅早已有直接目视及24点工作释读；本次不作新发现、新实物或独立票。13ZZ已核129/137幅官方清单；此次官方manifest URL可打开但未取得可解析正文，不能冒称重新完成canvas映射。常先卷三目录及选读l49–73仅列85–87图；推定84 JPEG访问失败，临时环境直接请求官方manifest DNS失败，未取得金四局南阳堂第84幅或原字节hash，不证明馆藏缺页。
+
+### 已登记另件的明确目标回挂
+
+本次实际打开越南汉喃文献保存机构[TNVNPF-110／TN208第10页](https://lib.nomfoundation.org/collection/4/volume/1510/page/10)，页标10 of 57，点击馆方Image链接实际呈[421×700 JPEG](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-110/jpeg/tnvnpf-110-010.jpg)。上半题金四局，下半木三局，亥宫以「猪」生肖标识定位。逐点读图：
+- 上半底行最右（金四亥宫）：三十、初一；
+- 下半底行最左（木三寅宫，以虎定位）：初五、初三；
+- 下半左侧辰宫（辰/龙锚点沿既有图式）：十一、初九、初一。
+三目标值与15AM条件校改、15CY第6节早已完成的150/150局日工作释读一致。本轮贡献为将已登记跨物件的具体三处旁证明确回挂TW-OPEN-0061，不增加150次或三个新增样本。复用EXT-TIANWEN-15R-VNPF-TN208-ANXINGZIWEI-57P；该手稿未断年，无独立原图字节SHA，2013数字化不等于成书年，不证明南阳堂原字或星格转录实际底本，也不推断直接传承。
+
+| 对照目标 | 星格未校受读 | 南阳堂同件目前可视边界 | TN208第10页 |
+|---|---|---|---|
+| 木三寅宫第二个目标日 | 初九（缺初五） | 85幅初五/初三；字节未绑定 | 初五、初三 |
+| 木三辰宫初九 | 初九（与寅重复） | 85幅初九；字节未绑定 | 初九 |
+| 金四亥宫三十 | 缺 | 84幅未取得 | 三十、初一 |
+
+保持原始15AM校改与暂停原字证据等级的历史记录。TW-OPEN-0061仍OPEN，独立抄本旁证不能替代待校底本，不提高正式证据等级、不变更算法、图谱或风险计数。停止同一路径反复探测；只有明确新可用的南阳堂84幅/其他早刻目标叶才恢复此专题。NEXT转向可定年早期紫微独立术式或宋元明确日干操作见证，广度优先。无正式源增量、transmission_impact=NONE，不终验。
