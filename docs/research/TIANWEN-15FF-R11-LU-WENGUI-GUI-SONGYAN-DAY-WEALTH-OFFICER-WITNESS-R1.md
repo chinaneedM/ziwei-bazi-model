@@ -127,3 +127,51 @@ NEXT：领取全库回执，复用已有同本或诗文记录；争取同一目�
 ### 2026-12-07｜原頁物件准入前置查重
 
 基線 621feae1f79f78392959a70cc649d452b7d2c90c / tree 516658ed5c54d45979ddcaf6caa6374042689ec8；[精確HEAD continuity 47837401696/job146691840414](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47837401696/job/146691840414) success，19/20 checks成功、主CI未完成。SHARDED ledger 4710225 bytes／logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，父63事項保留，R2 view6742 bytes及26測試通過。上一查重請求99d92bc310790a0192af078a0aab472c80c9f61e之實際回執已確認存於[祖師年代專題](TIANWEN-15FF-R11-ZIPING-FOUNDER-CHRONOLOGY-CONFLICT-R1.md)，允許替換為本次物件查重。新請求15詞包含館藏識別、整冊及頁圖SHA、題名異體與既有受讀source ID。待精確HEAD回執確認根及346片（1746條）實際命中，再逐條消歧；同一四庫受讀家族即使物件不同，不能算獨立元代見證。原頁所核文字已在四柱史綱前向增補並明示候選物件未准入；不改舊分片、不動六權威輸入、不增計數、不關風險或建傳承邊。NEXT：領取實際查重結果，若同物件已登則復用；若真實新物件則只作四庫輯本局部頁證審核，非新元代史源。transmission_impact=NONE。
+
+### 2026-12-07｜全庫查重回執與原頁候選凍結（未准入）
+
+精確HEAD eaa0fc104cff8d7f664cab0548d4be6bc18ba127 / tree 94601ac029ccf5ce8219e091f0945b783c699138；[continuity 47837814020/job146693256289](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47837814020/job/146693256289) success；ledger 4710225 bytes/e78ba8613079c629272a08b8ae4e11ee401eb7d1，父63事項保留、view6742 bytes、26測試通過，19/20 success主CI仍運行。347文件1746條、1命中分片、無截斷。實讀命中dd2079688b97c82d9485303f1f2a5c2ad2be7744三條，均為既有受讀與兩館目；館號及兩SHA零字面命中，不證全庫語義同本排除。凍結[候選來源分片](TIANWEN-15FF-R11-LU-WENGUI-309761-FOLIO-SOURCE-SHARD-R1.json)與[獨立頁證JSON](TIANWEN-15FF-R11-LU-WENGUI-309761-FOLIO-EVIDENCE-R1.json)，只授權所核94左原字，不提升既有受讀。當前批量prepare腳本GRADES只容許BIBLIOGRAPHIC_METADATA_ONLY、RECEIVED_TEXT_VERIFIED，且強制physical_glyph_authority=false及evidence=md；正式registry verifier另有direct_image_attestation與JSON witness合同（參照15CG），不能混用或為通過測試降級／繞過門禁。本輪不改准入腳本、不把候選寫入manifest；下一步單獨設計/核驗原頁限域准入路徑，保留既有受讀批次的限制和歷史重放。若不能完成安全准入，保留候選及可核原頁，不重複取源。全部1746/346、63 OPEN五P0、Matrix222/222、graph819/581、core CLOSED不變。
+
+```json
+{
+  "query_id": "15ff-r11-lu-wengui-309761-facsimile-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-NANYANGTANG-FEMALE-CHANGSHENG-EVIDENCE-REVISION-20261207",
+  "request_blob_sha": "caaf82d6db08e0df38017b2d39f9adc713dc8d27",
+  "registry_manifest_blob_sha": "5a64c1f08a0892a6ea4d05e41a7ffb0e1317b2fb",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 347,
+  "records": 1746,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "309761": 0,
+    "411999012017": 0,
+    "3a9e9a68d08cc069cb43d445df9fff6900a6f1427d8394bbb19e379c0cad34c5": 0,
+    "e13c9d20be9b876b56dfb148be86a3d982491022da21b3114d4a9167fd71b62b": 0,
+    "牆東類稿": 1,
+    "墙东类稿": 1,
+    "陸文圭": 0,
+    "陆文圭": 0,
+    "桂松巖": 0,
+    "桂松岩": 1,
+    "桂松嚴": 0,
+    "十二支辰配十干": 0,
+    "專主日論財官": 0,
+    "专主日论财官": 0,
+    "EXT-TIANWEN-15FF-R11-LU-WENGUI-SIKU-RECEIVED": 1
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-LU-WENGUI-DAY-WEALTH-OFFICER-SOURCE-SHARD-R1.json",
+      "blob_sha": "dd2079688b97c82d9485303f1f2a5c2ad2be7744",
+      "terms": [
+        "牆東類稿",
+        "墙东类稿",
+        "桂松岩",
+        "EXT-TIANWEN-15FF-R11-LU-WENGUI-SIKU-RECEIVED"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```

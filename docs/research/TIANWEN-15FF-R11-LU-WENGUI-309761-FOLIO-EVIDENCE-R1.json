@@ -1,0 +1,88 @@
+{
+  "schema": "TIANWEN-15FF-R11-LU-WENGUI-309761-FOLIO-EVIDENCE-R1",
+  "status": "CANDIDATE_NOT_ADMITTED",
+  "date": "2026-12-07",
+  "research_doc": "docs/research/TIANWEN-15FF-R11-LU-WENGUI-GUI-SONGYAN-DAY-WEALTH-OFFICER-WITNESS-R1.md",
+  "witness": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC892-411999012017-309761_%E7%89%86%E6%9D%B1%E9%A1%9E%E7%A8%BF_%E4%BA%8C%E5%8D%81%E5%8D%B7_%E7%AC%AC4%E5%86%8A.pdf",
+    "source_sha256": "3a9e9a68d08cc069cb43d445df9fff6900a6f1427d8394bbb19e379c0cad34c5",
+    "pdf_bytes": 53388287,
+    "pdf_pages": 120,
+    "catalog_object_locator": "NLC892-411999012017-309761",
+    "edition_impression_date_bound": false,
+    "physical_copy_catalog_identity_bound": false,
+    "manually_collated_pages": [
+      {
+        "page": 94,
+        "sha256": "e13c9d20be9b876b56dfb148be86a3d982491022da21b3114d4a9167fd71b62b",
+        "width": 3200,
+        "height": 2605,
+        "scope": "left half; poem heading and first two lines",
+        "transcription": "十二支辰配十干此專主日論財官",
+        "punctuation_supplied": false
+      }
+    ]
+  },
+  "acquisition": {
+    "run_id": 47836837616,
+    "job_id": 146689893188,
+    "artifact_id": 16067747609,
+    "source_hash_verified_in_receipt": true,
+    "rendered_page_hashes_recomputed_on_download": true,
+    "ocr": false,
+    "pdf_retained": false
+  },
+  "registry_preflight": {
+    "head": "eaa0fc104cff8d7f664cab0548d4be6bc18ba127",
+    "run_id": 47837814020,
+    "job_id": 146693256289,
+    "receipt": {
+      "query_id": "15ff-r11-lu-wengui-309761-facsimile-20261207",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-NANYANGTANG-FEMALE-CHANGSHENG-EVIDENCE-REVISION-20261207",
+      "request_blob_sha": "caaf82d6db08e0df38017b2d39f9adc713dc8d27",
+      "registry_manifest_blob_sha": "5a64c1f08a0892a6ea4d05e41a7ffb0e1317b2fb",
+      "status": "PASS",
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "files": 347,
+      "records": 1746,
+      "matching_files": 1,
+      "per_term_matching_files": {
+        "309761": 0,
+        "411999012017": 0,
+        "3a9e9a68d08cc069cb43d445df9fff6900a6f1427d8394bbb19e379c0cad34c5": 0,
+        "e13c9d20be9b876b56dfb148be86a3d982491022da21b3114d4a9167fd71b62b": 0,
+        "牆東類稿": 1,
+        "墙东类稿": 1,
+        "陸文圭": 0,
+        "陆文圭": 0,
+        "桂松巖": 0,
+        "桂松岩": 1,
+        "桂松嚴": 0,
+        "十二支辰配十干": 0,
+        "專主日論財官": 0,
+        "专主日论财官": 0,
+        "EXT-TIANWEN-15FF-R11-LU-WENGUI-SIKU-RECEIVED": 1
+      },
+      "hits": [
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-LU-WENGUI-DAY-WEALTH-OFFICER-SOURCE-SHARD-R1.json",
+          "blob_sha": "dd2079688b97c82d9485303f1f2a5c2ad2be7744",
+          "terms": [
+            "牆東類稿",
+            "墙东类稿",
+            "桂松岩",
+            "EXT-TIANWEN-15FF-R11-LU-WENGUI-SIKU-RECEIVED"
+          ]
+        }
+      ],
+      "truncated": false
+    }
+  },
+  "limitations": [
+    "Qing Siku reconstructed text; not Yuan manuscript or contemporaneous Yuan physical evidence.",
+    "Exact impression date and physical holding identity unbound; no independent lineage vote.",
+    "The text says day, not day stem; no full ten-god algorithm, founder chronology or predictive validation.",
+    "Only p94 selected for glyph attestation; other rendered pages are context, not comprehensively collated.",
+    "No runtime, risk or graph modification."
+  ]
+}
