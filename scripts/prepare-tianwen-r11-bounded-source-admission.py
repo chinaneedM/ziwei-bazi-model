@@ -25,10 +25,15 @@ def need(ok, message):
     if not ok:
         raise ValueError(message)
 
-def load_case(case):
+def load_config():
     config=json.loads((ROOT/CONFIG).read_bytes())
     need(set(config)=={"schema","cases"} and config["schema"]=="TIANWEN-R11-BOUNDED-SOURCE-ADMISSION-CASES-R1","config schema")
-    sp=config["cases"][case]
+    cases=config["cases"]
+    need(isinstance(cases,dict) and bool(cases) and all(re.fullmatch(r"[a-z][a-z0-9_]*", name) for name in cases), "invalid case names")
+    return cases
+
+def load_case(case):
+    sp=load_config()[case]
     need(set(sp)-{"expected_blobs","new_issue","next"} == CASE_FIELDS-{"next"},"case fields")
     if "next" in sp:
         need(isinstance(sp["next"],str) and sp["next"],"invalid next deliverable")
@@ -235,7 +240,7 @@ def dispatch_current_preflight(root, sp, case):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--case",required=True,choices=("luoluzi","hongmai","songcases","dongxuannampo","wangdou","suyi","jiajing1531","wangmaichi","zhangzhihan","qinzhang","songtransmission","natalreception","caomuyingtian","caomuziholdings","suboheng","mingregional","guolaocases","wenwuxingan","sanchenyusi","dongweisanchen","mingziwei","yusijapansong","dajijingtangut","p4071controls","sixjuancatalogue","zhuoyingfields","weizhailuoluzi","heyuyue","wuxingjingji","mingshuzhaodan","xingshiyinyuan","recentcandidates","catalogwenshan","liuyubaicheng","wudaitimekeeping","wenxiangfeng","xiaoyunnanjing","jiurilu","taipingqinghua","zipingyishu","fivebureau","liqin","zhimifu","zhidaolu","luwengui","tongshuwucheng","zhangxuancao","tongxuangaogu","wuzazu","beiping_report","lushen","shudi_yaoxiang","xudaozang_kanripo","songyuan_korean","song_counterwitness_balance","pojun_joseon_tongshu","yuanhai_day_master","sanche_jingji_reference","lvkun_yaoyu","wuyao_siyan_dubu"))
+    parser.add_argument("--case",required=True,choices=tuple(load_config()))
     parser.add_argument("--historical-root",type=Path)
     a=parser.parse_args()
     sp=load_case(a.case)

@@ -8,6 +8,28 @@ ROOT = Path(__file__).resolve().parents[1]
 mod = runpy.run_path(str(ROOT / "scripts/project-context-r2.py"))
 
 class ContextR2Tests(unittest.TestCase):
+    def test_bounded_admission_cli_uses_validated_config_case_names(self):
+        from unittest.mock import patch
+        import io
+        from contextlib import redirect_stdout
+        preparer = runpy.run_path(str(ROOT / "scripts/prepare-tianwen-r11-bounded-source-admission.py"))
+        cases = preparer["load_config"]()
+        self.assertTrue(cases)
+        # All registered cases, including newly appended cases, must be accepted by argparse.
+        with patch("sys.argv", ["prepare", "--help"]), redirect_stdout(io.StringIO()) as out:
+            with self.assertRaises(SystemExit) as exc:
+                preparer["main"]()
+        self.assertEqual(exc.exception.code, 0)
+        for name in cases:
+            self.assertIn(name, out.getvalue())
+        # A prospective configuration entry must not require editing a second allowlist.
+        with patch.dict(preparer["main"].__globals__, {"load_config": lambda: {"future_case": {}}, "load_case": lambda name: {"name": name}, "dispatch_current_preflight": lambda root, sp, name: self.assertEqual((sp["name"], name), ("future_case", "future_case"))}), patch("sys.argv", ["prepare", "--case", "future_case"]):
+            preparer["main"]()
+        with patch("sys.argv", ["prepare", "--case", "../invalid"]), patch("sys.stderr", io.StringIO()):
+            with self.assertRaises(SystemExit) as exc:
+                preparer["main"]()
+        self.assertEqual(exc.exception.code, 2)
+
     def test_current_preflight_dispatch_uses_pinned_layout_not_case_name(self):
         from unittest.mock import Mock, patch
         preparer = runpy.run_path(str(ROOT / "scripts/prepare-tianwen-r11-bounded-source-admission.py"))
