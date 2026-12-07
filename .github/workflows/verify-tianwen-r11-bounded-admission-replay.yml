@@ -1,3 +1,6 @@
+# 2026-12-07: direct-folio preflight passed on 59fe870b791a6d3623463e84622c8472ef6a8c21, run 47838709739/job 146696362722.
+# Read-only historical equivalence replay for the existing cases after adding the separate direct-folio lane.
+# This change triggers the historical job, not the current-preflight job, and does not publish the candidate.
 name: verify-tianwen-r11-bounded-admission-replay
 on:
   push:
