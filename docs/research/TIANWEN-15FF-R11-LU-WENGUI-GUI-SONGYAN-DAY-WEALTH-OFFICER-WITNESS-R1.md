@@ -175,3 +175,7 @@ NEXT：领取全库回执，复用已有同本或诗文记录；争取同一目�
   "truncated": false
 }
 ```
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one scoped Lu Wengui NLC309761 p94 direct folio witness, 1747 sources/347 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Qing Siku reconstructed text, twelve branches and day-centred wealth/officer wording; no Yuan physical witness, exclusive day-stem claim, direct transmission or runtime change. Resume independent early Ziwei and Song-Yuan operational evidence.
