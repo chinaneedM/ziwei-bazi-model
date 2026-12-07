@@ -130,3 +130,66 @@ NEXT：固定当前manifest及checkpoint进行全库literal查重（含沈诚、
 4. 若沈说所指贯学士确为上述贯云石，且造访传闻属实，则匿名术者活动不得晚于1324年夏；这是依赖两项未证前提的条件推论，而非元代命术创制的确证。碑文自身无法证实其学子平、任何日干操作、匿名作者姓名或直接传承。未发现此次目标范围内同期访问记载，不声称全史料无此事。
 
 NEXT：针对碑文页标、人物身份及同名线索，发固定checkpoint全库literal请求，核既有源。避免扩大人物外围或反复查同一明代传闻，转可直接取得宋元日干参照/独立紫微机制；只有可靠同期命术材料才能提高史纲等级。六权威文件、正式计数1743/344、63 OPEN五P0、222/222、819/581、core CLOSED均不变；transmission_impact=NONE，不终验。
+
+## 2026-12-07｜元代人物查重回执与《五行精纪》复原的现代史学争论
+
+基线 8d0a4a720dc2ab46814a100bb32eb47a2e50af9f / tree 0f66206d9f00e6e4b463bfa3212cb864e9d5305a；精确 [continuity run 47810895601](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47810895601/job/146600684329) success；当时Actions {"success":19,"in_progress":1}。全库345文件1743记录的真实回执：
+```json
+{
+  "query_id": "15ff-r11-guan-yunshi-esen-buqa-identity-control-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LUJIUYUAN-NATAL-RECEPTION-ADMISSION-20261207",
+  "request_blob_sha": "9e5d8b83a92d7161e530f73917da59fbfade1109",
+  "registry_manifest_blob_sha": "516f81489e05a1b65cdddc1a6712bdd3b84e67f4",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 345,
+  "records": 1743,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "貫公神道碑": 0,
+    "贯公神道碑": 0,
+    "貫雲石": 0,
+    "贯云石": 0,
+    "小雲石海涯": 0,
+    "小云石海涯": 0,
+    "酸齋": 0,
+    "酸斋": 0,
+    "圭齋文集": 0,
+    "Sibu Congkan1471": 0,
+    "也先不花": 0,
+    "孛魯歡": 0,
+    "孛鲁欢": 0,
+    "04621": 0,
+    "祭孔林題名": 0,
+    "4679pMStvHu": 0,
+    "v61p157": 0,
+    "汪也先不花": 0,
+    "1lcsmp59nmrkf": 1
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-SOURCE-SHARD-R1.json",
+      "blob_sha": "5300290c2edb2fb8bfa2855e12c58179d475a813",
+      "terms": [
+        "1lcsmp59nmrkf"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+唯一命中15CM旧戴冠卷八入口；其内容已核，不重复计源。其余人物索引无字面命中不证明实物独立或不存在异名；前轮碑文和元史人物边界保持候选，不将人物身份旁证升为命术原证，停止外围人物扩张。
+
+### 现代学术对立及证据压力测试
+
+- 韩国KCI第一方期刊记录[황금옥（Hwang keum-ok），2018，《한국민속학》67，171–192，DOI 10.21318/TKF.2018.5.67.171](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002351844)，实际读韩文与英文摘要l156–158、180–185。题名元数据汉字作五行精氣，原样保留，不以此改古书题名。作者认为《五行精纪》复原后可因书中未记徐子平及其书，推断其人晚于该时期；并指出万民英与戴冠的文本依赖。只读摘要与书目，未获得全文、所用底本、引文表或检索过程。该结论属于现代作者主张，不是本项目历史裁决。
+- [台湾政治大学学位论文《子平学之理论研究》](https://thesis.lib.nccu.edu.tw/thesis/detail/f55bc057bbdefe8bf032062c9dc542ec/) 实际读目录l82–108、l125–141、参考书目；[同论文机构典藏](https://ah.lib.nccu.edu.tw/item?item_id=107759&locale=zh_TW) 搜索摘要与目录，[国图人社引文数据库090NCCU0045015](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22090NCCU0045015%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) 搜索摘要表明张新智将古法到子平法视为连续演进。三入口同论文，不计三件研究。2011年该作者〈子平命学溯源－唐宋命学要籍考辨〉14期111–139、DOI 10.29933/SHSS.201105.0005 仅见搜索摘要，直接DOI访问失败；未读全文及其四部典籍具体论证。
+- 复用已登记[《三命通会》卷七](https://zh.wikisource.org/zh-hans/三命通會_(四庫全書本)/卷07)与[戴冠两数字入口](https://www.shidianguji.com/book/CADAL02096808/chapter/1lcsmp59nmrkf)受读搜索命中，既有文字已经支持引述关系；韩国作者称抄袭/无学术价值是其评价，项目不直接采用该评价。不因相互引述否定明代作品的当时技术证据。
+
+### 对《五行精纪》缺载论证的限定
+
+既有仓库[卷30判别命例](TIANWEN-15FF-R11-JINGJI-OFFSPRING-NAYIN-DAY-STEM-DISCRIMINATING-CASES-R1.md)已保存后出传本的五组实例。其中癸未、癸亥、丙辰、戊子一例，年纳音木的官鬼金出现0，日纳音土的官鬼木出现1，日干丙的显干官杀水出现2，传文的无官鬼条件支持该例的年纳音参照。另见15BV原有卷32王氏注年为本、以日为主。二者不互相排斥，也不能据一例决定全书参照。这里复用已保存的计算，不冒称本轮取得新宋代命例或重新运行五例。
+
+需区分：①姓名/书名出现，②日干参与起时，③日干取财官，④日干月令格局系统，⑤创始人及直接师承。即使证明某固定版本全文无徐子平姓名，仍须有汇编收书范围、缺卷、底本、传文年代与反例检查，不能单凭缺载证明人物未出生或某技术不存在。相反，出现日为主也不证明已经完成现代十神格局。现阶段无宋代目标原叶新证，保持两种年代观点、现存文本的复合参照和不确定性。此研究补的是跨地区现代学术史的证据边界，不代替宋元操作原证。
+
+NEXT：固定当前checkpoint和manifest针对韩国期刊及台湾论文身份全库查询，若已登仅回挂，未登才有限准入；随后优先独立可定年早期紫微操作材料或宋元直接财官参照，不反复扩大同一传闻链。六权威输入与正式计数1743/344、63 OPEN五P0、222/222、819/581、core CLOSED均不变，transmission_impact=NONE，不终验。
