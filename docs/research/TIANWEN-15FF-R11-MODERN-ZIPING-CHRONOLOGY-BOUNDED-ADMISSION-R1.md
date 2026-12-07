@@ -55,3 +55,7 @@
 2. [张新智2011 DOI记录](https://doi.org/10.29933/SHSS.201105.0005) 搜索索引见《子平命學溯源－唐宋命學要籍考辨》，弘光人文社會學報14:111–139；摘要索引说明考辨四部唐宋命学典籍并绘制源流表。直接DOI打开失败；韩国KCI ART002287212参考文献索引及其他RISS参考文献交叉支持题名与年份。只作可追踪书目、摘要索引候选，不声称阅原文或四部书证均成立。
 
 复用15BV此前受读及卷30参照判别计算，保留年/日/纳音混合模型；不得以缺载推定人物不在世或单独确定新法诞生年份，也不得把日干起时等同完整日主格局。无新增古本、直接师承、图谱边、算法或预测验证。现冻结两条BIBLIOGRAPHIC_METADATA_ONLY候选，待现有R11只读sharded预检通过及安全发布后方可计数。NEXT转可定年独立早期紫微或宋元日干实际财官参照；避免继续外围现代论文扩张。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped modern academic bibliography records for Korean Jingji restoration debate and Zhang 2011 Tang-Song texts; 1745 sources/345 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Neither full article nor ancient physical witness, no founder chronology adjudication or direct lineage; resume independent early Ziwei and Song-Yuan operational evidence.
