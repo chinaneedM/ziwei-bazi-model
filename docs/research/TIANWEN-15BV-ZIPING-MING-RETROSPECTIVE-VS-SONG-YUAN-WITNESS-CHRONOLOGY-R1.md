@@ -56,3 +56,77 @@
 此为可核的受读层增删/措辞比较，而非声称直接抄承已做逐字全卷校勘。特别是年/日参照和纳音取舍在万氏文本明确，而本次所见戴冠对应段无此具体判语，不能反向归给沈诚、徐子平本人或宋代；文本未见不等同于其他版本/沈诚原稿全无。戴氏传闻所称贯云石、也先不花仅是继续找同期证据的定位，不能用明代叙述把元代匿名作者身份坐实。现代论文董、刘的对立结论亦不可替代这些同期史料。
 
 NEXT：固定当前manifest及checkpoint进行全库literal查重（含沈诚、版本号及两段特征语），查看既有传承图及史纲，若核心重复则只回挂本次对照，不重复准入；如确属增量，再限定处理来源与引用边。没有取得新的宋元日干操作原叶，保留该缺口，勿把明代材料冒充宋元独立实证。六权威及正式计数不变；本次transmission_impact=候选受读引述关系，机器图未改，不终验。
+
+## 2026-12-07｜前序查重收据与贯云石、也先不花身份边界
+
+基线 8470417702925e0f72dee971bac1b2a194f54bf0 / tree 52a8288a3aed009e4101ed1af27487f8d8914fd0。精确[连续性47810223144](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47810223144/job/146598386953) success；19 success、clean-training-system运行中；不称全CI通过。实际345文件1743记录：
+```json
+{
+  "query_id": "15ff-r11-shencheng-daiguan-wanminying-citation-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LUJIUYUAN-NATAL-RECEPTION-ADMISSION-20261207",
+  "request_blob_sha": "f497382735d71059e4139a4913b97eccbc8d961e",
+  "registry_manifest_blob_sha": "516f81489e05a1b65cdddc1a6712bdd3b84e67f4",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 345,
+  "records": 1743,
+  "matching_files": 2,
+  "per_term_matching_files": {
+    "濯纓亭筆記": 2,
+    "濯缨亭笔记": 0,
+    "濯纓筆記": 0,
+    "戴冠": 1,
+    "沈誠": 2,
+    "沈诚": 1,
+    "以上皆沈說": 0,
+    "以上皆沈说": 0,
+    "CADAL02056556": 1,
+    "1lmqefp7ibfae": 1,
+    "CADAL02096808": 2,
+    "1lcsm8qnmlhxr": 1,
+    "1kf5v7mmjnaiy": 0,
+    "貫雲石": 0,
+    "贯云石": 0,
+    "也先不花": 0,
+    "號東齋": 0,
+    "号东斋": 0,
+    "13113g": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-SOURCE-SHARD-R1.json",
+      "blob_sha": "5300290c2edb2fb8bfa2855e12c58179d475a813",
+      "terms": [
+        "濯纓亭筆記",
+        "戴冠",
+        "沈誠",
+        "CADAL02096808"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-ZHUOYING-BIRTH-FIELDS-SOURCE-SHARD-R1.json",
+      "blob_sha": "8e13c7345374387a9904ab0c05a684443438f5a9",
+      "terms": [
+        "濯纓亭筆記",
+        "沈誠",
+        "沈诚",
+        "CADAL02056556",
+        "1lmqefp7ibfae",
+        "CADAL02096808",
+        "1lcsm8qnmlhxr"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+实读两个命中分片：15CM已登戴冠CADAL02096808卷八、R11已登CADAL02056556卷八、陆粲1547序及京都BB19567077。15CM报告已明确万氏引用关系；上一轮新增的不是首次发现引用链，而是限定两段增删对照。保留年月时/年月日時异文，旧两入口不重复计源。CADAL02096808 l34–35本次实读，沈说以传闻推匿名元人的年代，未给其姓名，也没有记载两访客受业。故将「造其庐」严格解释为所传造访，不等于师承，甚至不能断定两人同时到访。图谱不得据此增加师承边。
+
+### 时代与身份约束（候选，不是术式原证）
+
+1. [欧阳玄《圭斋文集》四部丛刊数字页97](https://zh.wikisource.org/wiki/Page:Sibu_Congkan1471-歐陽玄-圭齋文集-4-2.djvu/97) l111–124，碑题及叙事明确作者与贯公1323年秋在杭州交往，次年甲子夏卒。[页98](https://zh.wikisource.org/wiki/Page:Sibu_Congkan1471-歐陽玄-圭齋文集-4-2.djvu/98) l105–125，云石名、酸斋号、父贯只哥、祖阿里海涯；碑称卒后25年应其子之请撰作，约1349为条件推算，不当作已见署年。此两页为未校对数字传文，未看原图、未取得SHA，不作古字裁决。就可读文字，作者1323年见闻与传闻中匿名命术者之拜访是两回事；此碑片段未提后者，不能证明未发生。
+2. [《元史》卷134](https://zh.wikisource.org/zh-hant/元史/卷134) l327–343，怯烈氏也先不花、父孛鲁欢，至元23年（1286）任云南行省平章，大德2年（1298）任湖广平章，至大2年（1309）卒。此人官职与明人记载中的平章相容，年代与贯云石生涯亦可能重叠，但仅为候选，尚无两人共同造访的史料。不能把此人的1309卒年当作已经确立的术式年代上限。
+3. 另有同名消歧线索：[中研院论文检索摘要页21](https://www11.ihp.sinica.edu.tw/storage/w2_file/4679pMStvHu.pdf#page=21)列乃蛮同名者（1236–1301）及傅斯年图书馆拓本04621。本轮只读搜索结果，未读取PDF页或拓片，不能作其全文证据，未核官职或身份。另[2015论文检索摘要页5](https://www.cuhk.edu.hk/ics/journal/articles/v61p157.pdf#page=5)提及汪也先不花，所称官职不等于平章，亦未读全文。二者只作候选索引，防止同名强制归并，不计新正式证人。
+4. 若沈说所指贯学士确为上述贯云石，且造访传闻属实，则匿名术者活动不得晚于1324年夏；这是依赖两项未证前提的条件推论，而非元代命术创制的确证。碑文自身无法证实其学子平、任何日干操作、匿名作者姓名或直接传承。未发现此次目标范围内同期访问记载，不声称全史料无此事。
+
+NEXT：针对碑文页标、人物身份及同名线索，发固定checkpoint全库literal请求，核既有源。避免扩大人物外围或反复查同一明代传闻，转可直接取得宋元日干参照/独立紫微机制；只有可靠同期命术材料才能提高史纲等级。六权威文件、正式计数1743/344、63 OPEN五P0、222/222、819/581、core CLOSED均不变；transmission_impact=NONE，不终验。
