@@ -1387,3 +1387,8 @@ CiNii BA61461510著录1955.8香港实学书店，另有大阪大学伊地智文�
 ### 2026-12-07｜陸文圭局部頁證正式准入回執
 
 前節的「待查重」是歷史工作狀態，保留不覆寫。正式遠端提交 [6e2569160d02](https://github.com/chinaneedM/ziwei-bazi-model/commit/6e2569160d025b98ca9d74dd4660759f6d2561db) 已原子發布九個預檢一致blob；精確HEAD [連續性47846138580](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47846138580/job/146722289333) SUCCESS。正式來源 EXT-TIANWEN-15FF-R11-LU-WENGUI-NLC309761-V20-FOLIO、[固定頁證](research/TIANWEN-15FF-R11-LU-WENGUI-309761-FOLIO-EVIDENCE-R1.json) 與[來源分片](research/TIANWEN-15FF-R11-LU-WENGUI-309761-FOLIO-SOURCE-SHARD-R1.json) 可復核。固定頁證中的 CANDIDATE_NOT_ADMITTED 是准入前凍結狀態，現行manifest已納入，不應再解讀為正式未准入；歷史原件不改。證據等級只及清代四庫輯本文字第94幅左半，不證元代原稿、日干唯一參照、師承或預測效驗。state1.1659.0、1747來源/347片、63 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。全量CI讀取時尚未結束，不作終驗。
+
+
+### 2026-12-07｜《五行精紀》財庫發金格的年干、日干判別
+
+[畢例及生合財專題](research/TIANWEN-15FF-R11-JINGJI-WEALTH-STORAGE-BI-CASE-REFERENCE-CONTROL-R1.md)：復用兩路卷19受讀，己亥 癸酉 庚辰 甲申四柱合法、名義起月起時2/2；段落明言年干克下，己土財水，癸透、辰庫見日支；若改取庚日干，財木甲透但未庫不見。此為不同參照的可區分命例，不驗身份、生辰、成格或斷語。既有生合財10/10不重計，新增100個成員關係比較：與普通干財交集10、各自獨有10、均非70；《三命通會》四庫0810冊262幅未校對受讀引精紀三例3/3，非獨立宋本。未核原葉，不裁原字、直接傳承或宋代技術確年。current continuity仍排隊，僅非權威受讀補記，正式1748/348、63 OPEN五P0及core CLOSED保持。
