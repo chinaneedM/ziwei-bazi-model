@@ -13,3 +13,73 @@
 
 ## NEXT
 本提交同時更新只讀 registry query request，固定至陸九淵已准入的 manifest 516f81489e05a1b65cdddc1a6712bdd3b84e67f4 與 checkpoint TW-CHECKPOINT-15FF-R11-LUJIUYUAN-NATAL-RECEPTION-ADMISSION-20261207。取得精確HEAD的全根及344片查重回執、檢查既有命數/白顧書來源，才判定補證或跳過。P0五項原樣保留，排盤核心 CLOSED，transmission_impact=NONE。
+
+## 2026-12-07｜全庫查重回執及舊事項回掛（forward-only）
+
+前序候選的 query limit=24 超過 R2 1..20 合同，導致 run 47807290290 失敗。僅修正 limit=20，保留19詞，修正提交 d0ceac1e0b98980b16a205a54a40265d71a5184d，精確 [continuity run 47807492442](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47807492442/job/146589090234) success；19項Actions success，clean-training-system仍運行，不稱全門禁終驗。CI實際重放63 OPEN五P0、222/222、1743/344、819/581，台帳4659918 bytes/21片 byte_equal/object_equal=true，先前失敗不得覆寫。
+
+```json
+{
+  "query_id": "15ff-r11-ouyang-shoudao-baigushu-recheck-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LUJIUYUAN-NATAL-RECEPTION-ADMISSION-20261207",
+  "request_blob_sha": "b82b70fb1498311441076f36a36c5befc09ef66f",
+  "registry_manifest_blob_sha": "516f81489e05a1b65cdddc1a6712bdd3b84e67f4",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 345,
+  "records": 1743,
+  "matching_files": 2,
+  "per_term_matching_files": {
+    "1036800": 1,
+    "4481922": 0,
+    "白顧書": 0,
+    "白顾书": 0,
+    "白鴿書": 0,
+    "白鸽书": 0,
+    "朱月窓": 1,
+    "朱月窗": 0,
+    "朱月𥦗": 0,
+    "歐陽守道": 1,
+    "欧阳守道": 0,
+    "巽齋文集": 1,
+    "巽斋文集": 0,
+    "一百三萬六千八百": 0,
+    "一百三万六千八百": 0,
+    "廖咸惠": 1,
+    "10.24544/ocu.20171213-094": 0,
+    "111E0000014-13-8": 0,
+    "4b1141f997a7bf910197dfcc9e8f0e48": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-SOURCE-SHARD-R1.json",
+      "blob_sha": "cfbe1147def38b2bd340d59611c34902b4a6f8c9",
+      "terms": [
+        "朱月窓",
+        "歐陽守道",
+        "巽齋文集",
+        "1036800"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15CP-SONG-CHAO-BUZHI-WUXING-NAYIN-GUANGUI-SOURCE-SHARD-R1.json",
+      "blob_sha": "be7a26a30774f6860b1c00fc09cec176e9a75904",
+      "terms": [
+        "廖咸惠"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+命中15CO shard（2026-11-24）已正式登錄 EXT-TIANWEN-15CO-OUYANG-XUNZHAI-V9 和 EXT-TIANWEN-15CO-WENSHAN-YU-QIANREN。舊研究 [15CO](TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-NATAL-COMBINATIONS-R1.md) 已記1036800、130期/126年、初中末三分及白顧書；文天祥信件明載朱元炳字斗南號月窗、吉水文昌鄉，勿重建另一人物。15CP中廖咸惠命中為2018另一論文，不能據作者同名判斷2011譯文已收錄。Wikisource正站、鏡像及CText同文不作獨立古本增量；保持15CO未決（原葉、數字、時辰細分、白顧書與太乙統紀身份）。本次核心文本零新增，不以重复收錄當作成果。
+
+## 新的原頁路徑（尚未准入）
+
+1. [Commons CADAL06041370 巽齊文集卷五~卷九](https://commons.wikimedia.org/wiki/File:CADAL06041370_巽齊文集·卷五~卷九.djvu) l106–128, 162, 189–205：159頁，957×1359，6565446 bytes，頁面宣告SHA1 801224f30428499c17111ecbe9de196d1b47300c，2019-12-27上載，公開下載入口。只讀文件元資料，未實取校驗整檔、目標葉或底本；保留齊/齋文件名差異。此為最直接的新候選原頁入口，非宋代實物。
+2. [數位典藏聯合目錄1207592](https://catalog.digitalarchives.tw/item/00/12/6d/28.html) l41–62：故宮故庫027641-027647、排架4744、乾隆寫文淵閣四庫全書本七冊；原始資料連結實際轉故宮首頁，未到特定影像。不得推定CADAL影印與該七冊同一實物。
+3. [CiNii BA48210312](https://ci.nii.ac.jp/ncid/BA48210312) l118–150：1971台灣商務印書館四庫全書珍本二集1202–1208、九館著錄，非獨立宋本。另一 [BA34421987](https://ci.nii.ac.jp/ncid/BA34421987) l112–128作者朴致和，韓國文集，明確排除同名異書。
+4. [南京圖書館轉存清單](https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/Nanjing_Library/4) l829–830：NJlib-0805231-0001及0002，清廬陵志局刻本。具體第一文件頁未成功打開；只作候選目錄，不證可取得文件、目標卷分配或獨立祖本。
+
+NEXT：已完成舊源查重，下一次優先按CADAL06041370原文件直接定位卷九目標頁，若無法核實，保留原頁候選並轉獨立早期紫微/宋元日干術式。第二次完整查重需用新載體標識（CADAL06041370、06041370、801224f30428499c17111ecbe9de196d1b47300c、故庫027641、027641-027647、1207592、BA48210312、NJlib-0805231、廬陵志局、巽齊文集）；未執行，不主張零命中或新源已准入。六權威輸入與正式計數均不變。
