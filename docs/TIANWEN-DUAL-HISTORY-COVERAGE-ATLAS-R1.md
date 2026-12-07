@@ -1762,3 +1762,16 @@ B：澳门大学1963-/1965-两馆目、Google Books 1963第二卷；C：现代�
 ### 15FF-R10｜早期子平归属与格局文献
 
 [有限准入记录](research/TIANWEN-15FF-R10-BOUNDED-ADMISSION-RECEIPT-R1.md)；刘玉、朱弁传本与现代史学争论分层，朝鲜目录复用，目标原叶和具体术法传承仍待证。
+
+
+### 15FF-R11｜雙史原頁增補覆蓋導航（2026-12-07）
+
+基線 035ca24d145066d081b7699e99a70d45fb195177 / tree 7f1e188f040158190f570b98473cf5380802e6d3；[精確HEAD連續性47835955370/job146686803469](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47835955370/job/146686803469) success；台帳4710225 bytes／logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，父63事項保留，R2 view6742 bytes、26上下文測試通過。五非ledger綁定相合，分片目錄21片加manifest、無舊單體，相關開放PR零。19/20 Actions success、主CI尚運行，僅非權威導航增補，不作全綠或第一階段終驗。
+
+| 史綱軸 | 新近已核原頁 A（只限具體頁段） | 仍缺的 D 邊界 | 對照入口 |
+|---|---|---|---|
+| 四柱·宋編傳統／後出抄本 | 國圖2621卷三42右與06857卷三45右同見壬午、壬癸生甲；月干優先與日時貢助見相鄰原頁 | 宋元同期原葉、祖本、起時異常成因；不能把日干起時與日主獨占混同 | [雙本對勘](research/TIANWEN-15FF-R11-JINGJI-OFFICER-REFERENCE-AND-MONTH-TABLE-CONTROL-R1.md) |
+| 紫微·明刊南陽堂 | 同藏本口訣與八幅命圖；陰陽男女方向88/88、僅性別48/88 | 口訣歧義、其他早期印本、非全圖核讀 | [女性圖增補](research/TIANWEN-15FF-R11-NANYANGTANG-FEMALE-CHANGSHENG-LOCATOR-R1.md) |
+| 紫微·韓藏方書 | p10「定胞胎」的方向及逆組反坐胞宮 | 抄年、底本關係、逆排實圖、起點與階段語義；非源流已定 | [方書原頁對照](research/TIANWEN-15FF-R11-KOREA-FANGSHU-CHANGSHENG-CROSS-WITNESS-R1.md) |
+
+兩史仍獨立；資料升級為局部目驗，不等於增添三條新物件或覆蓋全部時代。以上分別已追加到四柱史綱、紫微史綱，保留舊導航作歷史快照；既有state1.1658.0、1746來源/346分片、222/222 Matrix、819節點/581邊、63 OPEN五P0及CLOSED不變。下一個優先單元為宋元可定年實際日干取用、獨立早期斗數命圖或其他空缺時段；對壬午不再反覆取同頁，對長生不再無新增原頁機械重演。傳承裁決與正式准入按權威合同另行驗證，transmission_impact=NONE。
