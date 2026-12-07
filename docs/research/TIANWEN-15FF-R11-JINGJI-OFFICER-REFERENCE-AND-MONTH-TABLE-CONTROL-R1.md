@@ -248,3 +248,10 @@
   "result": "FOUR_PAGES_RENDERED_NOT_REVIEWED"
 }
 ```
+
+
+### 2026-12-07｜第二物件06857同段定位取源
+
+基線 fe080f85af278a6ea3a5dbd4c2b8e9372a6b19b1 / tree 68a43cfb9c2e05c3458314c18c030275680351f9；[精確HEAD continuity 47834358371/job146681182124](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47834358371/job/146681182124) success。實際SHARDED台帳4710225 bytes，logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，63 issues前向保留，R2 view6742 bytes及26測試通過。20項中19 success、主CI47834359055仍運行，不宣稱全綠。state1.1658.0、1746來源/346片、63 OPEN五P0、222/222、819/581、core CLOSED。
+
+實讀[06857館藏替身目錄](https://commons.wikimedia.org/wiki/File:NLC892-411999013122-114408_五行精紀_第1冊.pdf) l101–159、188：109幅，35.23MB，第一冊卷首至卷七，海虞瞿氏恬裕齋清抄本（目錄寬定1644–1911），善本號06857。此次實際點擊館目Original file（42）仍不可訪問，非館藏缺文。與2621是不同館藏物件，不預設底本獨立。因2621原頁已證壬午，現沿已成功只讀取源流程，固定公開館目所出PDF URL，48MiB限額、109幅控制、無OCR；最多19張低解析定位聯絡表，3日臨時artifact；不存PDF、不提交圖像，不用猜測頁號或電子讀字決定原字。先記實際文件SHA與圖幅，再核對定位標題及具體頁位；如成功再以相同SHA取有限高清頁，如失敗記錄邊界而不無限重試。此次僅取源定位工作流，並非第二本已見壬午或兩物件已完成對勘。既有原頁證據、全部63 OPEN及五P0不變，未增正式來源、未改六權威輸入、Matrix/graph/runtime。transmission_impact=NONE。
