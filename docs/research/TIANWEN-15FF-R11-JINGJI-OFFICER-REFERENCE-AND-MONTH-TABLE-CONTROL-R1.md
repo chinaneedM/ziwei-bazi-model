@@ -164,3 +164,10 @@
 ### 5. 边界与续接
 
 无新宋元原叶，无新增独立命例真实性确认或明确日干统一取财官印食的早期独立正文。新增年谱为实际可重放受读入口候选，待全库查重、物件与原叶核验。本轮不增加正式来源、图谱、Matrix、风险或算法。1630来源/314片、222/222、819/581、60 OPEN含5P0、core CLOSED；transmission_impact=NONE_PENDING_ADMISSION，不终验。NEXT优先独立的早期版本技术正文及现有候选合批审查，暂停外围命例重复枚举。
+
+
+## 2026-12-07｜回到原葉：2621卷三疑例的一次性定位
+
+基線 cdfac605edb4068d52c840e46c8db7b30173fe8f / tree dcae6e9f4a91884bc83087b106ac946e56b62957；[精確HEAD continuity 47832480692/job146674677178](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47832480692/job/146674677178) success，21片ledger 4710225 bytes、logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，63 issues父提交保留，R2 view6742 bytes，26上下文測試通過；19/20 Actions success，主CI尚運行。既有state1.1658.0、1746來源/346片、63 OPEN五P0、222/222、819/581、core CLOSED。
+
+不再重複選祖師故事。復用已登《五行精紀》2621及06857、15CG原頁與上文疑例。此次實讀[2621卷三電子本](https://www.shidianguji.com/book/NGJ8922621209348/chapter/1lnvyv01dpw5c)及[06857卷三](https://www.shidianguji.com/book/NGJ892411999013122114408/chapter/1lmyj9vmiqjob)搜尋回顯，仍作壬午；不能作原字。實開[2621第一冊館目替身](https://commons.wikimedia.org/wiki/File:NLC892-2621-209348_五行精紀_第1冊.pdf)l101–136、[06857第一冊館目替身](https://commons.wikimedia.org/wiki/File:NLC892-411999013122-114408_五行精紀_第1冊.pdf)l101–159，分別61幅（卷首至卷四）與109幅（卷首至卷七），兩原PDF連結在web仍不可訪問。按此前禁止無效重複的規則，改用已經成功的受控CI只讀方式，僅取較小2621第一冊一個固定公開URL，16MiB限額、61幅頁數控制、不留整部PDF、不OCR、臨時artifact最多11張低解析定位聯絡表及SHA回執。沒有已確認PDF SHA時先記實測值，不宣稱已與舊件字節相同。頁圖聯絡表僅供定位卷三，之後依具體圖幅單獨核原字，不以低解析未見作缺文證明。工作流只自身變更觸發，contents:read，固定地址，失敗即保存邊界，不循環重試。不新增來源、未裁壬午/壬戌、未改六權威或運行時。NEXT：取得實際artifact回執並定位卷三疑例；若失敗則轉其他可定年實際術式。transmission_impact=NONE。
