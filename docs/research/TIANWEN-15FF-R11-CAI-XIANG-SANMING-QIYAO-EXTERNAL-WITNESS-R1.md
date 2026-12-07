@@ -184,3 +184,7 @@
 ```
 
 沿用陸文圭已驗證的direct-folio限域門禁，新增固定case及精確六權威pin，現行工作流current-preflight僅切換候選case，不改准入程式或31項歷史比較合同。預檢預期state1.1660.0、1748來源/348片，仍63 OPEN五P0、222/222、819/581、core CLOSED；預期數字非正式發布結果。唯准入一件後出明刊數字替身p15之二命字形，不把三命候選裁為錯誤，不推作者原文、日干主本、具體外來地域或傳承邊。待只讀預檢實際PASS及artifact逐blob獨立核對後方可原子發布；本輪未修改六權威輸入或正式計數，transmission_impact=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one scoped Cai Xiang NLC158731 p15 Ming-catalogued direct folio witness, 1748 sources/348 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Actual 二命 and seven-luminary foreign-method wording; 三命 received variants remain unresolved. No Song autograph, exact edition identity, day-stem mechanism, specific South Indian origin, direct lineage or runtime change. Resume independent early Ziwei and Song-Yuan operational evidence.
