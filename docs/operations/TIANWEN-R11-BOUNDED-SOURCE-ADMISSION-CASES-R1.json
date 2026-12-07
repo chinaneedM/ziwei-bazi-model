@@ -5067,6 +5067,91 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "yuanhaiauthorship": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "4a3a8c8f07da65fb961c5b7482d95f4e4e2c49b0",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "b7ffee3e6422e8fdebdf7bb913cfd2a1378206b8",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "46306b4ab53a043885c566a611fd9db42c71bd07",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-YUANHAI-AUTHORSHIP-SOURCE-SHARD-R1.json",
+      "shard_sha": "1103779e93d46661dc8eee7e9dce64e1901c617c",
+      "doc": "docs/research/TIANWEN-15FF-R11-YUANHAI-YUANYUAN-AUTHORSHIP-FINANCE-PATTERN-BIBLIO-PREFLIGHT-R1.md",
+      "doc_sha": "9b23477131d608b17c481e1ef11a9b4569b43f1d",
+      "query_sha": "9e1aa4c036d67dd31ed4f9bd1f2ab97f2837d9d2",
+      "receipt": {
+        "query_id": "15ff-r11-yuanhai-yuanyuan-authorship-finance-biblio-20261207",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-MODERN-ZIPING-CHRONOLOGY-ADMISSION-20261207",
+        "request_blob_sha": "9e1aa4c036d67dd31ed4f9bd1f2ab97f2837d9d2",
+        "registry_manifest_blob_sha": "46306b4ab53a043885c566a611fd9db42c71bd07",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 346,
+        "records": 1745,
+        "matching_files": 3,
+        "per_term_matching_files": {
+          "3902300": 0,
+          "4223837": 0,
+          "ART002746035": 0,
+          "NODE11324388": 0,
+          "김미석": 0,
+          "박영창": 0,
+          "연해자평(淵海子平)』의 저자": 0,
+          "ART003272446": 1,
+          "KINX2025240600": 0,
+          "김경혜": 1,
+          "재격론 비교": 0,
+          "CADAL01036799": 0,
+          "1l3fim6q6rbc7": 0,
+          "1kxpyll0vnspy": 0,
+          "04990_21": 0,
+          "1mh98qod1egis": 1,
+          "子平三命通變三卷": 1,
+          "子平三命通變三巻": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15CB-XINGXUE-RUSSIA-MINGQING-VARIANTS-SOURCE-SHARD-R1.json",
+            "blob_sha": "83fc135b83b50efe51e265826216e05e9e8f0a35",
+            "terms": [
+              "1mh98qod1egis"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-SOURCE-SHARD-R1.json",
+            "blob_sha": "7098d26c6f64b24cbb9e531905a1673ce0397285",
+            "terms": [
+              "ART003272446",
+              "김경혜"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-CATALOG-WENSHAN-RECEPTION-SOURCE-SHARD-R1.json",
+            "blob_sha": "c79c8583d164e51583b0fcbc6534b730b07fdc19",
+            "terms": [
+              "子平三命通變三卷"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1656.0",
+      "old_manifest_version": "1.325.0",
+      "old_sources": 1745,
+      "old_shards": 345,
+      "open_issues": 63,
+      "version": "1.1657.0",
+      "manifest_version": "1.326.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-YUANHAI-AUTHORSHIP-ADMISSION-20261207",
+      "date": "2026-12-07",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one scoped 2021 Yuanhai authorship bibliography record; 1746 sources/346 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Exclude registered 2025 wealth-pattern study; no full text, ancient folio, direct lineage or founder chronology adjudication. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_yuanhai_authorship",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }

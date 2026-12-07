@@ -14,3 +14,67 @@ B. 김경혜，2025，〈『명통부』와 『자평삼명통변연원』의 �
 
 ## 3. NEXT
 本提交同時換入R2字面查重請求 15ff-r11-yuanhai-yuanyuan-authorship-finance-biblio-20261207，固定現行manifest，待精確HEAD continuity回執，不能以未完成查重視作零命中。優先取得A/B全文及具體引用葉、獨立早期子平實際日干取用與早期紫微實際安星，不重複已登13ZY/13ZZ/14G。無正式來源准入、古字裁決、獨立物證增加、風險關閉、傳承圖譜或運行時改動，transmission_impact=NONE，不終驗。
+
+## 4. 2026-12-07 精確查重、復讀與有限准入準備
+
+基線 6221ffebe33c3115245f666c767adeec8c8d2565 / tree 0a4ab0b1e1bba26b135d02a224caaa7cf4b50c93；[continuity 47818233341/job146625753039](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47818233341/job/146625753039) 成功，19 success、主CI 47818233257仍運行。六權威沿未變binding及精確CI重建，21片、4676126 bytes，byte_equal/object_equal/canonical_unchanged true；非本輪獨立逐片下載。state1.1656.0、1745/345、63 OPEN五P0。
+```json
+{
+  "query_id": "15ff-r11-yuanhai-yuanyuan-authorship-finance-biblio-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-MODERN-ZIPING-CHRONOLOGY-ADMISSION-20261207",
+  "request_blob_sha": "9e1aa4c036d67dd31ed4f9bd1f2ab97f2837d9d2",
+  "registry_manifest_blob_sha": "46306b4ab53a043885c566a611fd9db42c71bd07",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 346,
+  "records": 1745,
+  "matching_files": 3,
+  "per_term_matching_files": {
+    "3902300": 0,
+    "4223837": 0,
+    "ART002746035": 0,
+    "NODE11324388": 0,
+    "김미석": 0,
+    "박영창": 0,
+    "연해자평(淵海子平)』의 저자": 0,
+    "ART003272446": 1,
+    "KINX2025240600": 0,
+    "김경혜": 1,
+    "재격론 비교": 0,
+    "CADAL01036799": 0,
+    "1l3fim6q6rbc7": 0,
+    "1kxpyll0vnspy": 0,
+    "04990_21": 0,
+    "1mh98qod1egis": 1,
+    "子平三命通變三卷": 1,
+    "子平三命通變三巻": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15CB-XINGXUE-RUSSIA-MINGQING-VARIANTS-SOURCE-SHARD-R1.json",
+      "blob_sha": "83fc135b83b50efe51e265826216e05e9e8f0a35",
+      "terms": [
+        "1mh98qod1egis"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R10-HISTORIOGRAPHY-AND-PATTERN-SOURCE-SHARD-R1.json",
+      "blob_sha": "7098d26c6f64b24cbb9e531905a1673ce0397285",
+      "terms": [
+        "ART003272446",
+        "김경혜"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-CATALOG-WENSHAN-RECEPTION-SOURCE-SHARD-R1.json",
+      "blob_sha": "c79c8583d164e51583b0fcbc6534b730b07fdc19",
+      "terms": [
+        "子平三命通變三卷"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+全部三命中分片已實讀：15CB的1mh98qod1egis是同一卷十三電子載體之星學大成十八卷條；15FF-R10-KIM-2025-WEALTH已登同一ART003272446，排除重複，保留命通賦/明通賦異題，不先行統一；15FF-R11-BAICHUAN-GAORU-CADAL02091188為《百川書志》卷十（非《千頃堂書目》）三卷條，與五卷淵海相鄰。不得把兩個書目文字命中當作同一古物。高麗大學000000134095、1518乙亥字目錄（3卷3冊，書目控制號000000724230，登錄461225367，十八格相關目次）本輪復讀其第一方頁面l25–74，沿已登14X；無原葉或新增物件。2012 김만태 ART001708343（DOI 10.25024/jsg.2012..28.266）只核摘要l48–51、書目l94–115，指出二卷本上卷看命入式、下卷十八格與日主月令財官；未作新來源准入或獨立宋本證人，待需要時全庫查重，與2021文章不能當兩票獨立原件。
+2021 A 重新實讀KCI詳細頁 https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002746035 l67–71、154–156、176–180，以及KCI 2021.08期目 https://www.kci.go.kr/kciportal/landing/journalArticleList.kci?sere_id=SER000003988&vol_isse_id=VOL000137280 ，DBpia NODE11324388與KISS3902300同一論文。韓英摘要相容，另明示原題《子平淵海》、淵海為淵源增補；這是作者主張，非本研究已核宋代原本。KCI原文下載非可跟隨的公開全文連結，KOAJ入口返回摘要；公開PDF未找到。不以摘要轉述2013程佩為實讀對方論文，未取得宋代完整原頁或成書時間裁決。18詞完整字面查重A各識別符為零，非語義穷盡，但足以作有來源範圍限制的單項現代書目候選；同文入口合一。正式准入前沿用既有R11只讀分片預檢，不開新寫入工作流，不改權威計數，後續依實際驗證發布。優先轉獨立可定年術式，避免現代論文擴張。
