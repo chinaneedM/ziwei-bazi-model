@@ -97,3 +97,44 @@ NEXT：已完成舊源查重，下一次優先按CADAL06041370原文件直接定
 算術控制：12×8=96，距百刻4刻；若均分百刻至十二時，平均每時8又1/3刻。這是條件算術，不是刻制的具體分配、每時起訖或初刻精度裁決。卷15的「初初」受讀與卷9命式的初中末三分不是同一規則，不能由96/100推導三分刻界，更不能推出早晚子時、真太陽時或性別因子。這是同一作者所錄不同話語層的比較，而非新獨立宋代命術證人。相關歷史計時坐標仍受TW-OPEN-0007管控，P0不升降不關閉。
 
 NEXT：本輪提交新的全庫literal query，包含已有影像定位與卷15目標標識。待精確HEAD回執，判定此刻漏篇是否已有收錄；未取得目標原葉前不再反覆探同一下載URL，將主線轉早期紫微及宋元日干術式。六權威輸入、正式計數及排盤核心不變，transmission_impact=NONE。
+
+## 2026-12-07｜第二轮全库查询回执与专题收束
+
+精确HEAD 8ec996f5e298d01502ac58425fffb39d589820bc，continuity [47808551537](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47808551537/job/146592698277) success，实际345文件1743记录、19词零命中：
+```json
+{
+  "query_id": "15ff-r11-ouyang-clepsydra-and-copy-locators-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LUJIUYUAN-NATAL-RECEPTION-ADMISSION-20261207",
+  "request_blob_sha": "42d9fb5c0121e55f0ec0ef0a489c697767d94608",
+  "registry_manifest_blob_sha": "516f81489e05a1b65cdddc1a6712bdd3b84e67f4",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 345,
+  "records": 1743,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "1207592": 0,
+    "8574099": 0,
+    "CADAL06041370": 0,
+    "06041370": 0,
+    "801224f30428499c17111ecbe9de196d1b47300c": 0,
+    "故庫027641": 0,
+    "027641-027647": 0,
+    "BA48210312": 0,
+    "NJlib-0805231": 0,
+    "廬陵志局": 0,
+    "巽齊文集": 0,
+    "236734h": 0,
+    "gj-775889iw": 0,
+    "1llwtm30hsysp": 0,
+    "慈化院": 0,
+    "僧道果": 0,
+    "自子至亥": 0,
+    "又分之為初初": 0,
+    "又分之爲初初": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+零命中仅限注册表字面，不推翻15CO报告第五节已有两个影像定位的事实。卷15刻漏篇本次重新搜索命中完整受读索引 [Wikisource镜像卷15](https://wk.100ke.info/zh-hant/巽齋文集_(四庫全書本)/卷15)，直接打开仍失败，故不升级为已读正文。索引显示僧人关于人为分时与水漏的论述，八刻不足百再分初；不得与卷9初中末直接等同。未取得新原叶，暂不准入目录及刻漏候选，不反复探同一失败入口。回到独立紫微术式，本轮转15AM既有P1图表原字的局部影像复核。全部权威计数不变。

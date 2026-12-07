@@ -137,3 +137,21 @@ TRANSMISSION_IMPACT=NONE：本批只是已有见证之间的新**函数级差异
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: two scoped received Five Bureau table/verse records and register P1 TW-OPEN-0061 for the missing/repeated date variants; 1668 sources/324 shards, 61 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient glyph, new independent physical witness, direct lineage or algorithm defect.
+
+## 九、2026-12-07｜南阳堂同本新影像入口与木三局局部可视复核（候选）
+
+基线 8ec996f5e298d01502ac58425fffb39d589820bc / tree 9f661b1ec74726ff8173ba27b64f243c08b49961；精确continuity run 47808551537 success，19 success、clean-training-system仍运行。对应既有P1 TW-OPEN-0061 / HPA-ZIWEI-006，不增重复风险条目。
+
+### 同一实物、两种镜像与官方定位
+1. [紫微研习影像阅读器](https://sndmp.com/library/quanshu/scan) 实读l2–33：南阳堂七卷二册266幅、上册129幅；声明馆方IIIF 2000px缩图、保存逐幅SHA256等元数据，尚未独立下载清单及复算。实际点击[上册封面](https://sndmp.com/classics/facsimile/quanshu/book-1/0001.jpg)，可见国立公文书馆水印、内阁文库编号标签、上册题签。题签视觉呈紫微斗數全書（微字具体字形不作裁决）。[上册官方manifest](https://www.digital.archives.go.jp/api/iiif/4468520/manifest.json)、[下册官方manifest](https://www.digital.archives.go.jp/api/iiif/4469314/manifest.json) 两个JSON入口本轮可打开，但未逐项解析核对。官方原图首幅native链接访问失败；sndmp 0084–0086及猜测跳页URL未取得目标图，保留失败边界。
+2. [常先书库总目](https://changxianyi.com/guji/ziwei/) l151–182明确同一内阁文库子060-0001，2026-11-12采集，266幅、按卷阅读单元271页含跨卷重复；不计271份见证。[卷三阅读页](https://changxianyi.com/guji/ziwei/nanyang-ming-seven-volumes-20261112/juan-03/) l23–30称73–129幅、84–89幅为图表集中区。[五行局图文选读](https://changxianyi.com/guji/ziwei/nanyang-ming-selected-readings-20261112/star-diagrams/) l49–101提供85–87幅的实际图片链接。
+
+### 直接目视三幅（仅网页渲染分辨率，非native、非hash绑定）
+- [85幅](https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-085.jpg)：右半木三局，底部寅宫见初五、初三，左边辰宫见初一、初九、十二；左半水二局。此局部目视观察与15AM条件校改相合，但非星格电子表的实际底本证明。
+- [86幅](https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-086.jpg)：左半土五局，右半火六局。只核图题，不在本批宣称两局全部数字逐字通过。
+- [87幅](https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-087.jpg)：右半安天府图，正文可辨寅申二宫同宫、其余斜对，紫居丑府居卯；左半伤使图。只核局部已见，不重判其他规则。
+- 尝试同路径84幅未能显示；金四局亥宫三十仍未直接观察。工具下载85幅失败，未保存JPEG原始字节或SHA256；不能把网页渲染图冒称经hash鉴定的直接古本原叶。仅记可复访图像URL及直接视觉观察，后续应获取原字节和对应官方页号、原图或经核验同本镜像。
+
+前序24点暂停证据效力的决定不因本批自动撤销。木三局局部读法得到可视支持，TW-OPEN-0061仍OPEN，尚缺金四局、星格底本及独立版本对校、hash；无新增物理实物见证、无图谱边、无算法修改、无新增正式source。另[农历的天文计算](https://lhttjdr.github.io/calendar/docs/folk/ziwei) l209–215、247–255、454–466 明示其现代算法比较及相同三格电子录入差异；只作现代兼容候选，不能以其选定的长生等缺省覆盖本项目已保留的候选或早期史实。
+
+NEXT：全库literal查重新入口及现代文献；旧源南阳堂身份复用，不重复计数。后续优先取得84幅及85幅字节、官方页映射，若不可得继续独立早期紫微文献，保持未决。正式1743来源/344片、63 OPEN五P0、222/222、819/581、CLOSED不变；transmission_impact=NONE。此为候选证据耐久检查点，非正式准入。
