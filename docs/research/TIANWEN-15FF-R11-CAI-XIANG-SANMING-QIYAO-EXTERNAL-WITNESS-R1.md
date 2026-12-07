@@ -74,3 +74,50 @@
 ## 全庫去重及門禁
 
 兩史綱中蔡襄/朱松相關字面有限預查未命中蔡襄；未執行新候選全庫去重，不能稱新來源。隨本文發起固定manifest及checkpoint的registry literal query，待精確HEAD回執再逐一讀命中；不把同作者三電子轉錄計為三個獨立見證。僅候選原文與目錄，未新增正式source、傳承邊、風險關閉或六權威變更，transmission_impact=NONE。第一階段不終驗。
+
+
+## 2026-12-07｜全庫查重及明刊限定頁段取源
+
+精確HEAD 9dd684f39993166f0b7a35d879efb6222d7fa204 / tree de143be3be4cf4a358652cc5a9a27c7be2a76265；[continuity 47849287537/job146733365251](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47849287537/job/146733365251) success，20 runs中19 success，主CI47849287724仍在運行。台帳21片、4726472 bytes、logical blob 95e5f1c5f8cf4933312ac66736c4e2a0cc508471，byte_equal/object_equal/canonical_unchanged true，八種故障拒絕。state1.1659.0、1747來源/347片、63 OPEN五P0、222/222、819/581、core CLOSED。未本地重建全ledger，不終驗。
+
+```json
+{
+  "query_id": "15ff-r11-cai-xiang-sanming-qiyao-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LU-WENGUI-FOLIO-ADMISSION-20261207",
+  "request_blob_sha": "810e2357cadb4959e62cc5394e77f6b1bcdcb9fd",
+  "registry_manifest_blob_sha": "9a537a7a6e1f86ac8652de24748a4520b38f5746",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 348,
+  "records": 1747,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "158537": 0,
+    "158731": 0,
+    "161066": 0,
+    "165345": 0,
+    "165393": 0,
+    "蔡襄": 0,
+    "蔡忠惠": 0,
+    "蔡君謨": 0,
+    "蔡君谟": 0,
+    "三命，星筭": 0,
+    "二命，星筭": 0,
+    "善七曜": 0,
+    "多本胡法": 0,
+    "星筭分": 0,
+    "1lqdt2bzdiwxf": 0,
+    "1lqa5dkh9w8i1": 0,
+    "1lqflvbu2bpja": 0,
+    "411999029492": 0,
+    "411999028525": 0,
+    "411999032622": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+
+20詞零命中限登記表字面，不證語義同本排除。另實讀[識典HY1105雜說](https://www.shidianguji.com/book/HY1105/chapter/1kvmbx0ti1wdl) l19–24，亦作三命，前後句同；[CText端明集卷34](https://ctext.org/wiki.pl?chapter=196108&if=en)搜索索引第33段同作三命，直接頁不可訪問，只列索引候選。新兩入口未做針對其ID的全庫查重，未判所據實物、校訂系統及獨立性，不用多數決。重讀原兩識典章l91/92，三/二字面差異確實存在。Commons [158731](https://commons.wikimedia.org/wiki/File:NLC892-411999028525-158731_宋端明殿學士蔡忠惠公文集_第5冊.pdf) l101–106、125–157、186：135幅，39.95MB，明萬曆43年陳一元刻，善本16943，卷34–40，9行19字。實點原PDF失敗，臨時容器curl DNS解析失敗，不證館方資料缺失。前輪PDF截圖亦未得原葉，保留邊界。
+
+本次復用已成功的陸文圭只讀取源模板，限定該公開第5冊一個URL、64MiB上限、PDF文件頭和精確135幅門檻。卷34位於冊首，目標位於雜說後半；暫選數字幅12–26共15幅（零基11–25），2400px長邊、實測整件及各PNG SHA256，原PDF不保留，短期artifact三日，不提交影像、不OCR、不猜字，不預設該段必在所選幅內。工作流contents:read且只在其自身路徑修改時觸發；不自動准入或改權威。取得實際回執再目讀，若定位失敗保留所見篇章邊界並轉其他獨立早期技術證據；不能宣稱已獲原葉或裁三/二。無新增正式來源、圖譜、風險裁決、Matrix或算法改動，transmission_impact=NONE。
