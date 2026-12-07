@@ -116,3 +116,25 @@
 ### 6.3 收束与未决
 
 本物件五行局安紫微图的名义局日覆盖初步完成；高分辨率逐字确认、图像字节hash、抄写年代仍OPEN。TN213实际命盘p45/p61的星名及宫标疑点、TW-OPEN-0017/0059保持；同套馆藏不证明同一术式。复用已登记来源，不增正式计数、图谱边、Matrix、算法或关闭风险。NEXT不再重复五局表，优先独立可定年早期术式或宋元四柱实际日干参照；保留全部60 OPEN五P0，core CLOSED，不终验。
+
+
+## 7. 2026-12-08｜TN208第14–15幅天馬、祿存羊陀與博士環：方向、標籤分離
+
+基線 f9df2fd02d3e777b366cfb98839a3d6440bef64b / tree 52f2e5a5f40db2947f53f32c200ec8435cadf4bb。精確HEAD20項Actions，19 success、clean-training-system in_progress，[continuity47865092928](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47865092928) completed success；開放PR0。實際docs樹五非ledger權威、storage、分片目錄、view與前次已核綁定一致；本次未重新讀取完整CI job日誌及獨立重建全ledger，主CI未完，不宣告完整門禁終驗。1748來源/348片、63 OPEN五P0、222/222、819/581、core CLOSED。復用已登EXT-TIANWEN-15R-VNPF-TN208-ANXINGZIWEI-57P，不新計物件或正式來源。
+
+### 7.1 影像工作釋讀
+
+實際從館方查看器點擊Image取得三幅JPEG（421×700顯示）：
+- [p13](https://lib.nomfoundation.org/collection/4/volume/1510/page/13)／[JPEG](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-110/jpeg/tnvnpf-110-013.jpg)：重取§3已見南北諸星，並有魁鉞段；本次不重算十四主星，不裁魁鉞小注。
+- [p14](https://lib.nomfoundation.org/collection/4/volume/1510/page/14)／[JPEG](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-110/jpeg/tnvnpf-110-014.jpg)：新於本專題定位天馬本生年、祿存本生年。目驗天馬寅午戌→申、巳酉丑→亥、申子辰→寅、亥卯未→巳；祿存甲寅乙卯丙戊巳丁己午庚申辛酉壬亥癸子。
+- [p15](https://lib.nomfoundation.org/collection/4/volume/1510/page/15)／[JPEG](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-110/jpeg/tnvnpf-110-015.jpg)：羊陀以祿存居中、前順擎羊後逆陀羅；安博士從祿存宮起，陽男陰女順流、陽女陰男逆數。十二名工作轉錄為博士、力士、青龍、小耗、將軍、奏書、飛廉、喜神、病符、大耗、伏兵、官府。尾名工作讀作府而非符；保留原影定位與異讀，勿以現行名覆蓋。下接唐符國印，本輪不復算該段。
+
+三幅同一未斷年抄本，p13已見，不計三幅新圖或三件獨立證人；p14–15是本專題增補定位，不宣告全庫第一次取圖。未自行取得JPEG完整字節/SHA256或高清原字，2013數字化非抄寫年，不作物理年代及傳承結論。
+
+### 7.2 對照固定HEAD實際代碼及限域重放
+
+讀取`src/fortune_training/ziwei_chart/auxiliary.py` blob 4166938ca10aea77455e645025b1a6d4fb5930f6，實際解析 LUCUN_BY_STEM、TIANMA_BY_BRANCH，並核 lucun_yang_tuo 的+1/-1。讀取`src/fortune_training/ziwei_chart/rings.py` blob e4a5adaab7fe84262df6762dd29551e393d10b9b，核 _direction、BOSHI_MEMBERS、boshi 起祿存。Matrix HPA-ZIWEI-007、011、024的現有作用域保留；024所稱捷覽/全書匹配不等於所有地域名序一致。
+
+JS實際枚舉並比較讀自圖像的表和代碼表：天馬12/12、祿存10/10，羊陀相對祿存順逆20/20。博士按十干×男女×十二序位＝240條件位置，子=0至亥=11，祿存索引L，陽干男或陰干女 d=+1，其餘 d=-1，位置=(L+d*i) mod12（i=0..11）。用獨立圖讀陰陽男女條件對照代碼判斷，位置240/240相合。若錯換成男順女逆，140/240位置相合、100異位；方向相反組每環只有起點與對宮重合。繁簡字龍/龙、將/将、軍/军、書/书、飛/飞歸一後名稱11/12，完整名稱加位置220/240；剩餘20位置的差異均來自尾名圖讀官府/代碼官符，不是20個獨立異文或20個異位。初次工具正規化漏軍/军，得10/12名及200/240；補齊明確繁簡轉換後上述11/12、220/240為有效結果，府/符不強行歸一。這是條件算術與代碼讀取，未執行Python生產排盤或完整測試，不以240項冒稱古代命例或統計驗證。
+
+保持尾名異讀及高分辨率校勘目標；不由與現代起點及方向相容推出抄本年代、直接傳承、全書同法，不把博士環官府/官符差異轉移到歲前環或改產品，亦不證流曜各層。TW-OPEN-0017、0059及全部63 OPEN五P0保持；無新正式來源、Matrix、圖譜、風險或運行時改動，transmission_impact=NONE。NEXT：完成可讀輔星控制後停止重複TN208未斷年表，回到獨立可定年早期紫微版本與宋元日干取用；第一階段不終驗。
