@@ -23,3 +23,46 @@
 
 ## D. 工作界限
 兩門術數維持獨立。TW-OPEN-0063及方書「反坐」句讀、抄年、實際逆組圖例、獨立早刻證據均未決；新線索不直接改Matrix、台帳、算法或傳承邊。待查重後按同物件新頁證與現代解釋區分，正式增補需限定證據修訂；不為同文鏡像擴張來源，不再循環抓取已核p10。下一步找獨立「定胞胎」或陰陽生死古葉，或轉宋元實際日干參照；五P0不變。transmission_impact=NONE。
+
+## E. 查重回執
+
+精確HEAD c4d44442bce13f0a149d449189190a641619068f [continuity 47828144110/job146659697423](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47828144110/job/146659697423) success；347文件1746條、未截斷。根表命中既登韓藏方書，現代論壇/轉錄及指定電子入口字面未命中，不等於語義全庫無同文；不新增物件或現代論壇來源，收束同物件新頁證。保留本回執再替換query。21片台賬重建4710225 bytes、logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1、byte_equal/object_equal/canonical_unchanged true。
+
+```json
+{
+  "query_id": "15ff-r11-fangshu-embryo-polarity-cross-control-20261207",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-NANYANGTANG-FEMALE-CHANGSHENG-EVIDENCE-REVISION-20261207",
+  "request_blob_sha": "f4b5495470662a3742819f49c6042d315b087f08",
+  "registry_manifest_blob_sha": "5a64c1f08a0892a6ea4d05e41a7ffb0e1317b2fb",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 347,
+  "records": 1746,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "176501": 0,
+    "1516113": 0,
+    "11365236026": 0,
+    "定胞胎": 0,
+    "反坐逆行": 0,
+    "胞胎養生浴帶冠旺衰病死庫": 0,
+    "CNTS-00047996572": 1,
+    "1kf5v6o9bvcj7": 0,
+    "KR3g0042": 0,
+    "論天干陰陽生死": 0,
+    "论天干阴阳生死": 0,
+    "陽死陰生": 0,
+    "阳死阴生": 0
+  },
+  "hits": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "CNTS-00047996572"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
