@@ -177,3 +177,74 @@
 基線 3503c813f0fb7553c071bc45683d194eba3aa7e6 / tree a6d856818250e4205c21eea13e044c213b288095；[精確HEAD continuity 47832999768/job146676499825](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47832999768/job/146676499825) success，台帳4710225 bytes、logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，父63 issue保留、R2 view6742 bytes及26測試通過；20/21 Actions成功、主CI仍運行。state1.1658.0、1746/346、63 OPEN五P0、222/222、819/581、core CLOSED。
 
 [取源47832999597/job146676497660](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47832999597/job/146676497660) success，HTTP200，PDF12242498 bytes、61幅、SHA256 834cb4608607edebacf0659eb17af8301d381edaf87d913089bf0baa8be22fd2，無嵌入文字匹配，不作缺文證明。artifact16066270532（5984837 bytes）實際下載解壓，11張JPEG逐一重算SHA256，均與receipt相等。實際目讀atlas-25（25–30幅，26左見卷二）及atlas-37（37–42幅，40右見正官正祿偏官偏祿，41左十干發用定數及論發用，42右續例及五行晝夜官鬼）；atlas-37 SHA256 9ddf79b9aab389e6aae448944bec6fdfd84fe1f4633ced69daff62f06815c95a。據圖面標題與行序，疑例段定位41–42附近；縮略圖不裁壬午/壬戌、未確認具體原字。新一次性只讀工作流固定同一URL及實測PDF SHA和61幅控制，只渲染40–43四幅（零基39–42），包括前後文，未保存整件PDF、不OCR、不擴大冊數。臨時artifact需實際領取並重算SHA後放大核字。本批沒有新獨立古本、正式來源、權威台帳、Matrix、圖譜或算法變動，transmission_impact=NONE。
+
+
+### 2026-12-07｜2621抄本原字實證：壬午，不是壬戌
+
+基線 4186446e50c2a20ead4edc64e871518c9a3e1e07 / tree 18f5089c282dffea7a6a45eb72dbf53bd8154f02；[精確HEAD continuity 47833775646/job146679201235](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47833775646/job/146679201235) success，台帳4710225 bytes、logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，父63 issue保留、R2 view6742 bytes、26測試通過；20/21 Actions success，主CI尚運行。state1.1658.0、1746/346、63 OPEN五P0、222/222、819/581、core CLOSED。此次僅更新研究記錄，不更動權威輸入。
+
+[固定四頁取源47833775791/job146679201992](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47833775791/job/146679201992) success；artifact 16065542409（26475030 bytes）實際下載解壓，四PNG SHA256逐一重算與回執全等。PDF 12242498 bytes、61幅、SHA256 834cb4608607edebacf0659eb17af8301d381edaf87d913089bf0baa8be22fd2 與定位件一致。實際目讀41左、42右及42右裁片；未宣稱其餘半葉均已全校，不用OCR。
+
+- 第41幅左半為「十干發用定數」「論發用」，後者開頭可辨「凡看命先詳月干好弱」，後接日干、時干貢助；具體字義和上下文仍按此前受讀分層。
+- **第42幅右半**（PDF 1-based 42 / zero-based 41，右起第2列末接第3列首），原圖3200×2862，右半視讀後取原像素矩形(x0=2450,y0=560,x1=2900,y1=2640)再讀。兩列相接實見「如辛酉甲／午癸亥壬午水天干連珠壬癸生甲雜神貧困之命」。斜線為換列標記，非原文標點。「辛酉」完整可見；甲後及壬後兩個午字在同一列，筆形可直接比較，均讀午，非戌。原文未列年/月/日/時標籤，按四柱例的順序分為辛酉、甲午、癸亥、壬午；附加水字保留，不擅定其特定技術指稱。原頁網址：[2621第42幅](https://upload.wikimedia.org/wikipedia/commons/9/99/NLC892-2621-209348_%E4%BA%94%E8%A1%8C%E7%B2%BE%E7%B4%80_%E7%AC%AC1%E5%86%8A.pdf#page=42)，原PNG SHA256 a23bee9511cfa4d5145c8ff82b7063f3aa8b096506b206eff2db2b0b10eed405。
+- 由此排除「2621此處壬午僅由電子提取誤識」；不排除抄寫/前代傳文訛誤、其他時干規則、不同讀法等，未獲宋元同期葉，未核06857此段原像。按通行五鼠遁癸日午時戊午；保持癸亥日、時柱單字改動的三個機械候選仍為壬子、戊午、壬戌，均不得替換2621原字。壬戌/壬子保留原文明示的壬癸生甲，戊午保留時支而失去壬字；單例矛盾不足以建立另一歷史起時法。
+- 既有2621正式物件本輪取得新的局部原頁，非新增獨立館藏/傳承；不可把此抄本抄寫年代等同宋代原編年。沒有新增正式來源、關閉未決事項或修改runtime。NEXT：僅在可取得時核06857獨立物件同段，若同讀仍須追索共同祖本與較早見證；不以兩抄本票數直接裁歷史起時法。保留全部63 OPEN五P0及core CLOSED，transmission_impact=NONE。
+
+原始取源回執：
+```json
+{
+  "schema": "TIANWEN-JINGJI-V3-NLC2621-TARGET-R1",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/NLC892-2621-209348_%E4%BA%94%E8%A1%8C%E7%B2%BE%E7%B4%80_%E7%AC%AC1%E5%86%8A.pdf",
+  "expected_pdf_sha256": "834cb4608607edebacf0659eb17af8301d381edaf87d913089bf0baa8be22fd2",
+  "target_pdf_pages": [
+    40,
+    41,
+    42,
+    43
+  ],
+  "pdf_retained": false,
+  "visual_adjudication": false,
+  "ocr": false,
+  "pages": [
+    {
+      "pdf_page": 40,
+      "file": "page-040.png",
+      "width": 3200,
+      "height": 2862,
+      "bytes": 6697950,
+      "sha256": "eb13d74109aad79ebd58941fd83ee64c95951dbbf6a390f7eda60ff8166e105c"
+    },
+    {
+      "pdf_page": 41,
+      "file": "page-041.png",
+      "width": 3200,
+      "height": 2862,
+      "bytes": 6611122,
+      "sha256": "5b72e356aa26ad3dafe4e218f948533f72eedf6c9ad2a41b9fe9e3b0ad5883da"
+    },
+    {
+      "pdf_page": 42,
+      "file": "page-042.png",
+      "width": 3200,
+      "height": 2862,
+      "bytes": 6602362,
+      "sha256": "a23bee9511cfa4d5145c8ff82b7063f3aa8b096506b206eff2db2b0b10eed405"
+    },
+    {
+      "pdf_page": 43,
+      "file": "page-043.png",
+      "width": 3200,
+      "height": 2862,
+      "bytes": 6644047,
+      "sha256": "0828bc64b8386f56c3b5c80e15a12274ece374a2cad25d7c5eaea0a84319ee29"
+    }
+  ],
+  "http_status": 200,
+  "final_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/NLC892-2621-209348_%E4%BA%94%E8%A1%8C%E7%B2%BE%E7%B4%80_%E7%AC%AC1%E5%86%8A.pdf",
+  "content_type": "application/pdf",
+  "pdf_bytes": 12242498,
+  "pdf_sha256": "834cb4608607edebacf0659eb17af8301d381edaf87d913089bf0baa8be22fd2",
+  "pdf_pages": 61,
+  "result": "FOUR_PAGES_RENDERED_NOT_REVIEWED"
+}
+```
