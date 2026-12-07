@@ -1382,3 +1382,8 @@ CiNii BA61461510著录1955.8香港实学书店，另有大阪大学伊地智文�
 ### 2026-12-07｜陸文圭「主日論財官」的四庫輯本原頁補證（物件准入待查重）
 
 [原頁與取源回執](research/TIANWEN-15FF-R11-LU-WENGUI-GUI-SONGYAN-DAY-WEALTH-OFFICER-WITNESS-R1.md)：國圖數字替身309761第四冊，92左卷端題卷二十、元陸文圭撰，94左葉三詩題「桂松巖以子平星禽二術推人多驗戲贈二絕」，實際高清目驗「十二支辰配十干，此專主日論財官」；95右續詩。全PDF 120幅、SHA256 3a9e9a68d08cc069cb43d445df9fff6900a6f1427d8394bbb19e379c0cad34c5；94幅SHA256 e13c9d20be9b876b56dfb148be86a3d982491022da21b3114d4a9167fd71b62b。局部讀字A（限此後出物件，正式物件准入仍待全庫查重），既有陸氏受讀C及版本館目復用。十二／十一、財官／財君只裁此物件；未獲元代原稿、永樂大典原葉、確切作詩年或1839/1896校勘記。主日不是明寫日干，不能倒推出完整十神、格局或師承。與《五行精紀》多參照及1600喬山堂本日干主本對照，各自保留文本及版本年代，不將不同時代材料的並列當作已證演化順序。第一階段非終驗，無權威計數、圖譜、算法變更。
+
+
+### 2026-12-07｜陸文圭局部頁證正式准入回執
+
+前節的「待查重」是歷史工作狀態，保留不覆寫。正式遠端提交 [6e2569160d02](https://github.com/chinaneedM/ziwei-bazi-model/commit/6e2569160d025b98ca9d74dd4660759f6d2561db) 已原子發布九個預檢一致blob；精確HEAD [連續性47846138580](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47846138580/job/146722289333) SUCCESS。正式來源 EXT-TIANWEN-15FF-R11-LU-WENGUI-NLC309761-V20-FOLIO、[固定頁證](research/TIANWEN-15FF-R11-LU-WENGUI-309761-FOLIO-EVIDENCE-R1.json) 與[來源分片](research/TIANWEN-15FF-R11-LU-WENGUI-309761-FOLIO-SOURCE-SHARD-R1.json) 可復核。固定頁證中的 CANDIDATE_NOT_ADMITTED 是准入前凍結狀態，現行manifest已納入，不應再解讀為正式未准入；歷史原件不改。證據等級只及清代四庫輯本文字第94幅左半，不證元代原稿、日干唯一參照、師承或預測效驗。state1.1659.0、1747來源/347片、63 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。全量CI讀取時尚未結束，不作終驗。
