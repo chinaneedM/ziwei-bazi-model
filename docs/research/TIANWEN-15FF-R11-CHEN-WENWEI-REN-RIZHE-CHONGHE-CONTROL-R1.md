@@ -28,3 +28,61 @@
 ## 3. 物件追索与查重
 
 实读[台湾联合目录1207522](https://catalog.digitalarchives.tw/item/00/12/6c/e2.html) l39–62，故库027243-027248、排架4668、清乾隆间写文渊阁四库全书本、线装六册，管理权国立故宫博物院。实际点击原始资料仅到[馆方系统首页](https://rarebooks-maps.npm.edu.tw/index.php)，未获该物件目标页。另[维基影印上传计划第五部分](https://zh.wikisource.org/zh/Wikisource:专题/影印书籍上传/四庫全書/第五部分) l730–733列06040716–06040719四个数字分册号，目标卷九在06040717；四数字分册与六册馆藏记录不直接等同。尚未取得该批原PDF、目标原页或字节hash，不把上传计划当可访问全文。史纲、总检查点、根registry对陈文蔚/克斋集/任君序/SK2589等有限检索无命中，非全库语义去重。按现manifest及checkpoint发起20词全库字面请求，待CI真实回执。仅候选记录，不增正式来源、风险关闭、图谱边或运行时改变，transmission_impact=NONE。NEXT：领取真实回执，视重合情况限定补证；继续宋元明确参照和独立早期紫微实际安星，不因冲和词汇开展无边界经学旁考。第一阶段不终验。
+
+
+## 4. 2026-12-08 全库查重回执及既有正式来源复用
+
+精确基线 8a4758bfc60b173ae2d0f87c382f5ad54e4bc8b5 / tree 706fecc2b9ea4513ae3abef0dd43b93179d6ebaa，[continuity47861673942](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47861673942) job146777118015 success。精确HEAD 20项19 success、主CI in_progress。实际日志取出的完整回执：
+
+```json
+{
+  "query_id": "15ff-r11-chen-wenwei-ren-rizhe-chonghe-20261208",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-CAI-XIANG-FOLIO-ADMISSION-20261207",
+  "request_blob_sha": "020febb26188a1d5af559f5f3b61eb6c3a184e62",
+  "registry_manifest_blob_sha": "98f67e8425dd8a12ee2e420f38b1d49d5908c190",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 349,
+  "records": 1748,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "1207522": 0,
+    "2177862": 0,
+    "克齋集": 1,
+    "克斋集": 0,
+    "陳文蔚": 1,
+    "陈文蔚": 0,
+    "贈日者任君序": 1,
+    "赠日者任君序": 0,
+    "任君序": 1,
+    "SK2589": 1,
+    "1llvlkqf4vlsj": 1,
+    "00/12/6c/e2": 0,
+    "027243": 0,
+    "027248": 0,
+    "06040717": 0,
+    "沖和為貴": 0,
+    "冲和为贵": 0,
+    "大噐㐫人": 0,
+    "大器凶人": 0,
+    "紹定癸巳": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-SONG-COUNTERWITNESS-BALANCE-SOURCE-SHARD-R1.json",
+      "blob_sha": "535a8093bbb26101285e348bbb677e17bf8a2a22",
+      "terms": [
+        "克齋集",
+        "陳文蔚",
+        "贈日者任君序",
+        "任君序",
+        "SK2589",
+        "1llvlkqf4vlsj"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+实读唯一命中分片 `TIANWEN-15FF-R11-SONG-COUNTERWITNESS-BALANCE-SOURCE-SHARD-R1.json`，SHA同回执。EXT-TIANWEN-15FF-R11-CHEN-WENWEI-REN-BALANCE 已正式登记，既有证据 TIANWEN-15FF-R11-SONG-COUNTERWITNESS-BALANCE-ADMISSION-R1.md。此前仅查史纲、总检查点、根库漏掉这一分片，现前向补正：上一单元不是新增作品或独立史料发现，而是既有来源补读及日期边界复核。联合目录及另两电子入口即使字面零命中，仍须作同作品/物件关联，不作独立古证；无目标原影，本次不追加正式登记。保留真实回执及原记录，不重复计数。转苏颂墓志实际影像，见[新专题](TIANWEN-15FF-R11-SU-SONG-SU-YI-BIRTH-TIME-STAR-NUMBER-FOLIO-CONTROL-R1.md)。
