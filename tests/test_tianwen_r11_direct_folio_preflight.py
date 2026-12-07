@@ -74,3 +74,34 @@ class DirectFolioScope(unittest.TestCase):
         self.repin()
         with self.assertRaisesRegex(ValueError,"direct evidence query receipt"):
             self.check()
+
+
+class HistoricalEquivalenceScope(unittest.TestCase):
+    def setUp(self):
+        self.old={f"file-{i}":str(i)*40 for i in range(5)}
+        self.query=MOD["QUERY"]
+        self.actual={**self.old,self.query:"a"*40}
+
+    def test_legacy_five_blobs_with_query(self):
+        MOD["verify_historical_equivalence"](self.actual,self.old)
+
+    def test_reject_wrong_historical_blob(self):
+        self.actual["file-0"]="b"*40
+        with self.assertRaisesRegex(ValueError,"historical equivalence mismatch"):
+            MOD["verify_historical_equivalence"](self.actual,self.old)
+
+    def test_reject_unexpected_extra(self):
+        self.actual["extra"]="b"*40
+        with self.assertRaisesRegex(ValueError,"historical output scope mismatch"):
+            MOD["verify_historical_equivalence"](self.actual,self.old)
+
+    def test_reject_missing_derived_query(self):
+        with self.assertRaisesRegex(ValueError,"historical output scope mismatch"):
+            MOD["verify_historical_equivalence"](self.old,self.old)
+
+    def test_strict_six_blob_case(self):
+        expected=dict(self.actual)
+        MOD["verify_historical_equivalence"](self.actual,expected)
+        self.actual[self.query]="b"*40
+        with self.assertRaisesRegex(ValueError,"historical equivalence mismatch"):
+            MOD["verify_historical_equivalence"](self.actual,expected)

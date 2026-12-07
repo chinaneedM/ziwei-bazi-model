@@ -277,6 +277,20 @@ def dispatch_current_preflight(root, sp, case):
         raise ValueError("unknown ledger storage mode")
 
 
+def verify_historical_equivalence(actual, expected):
+    """Old cases predate query repinning. Preserve exact five-blob history.
+    The derived query is checked separately by its caller; no other extra
+    or missing output may be accepted.
+    """
+    if QUERY not in expected:
+        need(len(expected)==5 and set(actual)==set(expected)|{QUERY},
+             "historical output scope mismatch")
+        need({p:actual[p] for p in expected}==expected,
+             "historical equivalence mismatch")
+    else:
+        need(actual==expected, "historical equivalence mismatch")
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--case",required=True,choices=tuple(load_config()))
@@ -286,8 +300,18 @@ def main():
     if a.historical_root is not None:
         need("expected_blobs" in sp,"historical expected blobs required")
         root=a.historical_root.resolve()
-        actual=candidate_blobs(root,prepare(root,sp))
-        need(actual==sp["expected_blobs"],"historical equivalence mismatch")
+        repl=prepare(root,sp)
+        actual=candidate_blobs(root,repl)
+        verify_historical_equivalence(actual,sp["expected_blobs"])
+        # Independently check the new query against the old pinned request.
+        if QUERY not in sp["expected_blobs"]:
+            before=json.loads((root/QUERY).read_bytes())
+            after=json.loads(repl[QUERY])
+            expected_query=dict(before)
+            expected_query.update(query_id=sp["checkpoint"].replace("TW-CHECKPOINT-","").lower()+"-post-admission",
+                                  checkpoint_id=sp["checkpoint"],
+                                  manifest_blob_sha=actual["docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json"])
+            need(after==expected_query,"historical derived query mismatch")
         print("TIANWEN_R11_BOUNDED_HISTORICAL_EQUIVALENCE="+json.dumps({"case":a.case,"status":"PASS","blobs":actual},separators=(",",":")))
     else:
         need("expected_blobs" not in sp,"consumed historical case")
