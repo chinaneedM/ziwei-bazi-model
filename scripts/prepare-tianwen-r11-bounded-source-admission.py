@@ -34,7 +34,7 @@ def load_config():
 
 def load_case(case):
     sp=load_config()[case]
-    need(set(sp)-{"expected_blobs","new_issue","next"} == CASE_FIELDS-{"next"},"case fields")
+    need(set(sp)-{"expected_blobs","new_issue","next","direct_evidence"} == CASE_FIELDS-{"next"},"case fields")
     if "next" in sp:
         need(isinstance(sp["next"],str) and sp["next"],"invalid next deliverable")
     need("new_issue" not in sp or case in ("fivebureau","zhimifu"), "only fixed scoped risk registrations are authorized")
@@ -55,6 +55,41 @@ def repin_query_request(raw, checkpoint, manifest_sha):
     q["manifest_blob_sha"]=manifest_sha
     need(len(q["query_id"])<=120, "registry query id budget")
     return (json.dumps(q,ensure_ascii=False,indent=2)+"\n").encode("utf-8")
+
+
+DIRECT_GRADE = "DIRECT_SOURCE_IMAGE_GLYPH_COLLATED_EDITION_UNBOUND"
+
+def validate_direct_folio(root, sp, item, blob):
+    """Opt-in, pinned, single-folio candidate. Never relax the received-text lane."""
+    pin=sp["direct_evidence"]
+    need(set(pin)=={"path","blob_sha"} and re.fullmatch(r"docs/research/TIANWEN-[A-Z0-9-]+-EVIDENCE-R1\.json",pin["path"])
+         and re.fullmatch(r"[0-9a-f]{40}",pin["blob_sha"]), "direct evidence pin")
+    path=root/pin["path"]
+    need(path.resolve().is_relative_to(root.resolve()) and not path.is_symlink() and path.is_file(), "direct evidence path")
+    raw=path.read_bytes()
+    need(blob(raw)==pin["blob_sha"], "direct evidence drift")
+    e=json.loads(raw)
+    need(e.get("status")=="CANDIDATE_NOT_ADMITTED" and e.get("research_doc")==sp["doc"], "direct evidence scope")
+    need(e.get("registry_preflight",{}).get("receipt")==sp["receipt"], "direct evidence query receipt")
+    need(sp["grades"]==[DIRECT_GRADE] and item.get("verification_status")==DIRECT_GRADE
+         and item.get("physical_glyph_authority") is True and item.get("evidence")==pin["path"], "direct grade")
+    a=item.get("direct_image_attestation",{})
+    w=e.get("witness",{})
+    need(set(a)=={"source_url","source_sha256","page_sha256"}
+         and a["source_url"]==w.get("source_url")==item.get("url")
+         and a["source_sha256"]==w.get("source_sha256")
+         and isinstance(a["source_sha256"],str) and re.fullmatch(r"[0-9a-f]{64}",a["source_sha256"]), "direct source identity")
+    need(w.get("edition_impression_date_bound") is False and w.get("physical_copy_catalog_identity_bound") is False, "direct edition boundary")
+    pages=w.get("manually_collated_pages")
+    need(isinstance(pages,list) and len(pages)==1 and type(pages[0].get("page")) is int
+         and type(w.get("pdf_pages")) is int and 1<=pages[0]["page"]<=w["pdf_pages"]
+         and isinstance(pages[0].get("sha256"),str) and re.fullmatch(r"[0-9a-f]{64}",pages[0]["sha256"])
+         and bool(pages[0].get("scope")) and bool(pages[0].get("transcription")), "direct manually collated page")
+    need(a["page_sha256"]=={str(pages[0]["page"]):pages[0]["sha256"]}, "direct page identity")
+    ac=e.get("acquisition",{})
+    need(ac.get("source_hash_verified_in_receipt") is True and ac.get("rendered_page_hashes_recomputed_on_download") is True
+         and ac.get("ocr") is False and ac.get("pdf_retained") is False, "direct acquisition boundary")
+    need(isinstance(e.get("limitations"),list) and bool(e["limitations"]), "direct limitations")
 
 
 def prepare(root, sp):
@@ -94,7 +129,11 @@ def prepare(root, sp):
     count=len(sources)
     grades=sp["grades"]
     required={"source_id","title","provider","url","historical_period","source_role","quality_notes","physical_glyph_authority","access_date","evidence","verification_status"}
-    need(1<=count<=20 and len({x["source_id"] for x in sources})==count and all(required<=set(x) and x["physical_glyph_authority"] is False and x["evidence"]==doc for x in sources) and set(grades)<=GRADES and sorted(x["verification_status"] for x in sources)==sorted(grades),"candidate scope")
+    if "direct_evidence" in sp:
+        need(count==1 and required<=set(sources[0]), "direct folio candidate scope")
+        validate_direct_folio(root, sp, sources[0], blob)
+    else:
+        need(1<=count<=20 and len({x["source_id"] for x in sources})==count and all(required<=set(x) and x["physical_glyph_authority"] is False and x["evidence"]==doc for x in sources) and set(grades)<=GRADES and sorted(x["verification_status"] for x in sources)==sorted(grades),"candidate scope")
     need(not any(x["path"]==shard for x in m["shards"]),"already admitted")
     need(sp["manifest_key"] not in m and not any(x["id"]==sp["checkpoint"] for x in l["checkpoint_log"]),"already consumed")
     m["schema_version"],m["date"]=sp["manifest_version"],sp["date"]

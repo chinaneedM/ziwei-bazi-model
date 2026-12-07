@@ -5152,6 +5152,80 @@
       "grades": [
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "luwengui_folio": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "90e647a88c89869b03d919a03f82284ad4bdefb2",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "e78ba8613079c629272a08b8ae4e11ee401eb7d1",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "5a64c1f08a0892a6ea4d05e41a7ffb0e1317b2fb",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-LU-WENGUI-309761-FOLIO-SOURCE-SHARD-R1.json",
+      "shard_sha": "2026b47857dec4eec459a399106059c413a35fcf",
+      "doc": "docs/research/TIANWEN-15FF-R11-LU-WENGUI-GUI-SONGYAN-DAY-WEALTH-OFFICER-WITNESS-R1.md",
+      "doc_sha": "823245393f6e934c8b84f1c56f91add572a4eb45",
+      "query_sha": "caaf82d6db08e0df38017b2d39f9adc713dc8d27",
+      "receipt": {
+        "query_id": "15ff-r11-lu-wengui-309761-facsimile-20261207",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-NANYANGTANG-FEMALE-CHANGSHENG-EVIDENCE-REVISION-20261207",
+        "request_blob_sha": "caaf82d6db08e0df38017b2d39f9adc713dc8d27",
+        "registry_manifest_blob_sha": "5a64c1f08a0892a6ea4d05e41a7ffb0e1317b2fb",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 347,
+        "records": 1746,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "309761": 0,
+          "411999012017": 0,
+          "3a9e9a68d08cc069cb43d445df9fff6900a6f1427d8394bbb19e379c0cad34c5": 0,
+          "e13c9d20be9b876b56dfb148be86a3d982491022da21b3114d4a9167fd71b62b": 0,
+          "牆東類稿": 1,
+          "墙东类稿": 1,
+          "陸文圭": 0,
+          "陆文圭": 0,
+          "桂松巖": 0,
+          "桂松岩": 1,
+          "桂松嚴": 0,
+          "十二支辰配十干": 0,
+          "專主日論財官": 0,
+          "专主日论财官": 0,
+          "EXT-TIANWEN-15FF-R11-LU-WENGUI-SIKU-RECEIVED": 1
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-LU-WENGUI-DAY-WEALTH-OFFICER-SOURCE-SHARD-R1.json",
+            "blob_sha": "dd2079688b97c82d9485303f1f2a5c2ad2be7744",
+            "terms": [
+              "牆東類稿",
+              "墙东类稿",
+              "桂松岩",
+              "EXT-TIANWEN-15FF-R11-LU-WENGUI-SIKU-RECEIVED"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1658.0",
+      "old_manifest_version": "1.326.0",
+      "old_sources": 1746,
+      "old_shards": 346,
+      "open_issues": 63,
+      "version": "1.1659.0",
+      "manifest_version": "1.327.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-LU-WENGUI-FOLIO-ADMISSION-20261207",
+      "date": "2026-12-07",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one scoped Lu Wengui NLC309761 p94 direct folio witness, 1747 sources/347 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Qing Siku reconstructed text, twelve branches and day-centred wealth/officer wording; no Yuan physical witness, exclusive day-stem claim, direct transmission or runtime change. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_luwengui_folio",
+      "grades": [
+        "DIRECT_SOURCE_IMAGE_GLYPH_COLLATED_EDITION_UNBOUND"
+      ],
+      "direct_evidence": {
+        "path": "docs/research/TIANWEN-15FF-R11-LU-WENGUI-309761-FOLIO-EVIDENCE-R1.json",
+        "blob_sha": "f285dde6e7022ac2b215b0efe3965b96f23abb66"
+      }
     }
   }
 }
