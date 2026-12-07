@@ -4994,6 +4994,79 @@
         "RECEIVED_TEXT_VERIFIED",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "modernziping": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "f22b140b243d9434065af2bd250e510f410c53be",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "9c9b9fb3744bd6f60379aab3ff64eeeb83088939",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "516f81489e05a1b65cdddc1a6712bdd3b84e67f4",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-MODERN-ZIPING-CHRONOLOGY-SOURCE-SHARD-R1.json",
+      "shard_sha": "c1e518b3d334816050911a184102a94542409e8a",
+      "doc": "docs/research/TIANWEN-15FF-R11-MODERN-ZIPING-CHRONOLOGY-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "1a718139c144448c2ec5a051668a31f47ee785ac",
+      "query_sha": "8c0f930767cd762c5698b71e8ebd533673a19b27",
+      "receipt": {
+        "query_id": "15ff-r11-wuxingjingji-restoration-modern-debate-20261207",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LUJIUYUAN-NATAL-RECEPTION-ADMISSION-20261207",
+        "request_blob_sha": "8c0f930767cd762c5698b71e8ebd533673a19b27",
+        "registry_manifest_blob_sha": "516f81489e05a1b65cdddc1a6712bdd3b84e67f4",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 345,
+        "records": 1743,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "107759": 0,
+          "ART002351844": 0,
+          "10.21318/TKF.2018.5.67.171": 0,
+          "황금옥": 0,
+          "Hwang keum-ok": 0,
+          "NODE07462495": 0,
+          "五行精氣": 0,
+          "張新智": 1,
+          "张新智": 0,
+          "子平學之理論研究": 1,
+          "子平学之理论研究": 0,
+          "090NCCU0045015": 0,
+          "f55bc057bbdefe8bf032062c9dc542ec": 1,
+          "10.29933/SHSS.201105.0005": 0,
+          "子平命學溯源": 0,
+          "子平命学溯源": 0,
+          "Shin-Chin Chang": 0,
+          "Shin-chih": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15EE-REGIONAL-PUBLICATION-TEACHING-SOURCE-SHARD-R1.json",
+            "blob_sha": "72e5177c7b89374f8f7cd3d49a4f6b8f2ba98902",
+            "terms": [
+              "張新智",
+              "子平學之理論研究",
+              "f55bc057bbdefe8bf032062c9dc542ec"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1655.0",
+      "old_manifest_version": "1.324.0",
+      "old_sources": 1743,
+      "old_shards": 344,
+      "open_issues": 63,
+      "version": "1.1656.0",
+      "manifest_version": "1.325.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-MODERN-ZIPING-CHRONOLOGY-ADMISSION-20261207",
+      "date": "2026-12-07",
+      "focus": "13CU CURRENT ACTION 15FF-R11: two scoped modern academic bibliography records for Korean Jingji restoration debate and Zhang 2011 Tang-Song texts; 1745 sources/345 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Neither full article nor ancient physical witness, no founder chronology adjudication or direct lineage; resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_modern_ziping_chronology",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
