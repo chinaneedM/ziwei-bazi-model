@@ -32,3 +32,74 @@
 ## 3. 查重及后续
 
 本次已核两史纲和总检查点未命中苏颂/景陵府君关键词，并读15I已有现代论文定位；该有限命中不能排除任一既有分片。按当前manifest、checkpoint发20词全库字面请求，覆盖物件图号、篇名、人名和关键词；待实际回执再判断补证或正式准入。未新增权威source、graph、风险、运行时规则，transmission_impact=NONE。下一步先领取回执，若确有新来源，按有限原影资格作同物件准入，仍不把其当可计算日干术式。继续可定位宋元日干实际操作及独立早期紫微安星，第一阶段不终验。
+
+
+## 4. 2026-12-08 全库查重与既有证据补正
+
+精确基线 63ae63ebe10ee5cedbbc656f0e344e5493d34d55 / tree 21b5e55a444da168c3723ded007d9282374abb05；[continuity47862532845](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47862532845) job146780136611 success。真实日志回执：
+
+```json
+{
+  "query_id": "15ff-r11-su-song-su-yi-birth-time-star-number-20261208",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-CAI-XIANG-FOLIO-ADMISSION-20261207",
+  "request_blob_sha": "6cd3660fd952554fc977a476c731612bcf62a7a8",
+  "registry_manifest_blob_sha": "98f67e8425dd8a12ee2e420f38b1d49d5908c190",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 349,
+  "records": 1748,
+  "matching_files": 3,
+  "per_term_matching_files": {
+    "119776": 0,
+    "813013": 0,
+    "蘇魏公文集": 1,
+    "苏魏公文集": 0,
+    "蘇頌": 0,
+    "苏颂": 1,
+    "蘇繹": 0,
+    "苏绎": 1,
+    "景陵府君墓": 1,
+    "五行星數": 1,
+    "五行星数": 1,
+    "KR4d0035_062": 0,
+    "WYG1092-0665a": 0,
+    "WYG1092-0665c": 0,
+    "WYG1092-0666b": 0,
+    "WYG1092-0666c": 0,
+    "411999014043": 0,
+    "熙寧十年": 0,
+    "元豐七年": 0,
+    "cb8db3223b6c46968e2b7fb97e23dcba": 1
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15I-SONG-BREADTH-SECONDARY-SCHOLARSHIP-SOURCE-SHARD-R1.json",
+      "blob_sha": "eb40a0d6fc9608b0e0bdd896d18d2f4170e67247",
+      "terms": [
+        "cb8db3223b6c46968e2b7fb97e23dcba"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-SUYI-NATAL-SOURCE-SHARD-R1.json",
+      "blob_sha": "824cb3ffeb1cafc964a9d2025f312d277c8518c6",
+      "terms": [
+        "蘇魏公文集",
+        "苏颂",
+        "苏绎",
+        "景陵府君墓",
+        "五行星數"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-WANGMAI-CHI-SHIHUI-NATAL-SOURCE-SHARD-R1.json",
+      "blob_sha": "324385ac75ddcdb533b3a1e449cfefc729a2f47b",
+      "terms": [
+        "五行星数"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+
+三命中文件均已按精确HEAD实际读取，blob与回执一致：15I赵江红论文摘要、15FF-R11-SUYI-NATAL分片 EXT-TIANWEN-15FF-R11-SUSONG-SUYI-NATAL-RECEIVED-TEXT、15FF-R11-WANGMAI-CHI-SHIHUI分片 EXT-TIANWEN-15FF-R11-ZHENDEXIU-CHI-SHIHUI-1204-TESTIMONY。苏绎事此前已正式登记为四库传文，上一单元不是新作品发现，而是同篇目标原影定位增补；现有来源不重复计数，原影仍非宋本。另一个命中是独立南宋归署作品而非苏绎同篇。数字图号零字面命中不自动构成新独立见证。转[池师惠原影与论命郭君对照](TIANWEN-15FF-R11-CHISHIHUI-ZHENDEXIU-STAR-NUMBER-FOLIO-CROSS-CONTROL-R1.md)，复用两条已登记来源。本次不改权威来源记录或正式证据等级，保留后续准入/升级入口。
