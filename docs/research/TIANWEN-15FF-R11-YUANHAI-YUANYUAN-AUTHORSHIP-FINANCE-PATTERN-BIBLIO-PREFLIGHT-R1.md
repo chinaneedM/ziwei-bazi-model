@@ -78,3 +78,7 @@ B. 김경혜，2025，〈『명통부』와 『자평삼명통변연원』의 �
 ```
 全部三命中分片已實讀：15CB的1mh98qod1egis是同一卷十三電子載體之星學大成十八卷條；15FF-R10-KIM-2025-WEALTH已登同一ART003272446，排除重複，保留命通賦/明通賦異題，不先行統一；15FF-R11-BAICHUAN-GAORU-CADAL02091188為《百川書志》卷十（非《千頃堂書目》）三卷條，與五卷淵海相鄰。不得把兩個書目文字命中當作同一古物。高麗大學000000134095、1518乙亥字目錄（3卷3冊，書目控制號000000724230，登錄461225367，十八格相關目次）本輪復讀其第一方頁面l25–74，沿已登14X；無原葉或新增物件。2012 김만태 ART001708343（DOI 10.25024/jsg.2012..28.266）只核摘要l48–51、書目l94–115，指出二卷本上卷看命入式、下卷十八格與日主月令財官；未作新來源准入或獨立宋本證人，待需要時全庫查重，與2021文章不能當兩票獨立原件。
 2021 A 重新實讀KCI詳細頁 https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002746035 l67–71、154–156、176–180，以及KCI 2021.08期目 https://www.kci.go.kr/kciportal/landing/journalArticleList.kci?sere_id=SER000003988&vol_isse_id=VOL000137280 ，DBpia NODE11324388與KISS3902300同一論文。韓英摘要相容，另明示原題《子平淵海》、淵海為淵源增補；這是作者主張，非本研究已核宋代原本。KCI原文下載非可跟隨的公開全文連結，KOAJ入口返回摘要；公開PDF未找到。不以摘要轉述2013程佩為實讀對方論文，未取得宋代完整原頁或成書時間裁決。18詞完整字面查重A各識別符為零，非語義穷盡，但足以作有來源範圍限制的單項現代書目候選；同文入口合一。正式准入前沿用既有R11只讀分片預檢，不開新寫入工作流，不改權威計數，後續依實際驗證發布。優先轉獨立可定年術式，避免現代論文擴張。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one scoped 2021 Yuanhai authorship bibliography record; 1746 sources/346 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Exclude registered 2025 wealth-pattern study; no full text, ancient folio, direct lineage or founder chronology adjudication. Resume independent early Ziwei and Song-Yuan operational evidence.
