@@ -54,3 +54,72 @@ NEXT：领取全库回执，复用已有同本或诗文记录；争取同一目�
 基線 257e471fe4c2074d8d86d613b40019194fd58578 / tree 09b53c6ed9e7c659fc67d058251b4d83031844b0；[精確HEAD continuity 47836423286/job146688450964](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47836423286/job/146688450964) success。SHARDED logical ledger e78ba8613079c629272a08b8ae4e11ee401eb7d1、4710225 bytes，父63事項保留，R2 view6742 bytes，26測試通過。state1.1658.0、1746來源/346片、63 OPEN五P0、222/222、819/581、core CLOSED。復查主CI未完成時不宣稱全綠；僅非權威的受控取源準備。
 
 按廣度優先現有待辦「陸文圭三條限域准入後，保留目標原葉、校勘記、財官／財君及主日參照未決」，直接復用三項正式已登來源（EXT-TIANWEN-15FF-R11-LU-WENGUI-SIKU-RECEIVED、KYOTO-BD0913727X、BA77623633），不重新選同一作品作新史料。此次[國圖309761第4冊提取](https://upload.wikimedia.org/wikipedia/commons/7/73/NLC892-411999012017-309761_%E7%89%86%E6%9D%B1%E9%A1%9E%E7%A8%BF_%E4%BA%8C%E5%8D%81%E5%8D%B7_%E7%AC%AC4%E5%86%8A.pdf#page=94) 實際讀l2807–2811與2873–2887；提取層明列卷二十但後段又作卷三十、十一支辰及桂松嚴，並見「此專主日論財官」。零基93實際截圖失敗，館目文件頁亦不可訪問；[Commons NLC備份列表](https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/NLC/數字古籍/06) 另見309758–309761四冊同作品題名。提取頁標與實物葉碼尚未綁定，不能據之校原字。先前全庫查重及三項准入已完成，此次只取既有候選公開物件的具體頁位，尚不加新來源。沿已成功的《五行精紀》雙本只讀取源方法，固定公有古籍數字替身URL，64MiB上限、PDF頭與至少95幅控制；限定PDF 92–95四幅（零基91–94）為卷端/目標/鄰詩定位，記實測SHA256及頁數，不預設已知PDF摘要；不OCR、不保留整PDF、不提交影像，臨時artifact三日，僅工作流自身修改觸發、contents:read。取得實際回執並重算影像SHA後再目讀；若不在四幅內則先記頁標偏差，不猜原字。若不可得則保留受讀層，轉獨立早期術式，不反覆同入口。即使讀得「專主日」，也不能自行增補「干」字，仍需日柱/日干/日納音區分、作者歸屬與四庫輯佚年代分層；不把詩句當現代十神完整算法。無六權威輸入/Matrix/graph/runtime變化，無新增正式史源或關閉事項，transmission_impact=NONE。
+
+
+## 2026-12-07｜309761第四冊原頁目驗：十二支辰、專主日論財官
+
+基線 be4340d4624b2fbc0f2b25963647a3b5f971e6b7 / tree 7b03fd5cc66785fcb6a607e40cde413e8228215a；[精確HEAD continuity 47836835369/job146689888814](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47836835369/job/146689888814) success，SHARDED ledger 4710225 bytes、logical blob e78ba8613079c629272a08b8ae4e11ee401eb7d1，父63事項保留、R2 view6742 bytes、26測試通過。實查精確HEAD Actions 21項，20成功，未完成項clean-training-system:in_progress。state1.1658.0、1746來源/346片、63 OPEN五P0、222/222、819/581、core CLOSED。
+
+[四幅取源47836837616/job146689893188](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47836837616/job/146689893188) success；artifact16067747609（18557363 bytes）實際下載解壓，四PNG逐一重算SHA256與回執相同。PDF53388287 bytes、120幅、SHA256 3a9e9a68d08cc069cb43d445df9fff6900a6f1427d8394bbb19e379c0cad34c5。目讀92–95聯絡圖及94左高清裁片(x0=65,y0=200,x1=650,y1=2480,原圖3200×2605)，不用OCR。92左卷端「欽定四庫全書」「牆東類稿卷二十」「元陸文圭撰」「七言絕句詩」，94左版面葉三，題「桂松巖以子平星禽二術推人多驗戲贈二絕」；左末列前十四字實見「十二支辰配十干此專主日論財官」，其後「豈無辭祿安貧者」，95右首列續末句、後接第二絕及贈星禽趙顯微詩。標點為現代補入。94原PNG SHA256 e13c9d20be9b876b56dfb148be86a3d982491022da21b3114d4a9167fd71b62b；[原頁定位](https://upload.wikimedia.org/wikipedia/commons/7/73/NLC892-411999012017-309761_%E7%89%86%E6%9D%B1%E9%A1%9E%E7%A8%BF_%E4%BA%8C%E5%8D%81%E5%8D%B7_%E7%AC%AC4%E5%86%8A.pdf#page=94)。
+
+裁決範圍：該數字物件所見卷端為二十，目標讀十二、巖、財官；十一及三十等提取不符本物件原像，財君不符本物件原像，不因而判所有其他版本的異文。四庫輯佚傳統、元代作者署名、數字替身與可能的具體閣本身份須分開。此次沒有元代原稿或永樂大典原葉，也未核1839/1896刻本校勘記，無作者寫詩確年。主日原字無「干」，不能增補為日干，不能以詩中二術分稱推定互不相涉，更不以「多驗」當實證統計。與五行精紀多參照、1600喬山堂本明示日干的分層仍適用。此為已登作品的新物件頁證候選，未正式准入新source，未提高其他物件權威；如正式准入須按R2做全庫物件查重及限域審核，無傳承邊、未決關閉或算法修改。下一步可做候選查重和史綱增補；無更早可得原葉則停止此段反覆取源，轉其他廣度缺口。transmission_impact=NONE。
+
+原始取源回執：
+```json
+{
+  "schema": "TIANWEN-LU-WENGUI-DAY-WEALTH-FOLIO-R1",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC892-411999012017-309761_%E7%89%86%E6%9D%B1%E9%A1%9E%E7%A8%BF_%E4%BA%8C%E5%8D%81%E5%8D%B7_%E7%AC%AC4%E5%86%8A.pdf",
+  "catalog_object": "NLC892-411999012017-309761",
+  "target_pdf_pages": [
+    92,
+    93,
+    94,
+    95
+  ],
+  "max_bytes": 67108864,
+  "pdf_retained": false,
+  "visual_adjudication": false,
+  "ocr": false,
+  "pages": [
+    {
+      "pdf_page": 92,
+      "file": "page-092.png",
+      "width": 3200,
+      "height": 2575,
+      "bytes": 4625982,
+      "sha256": "a45cde6d09c2f077e399f1530d15defa7f31628cb456e2b029bfc34b36015fd8"
+    },
+    {
+      "pdf_page": 93,
+      "file": "page-093.png",
+      "width": 3200,
+      "height": 2575,
+      "bytes": 4933999,
+      "sha256": "ac0bdc1c2dd319fd0b29700074a78cb8807d2fb6487f9b447e971a891f2d8376"
+    },
+    {
+      "pdf_page": 94,
+      "file": "page-094.png",
+      "width": 3200,
+      "height": 2605,
+      "bytes": 4683305,
+      "sha256": "e13c9d20be9b876b56dfb148be86a3d982491022da21b3114d4a9167fd71b62b"
+    },
+    {
+      "pdf_page": 95,
+      "file": "page-095.png",
+      "width": 3200,
+      "height": 2605,
+      "bytes": 4445647,
+      "sha256": "6ea554c32b815dac6f09b0dd209cf185156cc2871ce7a95c93415a0e869969f3"
+    }
+  ],
+  "http_status": 200,
+  "final_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC892-411999012017-309761_%E7%89%86%E6%9D%B1%E9%A1%9E%E7%A8%BF_%E4%BA%8C%E5%8D%81%E5%8D%B7_%E7%AC%AC4%E5%86%8A.pdf",
+  "content_type": "application/pdf",
+  "pdf_bytes": 53388287,
+  "pdf_sha256": "3a9e9a68d08cc069cb43d445df9fff6900a6f1427d8394bbb19e379c0cad34c5",
+  "pdf_pages": 120,
+  "result": "FOUR_PAGES_RENDERED_NOT_REVIEWED"
+}
+```
