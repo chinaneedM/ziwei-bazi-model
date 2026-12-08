@@ -300,3 +300,18 @@ NEXT：全库literal查重新入口及现代文献；旧源南阳堂身份复用
 ### D. 證據等級與NEXT
 
 同件補足工作轉寫範圍，不新增正式來源、不提高至原字終裁、不關閉TW-OPEN-0061、不增圖譜邊、Matrix或算法變更。尚缺84幅及85幅高分辨率可hash字節、星格轉錄底本身份、《捷覽》確年古刻原葉。停止重複PT31/32、已知鏡像失敗URL和已有119項工作枚舉；後續只在可得新原圖/獨立本時恢復該題，優先真正獨立早期紫微或宋元日干術式。1748/348、63 OPEN含五P0、core CLOSED，TRANSMISSION_IMPACT=NONE，不終驗。
+
+## 十二、2026-12-08｜TW-OPEN-0061兩幅定點取源：移交原字校勘之前置實作
+
+精確基線 `e894b94232d7d71eec429b80863b513a0823c5c0` / tree `1f3bf168e418d11fea4f8fc5b1ac4f851da0ace4`；19/20 push Actions success、1 in_progress，相關開放PR0。[continuity 47973557244/job147165312879](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47973557244/job/147165312879) 實際同HEAD SHARDED bootstrap PASS、邏輯ledger 94fad33c4cd9dc7d1c40731301d767bfab7d3ad9／4742778 bytes、父63/63保全、1748/348 registry、6868 bytes R2 view PASS。五非ledger權威blob、storage、parts tree及view與本會話已核相同；復用五P0及已核不可變對象，不聲稱本地重組或全CI成功。state1.1660.0、Matrix222/222、graph819/581、63 OPEN五P0、core CLOSED。
+
+本輪實際重新訪問 sndmp 上冊0084、0085 JPEG與常先085 JPEG，均不可由當前閱覽工具直接取得；因此沒有本輪目驗、無新增原字證據。不再以更多同源網址重試。前節119/119為低分辨率工作轉寫的內部相容，非hash綁定原字校勘；不能以其計算結果回填木三辰宮第三日期或金四亥宮三十。
+
+復用已驗證的[女性命圖定點取源流程](TIANWEN-15FF-R11-NANYANGTANG-FEMALE-CHANGSHENG-LOCATOR-R1.md)（上次三幅下冊影像與manifest已實際取得）。本輪新建 `.github/workflows/research-nanyangtang-bureau-pages-r1.yml`：僅由指定分支上自身文件變更觸發、contents:read、5分鐘上限；每URL一次、25秒timeout、manifest上限5MiB、兩張JPEG各2MiB、臨時artifact保留3天。固定URL：
+- https://www.digital.archives.go.jp/api/iiif/4468520/manifest.json
+- https://sndmp.com/classics/facsimile/quanshu/book-1/0084.jpg
+- https://sndmp.com/classics/facsimile/quanshu/book-1/0085.jpg
+
+只取合法公開替身及館方目錄，不取被限制的館方原圖，不猜官方canvas、不使用登入、付費或權限繞行。以同一上冊129幅之序號映射候選canvas，記錄實際HTTP狀態、最終URL、字節數、SHA256、JPEG頭尾及候選image body。回執與字節只供後續目視，不以HTTP200、JPEG合法或manifest相合即判原字。即使替身取得，仍不等同館方6300px原始字節。新工作流以此前成功的只讀限定實作改定目標，不變更既有工作流、產品算法或權威資料。
+
+校勘驗收順序：先核書名/版心/圖題/宮支；84幅若確為金四局，逐宮轉錄原圖日序、保留缺列/重列，優先亥宮初一及三十；85幅木三辰宮第三日期逐字目視，另核寅初三初五、辰初一初九，與已知TN208旁證和星格未校受讀區分。先存原讀再公式比較；不借公式決定字形。若取源失敗，按實際回執記錄障礙後停止該路線；不追加無目的下載，不關閉TW-OPEN-0061。此次為可復現取源實作已發布候選，取源結果尚待精確提交的實際job與artifact驗收，不宣稱影像已取得、正式來源新增、圖譜邊或風險關閉。TRANSMISSION_IMPACT=NONE；排盤core CLOSED，下一工作單元先領實際回執再依證據處理。

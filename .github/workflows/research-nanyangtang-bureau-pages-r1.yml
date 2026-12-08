@@ -1,0 +1,75 @@
+name: research-nanyangtang-bureau-pages-r1
+on:
+  push:
+    branches: [agent/fusion-chart-core-r1-20260822]
+    paths:
+      - '.github/workflows/research-nanyangtang-bureau-pages-r1.yml'
+permissions:
+  contents: read
+jobs:
+  acquire-two-pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Acquire only two public candidate leaves and upper-volume manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib, json, urllib.request, urllib.error
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor
+          out=Path("probe")
+          out.mkdir()
+          manifest="https://www.digital.archives.go.jp/api/iiif/4468520/manifest.json"
+          base="https://sndmp.com/classics/facsimile/quanshu/book-1/"
+          specs=[("manifest",manifest,5*1024*1024)]+[(f"page-{i:04}",base+f"{i:04}.jpg",2*1024*1024) for i in (84,85)]
+          def acquire(spec):
+              name,url,cap=spec
+              row={"name":name,"request_url":url}
+              try:
+                  req=urllib.request.Request(url,headers={"User-Agent":"Tianwen provenance research (public historical facsimile)"})
+                  with urllib.request.urlopen(req,timeout=25) as res:
+                      data=res.read(cap+1)
+                      row.update(status=res.status,final_url=res.geturl(),content_type=res.headers.get("Content-Type"),bytes=len(data))
+                  if len(data)>cap:
+                      row["result"]="SIZE_LIMIT"
+                      return row
+                  row["sha256"]=hashlib.sha256(data).hexdigest()
+                  if name=="manifest":
+                      obj=json.loads(data)
+                      pages=obj.get("items") or (obj.get("sequences") or [{}])[0].get("canvases",[])
+                      row["canvas_count"]=len(pages)
+                      row["candidate_canvases"]=[]
+                      for i in (84,85):
+                          if i<=len(pages):
+                              canvas=pages[i-1]
+                              items=canvas.get("items",[])
+                              body=((items[0].get("items") or [{}])[0].get("body") if items else None)
+                              if body is None:
+                                  body=(canvas.get("images") or [{}])[0].get("resource")
+                              row["candidate_canvases"].append({"sequence":i,"canvas":canvas.get("id",canvas.get("@id")),"label":canvas.get("label"),"image_body":body})
+                      (out/"upper-volume-manifest.json").write_bytes(data)
+                      row["result"]="MANIFEST_JSON_ONLY"
+                  elif data.startswith(b"\xff\xd8") and data.endswith(b"\xff\xd9"):
+                      (out/(name+".jpg")).write_bytes(data)
+                      row["result"]="JPEG_CANDIDATE_NOT_VISUALLY_REVIEWED"
+                  else:
+                      row["result"]="NON_JPEG_OR_INCOMPLETE"
+              except urllib.error.HTTPError as e:
+                  row.update(result="HTTP_BOUNDARY",status=e.code,final_url=e.geturl())
+              except Exception as e:
+                  row.update(result="ACCESS_OR_PARSE_BOUNDARY",error=type(e).__name__+": "+str(e)[:300])
+              return row
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              rows=list(pool.map(acquire,specs))
+          receipt={"schema":"TIANWEN-NANYANGTANG-BUREAU-ACQUISITION-R1","target_holdings":"NAJ 子060-0001 / upper 4468520","candidate_only":True,"rows":rows,"no_visual_adjudication":True}
+          (out/"receipt.json").write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(json.dumps(receipt,ensure_ascii=False,separators=(",",":")))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tianwen-nanyangtang-bureau-candidates
+          path: probe/
+          retention-days: 3
+          if-no-files-found: error
