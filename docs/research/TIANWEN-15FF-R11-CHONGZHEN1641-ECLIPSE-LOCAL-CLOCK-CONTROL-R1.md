@@ -38,3 +38,20 @@
 ## 四、准入及歷史邊界
 
 復用[MD-G03阻塞分解](MING-DATONG-EXECUTABLE-ADAPTER-BLOCKER-DECOMPOSITION-R1.json)、[欽天監制度](MING-QINTIANJIAN-ALMANAC-CLOCK-CAPITAL-BINDING-R1.json)。本輪只補明末新法受讀及地方比較線索；MD-G03仍OPEN，明中期氣朔地理、時計標準、絕對時刻錨與術數換日分立。12詞全庫查重請求待回執，不預判新增物件。無新正式來源、graph邊、Matrix或runtime修改、未決關閉。TRANSMISSION_IMPACT=NONE。NEXT：領查重、限定原刻/奏疏取源可行性；不以現代論文取代原始證據，不將新法結論倒推宋元。
+
+
+## 五、2026-12-08｜查重回執、另場月食控制及原葉取證請求
+
+精確HEAD dd66d8a163a3f11c14f84c1b27fdea8302b376fe／tree e56821276653a4ac0ca875693a25efb52aad77a7；20 Actions 19 success、clean-training-system in_progress。[continuity 48012315807/job147292948013](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48012315807/job/147292948013) success，SHARDED PASS，邏輯台賬820c0553cd6a046dabbf689712cd70753aa34225／4777543 bytes，R2 view6803 bytes、state1.1662.0。未在連接器獨立重組21片。
+
+```json
+{"query_id":"15ff-r11-chongzhen1641-eclipse-local-clock-20261208","checkpoint_id":"TW-CHECKPOINT-15FF-R11-TAOKAI-YEAR-DAY-ADMISSION-20261208","request_blob_sha":"a21341185059508314348fc516e21b29883761b2","registry_manifest_blob_sha":"ff8bcfc57ddd9782cd11ccb1254fa8badc0d9441","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":350,"records":1752,"matching_files":1,"per_term_matching_files":{"P020190812386677798641":0,"明代日食的地方记录":0,"明代日食的地方記錄":0,"马莉萍":0,"馬莉萍":0,"真子午":1,"子午真度":0,"李天經":1,"李天经":0,"丑正三刻强":0,"丑正三刻強":0,"1641-11-03":0},"hits":[{"path":"docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json","blob_sha":"ea2ab50479450c39ce3fc7a00ea91cd713bf4a60","terms":["真子午","李天經"]}],"truncated":false}
+```
+
+實際讀根registry兩條匹配：EXT-CTEXT-HUANGMING-JINGSHI-WENBIAN-V493-DINGSHI-LUOJING（真子午、徐光啟制器測晷傳文，既登同傳文控制）、EXT-CINII-CHONGZHEN-LISHU-GUJIN-JIAOSHIKAO-HOMONYM（李天經督修、同名古今交食考區分）。均復用，非1641九月16疏的同一條目；其他詞零字面命中不是語義唯一。無正式准入。
+
+實查[Commons奏疏分類](https://commons.wikimedia.org/wiki/Category:Memorials_to_the_throne)列國圖影像組411999020615四冊，其中第4冊303365共98幅、37.54MiB；[第4冊PDF p93入口](https://upload.wikimedia.org/wikipedia/commons/1/19/NLC892-411999020615-303365_%E5%A5%8F%E7%96%8F_%E7%AC%AC4%E5%86%8A.pdf#page=93)返回提取l2034–2176，卷十二崇禎十二年五月15辛未夜月食（1639）預報及測驗，末具題五月16；不是1641卷14原葉。網頁PDF screenshot零基0、93、94均受阻，單件Commons館頁亦不可達，未取得原圖或館目完整版本描述，不能把自動提取當古字。另[牛津Sinica 897](https://serica.ie/SericaProject/data/SPquanwen.html) l540–559列崇禎中刊16冊、奏疏六卷，不知是否含1641後段；未取其目標頁，不作古本同一或完整性推斷。
+
+1639另場月食提取的14省直名與1641可對照。保留強、弱、半的原字未知；以下僅將刻序視為一個假設8格時辰、4格初正、初刻=0的名義序列，不換算分鐘，不證實96刻制度。對每場以南京為0，按南京、福建、山東、山西、湖廣、河南、陜西、廣西、浙江、江西、廣東、四川、貴州、雲南順序，1639工作讀序差[0,0,0,-2,-1,-1,-3,-3,0,-1,-2,-4,-4,-5]；1641[0,0,0,-2,-1,-1,-2,-2,1,-1,-1,-3,-3,-4]。實際JS比較14組，7同、7相差+1，符號相同13組；係兩組不同文本提取在限定序格上的診斷，不是實測經差、固定分鐘或原刻終校。不能據此擇定刻制、強弱進位、時間基準或地域經線。先核1639原圖再談數字；1641目標尚未找到。
+
+新增一次性只讀取源工作流，固定上述國圖公開替身PDF URL，48MiB限額、98幅控制，無預知PDF SHA256（首次取得記實測值）；僅渲染1-based 93–96四幅，涵蓋預報、各省時刻及測驗，最大邊3200像素，不OCR、不保存PDF、不提交影像，3天臨時artifact，contents:read，僅自身path觸發。未取得回執前不聲稱成功；若HTTP/頁數不符保留邊界。兩場月食不同事件，不當作1641目標原葉或明中期大統絕對時鐘證據。MD-G03及63 OPEN五P0保持，正式1752/349、222/222、819/581、core CLOSED不變，TRANSMISSION_IMPACT=NONE。NEXT：領取1639四幅實際影像、核源件及字形，另尋1641原卷，不重複無法訪問的入口。
