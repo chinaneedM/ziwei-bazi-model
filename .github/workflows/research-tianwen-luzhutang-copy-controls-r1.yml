@@ -1,0 +1,84 @@
+name: research-tianwen-luzhutang-copy-controls-r1
+on:
+  push:
+    branches: [agent/fusion-chart-core-r1-20260822]
+    paths:
+      - '.github/workflows/research-tianwen-luzhutang-copy-controls-r1.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Render bounded public catalogue copy controls
+        run: |
+          set -euo pipefail
+          python -m pip install --quiet pymupdf==1.26.7 pillow==12.0.0
+          python - <<'PY'
+          import hashlib,json,urllib.request
+          from pathlib import Path
+          import fitz
+          out=Path("probe")
+          out.mkdir()
+          targets=[
+            ("naj2970072-upper","https://upload.wikimedia.org/wikipedia/commons/f/f4/NAJDA-297-0072_%E8%8F%89%E7%AB%B9%E5%A0%82%E6%9B%B8%E7%9B%AE_%E4%B8%8A.pdf",59,10,[1,3,4,5,6]),
+            ("naj2970077-first","https://upload.wikimedia.org/wikipedia/commons/4/40/NAJDA-297-0077_%E8%8F%89%E7%AB%B9%E5%A0%82%E6%9B%B8%E7%9B%AE1.pdf",38,10,[1,2,3,4]),
+            ("naj2970077-fifth","https://upload.wikimedia.org/wikipedia/commons/4/40/NAJDA-297-0077_%E8%8F%89%E7%AB%B9%E5%A0%82%E6%9B%B8%E7%9B%AE5.pdf",41,10,[1,2,3,4]),
+            ("shanghai-GJ2305215","https://upload.wikimedia.org/wikipedia/commons/4/48/Shanghai_%E8%8F%89%E7%AB%B9%E5%A0%82%E6%9B%B8%E7%9B%AE%E4%B8%8D%E5%88%86%E5%8D%B7_version_2.pdf",113,16,[1,2,3,4])
+          ]
+          receipt={"schema":"TIANWEN-LUZHUTANG-COPY-CONTROLS-R1","pdf_retained":False,"ocr":False,"visual_adjudication":False,"sources":[]}
+          for ident,url,count,limit,pages in targets:
+              r={"id":ident,"url":url,"expected_pages":count,"target_pages":pages,"pages":[]}
+              receipt["sources"].append(r)
+              try:
+                  req=urllib.request.Request(url,headers={"User-Agent":"Tianwen provenance research/1.0 (bounded public catalogue comparison)"})
+                  with urllib.request.urlopen(req,timeout=35) as response:
+                      r.update(http_status=response.status,final_url=response.geturl())
+                      data=response.read(limit*1024*1024+1)
+                  r.update(pdf_bytes=len(data),pdf_sha256=hashlib.sha256(data).hexdigest())
+                  if len(data)>limit*1024*1024:
+                      r["result"]="SIZE_LIMIT"
+                      continue
+                  with fitz.open(stream=data,filetype="pdf") as pdf:
+                      r["pdf_pages"]=pdf.page_count
+                      if pdf.page_count!=count:
+                          r["result"]="PAGE_COUNT_MISMATCH"
+                          continue
+                      for p in pages:
+                          pg=pdf[p-1]
+                          scale=min(4,2400/max(pg.rect.width,pg.rect.height))
+                          pix=pg.get_pixmap(matrix=fitz.Matrix(scale,scale),alpha=False)
+                          name=f"{ident}-p{p:03}.jpg"
+                          b=pix.tobytes("jpeg",jpg_quality=90)
+                          (out/name).write_bytes(b)
+                          r["pages"].append({"page":p,"file":name,"width":pix.width,"height":pix.height,"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest()})
+                      if ident=="naj2970077-fifth":
+                          # Limited contact sheet for heading localization only; no negative claims.
+                          from PIL import Image,ImageDraw
+                          sheet=Image.new("RGB",(1600,((count+3)//4)*330),"white")
+                          draw=ImageDraw.Draw(sheet)
+                          for i,pg in enumerate(pdf):
+                              p=pg.get_pixmap(matrix=fitz.Matrix(0.35,0.35),alpha=False)
+                              im=Image.frombytes("RGB",(p.width,p.height),p.samples)
+                              im.thumbnail((390,300))
+                              x,y=(i%4)*400,(i//4)*330
+                              sheet.paste(im,(x,y))
+                              draw.text((x,y+302),str(i+1),fill="black")
+                          f=out/(ident+"-locator.jpg")
+                          sheet.save(f,quality=85)
+                          b=f.read_bytes()
+                          r["locator"]={"file":f.name,"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest(),"scope":"LOW_RES_HEADING_LOCATOR_NOT_NEGATIVE_PROOF"}
+                      r["result"]="BOUNDED_PAGES_RENDERED_NOT_REVIEWED"
+              except Exception as e:
+                  r["result"]="ACCESS_OR_RENDER_BOUNDARY"
+                  r["error"]=type(e).__name__+": "+str(e)[:200]
+          (out/"receipt.json").write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(json.dumps(receipt,ensure_ascii=False,separators=(",",":")))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tianwen-luzhutang-copy-controls-r1
+          path: probe/
+          retention-days: 3
+          if-no-files-found: error
