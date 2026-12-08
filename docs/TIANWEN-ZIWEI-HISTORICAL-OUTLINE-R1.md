@@ -1344,3 +1344,7 @@ CiNii BB26426235著录1979.7台南西北出版社及琉球大学馆藏，母丛�
 ### 2026-12-08｜清經國堂六卷《全集／合集》兩館候選
 
 [專題](research/TIANWEN-15FF-R11-JINGGUOTANG-QUANJI-PEKING-INNER-MONGOLIA-CATALOG-CONTROL-R1.md)：北大李氏書目SSID10495577中冊第86幅提取記紫微子數全集六卷、清經國堂；次級總目1629596oa同題同堂號，906629cl列內蒙古藏斗數合集六卷四冊。原書、館方現行索書號及PDF截图未得，保留子／斗、全集／合集、同版關係及刊年，勿與1870明經閣或經綸堂合併。16詞全庫查重請求已發、待回執，未增正式來源或傳承邊；未得早期安星原葉，core CLOSED。
+
+### 2026-12-08｜經國堂目錄重見的查重更正
+
+[回執§三](research/TIANWEN-15FF-R11-JINGGUOTANG-QUANJI-PEKING-INNER-MONGOLIA-CATALOG-CONTROL-R1.md)：349文件1748記錄、2命中，北大SSID10495577、1629596oa已於12月2日正式登記EXT-TIANWEN-15FF-R11-PKU-LISHI-SSID10495577-JINGGUOTANG；內蒙古906629cl亦早載[舊准入專題](research/TIANWEN-15FF-R11-SIX-JUAN-ZIWEI-CATALOGUE-BOUNDARY-ADMISSION-R1.md)待核。前節不是首次發現，保留舊史料ID及候選，不重計。新增2015普查目錄ISBN9787501355679、索引607頁定位，未得目標條及原書，停止重複同入口。core CLOSED，無新正式來源或風險變更。
