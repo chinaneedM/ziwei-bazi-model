@@ -21,3 +21,25 @@
 ## 四、查重與NEXT
 
 固定史綱定點字面未命中陶凱、張伯達、珊瑚木難及118536，不代表全庫無重複。上一貴耳集請求已在原專題§4保存回執，沿現有checkpoint TW-CHECKPOINT-15FF-R11-NANYANGTANG-BUREAU-EVIDENCE-REVISION-20261208和manifest 98f67e8425dd8a12ee2e420f38b1d49d5908c190提交新字面查重請求。先領精確HEAD CI實際回執、再語義去重與核作者／版本；優先核原頁及陶凱文集可定年獨立文本，避免盲目重試不可訪問PDF。未正式准入、未新增來源／古本票／傳承邊、風險關閉或算法；TRANSMISSION_IMPACT=NONE，不終驗。
+
+
+## 五、2026-12-08｜精確HEAD回執、四庫葉標及另本館藏
+
+基線 c181cff8c233590bf694f1d02c30f471fb60e338／tree 0a5faec703d28246a732529d15b8b78d76ca46ed。20項push Actions中19 success、主CI47989846253仍in_progress；[continuity 47989846180/job147219173800](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47989846180/job/147219173800)實際日誌同HEAD SHARDED bootstrap PASS、ledger 22792e3e38c3756565ca3ef49f898511a3bb9a57／4761166 bytes、registry1748/348、R2 view6848 bytes PASS。沿用同會話前核五非ledger綁定、21片storage及五P0，後續文檔提交未改六權威；未本地重組，不冒稱主CI全過。state1.1661.0、Matrix222/222、graph819/581、63 OPEN五P0、core CLOSED。
+
+### 5.1 查重實際回執及命中處理
+
+query_id=15ff-r11-taokai-zhangboda-year-day-20261208，checkpoint TW-CHECKPOINT-15FF-R11-NANYANGTANG-BUREAU-EVIDENCE-REVISION-20261208，request blob 16cb2f0f6f858e44388c176e0e5d1d6970863c94，manifest 98f67e8425dd8a12ee2e420f38b1d49d5908c190，PASS／ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY／349 files／1748 records／matching_files=1／truncated=false。43241一詞1命中文件，其他17詞（陶凱、陶凯、張伯達、張伯逹、张伯达、珊瑚木難、珊瑚木难、陶先生遺墨、SK1662、118536、411999015736、210347、NGJ89241199902534343192、NGJ8921268210315、HY4622、虛中主用年、虚中主用年）全0。實際讀取命中root blob ea2ab50479450c39ce3fc7a00ea91cd713bf4a60，定位EXT-NDL-ZHONGGUO-DIANJI-YU-WENHUA-Z21-AC41的identifier「ISSN 10043241」，是另一種期刊中國典籍與文化，不是珊瑚木難館藏43241。排除該數字子串碰撞；不等於語義全庫無重複，不能覆蓋本輪新增06696、BD19744723、KR3h0044等。
+
+### 5.2 傳文定位與原葉路線
+
+- 本輪重新實開[四庫系卷七](https://zh.wikisource.org/wiki/珊瑚木難_(四庫全書本)/卷7) l242、264、273與[識典SK1662](https://www.shidianguji.com/book/SK1662/chapter/1k00i3bfi41sr) l5–6。兩受讀明確同見虛中年干、子平日干；上一輪用年乾，本次兩頁均作年干（繁體顯示不另判底本異文），並見藏戊巳，疑形近己仍不校字。四庫受讀題名伯逹，識典伯达。二者均為後出受讀，非兩份獨立元代手稿。
+- 實際讀取Kanripo KR3h0044_007.txt master blob 8a84bdfafa35dc5184d2f54e2cc8659499fb1f0b；該文件歷史最新提交536606f99e601a24948c4276aa011f807ac96003，2016-02-05字形正規化。[固定文件](https://github.com/kanripo/KR3h0044/blob/536606f99e601a24948c4276aa011f807ac96003/KR3h0044_007.txt)的葉標作用域：WYG卷七43b篇題及年日參照，44a藏干與主客，44b行運行年及4320時，45a–45b有限術數、地域家世與行為，45b篇末；46a另起于大本遺事。只確認電子葉標，未獲原葉影像或逐字校勘。漢文典籍文庫同ID展示頁頁內find未重現，非第二古本。
+- [臺灣數位典藏聯合目錄550968](https://catalog.digitalarchives.tw/item/00/08/68/38.html)實際打開；其列表[06696](https://catalog.digitalarchives.tw/Catalog/List.jsp?CID=6564&CShowPage=1&ShowPage=5) l69–81明列本書鈔本06696及獨立目錄06698（後者詳頁打開失敗）。[NCL-06696檔案說明](https://commons.wikimedia.org/wiki/File:NCL-06696_珊瑚木難.pdf) l107、124–143實讀：國家圖書館八卷八冊，索書號307.2 06696，9行25字，30.5×18.2cm，PDF462幅、134.26MB。尚未定位其卷七目標幅，不把WYG葉標直接套給此鈔本，未打開分析該PDF正文或取得影像hash；館目未給鈔寫年，不升格為明鈔。
+- [CiNii BD19744723](https://ci.nii.ac.jp/ncid/BD19744723) l114–175實讀神戶大學人文科學圖書館卷七八 096-2-S//4、020000006054，四冊，民國4(1915)張鈞衡跋，封面舊鈔本、版心適園叢書，11行23字。1915是著錄跋年，不能以封面舊鈔本字樣宣稱實體為明鈔。BC10495768、BC09794706另有相似館目搜索候選，未逐件核對。CTEXT適園本OCR索引chapter872861僅書目定位，未得目標正文。
+- [四庫提要](https://zh.wikisource.org/zh-hant/珊瑚木難_(四庫全書本))搜索受讀署乾隆43年9月，稱舊傳抄帙訛脫並經釐訂、不可知者闕；明朱存理所輯書與趙琦美鐵網珊瑚分別。這是清代校書者的說明，非今日對元代手稿的實驗鑑定，且不以其「從無刻本」追溯否認1915後出的叢書本。
+- 陶尚書集：搜韻作者頁及CTEXT人物條稱今不傳，[明詩紀事甲簽](https://zh.wikisource.org/zh-hant/明詩紀事/甲簽)搜索提取記田按引用徐大章陶尚書集序；尚未實得該集目標篇或獨立序原葉，不斷言所有館藏均失。千頃堂書目陶尚書集PDF搜索僅索引線索，本輪未打開或作原頁分析，仍不算證據升級。
+
+### 5.3 史學分層及下一步
+
+署1354鄰篇與作者自述永豐縣文學、本篇永豐張伯逹、編者記遺墨五紙形成相容的歸屬上下文。篇未署年，陶凱文集目標獨立見證未得，不能硬定1350、1354或其他精確寫作年。文中算12×30×12=4320時，是360日名義年，不等於實際陰陽曆日數、完整六十甲子盤數或真實人口同盤統計；另明述相同出生時間下風土家世及行為不同，屬古代命術可辨識性及解釋範圍的反思，不是有效預測實驗，也不補寫成現代因果模型。與前述命書機械證據分開：此篇的「頗聞」是作者所聽傳承說，不能認定李虛中親傳子平；對張氏術準的敘事非可重複驗證。未改算法、圖譜、風險或正式registry；未取得新原葉，不增加古本票。NEXT：精確WYG43b–45b、06696卷七另本及新增識別碼查重（若進正式准入），獨立可定年原文優先；不反覆嘗試上一輪失敗PDF。TRANSMISSION_IMPACT=NONE，不終驗。
