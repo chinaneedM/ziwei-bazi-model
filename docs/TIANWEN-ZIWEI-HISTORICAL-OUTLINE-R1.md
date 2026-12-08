@@ -1332,3 +1332,7 @@ CiNii BB26426235著录1979.7台南西北出版社及琉球大学馆藏，母丛�
 ### 2026-12-08｜南陽堂84、85幅實取原文件替身：金四完整、木三辰巳重十二
 
 [15AM§13](research/TIANWEN-15AM-JIELAN-FIVE-BUREAU-BIRTHDAY-VS-XUDAOZANG-YEAR-BRANCH-ZIWEI-R1.md)：只讀取源run47974937022成功，artifact16128963163解壓重算兩JPEG與上冊manifest SHA256一致；84/C102812186700、85/C102812186800實見2000×1508有館方水印。金四亥初一/三十、30/30全表相合；木三寅初三/初五，辰初一/初九/**十二**、巳亦十二，30出現值29合、28名義日唯一相合、缺十一。該本木辰異文不同於星格電子表木寅初九重複及金局缺三十，保留不同底本/傳抄責任。TN208另件支持辰十一，不替代原字。無館方native字節、無新正式source/圖譜/算法或風險關閉；TW-OPEN-0061待正式前向同步，core CLOSED。
+
+### 2026-12-08｜TW-OPEN-0061正式前向同步
+
+[發布回執](research/TIANWEN-15FF-R11-NANYANGTANG-BUREAU-EVIDENCE-REVISION-RECEIPT-R1.md)：1.1661.0已於cad554e81260be8941964496f0be7d8069831ff1正式發布，9/9預檢blob與實際遠端樹一致，63風險＋26 R2測試通過；0061保留OPEN並追加SCOPE_REVISION，不裁古字形成環節，不變排盤算法。正式bot HEAD獨立CI未觸發；同批退役兩個一次性workflow後須核精確HEAD連續性。
