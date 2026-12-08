@@ -14,3 +14,7 @@
 
 ## 准入合同
 五条候选仅两馆目及三受读，physical_glyph_authority=false。使用现有R11通用准备器与只读current-preflight，固定六权威输入、候选blob与查询receipt，不授写权限，不更改算法、Matrix、graph、风险或正式计数。若预检成功再按既有原子发布合同核对全部适用门禁和真实delta，不预称已发布。未解决原页、传承、P0与早期独立紫微问题全部保留。此次实质增量是一组五条候选身份/等级审定与可执行预检事务，非五条全新古代见证，研究目标5–10未达原因是优先处理积压和准入依赖，下一轮先领取预检而不重复候选；无可靠有效耗时统计。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five bounded Republican catalogue and natal-text reception records (two metadata, three received text); 1768 sources/352 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse earlier Yaoxiang and Wenshan witnesses; digital objects and received sections are not independent ancient editions. No new physical glyph authority, lineage, prediction or final acceptance. Resume early Ziwei and Song-Yuan operational evidence.
