@@ -20,3 +20,7 @@ query 15ff-r11-liuyueshen-zhendexiu-attribution-20261208，request 8c286d3ca3991
 
 ## 限域候选及下一步
 六项：一条刘岳申同章受读、两条馆目、两条罗序传文（依赖控制）、一条现代研究摘要。拟1785→1791、357→358、state1.1671.0；只读预检成功前保持正式计数，不增加独立古代物件、技术传承边或关闭风险。仍未获得独立早期紫微安星及宋元日干财官新操作原叶；搜索命中李钦夫、己疟编、渊海、三命通会等已考线索不重复计入。实质单位：命中身份消歧、10880第一方来源/题跋分层、两文语境反控制、三篇同序异文核验、15534版本年代冲突/摘要分层、合批准入准备（其中最后一项待验收）。共5项验证/1项待验收；不以例行查重、提交、CI凑数。可靠全轮耗时未知。NEXT：领取预检产物后正式准入，回到独立早期紫微及宋元日干操作证据。保持63 OPEN五P0、Matrix/graph/core不变；不终验。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six scoped Liu Yueshen and Zhen Dexiu records (three received texts and three bibliography/holding controls); 1791 sources/358 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve date-selection versus natal scope, dependent Yunzhang transmission, copy-date conflict and unresolved original folios. No independent ancient witness increment, day-stem or Ziwei algorithm, direct lineage or predictive validation. Resume early Ziwei and Song-Yuan operational evidence.
