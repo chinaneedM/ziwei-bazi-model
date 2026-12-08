@@ -17,3 +17,18 @@
 ## 三、准入與NEXT
 
 史綱定點字面未命中貴耳集、張端義、HY6308、96233，不代表全庫未登記。沿用現行checkpoint TW-CHECKPOINT-15FF-R11-NANYANGTANG-BUREAU-EVIDENCE-REVISION-20261208、manifest 98f67e8425dd8a12ee2e420f38b1d49d5908c190，更新既有R2字面查重請求；上一經國堂請求已在原專題保存正式回執。新請求待精確HEAD成功回執，再判原記錄與同本異名。僅保存候選取證、版本疑點與可重現路徑，不宣稱新增正式來源。此段為歷史社會實踐語境，不擴大為預測驗證研究；下一輪先領查重，再選擇可獨立核驗的原葉或回到宋元日干操作及早期紫微安星。無新正式來源、圖譜邊、原字裁決、風險關閉或算法修改。TRANSMISSION_IMPACT=NONE。
+
+
+## 四、2026-12-08｜全庫實際查重、版本定位與傳文對照
+
+固定HEAD e1e8b8dbcb02eb80c7f96c41cbde6f5aa51fe844／tree 51bcb42cbd46c05177b9c67747707537064ee2a3；20個push Actions中19成功，clean-training-system 47987378536仍in_progress。[continuity 47987378538/job147211017567](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47987378538/job/147211017567)實際同HEAD SHARDED PASS：ledger 22792e3e38c3756565ca3ef49f898511a3bb9a57／4761166 bytes、registry 1748／348、R2 view6848 bytes PASS。沿用前輪同一權威綁定及五P0，未本地重組，不宣稱主CI全過。實際查重回執：query_id=15ff-r11-guierji-natal-practice-20261208，request blob a7ec8a7d41c246bf33865884f76d84887b6f4640，manifest 98f67e8425dd8a12ee2e420f38b1d49d5908c190，checkpoint TW-CHECKPOINT-15FF-R11-NANYANGTANG-BUREAU-EVIDENCE-REVISION-20261208，PASS／ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY／349 files／1748 records／matching_files=0／truncated=false。貴耳集、贵耳集、張端義、张端义、貴耳錄、贵耳录、HY6308、96233、06jh008789、BB02111058、BB19930621、312001191200、CADAL02057736、HY1566、茶餘客話、茶余客话逐項均0。此為有限字面檢索，不是全庫語義無重複或古本獨立性證明。
+
+### 4.1 版本控制
+
+- 識典HY6308卷二 l52 本輪實讀確認「禄貴生旺」「刑殺衝擊」及缺字□安中瓦。比較[四庫本卷下](https://zh.wikisource.org/wiki/貴耳集_(四庫全書本)/卷下)搜索提取：臨安中瓦、祿貴生旺、刑殺衝擊，作「監守司帥閫」對識典「監司、守帥閫」，語序不同。該頁實開l111–115確認卷下及自序淳祐丙午閏四月四日，目標段落find未返回；故目標文字只計搜索提取，不宣稱逐行頁面重校。三卷本目標在卷下、兩卷本在卷二的傳文定位相容，不推定整卷逐段完全對應。另[四庫提要受讀搜索](https://ctext.org/wiki.pl?chapter=7630828&if=gb)稱下卷淳祐八年，實開失敗；丙午1246、八年1248並存，不能據編年提要消除自序異讀。
+- **京都館目已由搜索升為實開書目**：[CiNii BB19930621](https://ci.nii.ac.jp/ncid/BB19930621) l136–191、195–211 明確記萬曆43(1615)亦政堂本、陳繼儒沈元嘉校、二卷，與王氏談錄一卷合著錄為《亦政堂鐫陳眉公家藏廣秘笈》第11冊；京都大学附属図書館 10-02||コ||2||3 48423I；8行18字、內匡20.3×12.5cm、卷一開頭缺二丁。卷二仍著錄21丁，不能據卷一缺葉斷定目標段不存在。原館OPAC跳轉未成功，東京BB02111058兩入口實開失敗。識典卷一[HY6308](https://www.shidianguji.com/zh/book/HY6308/chapter/1kun8zxhbfa4v)搜索題沈元昌，不擅自等同元嘉。
+- NLC416-96233 PDF實開74幅，pageno64截图仍失敗；此前提取頁碼與古字仍無獨立圖像裁決。清《茶餘客話》卷18搜索受讀作「刑喪衝擊」，保留殺／喪，不把清人節引算另一南宋事件。已停止重試同PDF和館目；無需購書、註冊或新取源workflow。
+
+### 4.2 史學判斷與停止點
+
+共同內容只支持受讀傳文中的術者以時勢解釋貴命判準變化，記錄的是同一對話敘事，而非兩組獨立統計樣本；「汝今之術即我向之術」反而要求分離術法、權重及解釋的變化。禄貴可能指禄、貴人等名目，不直接等同日干十神或現代強弱概念。具體參照干支、神煞取法、判斷條件及案例均不明。本輪保留兩傳文與一直接館目的限定候選，尚未執行正式權威registry、state、ledger、view同步准入事務，**不增正式史料數量**；不因缺原頁一概否定受讀史料的價值。史綱已記可追溯證據，無新增圖譜邊、風險關閉、算法或預測驗證。NEXT：停止擴大此社會史旁支；主線優先具備實際日干參照、十神或安星操作的宋元／早期獨立史料，正式限域准入仍待。TRANSMISSION_IMPACT=NONE。
