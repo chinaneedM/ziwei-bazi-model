@@ -5847,6 +5847,122 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "luzhutangcopycatalogue": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "39039e1755fd1cd4f5210c641840e913cd316fb9",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "93a36846cff3cc2eab1419e98872295d7ffb6aba",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "e7183c0eb9c0354d330a8675a90fa0157eba7fa0",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-LUZHUTANG-COPY-CATALOGUE-SOURCE-SHARD-R1.json",
+      "shard_sha": "c0fa54d017212fe0113bd30d04d11d48f143c588",
+      "doc": "docs/research/TIANWEN-15FF-R11-LUZHUTANG-COPY-CATALOGUE-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "9655bc59ce527355fcc52b05edb5399904d2a759",
+      "query_sha": "461547e8a3cab9c182a1ecd79d09c0b54641e743",
+      "receipt": {
+        "query_id": "15ff-r11-luzhutang-copy-preface-controls-24-20261208",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-ZHENGZHUAN-JINGJI-V3-ADMISSION-20261208",
+        "request_blob_sha": "461547e8a3cab9c182a1ecd79d09c0b54641e743",
+        "registry_manifest_blob_sha": "e7183c0eb9c0354d330a8675a90fa0157eba7fa0",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 356,
+        "records": 1777,
+        "matching_files": 6,
+        "per_term_matching_files": {
+          "1569": 3,
+          "1623": 2,
+          "153135": 0,
+          "3670788": 0,
+          "3670789": 0,
+          "4222377": 0,
+          "4254533": 0,
+          "菉竹堂書目": 1,
+          "菉竹堂书目": 1,
+          "297-0072": 1,
+          "297-0077": 0,
+          "萃古斎": 0,
+          "萃古齋": 0,
+          "秋谷柴樵": 0,
+          "GJ2303782": 0,
+          "GJ2305215": 0,
+          "CADAL02053258": 0,
+          "叶国华": 0,
+          "葉國華": 0,
+          "张雷": 0,
+          "張雷": 0,
+          "sbksc.zcxn.com/html/xsydbk/0925_2113.html": 0,
+          "紫微星數": 0,
+          "星禽演法": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "1569",
+              "1623"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-14H-KOREAN-UNION-CATALOG-SOURCE-SHARD-R1.json",
+            "blob_sha": "b3d0e02f5fa393fdd3caba44700614efe8a71692",
+            "terms": [
+              "1623"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+            "blob_sha": "f8c877975061c4c1519a2e13426931a842e65daf",
+            "terms": [
+              "菉竹堂书目",
+              "297-0072"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-14V-GOGEUM-MYEONGSEONGDO-SOURCE-SHARD-R1.json",
+            "blob_sha": "3dd2187adb0b07b1c934fd2770219a79d22ab505",
+            "terms": [
+              "1569"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15CI-XINGMING-ZONGKUO-LIAO-GORYEO-AND-CATALOG-ORDER-SOURCE-SHARD-R1.json",
+            "blob_sha": "db1ef58ca039f4375a640396ef8dcc8bd604617e",
+            "terms": [
+              "菉竹堂書目"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15CP-SONG-CHAO-BUZHI-WUXING-NAYIN-GUANGUI-SOURCE-SHARD-R1.json",
+            "blob_sha": "be7a26a30774f6860b1c00fc09cec176e9a75904",
+            "terms": [
+              "1569"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1668.0",
+      "old_manifest_version": "1.335.0",
+      "old_sources": 1777,
+      "old_shards": 355,
+      "open_issues": 63,
+      "version": "1.1669.0",
+      "manifest_version": "1.336.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-LUZHUTANG-COPY-CATALOGUE-ADMISSION-20261208",
+      "date": "2026-12-08",
+      "focus": "13CU CURRENT ACTION 15FF-R11: four bounded Luzhutang catalogue/received-text records, NAJ297-0077, DPM Japanese manuscript, Zhang Lei critique and CADAL preface. Reuse NAJ297-0072 existing source; original folio coverage candidate remains separate, no issue closure. 1781 sources/356 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No new independent early technical witness, direct transmission, predictive validation or algorithm change. Resume early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_luzhutang_copy_catalogue",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }

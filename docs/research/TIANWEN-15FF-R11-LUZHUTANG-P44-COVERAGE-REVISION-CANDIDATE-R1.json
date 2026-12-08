@@ -1,0 +1,30 @@
+{
+  "schema": "TIANWEN-LUZHUTANG-P44-COVERAGE-REVISION-CANDIDATE-R1",
+  "status": "CANDIDATE_NOT_ADMITTED",
+  "date": "2026-12-08",
+  "issue_id": "TW-OPEN-0012",
+  "issue_status": "OPEN",
+  "existing_source_id": "EXT-TIANWEN-14I-NAJ-297-0072-LUZHUTANG-P43",
+  "existing_shard_blob": "f8c877975061c4c1519a2e13426931a842e65daf",
+  "preserved_grade": "BIBLIOGRAPHIC_METADATA_ONLY",
+  "candidate_review": {
+    "source_doc": "docs/research/TIANWEN-15FF-R11-LUZHUTANG-NAJ297-0072-IMAGE-REVIEW-R1.md",
+    "source_blob_sha": "270f3bd5096fd31e71e9ce7fed7e7c5f99b5dbdc",
+    "physical_holding": "NAJ 297-0072 lower fascicle",
+    "original_folio_ref": "PDF 1-based 44, scoped catalogue titles only",
+    "original_image_sha256": "7f4dc81b45f4b871b9335ec295cab73b8ba6043732003c46fb88eb691ea93d2c",
+    "review_date": "2026-12-08",
+    "reviewed_by": "TIANWEN research assistant, prior recorded manual review",
+    "scope": "p44 Ziwei title variants and Xingqin Yanfa, not technical treatise",
+    "acquisition_run": 48074307793,
+    "artifact": 16171824644,
+    "artifact_sha256": "e091a18364488b0df360d6359480eb445396df24a0d49f83b6cd71663d2472b2"
+  },
+  "limitations": [
+    "same physical copy, no new independent ancient witness",
+    "prior image review reused, not newly downloaded",
+    "issue has no prior source_page_coverage; dedicated append-only ledger revision requires forward-history verification and is not part of generic source-only preflight",
+    "does not meet closure criteria"
+  ],
+  "next": "Bind evidence to issue in safe dedicated ledger transaction; preserve prior history and status."
+}
