@@ -40,3 +40,12 @@ for(let d=0;d<60;d++)for(let h=0;h<12;h++){
 15词零字面命中不是新物件证明。复用既登2621和06857，不为新卷册重复登记物件。实际打开[Commons分类目录](https://commons.wikimedia.org/wiki/Category:五行精紀) l119–136、[2621第4册](https://commons.wikimedia.org/wiki/File:NLC892-2621-209417_五行精紀_第4冊.pdf) l107–136（卷17–22），[第5册209455](https://commons.wikimedia.org/wiki/File:NLC892-2621-209455_五行精紀_第5冊.pdf) l106–136（77幅、14.48MB、抄本10行24字、卷23–28、年代不详）。[06857第三册114453](https://commons.wikimedia.org/wiki/File:NLC892-411999013122-114453_五行精紀_第3冊.pdf) l106–159、229–247（110幅、卷16–24、恬裕斋清抄本、善本号06857、37007952 bytes、馆页SHA1 8a70c35c5a20a9fb68108615f0421e354ea145d4）；[第4册114503](https://commons.wikimedia.org/wiki/File:NLC892-411999013122-114503_五行精紀_第4冊.pdf) l106–141（卷25–33）排除错册。以上仅目录定位，未见具体羊刃页。
 
 实际点击2621第5册Original file（40）被web访问层拒绝，未取得PDF可截图对象；参照卷三已成功的固定只读取源流程，复制既有locator并仅改为第5册固定公开URL、77幅控制、20MiB限额、最多13张定位联络表、原图SHA256回执、无OCR、不保存完整PDF、3天临时artifact、仅自身路径触发且contents:read。不在未核具体页前批量高清渲染，不同时扩大到较大的06857。此提交仅请求取源；需实际取得回执、artifact校验及目读后才提升具体页证据，不将CI结束或低清图视作原字裁定。若取源失败，记录实际边界并转其他独立术式，不无限重复。没有新增正式来源、图谱边、风险关闭或算法改变，63 OPEN五P0、core CLOSED保持；TRANSMISSION_IMPACT=NONE。
+
+
+## 五、2026-12-08｜2621定位影像实际领取及限定高清范围
+
+基线HEAD a934722580da398f7ea8a2c1afab005231192822／tree e48e8ef2bdf9dbeb2461a23d62852a7c42c56ef7，精确HEAD 21 Actions 20 success、clean-training-system in_progress，continuity 48005341667 success；同会话R2 view不变，未独立重组21片。取源[run48005341722/job147270116864](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48005341722/job/147270116864) success，HTTP200，PDF 15186181 bytes、77幅、SHA256 8bd7b86a2788155cdc76ed91673192cd4ba3b134ff56b9891e30cda8dc116559，原固定URL未改。artifact16143690996（6497461 bytes）实际下载解压，13张JPEG逐张重算SHA256与receipt相同；未见嵌入文字匹配不能作缺文证明。
+
+实际目读atlas-13（13–18幅，13左见五行精纪卷之二十四、劫杀例，非前一卷）、atlas-19（19–24幅，20右见论羊刃及真羊刃、20左见刃头财，21右见续条与刃头鬼，21左至22见飞刃及羊刃诸论，23右左为末段含跨柱参照候选，24左见卷二十五论三刑）。atlas-13 SHA256 47f2e04996562a2e630a85f6915b7d0c284bc4b416c43a9e9d8ab04c21ae3200；atlas-19 SHA256 3e71fa83204eaa343031c62a67b90339d448ae809556538336c6c5742ed13724。依据图面标题与段落相对位置锁定20–23四幅；缩略图只定位，不作己人癸亥/癸未、甲午/甲杵、时干补字、其他疑句的原字终裁。
+
+本次复制卷三成功的固定四页流程，严格绑定上述PDF SHA256、77幅和20MiB限额，只渲染1-based 20–23（zero-based 19–22），最大边3200像素，不OCR、不留完整PDF、不提交原图、临时artifact3天，仅自身路径触发、contents:read。需实际领取四PNG、重算SHA、目读并必要时原像素裁切后才作原字分级。此次为同一已登记物件局部取证，不另计独立古本、正式来源或传承边；不改变算法、权威输入、63 OPEN五P0与core CLOSED。TRANSMISSION_IMPACT=NONE。NEXT：领取四幅高清图，按卷24既有条件重放、原字与推定分层；若2621确证疑文，再考虑06857同段的有限对勘，不无限重复。
