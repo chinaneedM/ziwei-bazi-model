@@ -17,3 +17,7 @@
 
 ## 工作量
 本轮实际新增：1.目标受读定位及异文/缺行修订；2.明清转引关系及独立证人反控制；3.蔡氏登科及执政时间史实控制；4.四来源合批候选（复用前轮馆目，不重复计算三个馆目）。合计4个实质成果，其中正式准入尚未完成。复杂批次5–10下沿未达到，原因是全文缺行及宋元独立日干和早期安星未取到，不用现代网站和重复探针凑数。可靠整轮耗时未知。NEXT：先领取只读预检产物并验哈希，正式有限准入后回到独立早期紫微安星或宋元日干操作证据，避免继续围绕徐度扩大外围。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Xu Du Quesaobian records (one incomplete received-text passage and three copy catalogue locators); 1785 sources/357 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve missing lines, variant readings, Song historical reception and outcome-background distinction; no original glyph, independent ancient witness, day-stem algorithm, direct lineage or predictive validation. Resume early Ziwei and Song-Yuan operational evidence.

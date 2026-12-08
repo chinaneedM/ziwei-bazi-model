@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "52f9f5bbf8034a2d161778bbb85d5e1fcaacdb0d",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "868c082e0898207fd865dcda0bdf002aa1ffc9fd",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "263179a6397e7ddfe1ef90872a84464fa2adf239",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "ee89e5096eda166cef1c2898a701004b98f5a293",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "ed3986fd71c4ce46e1aded19e33d8e426aea7817",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "4ad084c38552c0e920e97734b82b65e83aa7c09f",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1669.0",
+  "state_version": "1.1670.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,9 +23,9 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 1134,
-    "total_sources": 1781,
-    "shards": 356,
+    "extension_sources": 1138,
+    "total_sources": 1785,
+    "shards": 357,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 63,
@@ -47,16 +47,16 @@
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R11-LUZHUTANG-COPY-CATALOGUE-ADMISSION-20261208",
+    "id": "TW-CHECKPOINT-15FF-R11-XUDU-QUESAOBIAN-ADMISSION-20261208",
     "evidence_refs": [
-      "docs/research/TIANWEN-15FF-R11-LUZHUTANG-COPY-CATALOGUE-BOUNDED-ADMISSION-R1.md",
-      "docs/research/TIANWEN-15FF-R11-LUZHUTANG-COPY-CATALOGUE-SOURCE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-XUDU-QUESAOBIAN-BOUNDED-ADMISSION-R1.md",
+      "docs/research/TIANWEN-15FF-R11-XUDU-QUESAOBIAN-SOURCE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3364,
-    "text": "13CU CURRENT ACTION 15FF-R11: four bounded Luzhutang catalogue/received-text records, NAJ297-0077, DPM Japanese manuscript, Zhang Lei critique and CADAL preface. Reuse NAJ297-0072 existing source; original folio coverage candidate remains separate, no issue closure. 1781 sources/356 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No new independent early technical witness, direct transmission, predictive validation or algorithm change. Resume early Ziwei and Song-Yuan operational evidence.",
+    "index": 3365,
+    "text": "13CU CURRENT ACTION 15FF-R11: four scoped Xu Du Quesaobian records (one incomplete received-text passage and three copy catalogue locators); 1785 sources/357 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve missing lines, variant readings, Song historical reception and outcome-background distinction; no original glyph, independent ancient witness, day-stem algorithm, direct lineage or predictive validation. Resume early Ziwei and Song-Yuan operational evidence.",
     "truncated": false
   },
   "p0": [
