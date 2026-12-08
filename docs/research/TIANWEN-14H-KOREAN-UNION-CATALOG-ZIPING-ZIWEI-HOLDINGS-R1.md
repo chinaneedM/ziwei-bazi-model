@@ -108,3 +108,33 @@ query_id=15ff-r11-yuanyuan-rat-noble-image-20261208，checkpoint=TW-CHECKPOINT-1
 JS用現行干五行、陰陽、生克對照，橫為參照、縱為目標時正好90/100原樣一致（繁體表示），將十個敗財（含五附陽刃）按比較假說映射劫財得100/100；反向讀僅20/100相合，足判本圖關係方向而非原圖明標日干軸。五個陽刃附標為甲參照乙、丙丁、戊己、庚辛、壬癸，保留獨立標記，不用十神關係推出現代支位羊刃。只證2017所印表，不證原宋代已有同一圖、全部現代術語或其附標，亦不把現代排字覆寫抄頁。未執行Python全量測試。
 
 本輪新查重請求15ff-r11-yuanyuan-seikado-modern-reset-20261208，前鼠貴回執已保存；新ISBN、館目、圖坐標待回執、語義審核及准入。1752/349、222/222、819/581、63 OPEN五P0、core CLOSED不變，無新正式來源、風險關閉、算法或傳承邊，TRANSMISSION_IMPACT=NONE。NEXT領取回執，若無日本原件館號與免費原葉，停止重試並轉實際可斷代原頁，勿把現代試閱當古本。
+
+
+## 2026-12-08｜靜嘉堂正續目錄術數類影像範圍核驗及查重收束
+
+基線 HEAD `19ee356e1720727d781a50b2d4275063168b71b3`／tree `4623a991843c5f15663c5c19003390d43fa42c6b`。19/20 Actions success、主CI48028086166尚in_progress；[continuity 48028086249/job147345749511](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48028086249/job/147345749511) 實際 SHARDED PASS，ledger 820c0553cd6a046dabbf689712cd70753aa34225/4777543 bytes、父63/63、R2 view6803 bytes、1752/349 PASS。五非ledger權威、storage/parts/view及五P0同會話核驗，未本地獨立重組21片；非終驗。
+
+### G. 精確查重回執
+
+query_id=15ff-r11-yuanyuan-seikado-modern-reset-20261208，checkpoint=TW-CHECKPOINT-15FF-R11-TAOKAI-YEAR-DAY-ADMISSION-20261208，request blob faefabd67f2670841b71c62ed47e5ef704c23f6f，manifest ff8bcfc57ddd9782cd11ccb1254fa8badc0d9441；scope ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，PASS，350文件1752記錄21詞，5 matching_files，truncated=false。實開五分片，14U fcf7a30bedafed3e485be2ab3618207f9f305313 登EXT-TIANWEN-14U-XINYI-SANCHE-2017-SPECIMENS（goods-7931）；CATALOG-WENSHAN c79c8583d164e51583b0fcbc6534b730b07fdc19 已登 EXT-TIANWEN-15FF-R11-NDL-SEIKADO-1930-1787678、EXT-TIANWEN-15FF-R11-NDL-SEIKADO-1951-2939610、EXT-TIANWEN-15FF-R11-NDL-ATO-2021-031480946。另三分片命中靜嘉堂異體或李鏘濤，分屬三辰通載、子海影印及五行精紀2025凡例，不是同一書。新樣頁是已有2017物件的範圍增補，不另計。1930/1951兩目錄及日本2021研究亦復用既登來源，不重複准入。
+
+### H. 1930正編及1951續編的定點圖像核讀
+
+實開[Commons正續編集合](https://commons.wikimedia.org/wiki/Category:静嘉堂文庫漢籍分類目録)，正編PID1787678分八個PDF，第三分冊100幅184.38MB，術數類目次直接連到第43幅。原PDF及3840px縮圖無法訪問；經Commons逐頁頁面點擊1280px預覽取得六幅連續可見影像。直接構造44–47的縮圖URL失敗，但實際逐頁入口點擊成功。未取PDF/JPEG原始字節hash，不聲稱做了全書掃描。
+
+| 數字幅（第三分冊） | 印頁 | 目讀範圍 |
+|---|---|---|
+| [43](https://commons.wikimedia.org/w/index.php?title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf&page=43) | 462–463 | 七術數類、數學 |
+| [44](https://commons.wikimedia.org/w/index.php?title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf&page=44) | 464–465 | 占候、相宅相墓 |
+| [45](https://commons.wikimedia.org/w/index.php?title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf&page=45) | 466–467 | 占卜；467左起命書相書，李虛中命書 |
+| [46](https://commons.wikimedia.org/w/index.php?title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf&page=46) | 468–469 | 命書相書續；可辨星命溯源、珞琭子三命消息賦註、三命指迷賦、神相全編、三辰通載、星命總括、演禽通纂、三命通會、命理正宗、子平四言集腋；469轉陰陽五行 |
+| [47](https://commons.wikimedia.org/w/index.php?title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf&page=47) | 470–471 | 陰陽五行及其他術數，飛星斗數、徐子平淵海大全類聚等；細小著錄與架號未裁 |
+| [48](https://commons.wikimedia.org/w/index.php?title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf&page=48) | 472–473 | 八藝術類起，書畫 |
+
+此連續12印頁完整覆蓋術數類起訖，所見標題未辨出子平三命通變淵源／通變淵源明確著錄。重點命書小類在467–469。不可把星命溯源、徐子平淵海大全類聚因同有淵源相關字或作者名而同定目標。小字著錄、異名與其他類目尚可能包含目標；本次是限定範圍未辨認，不是全庫不存在或現藏否定。圖中飛星斗數亦非僅因題名即可同定紫微斗數。
+
+實開[1951續編PID2939610](https://commons.wikimedia.org/wiki/File:NDL2939610_静嘉堂文庫漢籍分類目録_続.pdf)，45幅、68印頁，目次明術數類p23。點擊[第19幅](https://commons.wikimedia.org/w/index.php?page=19&title=File:NDL2939610_静嘉堂文庫漢籍分類目録_続.pdf) 的1280px預覽實見左下23頁「七、術數類」僅列五行大義一條，隨即八藝術類；同一頁也未辨認目標。這是續編該類範圍的限定目讀，不證1951後購藏、叢書內收、異名或現藏不存在。正續目錄均已正式登記，本次是原目錄影像補證（不是目標古籍原葉）。
+
+### I. 現代轉述依賴與收束
+
+[書格討論142530](https://www.shuge.org/meet/topic/142530/) l59–71實讀，轉引2017序並質疑日藏本身份，非館方否定；不使用需登入的網盤或轉載現代付費書全文。[日本出版書誌9784906724680](https://www.books.or.jp/book-details/9784906724680) l68–125實讀，阿藤大昇2021書含原典翻譯及附錄天干通變圖、地支造化圖、各日通變格局圖；出版頁368頁、既登NDL目錄355頁，保留書目計數差異，未見全書或原件架號，不視兩者獨立古本。重申2017試閱印191的十神表只證現代印頁，不以日本2021附錄同名作宋代同圖。日本藏本目前仍是校訂序所稱候選，未取得具體架號、原件、原葉或可確證其與韓藏關係的第一方紀錄。已完成1930及1951術數類目錄定點核閱，停止同一入口重試；後續如有館方直接答覆或原件再開，優先可獨立斷代的中國及朝鮮早刊原頁。新增正式來源0、圖譜邊0、風險關閉0、算法變更0；1752/349、222/222、819/581、63 OPEN五P0、core CLOSED。TRANSMISSION_IMPACT=NONE。
