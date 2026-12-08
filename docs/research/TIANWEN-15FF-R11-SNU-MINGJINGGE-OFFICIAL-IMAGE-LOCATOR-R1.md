@@ -15,3 +15,9 @@
 ## 考據作用域
 
 TW-OPEN-0006仍OPEN；優先核同治本卷四五凶神上五刻屬昨夜與南陽堂上五刻屬昨夜亥時是否同文，前者即使有前夜分派也不自動等於亥支。既有HPA-ZDATE-006候選、紫微與八字獨立換日、歷法政策及所有五P0保持。此次沒有新原頁、正式來源、譜系邊或算法改動；不以館目年份裁定宋明術式年代。TRANSMISSION_IMPACT=NONE。NEXT：讀精確取源run實際receipt與目標行片段，成功才續定點，不重試已知障礙。
+
+## 實際取源回執及退役
+
+固定HEAD 2f707acefefa35f00e7838920f0bb56f4d8822ce / tree c27d528cbcca9804fc44ba448e7ed7e137044869；[取源run47986202925/job147207154575](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47986202925/job/147207154575) completed/success，實際日誌JSON回執為 TRANSPORT_ACCESS_BOUNDARY，detail=<urlopen error [Errno 104] Connection reset by peer>。artifact16134404322（367 bytes，僅回執）已列出，未下載其ZIP，不宣稱獨立驗算artifact；回執來自實際job日誌。**工作流成功僅表示錯誤已受控記錄，並非取源成功。** HTTP回應、HTML目標片段、原頁圖像及其hash均未得到。此結果與此前通用list TLS reset相容，已具體排除本輪確切公開分類URL的取證可行性，不證館藏不存在、館方沒有圖像或所有讀者均不可訪問。此提交刪除已消費的只讀臨時workflow，保留Git歷史及上述回執，不重跑。
+
+另實讀精確HEAD part-0001中TW-OPEN-0006的values：P0 OPEN、範圍ZIWEI_HOUR_BOUNDARY、缺獨立物理版本對讀/時刻坐標機械映射/流派範圍/可重現候選盤；closing criteria要求來源作用域、可重放規則及候選並列。舊字段原錄「海/子版本穩定性」不在此次靜默修改。南陽堂亥時字與《全集》昨夜受讀仍須分層，不將此館目作直接亥字旁證。正式權威、風險計數、產品及圖譜均不變。下一輪停止重複奎章閣URL及同源預覽，轉其他可公開取得的獨立原頁或早期子平實際術式。

@@ -1348,3 +1348,7 @@ CiNii BB26426235著录1979.7台南西北出版社及琉球大学馆藏，母丛�
 ### 2026-12-08｜經國堂目錄重見的查重更正
 
 [回執§三](research/TIANWEN-15FF-R11-JINGGUOTANG-QUANJI-PEKING-INNER-MONGOLIA-CATALOG-CONTROL-R1.md)：349文件1748記錄、2命中，北大SSID10495577、1629596oa已於12月2日正式登記EXT-TIANWEN-15FF-R11-PKU-LISHI-SSID10495577-JINGGUOTANG；內蒙古906629cl亦早載[舊准入專題](research/TIANWEN-15FF-R11-SIX-JUAN-ZIWEI-CATALOGUE-BOUNDARY-ADMISSION-R1.md)待核。前節不是首次發現，保留舊史料ID及候選，不重計。新增2015普查目錄ISBN9787501355679、索引607頁定位，未得目標條及原書，停止重複同入口。core CLOSED，無新正式來源或風險變更。
+
+### 2026-12-08｜明經閣卷四早夜子時目標的第一方定位及訪問邊界
+
+[定點取證回執](research/TIANWEN-15FF-R11-SNU-MINGJINGGE-OFFICIAL-IMAGE-LOCATOR-R1.md)：奎章閣SIC0105分類原文目錄列一簑古523.5-J562b-v.1-6、木版本1870、陳博題署，與既有SNU物件相合；未新增古本。公開控件未提供可讀目標頁，本地DNS失敗，限定只讀run47986202925實際回執連接重置，成功僅指記錄錯誤；工作流已退役。TW-OPEN-0006仍OPEN，昨夜／昨夜亥時不作同義機械裁決，不修改算法或正式來源。
