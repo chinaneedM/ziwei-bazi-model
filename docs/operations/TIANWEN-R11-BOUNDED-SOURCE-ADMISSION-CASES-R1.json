@@ -6034,6 +6034,97 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "liuyueshenzhendexiu": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "ee89e5096eda166cef1c2898a701004b98f5a293",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "ed3986fd71c4ce46e1aded19e33d8e426aea7817",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "4ad084c38552c0e920e97734b82b65e83aa7c09f",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-LIUYUESHEN-ZHENDEXIU-SOURCE-SHARD-R1.json",
+      "shard_sha": "cf8e00239cae1200d2953f0495822dafe974fde6",
+      "doc": "docs/research/TIANWEN-15FF-R11-LIUYUESHEN-ZHENDEXIU-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "9536b373ce44409e345f822e6ce1860ac440d7e2",
+      "query_sha": "8c286d3ca39914586fcbe2945101da1d19d9c5d1",
+      "receipt": {
+        "query_id": "15ff-r11-liuyueshen-zhendexiu-attribution-20261208",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XUDU-QUESAOBIAN-ADMISSION-20261208",
+        "request_blob_sha": "8c286d3ca39914586fcbe2945101da1d19d9c5d1",
+        "registry_manifest_blob_sha": "4ad084c38552c0e920e97734b82b65e83aa7c09f",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 358,
+        "records": 1785,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "15534": 0,
+          "220044589": 0,
+          "273819701": 0,
+          "申齋集": 0,
+          "申斋集": 0,
+          "申齋劉先生文集": 0,
+          "劉岳申": 0,
+          "刘岳申": 0,
+          "熊景仁": 0,
+          "劉寳翁": 0,
+          "劉寶翁": 0,
+          "刘宝翁": 0,
+          "通天竅": 0,
+          "NCL10880A": 0,
+          "NCL-10880": 0,
+          "NCL-9900012288": 0,
+          "羅一新": 0,
+          "罗一新": 0,
+          "贈羅一新序": 0,
+          "真德秀": 2,
+          "西山文集": 2,
+          "雲莊集": 0,
+          "云庄集": 1,
+          "劉爚": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-WANGMAI-CHI-SHIHUI-NATAL-SOURCE-SHARD-R1.json",
+            "blob_sha": "324385ac75ddcdb533b3a1e449cfefc729a2f47b",
+            "terms": [
+              "真德秀",
+              "西山文集"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SONG-ASTROLOGY-TRANSMISSION-SOURCE-SHARD-R1.json",
+            "blob_sha": "10756a3a867f51876591c74fe93f06cc9cafbe34",
+            "terms": [
+              "真德秀",
+              "西山文集",
+              "云庄集"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1670.0",
+      "old_manifest_version": "1.337.0",
+      "old_sources": 1785,
+      "old_shards": 357,
+      "open_issues": 63,
+      "version": "1.1671.0",
+      "manifest_version": "1.338.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-LIUYUESHEN-ZHENDEXIU-ADMISSION-20261208",
+      "date": "2026-12-08",
+      "focus": "13CU CURRENT ACTION 15FF-R11: six scoped Liu Yueshen and Zhen Dexiu records (three received texts and three bibliography/holding controls); 1791 sources/358 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve date-selection versus natal scope, dependent Yunzhang transmission, copy-date conflict and unresolved original folios. No independent ancient witness increment, day-stem or Ziwei algorithm, direct lineage or predictive validation. Resume early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_liuyueshen_zhendexiu",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
