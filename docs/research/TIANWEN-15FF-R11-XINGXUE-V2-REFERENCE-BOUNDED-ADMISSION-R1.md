@@ -11,3 +11,7 @@
 ## 准入边界
 
 仅新增上述卷二受读范围，目标1774来源/354分片、state 1.1667.0，尚待只读预检与原子发布。无新增古刻原字、直接传承、预测验证、算法重开或矩阵/图谱更改；不关闭风险。下一候选研究另见 [《星学正传》日柱与时柱机制对读](TIANWEN-15FF-R11-XINGXUE-ZHENGZHUAN-DAY-HOUR-BOUNDARY-R1.md)，其查询必须另行执行；本次不覆盖当前固定查询。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one scoped Xingxue volume two received-text record covering three academy anchors, double combinations, flying lu and Five Nayin wealth stores; reuse existing Fang Sanche witness. 1774 sources/354 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no new independent ancient copy, original glyph, direct transmission, predictive validation or algorithm change. Resume early Ziwei and Song-Yuan operational evidence.
