@@ -207,3 +207,14 @@ NEXT：固定電子文本及新異讀已提出精確查重；如匹配既有KR3g
 
 ### NEXT
 查重請求 15ff-r11-zhimifu-title-identity-and-yincong-20261209（20詞limit20，同manifest/checkpoint）。正式新源0，兩項具體候選（題名反控制、引從五柱判別）；舊圖、舊數值、CI及例行回執不計。未達常規15；可靠全輪耗時未知。當前原葉取用障礙明確，不再重跑同一失敗頁；優先其他獨立早期安星原件與宋元日干取用，先收束待准入候選再改權威。TRANSMISSION_IMPACT=NONE，無核心、圖譜或正式計數變更。
+
+
+## 2026-12-09 exact-head duplicate-query receipt
+
+- Head: `41fcbe00142d1c268a40e7b66f882c218f50a4cc`; continuity run 48117160887, job 147657581608, success.
+- Query: `15ff-r11-zhimifu-title-identity-and-yincong-20261209`; request blob `5501735e1d0ce45881b04c9a025038682112886e`; registry manifest `7c913e60b186a196232c9bbe78157c71c5a4d38`.
+- Full literal search: 360 files, 1,798 records, 20 terms, 3 matching files, no truncation. All three matching shards reread.
+- `a14ec0c934d29c0edd8b2993feb24ea870ce14da`: EXT-TIANWEN-15CH-SIKU-COMBINED-RECEIVED, combined Wikisource carrier; reuse, not an independent ancient witness.
+- `f89f2811195f6a158122bec9fd71289ed0ef89bd`: EXT-TIANWEN-15FF-R11-WENWU-JIANGNAN-CATALOG, exact locator matches; reuse.
+- `a9e57c4ee71f9f48378b72b9b3fe26d632991a56`: registered Zhimifu edition/received-text shard; reuse existing SK1606, ELUC-KR3G0038, NLC18263-1939 and catalog records where applicable. A title hit is not evidence of identity across editions; a zero literal hit is not semantic uniqueness.
+- No formal admission. Main CI 48117161119 was still in progress at the last exact-head observation. Candidate conclusions remain bounded as above.
