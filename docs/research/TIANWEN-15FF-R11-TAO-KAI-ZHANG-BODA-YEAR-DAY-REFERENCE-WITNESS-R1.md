@@ -74,3 +74,45 @@ query_id=15ff-r11-taokai-zhangboda-year-day-20261208，checkpoint TW-CHECKPOINT-
 ### 6.3 停止點及查重
 
 已取得更強的館藏定位和另本目標傳文，但故宮原影、0815幅號映射、06696卷七及陶尚書集獨立正文仍未得到。以現有取證能力停止重試同一不可訪問頁；保留日干、克／客、戊巳／己待校字，1354仍僅鄰篇署年。下一輪領新增館號與入口查重回執，核命中物件身份；如無可取原影，優先處理已明確的限定傳文／館目准入或轉其他可定年宋元日干證據，不無限重搜。本批只保存研究候選及查重請求，無正式來源新增、圖譜邊、風險關閉、算法或原字裁決，TRANSMISSION_IMPACT=NONE，不終驗。
+
+## 七、2026-12-08｜第二次查重與限定准入預檢候選
+
+固定HEAD 04baab7e59dceaa8c13d218b5ce3911ed753189a／tree a4153d0a011de8966b1c46b2712727dd68ad0d37；19/20 push Actions success，主CI47991044574仍in_progress。[continuity 47991044688/job147223085652](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47991044688/job/147223085652) 實際同HEAD SHARDED PASS，ledger 22792e3e38c3756565ca3ef49f898511a3bb9a57／4761166 bytes，1748/348及R2 view6848 bytes PASS。未本地重組。第二次完整字面查重回執如下（此前18詞僅無關ISSN子串，見§5.1）：
+
+```json
+{
+  "query_id": "15ff-r11-taokai-wyg-holdings-followup-20261208",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-NANYANGTANG-BUREAU-EVIDENCE-REVISION-20261208",
+  "request_blob_sha": "f23b23363689aa130605eed9665205deedca7ea0",
+  "registry_manifest_blob_sha": "98f67e8425dd8a12ee2e420f38b1d49d5908c190",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 349,
+  "records": 1748,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "6362882": 0,
+    "KR3h0044": 0,
+    "536606f99e601a24948c4276aa011f807ac96003": 0,
+    "06696": 0,
+    "06698": 0,
+    "BD19744723": 0,
+    "020000006054": 0,
+    "BC10495768": 0,
+    "BC09794706": 0,
+    "018196": 0,
+    "018203": 0,
+    "3161-3162": 0,
+    "0815冊": 0,
+    "0815册": 0,
+    "NGJ8921268210315": 0,
+    "陶尚書集": 0,
+    "陶尚书集": 0,
+    "珊瑚木難": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+
+選四項限定記錄：固定WYG受讀、NGJ另本轉錄（不作獨立完整日干見證）、故宮套書館目、神戶適園本館目。SK1662、維基及0815影印索引作同系定位或候選不另計；06696、06698等未得目標原頁亦暫不列正式候選。非四件獨立古本，不提升原字權威或確切成文日期。選擇最可追溯的四條，保留其他線索及全部五P0。候選分片與固定R11 case進只讀sharded preflight，尚未發布權威registry、state、ledger、view；1752/349只為預期數，不是現行實績。無新圖譜邊、算法、風險關閉或預測驗證。NEXT領取精確候選預檢回執，經獨立SHA核對後方可發布，轉獨立早期紫微及宋元實際日干術式，不再重試同失敗原影。TRANSMISSION_IMPACT=NONE。

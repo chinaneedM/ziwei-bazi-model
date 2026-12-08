@@ -5301,6 +5301,71 @@
         "path": "docs/research/TIANWEN-15FF-R11-CAI-XIANG-158731-FOLIO-EVIDENCE-R1.json",
         "blob_sha": "82adaf990054bfc1430c0f7b06a8c6adeb3624b3"
       }
+    },
+    "taokai": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "3bf8b1e2cef40058a64712bc86caba6a981d39e0",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "22792e3e38c3756565ca3ef49f898511a3bb9a57",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "98f67e8425dd8a12ee2e420f38b1d49d5908c190",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-TAOKAI-YEAR-DAY-SOURCE-SHARD-R1.json",
+      "shard_sha": "24eb44bace9be98187637e08a487705b6d97a732",
+      "doc": "docs/research/TIANWEN-15FF-R11-TAO-KAI-ZHANG-BODA-YEAR-DAY-REFERENCE-WITNESS-R1.md",
+      "doc_sha": "07a264879ba8929dcda7e0c999afe8dd90571638",
+      "query_sha": "f23b23363689aa130605eed9665205deedca7ea0",
+      "receipt": {
+        "query_id": "15ff-r11-taokai-wyg-holdings-followup-20261208",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-NANYANGTANG-BUREAU-EVIDENCE-REVISION-20261208",
+        "request_blob_sha": "f23b23363689aa130605eed9665205deedca7ea0",
+        "registry_manifest_blob_sha": "98f67e8425dd8a12ee2e420f38b1d49d5908c190",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 349,
+        "records": 1748,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "6362882": 0,
+          "KR3h0044": 0,
+          "536606f99e601a24948c4276aa011f807ac96003": 0,
+          "06696": 0,
+          "06698": 0,
+          "BD19744723": 0,
+          "020000006054": 0,
+          "BC10495768": 0,
+          "BC09794706": 0,
+          "018196": 0,
+          "018203": 0,
+          "3161-3162": 0,
+          "0815冊": 0,
+          "0815册": 0,
+          "NGJ8921268210315": 0,
+          "陶尚書集": 0,
+          "陶尚书集": 0,
+          "珊瑚木難": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1661.0",
+      "old_manifest_version": "1.328.0",
+      "old_sources": 1748,
+      "old_shards": 348,
+      "open_issues": 63,
+      "version": "1.1662.0",
+      "manifest_version": "1.329.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-TAOKAI-YEAR-DAY-ADMISSION-20261208",
+      "date": "2026-12-08",
+      "focus": "13CU CURRENT ACTION 15FF-R11: four scoped Tao Kai year/day reference received-text and catalogue records (two received, two metadata); 1752 sources/349 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No original glyph, exact composition date, independent ancient manuscript, direct lineage, empirical validation or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_taokai_year_day",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
