@@ -15,3 +15,16 @@
 ## 三、版本及待查
 
 實開[臺灣國圖04063](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=638d8899f1784197bc3fa31702f03d6ffDYzMzg50.zwqYhPGegzxCgz_H3N_ieiOBS_R4qljnG4ENtHLVIIk_&page=) l34–54，舊鈔本20卷2冊10行20字，甲戌序，公開界面含影像入口及拼圖驗證，未嘗試繞過。[04064 Commons](https://commons.wikimedia.org/wiki/File:NCL-04064_夢粱錄.pdf) l123–127清朱點手鈔本20卷6冊12行22字，同序甲戌、收藏印不同，不與04063或26431合併，未取目標葉。四庫提要疑甲戌1274與自序追憶語境不合，保留篇年不確定性；宋元社會背景不等於現存清刻的刊年。根registry、八字史綱及廣度checkpoint初查書名未見，並非全庫否定；18詞全庫查重請求待回執。未正式准入、不增傳承邊、未決關閉或算法修改；TRANSMISSION_IMPACT=NONE。NEXT：領查重，優先04064公開替身卷20定位及原頁核讀，必要時固定26431字節hash；僅社會操作旁證，不無限擴展民俗支線，回早期實際安星/日干操作。
+
+
+## 四、2026-12-08｜精確全庫回執、既登夜市證據及04064定界取源
+
+基線HEAD 370bcc530b9f28089684efc09cade894c3a91717／tree af66345cbdc4badcb57b0ecb6ac1048861c10f50；20精確HEAD Actions 19 success、clean-training-system in_progress。[continuity 48017693337/job147310697071](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48017693337/job/147310697071)實際SHARDED PASS，邏輯台賬820c0553cd6a046dabbf689712cd70753aa34225／4777543 bytes，父63/63、R2 view6803 bytes PASS，固定view fcd73d5f854d23de3964586872cb11429b28c310。同會話沿用已核治理及P0，未獨立重組21片。
+
+```json
+{"query_id":"15ff-r11-menglianglu-marriage-birth-fields-20261208","checkpoint_id":"TW-CHECKPOINT-15FF-R11-TAOKAI-YEAR-DAY-ADMISSION-20261208","request_blob_sha":"f7639a4ac81eeb76680b6279377de9780396c9ac","registry_manifest_blob_sha":"ff8bcfc57ddd9782cd11ccb1254fa8badc0d9441","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":350,"records":1752,"matching_files":1,"per_term_matching_files":{"夢粱錄":1,"梦粱录":1,"夢梁錄":0,"梦梁录":0,"吳自牧":0,"吴自牧":1,"312001186831":0,"26431":0,"04063":0,"04064":0,"NGJ892411999011385101432":1,"NGJ89241199902237744990":0,"SK1081":0,"年甲月日吉時生":0,"年甲月日吉时生":0,"HY0001_48":0,"東京夢華録":0,"东京梦华录":0},"hits":[{"path":"docs/research/TIANWEN-15FF-R11-SONG-ASTROLOGY-TRANSMISSION-SOURCE-SHARD-R1.json","blob_sha":"10756a3a867f51876591c74fe93f06cc9cafbe34","terms":["夢粱錄","梦粱录","吴自牧","NGJ892411999011385101432"]}],"truncated":false}
+```
+
+實際讀命中分片10756a3a867f51876591c74fe93f06cc9cafbe34：EXT-TIANWEN-15FF-R11-WUZIMU-MENGLIANGLU-MARKET已正式登記（2026-12-01），卷13夜市五星、三命、易課職業並列，使用NGJ892411999011385101432等受讀。這是同一作品不同段落，非本輪首次發現夢粱錄，沿用舊ID及[13ZX](TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md)；婚帖卷20與夜市卷13證據範圍不同，不能當兩個獨立作品。其餘書號及目標短語零字面命中，不證語義唯一、不同傳承。26431與04064仍為候選，不正式准入。
+
+實開[Commons 04064](https://commons.wikimedia.org/wiki/File:NCL-04064_夢粱錄.pdf) l107,123–127,167,213–233：國家圖書館210.8 04064、清朱點手鈔本20卷6冊，12行22字，甲戌序；上傳記07743_1.pdf，298幅，精確資料量49263257 bytes，SHA1 6935b738b9a28c85bf1999a19b9d405e49d173fd。實點Original file返回https://upload.wikimedia.org/wikipedia/commons/5/55/NCL-04064_%E5%A4%A2%E7%B2%B1%E9%8C%84.pdf ，web開啟失敗，未見目標原頁。新增一次性只讀工作流，固定原件URL、SHA1、bytes、298幅門檻；上限48MiB，僅末30幅269–298（未證卷20所在）生成5張6幅定位圖，不OCR、不保留PDF、臨時artifact3天、單路徑觸發、contents:read。待實取回執及核對定位圖後再選高清頁；不能先宣告卷20目驗、原字或兩物件獨立底本。若目標不在該範圍只有限擴一次。正式1752/349、222/222、819/581、63 OPEN五P0、core CLOSED不變。TRANSMISSION_IMPACT=NONE。NEXT：領取04064定位圖，核目標婚帖，與26431對勘後收束。
