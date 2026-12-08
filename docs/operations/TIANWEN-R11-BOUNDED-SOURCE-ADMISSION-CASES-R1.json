@@ -5455,6 +5455,80 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "songbibliographyyuan": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "c3f32f45e232c459e709543b78859ab1c7cf55db",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "fc36cae8bb12f50d8514c7cd4fff1ba1feb56420",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "21aabd2a86a51b57634a9f8675d290080ffce667",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-SONG-BIBLIOGRAPHY-YUAN-RECEPTION-SOURCE-SHARD-R1.json",
+      "shard_sha": "816e320f1fc0904feb890f57510ba1928ef9bafd",
+      "doc": "docs/research/TIANWEN-15FF-R11-SONG-BIBLIOGRAPHY-YUAN-RECEPTION-SCREEN-R1.md",
+      "doc_sha": "79312c20a61da2f602c969547041c2ac35faa2e8",
+      "query_sha": "be234dda927e91ee341058259caa280b92bff677",
+      "receipt": {
+        "query_id": "15ff-r11-song-bibliography-yuan-reception-20261208",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGPING-JINSUO-ADMISSION-20261208",
+        "request_blob_sha": "be234dda927e91ee341058259caa280b92bff677",
+        "registry_manifest_blob_sha": "21aabd2a86a51b57634a9f8675d290080ffce667",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 351,
+        "records": 1759,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "426774": 0,
+          "2001076": 0,
+          "27386320": 0,
+          "2024000461": 0,
+          "1390582551267942144": 0,
+          "从书目分类及星占书籍收录": 0,
+          "從書目分類及星占書籍收錄": 0,
+          "继承、改造和融合": 0,
+          "繼承、改造和融合": 0,
+          "文化渗透视野下的唐宋星命术研究": 0,
+          "文化滲透視野下的唐宋星命術研究": 0,
+          "cb8db3223b6c46968e2b7fb97e23dcba": 1,
+          "夫容子": 0,
+          "東維子文集": 0,
+          "东维子文集": 0,
+          "楊維楨": 0,
+          "杨维桢": 0,
+          "命說贈夫容子": 0,
+          "余説贈夫容子": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15I-SONG-BREADTH-SECONDARY-SCHOLARSHIP-SOURCE-SHARD-R1.json",
+            "blob_sha": "eb40a0d6fc9608b0e0bdd896d18d2f4170e67247",
+            "terms": [
+              "cb8db3223b6c46968e2b7fb97e23dcba"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1663.0",
+      "old_manifest_version": "1.330.0",
+      "old_sources": 1759,
+      "old_shards": 350,
+      "open_issues": 63,
+      "version": "1.1664.0",
+      "manifest_version": "1.331.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-SONG-BIBLIOGRAPHY-YUAN-RECEPTION-ADMISSION-20261208",
+      "date": "2026-12-08",
+      "focus": "13CU CURRENT ACTION 15FF-R11: four scoped Song bibliography and Yuan natal reception records (two received texts, two modern metadata/report sources); 1763 sources/351 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse prior Zhang 2024 candidate and Zhao 2023 abstract; no new independent ancient witness, direct lineage, day-stem or Ziwei algorithm authority, predictive validation or final acceptance. Resume early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_song_bibliography_yuan_reception",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
