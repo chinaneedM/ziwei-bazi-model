@@ -6125,6 +6125,96 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "retreatfoodyingtian": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "82638e4a5db156eaaeb10df894f32d521bfdbfa4",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "fd97b67f2c5bde90deebdf9418d91b44b4105854",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "d89b05ebaa84e301a97677b8c1c629c0b2681fef",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-RETREAT-FOOD-YINGTIAN-ATTRIBUTION-SOURCE-SHARD-R1.json",
+      "shard_sha": "abab496f3fe98f8ad10dad0c7e5122bada46bb63",
+      "doc": "docs/research/TIANWEN-15FF-R11-RETREAT-FOOD-YINGTIAN-ATTRIBUTION-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "11ee8c21434ac3ad307322550c2ecc94e0ae1793",
+      "query_sha": "6ac2aeaa3e320c60510532c23c413c3212040a41",
+      "receipt": {
+        "query_id": "15ff-r11-food-branch-combination-korean-target-20261208",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LIUYUESHEN-ZHENDEXIU-ADMISSION-20261208",
+        "request_blob_sha": "6ac2aeaa3e320c60510532c23c413c3212040a41",
+        "registry_manifest_blob_sha": "d89b05ebaa84e301a97677b8c1c629c0b2681fef",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 359,
+        "records": 1791,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "461372111": 0,
+          "000000134151": 1,
+          "만송 貴223 6": 0,
+          "KOL000021672": 1,
+          "CNTS-00047981911": 1,
+          "1l9qoakncg3za": 0,
+          "7590885486361608219": 0,
+          "1lnvyvp6o9u03": 0,
+          "1lmyjac5b6i2y": 0,
+          "隔十三": 0,
+          "隔十三食神": 0,
+          "食合印": 0,
+          "本家食神": 0,
+          "倒食": 0,
+          "不畏倒食": 0,
+          "不喜順食": 0,
+          "不喜顺食": 0,
+          "張全真": 0,
+          "張全貞": 0,
+          "吳挺": 0,
+          "吴挺": 0,
+          "韩魏公": 0,
+          "韓魏公": 0,
+          "秦太師": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-13ZU-JOSEON-ZIWEI-BAZI-SOURCE-SHARD-R1.json",
+            "blob_sha": "2e2f1d364b2d3239f9fb2ebf98385ed14f0faea4",
+            "terms": [
+              "000000134151"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json",
+            "blob_sha": "6813fc953f48ac645004945cae149a8e6f5d80e7",
+            "terms": [
+              "KOL000021672",
+              "CNTS-00047981911"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1671.0",
+      "old_manifest_version": "1.338.0",
+      "old_sources": 1791,
+      "old_shards": 358,
+      "open_issues": 63,
+      "version": "1.1672.0",
+      "manifest_version": "1.339.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-RETREAT-FOOD-YINGTIAN-ADMISSION-20261208",
+      "date": "2026-12-08",
+      "focus": "13CU CURRENT ACTION 15FF-R11: seven scoped received-text records on Zhou Hui, retreat-star geometry and year-stem reference, food combinations and Nayin restrictions, Yingtiange in a Ming compilation, and the Liu Ji/Liu Yuchen attribution conflict; 1798 sources/359 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve all original-folio, attribution, technique and transmission uncertainties; zero independent ancient copy or algorithm increment. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_retreat_food_yingtian",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
