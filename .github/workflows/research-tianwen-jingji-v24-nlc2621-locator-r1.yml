@@ -1,0 +1,80 @@
+name: research-tianwen-jingji-v24-nlc2621-locator-r1
+on:
+  push:
+    branches: [agent/fusion-chart-core-r1-20260822]
+    paths:
+      - '.github/workflows/research-tianwen-jingji-v24-nlc2621-locator-r1.yml'
+permissions:
+  contents: read
+jobs:
+  locate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Bounded public-domain fascicle locator
+        run: |
+          set -euo pipefail
+          python -m pip install --quiet pymupdf==1.26.7 pillow
+          python - <<'PY'
+          import hashlib, json, urllib.request, urllib.error
+          from pathlib import Path
+          import fitz
+          from PIL import Image, ImageDraw
+          out=Path("probe")
+          out.mkdir()
+          url="https://upload.wikimedia.org/wikipedia/commons/3/36/NLC892-2621-209455_%E4%BA%94%E8%A1%8C%E7%B2%BE%E7%B4%80_%E7%AC%AC5%E5%86%8A.pdf"
+          receipt={"schema":"TIANWEN-JINGJI-V24-NLC2621-LOCATOR-R1","url":url,"catalog_object":"NLC892-2621-209455","expected_pdf_pages":77,"max_bytes":20*1024*1024,"pdf_retained":False,"visual_adjudication":False,"ocr":False,"sheets":[],"embedded_text_matches":[]}
+          sha=lambda data: hashlib.sha256(data).hexdigest()
+          try:
+              req=urllib.request.Request(url,headers={"User-Agent":"Tianwen provenance research/1.0 (public historical manuscript page comparison)"})
+              with urllib.request.urlopen(req,timeout=60) as response:
+                  receipt.update(http_status=response.status,final_url=response.geturl(),content_type=response.headers.get("Content-Type"))
+                  data=response.read(receipt["max_bytes"]+1)
+              receipt.update(pdf_bytes=len(data),pdf_sha256=sha(data))
+              if len(data)>receipt["max_bytes"]:
+                  receipt["result"]="SIZE_LIMIT"
+              elif not data.startswith(b"%PDF-"):
+                  receipt["result"]="NOT_PDF"
+              else:
+                  with fitz.open(stream=data,filetype="pdf") as pdf:
+                      receipt["pdf_pages"]=pdf.page_count
+                      if pdf.page_count!=77:
+                          receipt["result"]="PAGE_COUNT_MISMATCH"
+                      else:
+                          # Contact sheets are only a heading/leaf locator, never glyph adjudication.
+                          for start in range(0,77,6):
+                              sheet=Image.new("RGB",(1500,1560),"white")
+                              draw=ImageDraw.Draw(sheet)
+                              page_numbers=[]
+                              for slot,i in enumerate(range(start,min(start+6,77))):
+                                  page=pdf[i]
+                                  scale=min(730/page.rect.width,490/page.rect.height)
+                                  pix=page.get_pixmap(matrix=fitz.Matrix(scale,scale),alpha=False,colorspace=fitz.csRGB)
+                                  im=Image.frombytes("RGB",(pix.width,pix.height),pix.samples)
+                                  x=(slot%2)*750
+                                  y=(slot//2)*520
+                                  sheet.paste(im,(x+(750-im.width)//2,y+25))
+                                  draw.text((x+10,y+4),f"PDF page {i+1:02}",fill="black")
+                                  page_numbers.append(i+1)
+                                  embedded="".join(page.get_text().split())
+                                  if any(term in embedded for term in ("朝元羊刃","刃頭財","刃頭鬼","日干就時","論羊刃","論刼殺")):
+                                      receipt["embedded_text_matches"].append(i+1)
+                              name=f"atlas-{start+1:02}.jpg"
+                              sheet.save(out/name,quality=90)
+                              raw=(out/name).read_bytes()
+                              receipt["sheets"].append({"file":name,"pages":page_numbers,"bytes":len(raw),"sha256":sha(raw)})
+                          receipt["result"]="BOUNDED_LOCATOR_SHEETS_NOT_REVIEWED"
+              del data
+          except urllib.error.HTTPError as e:
+              receipt.update(result="HTTP_BOUNDARY",http_status=e.code)
+          except Exception as e:
+              receipt.update(result="ACQUISITION_OR_RENDER_BOUNDARY",error=type(e).__name__+": "+str(e)[:300])
+          (out/"receipt.json").write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(json.dumps(receipt,ensure_ascii=False,separators=(",",":")))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tianwen-jingji-v24-nlc2621-bounded-locator
+          path: probe/
+          retention-days: 3
+          if-no-files-found: error

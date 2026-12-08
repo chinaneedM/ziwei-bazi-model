@@ -27,3 +27,16 @@ for(let d=0;d<60;d++)for(let h=0;h<12;h++){
 刃头财条中己人癸亥，两NGJ与第三电子入口均如此；与同卷己未自刃、己人乙未刃头鬼、禄前一辰候选不一致，保留癸亥，不径改癸未。刃头鬼戊人甲午一入口可读、另一入口作甲杵；字形待原叶。卷中一般飞刃为对冲，与重复二甲三甲遇卯亦称飞刃的条目分立；真刃、偏刃、连珠刃、血刃不并为一个现代标签。此次未校古叶，未宣布古规则应进入产品。术式和病灾等历史解释分离，不作医学或预测效验主张。
 
 发15词全库字面查重请求，待精确HEAD回执及物件语义核验，不提前准入或把既有精纪抄本重复登记。该章受读已提供多参照轴机械证据，但未获宋元同期原叶，不定术式首创时间、不新增直接传承边、不裁原字或修改算法。全部63 OPEN五P0保持；TRANSMISSION_IMPACT=NONE。NEXT：领取查重，尽可能复用既有2621/06857取图证据定位卷24，仅在有目标原叶时再做有限核对；随后继续独立早期紫微与宋元日干操作，广度阶段不终验。
+
+
+## 四、2026-12-08｜字面查重回执与既有物件目标册定位
+
+基线HEAD 84bf745ef6e1b47abac059b3a165cdf21659359a，tree 225815e11e3a56368a2ee39f2e449d0040afd773；20 Actions 19 success、clean-training-system in_progress。[continuity 48004313195/job147266735831](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48004313195/job/147266735831) 实际日志精确HEAD SHARDED PASS，逻辑台账820c0553cd6a046dabbf689712cd70753aa34225／4777543 bytes、registry1752/349、R2 view6803 bytes PASS、state1.1662.0。六权威输入未更动；同会话复用已读治理与P0，未独立重组21片。
+
+```json
+{"query_id":"15ff-r11-jingji-24-cross-pillar-blade-20261208","checkpoint_id":"TW-CHECKPOINT-15FF-R11-TAOKAI-YEAR-DAY-ADMISSION-20261208","request_blob_sha":"1553807d05b34b7696990812249a41cbdceb68ee","registry_manifest_blob_sha":"ff8bcfc57ddd9782cd11ccb1254fa8badc0d9441","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":350,"records":1752,"matching_files":0,"per_term_matching_files":{"1lmyjahe7uzw3":0,"1lnvyvy0aswzk":0,"1l9qoaq5dm4aa":0,"7533808921945833506":0,"NGJ8922621209348":0,"NGJ892411999013122114408":0,"沈芝源髓":0,"紫微太乙局":0,"朝元羊刃":0,"刃頭財":0,"刃头财":0,"刃頭鬼":0,"刃头鬼":0,"日干就時上作刃":0,"日干就时上作刃":0},"hits":[],"truncated":false}
+```
+
+15词零字面命中不是新物件证明。复用既登2621和06857，不为新卷册重复登记物件。实际打开[Commons分类目录](https://commons.wikimedia.org/wiki/Category:五行精紀) l119–136、[2621第4册](https://commons.wikimedia.org/wiki/File:NLC892-2621-209417_五行精紀_第4冊.pdf) l107–136（卷17–22），[第5册209455](https://commons.wikimedia.org/wiki/File:NLC892-2621-209455_五行精紀_第5冊.pdf) l106–136（77幅、14.48MB、抄本10行24字、卷23–28、年代不详）。[06857第三册114453](https://commons.wikimedia.org/wiki/File:NLC892-411999013122-114453_五行精紀_第3冊.pdf) l106–159、229–247（110幅、卷16–24、恬裕斋清抄本、善本号06857、37007952 bytes、馆页SHA1 8a70c35c5a20a9fb68108615f0421e354ea145d4）；[第4册114503](https://commons.wikimedia.org/wiki/File:NLC892-411999013122-114503_五行精紀_第4冊.pdf) l106–141（卷25–33）排除错册。以上仅目录定位，未见具体羊刃页。
+
+实际点击2621第5册Original file（40）被web访问层拒绝，未取得PDF可截图对象；参照卷三已成功的固定只读取源流程，复制既有locator并仅改为第5册固定公开URL、77幅控制、20MiB限额、最多13张定位联络表、原图SHA256回执、无OCR、不保存完整PDF、3天临时artifact、仅自身路径触发且contents:read。不在未核具体页前批量高清渲染，不同时扩大到较大的06857。此提交仅请求取源；需实际取得回执、artifact校验及目读后才提升具体页证据，不将CI结束或低清图视作原字裁定。若取源失败，记录实际边界并转其他独立术式，不无限重复。没有新增正式来源、图谱边、风险关闭或算法改变，63 OPEN五P0、core CLOSED保持；TRANSMISSION_IMPACT=NONE。
