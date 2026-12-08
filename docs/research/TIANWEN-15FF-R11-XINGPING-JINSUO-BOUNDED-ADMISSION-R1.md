@@ -40,3 +40,7 @@ Kanripo HFL固定commit 94b94a03f05168747c6dcf0395594d665a0e90a3，卷一[KR5d00
 ## 5. 准入預檢與門禁
 候選分片 `docs/research/TIANWEN-15FF-R11-XINGPING-JINSUO-SOURCE-SHARD-R1.json` 共7條：四個受讀、三個書目/摘要，全部physical_glyph_authority=false。僅調用既有有界sharded preflight，不新增執行器或寫權；成功也只是PASS_PREPARED_NOT_PUBLISHED，正式計數不預增。仍需實際預檢回執、非破壞性原子發布、遠端及精確HEAD驗收。無新增古物、譜系邊、風險關閉、算法或預測驗證。
 NEXT：領取預檢，正式准入限域7條；更早原葉受阻時轉其他宋元日干財官及早期斗數物件，不反覆同一入口。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: seven scoped Xingping, Jinsuo and Wuxing Dayi records (four received, three metadata/abstract), 1759 sources/350 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No ancient glyph authority, independent ancient copy, exact composition date, direct transmission, empirical validation or algorithm change. Resume early Ziwei and Song-Yuan operational evidence.
