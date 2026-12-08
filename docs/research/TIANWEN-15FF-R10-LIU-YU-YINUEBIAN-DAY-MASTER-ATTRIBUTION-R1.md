@@ -77,3 +77,8 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: three scoped Liu Yu/Baicheng bibliography records (1618 NCL holding, Wanli fascicle digital locator, 1939 surrogate locator); 1642 sources/317 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no original glyph, independent ancient witness or direct lineage claim, no final breadth acceptance.
+
+
+## 2026-12-08｜赵南星《目前集》转引反控制与旧来源归并
+
+[候选研究及全库回执§4](TIANWEN-15FF-R11-MUQIANJI-EDITION-DEPENDENCE-CANDIDATE-R1.md)：精确HEAD 6170451998c242265b846ee23fdac8cd9f38c8ec continuity 48002463449 全库350文件1752记录、18词、2命中分片，均为本专题已登记刘玉六项；保持原ID不重计。赵氏与刘玉共同传说段高度相似，不算第二独立宋元师承证据。赵氏数字受读另转述李虚中墓志，与韩集及全唐文受读有「所直」缺省、「利不利」不见、百不失一／一二差异。疑似识读问题不裁明刻原字。原叶、编纂依存方向及三徐身份未决，保留旧证据级别。此次候选交叉索引非正式准入，无新增来源、谱系边、风险关闭、算法重开或终验。转独立宋元日干操作与早期紫微术式。
