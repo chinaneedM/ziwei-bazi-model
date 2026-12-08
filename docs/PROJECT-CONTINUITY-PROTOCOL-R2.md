@@ -300,3 +300,8 @@ Chat 在工具层按同一规则，取精确 tree 中 blob 相同且正文当前
 
 ### R2.2 首次验收故障与前向修复（2026-12-04）
 精确HEAD d0dfc61f485ad245ce779bd9d41135f9acb0730e / tree d3357e9b161180c8e172edd3870d2974e9d44da6，连续性run47333766049/job145043780370实际失败：63风险测试PASS；23 R2 tests中21通过、1既有跳过、1 ERROR，test_future_view_bounds_next_without_mutating_authorities_or_p0 在project的root registry binding处被拒。独立next_projection版本边界测试PASS。原因：测试把全部未改JSON重新序列化构造假定blob，违反真实根registry字节绑定；不是放宽生产校验的理由。仅修复测试：保留未变root/manifest/matrix/graph原始字节绑定，仅为state/ledger两个实际修改的测试对象重新计算blob，并新增错误root绑定必拒断言。未改生产投影代码、现行view、六权威、风险、容量门禁。新HEAD需独立CI；首次真实1.1639.0准入仍待，当前不可宣称R2.2已终验。此前陆文圭正式发布主CI在该轮查询仍运行，不冒称全验。
+
+
+### 查重请求的提交前绑定校验（2026-12-09）
+
+连接器写入 query 时，直接从固定HEAD的 manifest 实际blob SHA和 recovery view 的对应 binding 取值并核对（不手抄SHA）；用程序构造JSON并再次解析待写正文，验证 SHA 为40位小写十六进制、checkpoint 与 view 一致、字段集合、query_id 长度、terms 唯一且1–24项、每项长度、limit 1–20、8192字节预算，再复查分支并提交。CI仍执行原 validate_request/全库扫描，不以本地预检代替。此条源于 f72c9d68 的真实漏字故障；不增设独立状态库，不改研究门禁。

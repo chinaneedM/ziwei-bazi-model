@@ -218,3 +218,7 @@ NEXT：固定電子文本及新異讀已提出精確查重；如匹配既有KR3g
 - `f89f2811195f6a158122bec9fd71289ed0ef89bd`: EXT-TIANWEN-15FF-R11-WENWU-JIANGNAN-CATALOG, exact locator matches; reuse.
 - `a9e57c4ee71f9f48378b72b9b3fe26d632991a56`: registered Zhimifu edition/received-text shard; reuse existing SK1606, ELUC-KR3G0038, NLC18263-1939 and catalog records where applicable. A title hit is not evidence of identity across editions; a zero literal hit is not semantic uniqueness.
 - No formal admission. Main CI 48117161119 was still in progress at the last exact-head observation. Candidate conclusions remain bounded as above.
+
+## 2026-12-09 — 查重请求前向勘误
+
+上一提交 `f72c9d68c7fb742c7a44ab481fa58df44a54030a` 的 continuity run 48118804811/job147663449931 在 request 阶段报 invalid request manifest SHA。此前 state、registry、63 风险测试、parent forward-only 和 R2 view 均 PASS。错误由手抄 SHA 漏掉一个 c 引起；上一段回执中的 manifest 字符串也有同一漏字。真实固定 blob 是 `7c913e60b186a196232c9bbe78157c71c5ca4d38`（40位），与该回执对应的原始日志一致；原错误字符串 `7c913e60b186a196232c9bbe78157c71c5a4d38` 保留为审计历史，不改变实际查重结果。新请求仅机械修正该字段；terms、limit、query_id、checkpoint 保持不变。通过工具层逐字段校验，与固定 manifest blob 和 view binding 三方一致，未声明新的远端 CI 已成功。所有权威对象不变。
