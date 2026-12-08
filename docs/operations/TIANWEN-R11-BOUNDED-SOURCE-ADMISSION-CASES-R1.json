@@ -5606,6 +5606,86 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "sanchenguanku": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "2fe3525937c6b683b7f92bfa9f01d6a12a209ef0",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "54d0c52557acf293bf5b55cafb327117732ae8fa",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "76f90b484dab594a1ac3b1d0c89e1e3373e082c8",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-SANCHEN-GUANKU-XINGPING-SOURCE-SHARD-R1.json",
+      "shard_sha": "a60e40585c4016dbd0bf36670efb1f7424a6566f",
+      "doc": "docs/research/TIANWEN-15FF-R11-SANCHEN-GUANKU-XINGPING-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "ff677658ada0d630a39e9692fe3700c97e50c26e",
+      "query_sha": "1299213d15cd88d797562ffa432fef96853c5ac0",
+      "receipt": {
+        "query_id": "15ff-r11-guanku-jinsuo-renfeng-zhinan-20261208",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-REPUBLICAN-FU-WENSHAN-ADMISSION-20261208",
+        "request_blob_sha": "1299213d15cd88d797562ffa432fef96853c5ac0",
+        "registry_manifest_blob_sha": "76f90b484dab594a1ac3b1d0c89e1e3373e082c8",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 353,
+        "records": 1768,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "1loio49gwz7ea": 0,
+          "1m1qptylc6uk2": 0,
+          "1m1qptylcctgy": 0,
+          "1kg7bbgluiihx": 0,
+          "管庫星": 0,
+          "管库星": 0,
+          "1koboy2q7bbws": 0,
+          "金鎖關": 0,
+          "金锁关": 0,
+          "順年順月": 0,
+          "顺年顺月": 0,
+          "刃鋒": 0,
+          "刃锋": 0,
+          "子年癸": 0,
+          "直難星": 0,
+          "直难星": 0,
+          "直難關": 0,
+          "直难关": 0,
+          "強弱前後": 0,
+          "强弱前后": 0,
+          "强弱前後": 0,
+          "伏逆順留": 0,
+          "changxianyi.com/guji/ziwei": 0,
+          "sndmp.com/library/quanshu/scan": 1
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-SOURCE-SHARD-R1.json",
+            "blob_sha": "ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82",
+            "terms": [
+              "sndmp.com/library/quanshu/scan"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1665.0",
+      "old_manifest_version": "1.332.0",
+      "old_sources": 1768,
+      "old_shards": 352,
+      "open_issues": 63,
+      "version": "1.1666.0",
+      "manifest_version": "1.333.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-SANCHEN-GUANKU-XINGPING-ADMISSION-20261208",
+      "date": "2026-12-08",
+      "focus": "13CU CURRENT ACTION 15FF-R11: five bounded Sanchen, Xingxue and Xingping received-section records; 1773 sources/353 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse registered book objects and old image routes. No independent ancient copy, physical glyph authority, new lineage, predictive validation or final acceptance. Resume early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_sanchenguanku",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
