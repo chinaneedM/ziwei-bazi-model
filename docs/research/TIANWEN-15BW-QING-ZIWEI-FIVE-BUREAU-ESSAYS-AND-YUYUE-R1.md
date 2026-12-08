@@ -107,3 +107,20 @@ const models={
 實開[Commons邱邦士文集分類](https://commons.wikimedia.org/wiki/Category:邱邦士文集) l98–138並循其實際鏈到[哈佛DRS12202497卷二雜著上](https://commons.wikimedia.org/wiki/File:Harvard_drs_12202497_邱邦士文集_卷之二_雜著上.pdf) l101–106、122–157。著錄十七卷12冊、精抄本九行二十字、潘安國印、TNC 5441 7227、清1736–1861間、2008縮微、2009電子再製；該分冊41幅、29.5MB。卷二另有雜著下41幅，二者同一套，不計兩件古本。館方[Alma](https://id.lib.harvard.edu/alma/990081080000203941/catalog)、[Curiosity](https://id.lib.harvard.edu/curiosity/chinese-rare-books/49-990081080000203941)、[IIIF](https://iiif.lib.harvard.edu/manifests/view/drs:12202497)及源發PDF鏈實際開啟均受阻，未得原PDF正文、目標葉或圖像，不能截圖驗字或自驗checksum。此為轉載館目定位候選，不聲稱第一方已直接核驗，不定在1837之前。既有§1兩重刊系和這一精抄本的傳抄依賴未證，不推定作者手稿、首次成文年或明前源流。停止同一失敗路徑反覆開啟。
 
 上一陶凱正式發布後query實際同HEAD回執：query_id=15ff-r11-taokai-year-day-admission-20261208-post-admission，checkpoint TW-CHECKPOINT-15FF-R11-TAOKAI-YEAR-DAY-ADMISSION-20261208，request 735f30ad23bb799c0fdbff6f930da6b343a6b544，manifest ff8bcfc57ddd9782cd11ccb1254fa8badc0d9441，PASS／350文件1752記錄，唯一命中已准入TAOKAI分片24eb44bace9be98187637e08a487705b6d97a732，無截斷；9詞命中該分片，其餘9零。保存此前回執後新發邱集識別碼全庫字面查重，先領回執再定新增入口身份，不宣稱全庫無重複。本輪無正式新增來源、獨立古本票、譜系邊、風險關閉或算法；TRANSMISSION_IMPACT=NONE。NEXT：領取查重後如確有公開可讀的精抄本目標原葉再核；否則不擴張同篇推導，轉可定年獨立早期紫微、宋元實際日干術式；不終驗。
+
+
+## 7. 2026-12-08｜全庫查重回執與哈佛三冊封面／卷首實際影像
+
+固定HEAD a12ab534e76023470f46fed878403281897afb2d／tree 4ed69a94fdcc82b3f2078e71a9ae4316d2c541b4。20/20 push Actions success，相關open PR 0。[continuity 47994425774/job147234205033](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47994425774/job/147234205033)實際同HEAD SHARDED bootstrap PASS、ledger 820c0553cd6a046dabbf689712cd70753aa34225／4777543 bytes、父63/63保全、registry1752/349、R2 view6803 bytes PASS。沿同會話已核治理及權威輸入，view blob fcd73d5f854d23de3964586872cb11429b28c310不變；不稱本輪獨立本地重建或再次完整讀21分片。state1.1662.0、222/222、819/581、63 OPEN五P0、core CLOSED。
+
+### 7.1 查重及物件去重
+
+query_id=15ff-r11-qiubangshi-harvard-parity-20261208，checkpoint TW-CHECKPOINT-15FF-R11-TAOKAI-YEAR-DAY-ADMISSION-20261208，request aa489b1a632ceec93e2845cfa31801c57af4c419，manifest ff8bcfc57ddd9782cd11ccb1254fa8badc0d9441，PASS／ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY／350 files／1752 records／matching_files=1／truncated=false。邱邦士文集、邱維屏、紫微斗數五行日局解、CADAL02116090、271105、271104各1命中文件；其餘10詞邱维屏、紫微斗数五行日局解、12202497、990081080000203941、TNC 5441 7227、5441 7227、HY5221、1l1cpr6nieuio、051351a5b7f8de22673838e0142e8ac8e7430561、潘安國印均0。唯一命中[15BW舊分片](TIANWEN-15BW-QING-ZIWEI-TECHNICAL-WITNESSES-SOURCE-SHARD-R1.json) blob b2699b45b7000ccd893faf06626d83298a916200，本輪實際讀全三條；道光CADAL及光緒NLC各原ID保持，俞樾條亦不變。哈佛物件未字面命中不等於語義全庫唯一，HY5221版次未綁，不能以兩電子入口增加獨立古本票。
+
+### 7.2 新實際目視範圍
+
+從[同書分類](https://commons.wikimedia.org/wiki/Category:邱邦士文集)實際點出[目錄卷一自序](https://commons.wikimedia.org/wiki/File:Harvard_drs_12202497_邱邦士文集_目录_卷之一_自序.pdf)、[卷二雜著上](https://commons.wikimedia.org/wiki/File:Harvard_drs_12202497_邱邦士文集_卷之二_雜著上.pdf)、[卷二雜著下](https://commons.wikimedia.org/wiki/File:Harvard_drs_12202497_邱邦士文集_卷之二_雜著下.pdf)，依各頁實際 next page 鏈取得數字1–3幅各三張960px縮圖，共9幅，非PDF原始字節、無自主頁hash。三冊封面實見舊號5531劃去、改5441、/7227及(1)/(2)/(3)；第二、三冊p2空白前葉均可見36904印數。冊1 p3傳記首見邱維屏字邦士、寧都河東人、朱印；冊2 p3卷端邱邦士文集卷二、雜著、玄空五行解（首字工作受讀），邱維屏著及圓圖、朱印；冊3 p3已在卷二卦氣圖文，見邵子小橫圖、朱子、楊止菴及小直圖。印文未逐字確讀，不據朱印臆認藏家。上述9幅以實際可見物件標記證明三分冊相互關聯，並非9件獨立物證。依現有重刊系五行日局篇先於滴天髓、京房卦氣的順序，雜著上為較優先定位的範圍；尚未核得抄本目錄實際目標條，不能斷言抄本篇序與重刊系一致。雜著上18、25、32幅直接頁及縮圖請求均失敗；未取得目標篇，暫停同路徑枚舉。館目1736–1861仍是區間，封面館號不是抄寫紀年，不裁早於1837、作者手跡或直接傳承。
+
+### 7.3 受讀邊界校核
+
+本輪實際重新讀HY5221 l398–546，火六奇六散文分組明示、偶六只有總述與失真的圖表提取，仍保留15項未讀，不補作已校。末段明言天象可見而數未可見，並列禄存依歲禄、文曲依生時、左輔辰起按月、右弼戌起按月、輔順弼逆及巳亥月同舍等術式解釋；作者反覆自稱不得而知其天象依據。只作原文對安星術與天象解釋分離的證言，未作天文實測、效驗或新規則。停止上一輪135項之外的數學擴張。下一階段轉可定年的獨立早期紫微術式、宋元日干實證；哈佛目標篇若另有可直接讀取合法影像再復核。兩輪均未取得該抄本目標原葉，本輪僅提高物件定位的可復核性，不新增正式來源、不增譜系邊、不改算法／風險／Matrix，不終驗。
