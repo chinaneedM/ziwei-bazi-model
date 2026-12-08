@@ -25,3 +25,15 @@ HEAD 859e8d5b4b3c9282bcb869d9db8f52845e071234，tree d9dfe072687f15eeb66e8bd5fbd
 
 ## 交接
 本轮6个独立有边界研究单元（宋人日时见证、隔角退神、年纳音/化气实例、三例机械复核、后世阐释分层、组合数量）。证据来源全为本次实际网页检索/核读与工具枚举；已知来源可能重复，待本次全库查重及身份核对，不增正式条数、不新增古本票、不更新图谱或台账状态，不改排盘。未取得独立早期紫微安星新证，仍需优先追查；宋代日时参照已补实质线索，但日干唯一主导及十神具体体系仍未证。TRANSMISSION_IMPACT=NONE（候选传文层，不建立直接传承边）。常规15单元目标未达到；未可靠测得完整用户等待时间。下一步检查查询回执、原本/已登范围及宋代四柱术式缺口；避免重复后出公式复算。
+
+## 2026-12-08 前向补证：质量门、同名退神反证、异署及道藏书目（待查重）
+
+基线 d65fb35343ca2d089044c612cb2b2a63510d53e6；六权威及正式计数未改。上一精确continuity job147584482848 已实核1791条/359文件、查询1c45618cc6cac29d8717d742ffa63252ac7ddf38，3命中文件、无截断；旧《捷览》2015/2025整理级别、东洋文库VII-3-157及南阳堂镜像均已有登记，复用 EXT-ZIWEI-JIELAN-SHIXINGJI-RECEIVED-RINGS、EXT-TOYO-BUNKO-ZWDSQJ-VII-3-157、EXT-TIANWEN-13ZZ-NANYANGTANG-OPENING-J3-VISUAL，不按新史料计。新质量门已写入R2，旧低产出目标不作优先于证据的强制下限。以下是本轮实际核读或运算，未正式准入。
+
+1. 日时退神的另一解释竞争：识典四库清波卷7 https://www.shidianguji.com/zh/book/SK2075/chapter/1l9o8i20llb1f L40 实读周煇四柱。实际枚举60合法干支：甲子为0，丙午42、己亥35、壬戌58、乙巳41。时柱乙巳恰为年柱丙午前一甲子，年→时模60差59；壬日巳时按五鼠公式又得乙巳，并匹配既核隔角日时组合。前一甲子关系只是额外的形式匹配，未证老僧采用此法；不能从周例唯一识别年时退、日时隔角或候位机制。此项是可复现反识别分析，不重新计算既有6/6起干兼容性为新单位。
+2. 五行精纪数字受读差异： https://www.shidianguji.com/zh/book/NGJ892411999013122114408/chapter/1lmyjad4zcsvn L18–29 与 https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvyvqxghstk L30–53 对读。后者标题隔退神，前者隔角退神；后者壬辰、壬戍后直接接时支，前者明列日。两者近邻又有石恭政/石參政及甲辰日/甲辰无日（前者L46，后者L92–94）。共同的瞿氏藏本语境及相近讹字不容径作独立古本；两个书籍首页均未打开，不裁版次或原字。隔角日时只是候选读法，不能据后者缺字转作年干规则。该异文层待查重。
+3. 刘基赠序异署：文渊阁四库1406册电子第244页未校转录 https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1406冊.djvu/244 L117–138 署刘基；《集成》艺术典629卷 https://wk.100ke.info/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第629卷 L485–490 署刘虞臣，两处篇题及七曜四余核心段相同。四部丛刊1517册次10-02第6页 https://zh.wikisource.org/wiki/Page:Sibu_Congkan1517-劉基-誠意伯劉文成公文集-10-02.djvu/6 L113 目次收该篇。NLC892-411999011607-120244覆瓿集1的PDF第9页搜索/文本层定位，实际截图失败，未直接目验影像，不以其作原字裁定；不能断定刘虞臣是刘基别号或某刊误署。篇中所论徐仲远是七曜四余，非明确四柱日干或紫微安星，保存归属反证、原叶及编纂链待核。
+4. 道藏三卷书目与安星层：实际读台国图古籍联合目录 rarecatx0428879，https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=1b36e75d6cb348bcafa51089508d41ccfDI3ODUxNA2.T5_fvtPg0BL_gp0oecUpf3kBMYmGj_Zu9aAWwhejGlk_&page=3538&sourceWhereString=&whereString=IChOVUxMSUYoQ3JlYXRlcl9OYW1lLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9Xcml0ZXIsICcgJykgaXMgTlVMTCBhbmQgTlVMTElGKEpvdXJuYWxfV3JpdGVyLCAnICcpIGlzIE5VTEwgKSA1.cHNKVlDaZLqmac_B_QboEZhR4vv4gJ8MEx7vCx6fK8U_ L34–48，著录1923–1926上海影印一册编号1114、现藏中国国图。不是1607原刊实物。现代复核页 https://lhttjdr.github.io/calendar/docs/folk/ziwei L332–372 自述明刊卷一校读，给02608/NLC892-411999007380 PDF24–31页定位，仍只是待直接目验的路线。其十八飞星与十四主星命身规则不同、十干阴阳反置及申/身歧义，不采为新原刻校勘，查重后复用。未触发馆方拼图验证。
+5. 倘湖樵书HY1571 L92–129 受读既含对日主的后世解释，也引文山算术、同四柱异命及刻时反问。前批已研究该材料，故只复用，不重计；未找到新原叶，停止重复取数。
+
+单元严格分列：本轮新增可复核的条件运算1项；异文和署名对照两项、道藏目录/现代定位一项均为未准入候选，需新查询和身份判定；质量硬门为独立治理改进1项，仍需新HEAD CI。既有《倘湖樵书》《捷览》、南阳堂、东洋文库不重复计。无新独立原刻、传承边、算法改动或正式史料记录；TRANSMISSION_IMPACT=NONE（候选）。五P0保持，正式state1.1671.0及计数不变。新请求 15ff-r11-quality-retreat-liuji-daozang-20261208 含24词、limit20；先领取精确回执并核命中来源，必要时细分，再继续独立早期紫微原叶和宋元日干术式。可靠全轮耗时未知；不以批次数量判定质量稳定。
