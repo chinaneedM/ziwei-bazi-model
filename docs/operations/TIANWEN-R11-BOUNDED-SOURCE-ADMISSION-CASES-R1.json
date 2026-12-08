@@ -5761,6 +5761,92 @@
       "grades": [
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "zhengzhuanjingjiv3": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "ba5ccbd56aff4aa80b4bdd8f37d0eea6d7c66ddf",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "21f44ed38abccdaecd12b88636a705705a9a7206",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "620638958610248ee66a7af8c9956f8398decebc",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-ZHENGZHUAN-JINGJI-V3-SOURCE-SHARD-R1.json",
+      "shard_sha": "416fa8f950895b3b678b7ef92b41628c75a97e49",
+      "doc": "docs/research/TIANWEN-15FF-R11-ZHENGZHUAN-JINGJI-V3-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "643d218335f94e62f556bdbcedffaa6ad084edbe",
+      "query_sha": "d6c55bac76e20d8607a3a530e76caa37b2f1217a",
+      "receipt": {
+        "query_id": "15ff-r11-zhengzhuan-jingji-v3-stem-patterns-20261208",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGXUE-V2-REFERENCE-ADMISSION-20261208",
+        "request_blob_sha": "d6c55bac76e20d8607a3a530e76caa37b2f1217a",
+        "registry_manifest_blob_sha": "620638958610248ee66a7af8c9956f8398decebc",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 355,
+        "records": 1774,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "114408": 0,
+          "209348": 0,
+          "1079276": 0,
+          "NA09025": 1,
+          "1m83vbm6ivwh6": 0,
+          "SDZJ0626": 1,
+          "1lctut1kn9cti": 0,
+          "星學正傳": 1,
+          "星学正传": 0,
+          "子059-0011": 0,
+          "日刃": 0,
+          "金神": 0,
+          "日貴": 0,
+          "日贵": 0,
+          "1lmyj9vmiqjob": 0,
+          "干神一字": 0,
+          "乾神一字": 0,
+          "葉邵": 0,
+          "叶邵": 0,
+          "神藏殺沒": 0,
+          "神藏杀没": 0,
+          "福會": 0,
+          "福会": 0,
+          "祿庫": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-YUZHAO-SOURCE-SHARD-R1.json",
+            "blob_sha": "61850e9d2cc89545b4b80ecc9141b8548c461107",
+            "terms": [
+              "NA09025",
+              "星學正傳"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-YUANHAI-DAY-MASTER-SOURCE-SHARD-R1.json",
+            "blob_sha": "ddc2cdfc9b4f7be4ec9ddc10801a2b839834b40d",
+            "terms": [
+              "SDZJ0626"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1667.0",
+      "old_manifest_version": "1.334.0",
+      "old_sources": 1774,
+      "old_shards": 354,
+      "open_issues": 63,
+      "version": "1.1668.0",
+      "manifest_version": "1.335.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-ZHENGZHUAN-JINGJI-V3-ADMISSION-20261208",
+      "date": "2026-12-08",
+      "focus": "13CU CURRENT ACTION 15FF-R11: three scoped received-text sections on day blade, day noble, hour-specific Jinshen and Jingji volume three stem patterns; reuse known book objects and prior dual-copy original-page evidence. 1777 sources/355 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no new independent ancient copy, direct transmission, predictive validation or algorithm change. Resume early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_zhengzhuan_jingji_v3",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
