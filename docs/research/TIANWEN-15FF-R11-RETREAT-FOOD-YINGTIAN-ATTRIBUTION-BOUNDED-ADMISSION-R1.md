@@ -21,3 +21,7 @@
 
 ## 预检边界和NEXT
 仅拟1791→1798、358→359、state1.1672.0；七条均 RECEIVED_TEXT_VERIFIED，physical_glyph_authority=false。原台账63 OPEN五P0、Matrix、graph、核心、所有规则不变。使用现有只读、固定case的sharded preflight，不能远端写入权威。先领取精确预检产物，独立核其实际变化路径、字节与绑定，再按既有原子发布合同完成准入；当前仍未正式登记。不得把预检成功当发布。近期低产出的可控原因之一为同manifest连续积压，现合并七目标段预检而非继续同书扩散；本轮计1项独立候选准入准备，七条受读复核属于该准备，不将历史工作重计。原页未得，下一轮优先独立早期紫微，不复做上述例行查重与算例。可靠全轮耗时未知。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: seven scoped received-text records on Zhou Hui, retreat-star geometry and year-stem reference, food combinations and Nayin restrictions, Yingtiange in a Ming compilation, and the Liu Ji/Liu Yuchen attribution conflict; 1798 sources/359 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve all original-folio, attribution, technique and transmission uncertainties; zero independent ancient copy or algorithm increment. Resume independent early Ziwei and Song-Yuan operational evidence.
