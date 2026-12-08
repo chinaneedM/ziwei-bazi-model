@@ -88,3 +88,12 @@ for(let d=0;d<60;d++)for(let h=0;h<12;h++){
 复用已成功的只读locator；新工作流固定该册真实公开PDF URL、48MiB限额、目录字节数和SHA1匹配门禁及110幅控制，记录实际SHA256。因目标卷为末卷，先只渲染1-based 81–110（zero-based 80–109）五张定位联络表；此范围为按册次的取证工作假设，并非已知目标页。无OCR、不保留整PDF、不提交图像、3天临时artifact、仅自身路径触发、contents:read。不因未见而宣告缺文；如定位图范围不足，再据实际图面判断是否有必要扩大一次，而非无条件全册渲染。领取后先校验五张图哈希、目读卷24标题与羊刃段，再锁定有限高清页。重点对照己人癸亥/癸未、戊人甲午、如时就日支、朝元合取/任取的字面约束；不以原字一致推断共同祖本或宋元同期机制已定。
 
 此提交仅请求第二物件定位，未获其目标原叶，无新增史料、正式登记、图谱边、风险关闭、算法修改；保留2621局部A证据及全部63 OPEN五P0、core CLOSED。TRANSMISSION_IMPACT=NONE。NEXT：实际领取06857定位artifact，核对目录身份与图像后，仅提取必要高清页；完成同段对勘后收束该专题，转独立早期术式，不终验。
+
+
+## 八、2026-12-08｜06857实取定位与同段高清范围
+
+基线HEAD e80b540a9aa65ea006470c96915f8c43e7ffe7d4／tree 903d5066c5dbd17c32ad6ff62ecea62dd82adb4d；21精确HEAD Actions 20 success、clean-training-system in_progress，continuity 48006915998 success，R2 view fcd73d5f854d23de3964586872cb11429b28c310不变；同会话复用已核治理与绑定，未独立重组21片。第二物件取源[run48006916176/job147275267547](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48006916176/job/147275267547) success，HTTP200、110幅、37007952 bytes、SHA1 8a70c35c5a20a9fb68108615f0421e354ea145d4，与馆目控制相同；实测PDF SHA256 e88387495032048b71d11196ee59861ad1bfeee4c7ca5ee80fd9686eb9d37d04。artifact16144415799（2465855 bytes）实际下载解压，以Python逐张重算5张JPEG SHA256，5/5与receipt相等。没有嵌入文字匹配，非缺文证据。
+
+实际目读atlas-99（99–104幅：劫杀、天官符、亡神等前段）及atlas-105（105–110幅）：105右羊刃诸论、105左自刃等，106右刃头财与刃头鬼，106左血刃等，107续诸论，108左可定位朝元及跨柱取刃段，109右见卷二十四终题，110后封。atlas-99 SHA256 20cf7ae45629ead49e625e07a747bab2def86dcfd113bcb39603ea378e3decae；atlas-105 SHA256 3ce9e23ca9800076bb989590d5d38c6e0547190646a5e4bfe93d492d6e8a4434。两张定位图已实际查看；不把缩略字形当作己人癸亥／癸未、戊人甲午或时干作用域的裁决。该册末30幅定位范围足够，无须回头全册渲染。
+
+复制已成功的四页取源流程，固定该第三册实测PDF SHA256、110幅、48MiB限额，只渲染1-based 105–108（zero-based 104–107），最大边3200像素；无OCR、不留PDF、不提交原图、临时artifact3天、只自身路径触发、contents:read。待实际领取四PNG及重算SHA后核读。两件物件局部字形一致与否仍待高清验证；不提前宣告同读，不推断独立祖本，不新增正式来源或关闭历史未决，六权威输入、runtime、1752/349、222/222、819/581、63 OPEN五P0、core CLOSED均不变。TRANSMISSION_IMPACT=NONE。NEXT：领取四幅，对照2621第20–23幅、逐项保留异文，完成后收束本专题，不终验。
