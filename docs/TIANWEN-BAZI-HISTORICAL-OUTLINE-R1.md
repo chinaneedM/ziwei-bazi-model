@@ -1654,3 +1654,30 @@ JS以五行生剋、同異陰陽獨立計算兩種參照，以下關係使用現
 
 #### D. 收束與下一步
 前次李綱兩輪查重回執已保存在史綱。發12詞全庫查重 `15ff-r11-yuanhai-19171-bao-fa-six-relations-20261208`，區分已有149610物件、新149658冊目標葉、CiNii現代影印與同題異本；不得在回執前宣稱正式新增來源。此批不修改六權威、台帳、圖譜、Matrix、運行時，transmission_impact=NONE。不終驗。NEXT領取查重、保留西山/西川及十/十八格差異，轉可斷代的宋元日干獨立史料；不重複全掃同一明本。
+
+
+### 2026-12-08｜擴大多單元：19171查重回執、1611星平總會逐月取格
+
+基線 `058222a12aa9565cc6a1c90e3d70a68b10fb47b8`／tree `b462f3d57ee3d282d36781ec4af452ac29ad101f`，精確HEAD [continuity48040554688/job147388436715](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48040554688/job/147388436715) success，20項push Actions中19 success，主CI仍in_progress。實讀SHARDED PASS、ledger 820c0553cd6a046dabbf689712cd70753aa34225／4777543 bytes、R2 view6803 bytes、state1.1662.0；同會話六權威和五P0不變，1752/349、222/222、819/581、63 OPEN、core CLOSED。未本地獨立重組21片。用戶要求增加每輪實質工作量，本次並行八字、紫微歷史線，不逐項結束聊天。
+
+**A. 19171查重及證據等級。** `15ff-r11-yuanhai-19171-bao-fa-six-relations-20261208`，request 63b12333803cb13c012c42e90861858cbff5b255、manifest ff8bcfc57ddd9782cd11ccb1254fa8badc0d9441、350文件1752記錄、12詞、1文件5詞命中、truncated=false。實讀 `docs/research/TIANWEN-15FF-R11-YUANHAI-DAY-MASTER-SOURCE-SHARD-R1.json` blob ddc2cdfc9b4f7be4ec9ddc10801a2b839834b40d：EXT-TIANWEN-15FF-R11-NLC149610-1634-CATALOG已記1634孟冬吉日重梓印頁、EXT-TIANWEN-15FF-R11-NLC149610-PREFACE、EXT-TIANWEN-15FF-R11-NLC149610-V1-DAY-MASTER及EXT-TIANWEN-15FF-R11-NLC149610-V3-BAOFA。後者舊登記為受讀、未見原葉，前輪149658同套第三冊新圖提供較強字形定位，但尚無PDF/圖SHA，不覆寫舊source或把149658另計古物；保留前節新核讀，待有可hash重放的原影再按append-only coverage revision合同處置。CiNii現代影印候選亦不重複加古票。12詞其餘7詞零命中不證語義完全唯一。
+
+**B. 1611年匯編物件。** 復用14R已登聯目線索，重新實讀[國圖聯目](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=ec7c6e87db3e450682730b956929836cfDkzNzYy0.iNUyTPtdmCRvYQ3Zuup7vvP8dhcjbhMJtIukIkRL8uc_) l34–48，薛承愛遺稿、夏从仁編彙，1611、十卷首一卷、十五行三十一字、哈佛燕京藏、tracy30002881。[Commons第五冊](https://commons.wikimedia.org/wiki/File:Harvard_drs_53263996_新刻星平總會命海全編_v.5卷之六、卷之七.pdf) l101–154給出潭邑文林積善堂陳奇泉、Harvard DRS53263996、Alma990077551100203941、2000年縮微載體、54幅、57.03MB；六個PDF是同套，不是六件獨立古物。實點PDF、IIIF manifest及Alma館目均失敗，未讀目標原葉或字節hash。日期只限館目所載版本，與現代受讀的物件綁定仍需原圖。
+
+**C. 逐月取格的本氣不足反例。** 實讀[HY1442網頁標題卷八、正文題卷七](https://www.shidianguji.com/zh/book/HY1442/chapter/1kobozbi23jms) l5–10、[同站段落定位](https://www.shidianguji.com/zh/mid-page/7460251429329698854) l7–8。該段列十干逐月取格，惟壬段殘缺及若干OCR異字保留，未補全120格；選九個文字較明且有非本氣辨別力的工作讀數。以現行藏干表和十神陰陽生剋分類做兩個有限模型M（只取月支本氣）與H（月支所有藏干）。古文僅稱財、印、煞時以下標籤依該月現代藏干歸一，不是原文明寫全部正偏。
+
+| 日干/月支 | 受讀所取（歸一） | 本氣 | 可對應藏干 |
+|---|---|---|---|
+|乙寅|傷官|甲劫財|丙|
+|辛申|借取傷官|庚劫財|壬|
+|癸亥|借取傷官|壬劫財|甲|
+|戊午|正印（另列羊刃，不納十神分母）|丁正印|丁|
+|丙申|偏財、煞|庚偏財|庚、壬|
+|庚巳|煞、印|丙七殺|丙、戊|
+|癸午|財、偏官/煞|丁偏財|丁、己|
+|乙巳|傷官生財|丙傷官|丙、戊|
+|甲申|煞、印|庚七殺|庚、壬|
+
+JS逐組計算14個關係目標：M 6/14、H 14/14；其中8個非本氣目標構成對「只看本氣即可覆蓋此九例文字」的反例。非隨機樣本、非全表準確率；用神、透干、節氣深淺、身旺及其他柱之條件仍是獨立層，不能因所有藏干包含某關係就認定格局成立或古人與現行藏干全表同一。甲日亥月電子受讀建禄偏印，依今甲祿寅與此讀法不合，保留原葉待核，不拿長生自動替換建祿。另丙日、戊日各有OCR缺字，壬段不能從通行歌補入。全段已見年/月/日/時的角色與六格，仍是明代匯編後出受讀，不反推宋元確年或同一底本。原始古頁未得，不正式准入。
+
+NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-20261208`，先取回執，再處理HY1442原葉定位與較早日干明文；如路徑持續受阻轉其他獨立宋元實際術式。不擴張成全表掃描，無正式來源、圖譜、風險、Matrix及runtime變更，TRANSMISSION_IMPACT=NONE。
