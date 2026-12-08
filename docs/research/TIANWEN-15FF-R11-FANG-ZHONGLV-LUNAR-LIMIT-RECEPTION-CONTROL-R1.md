@@ -17,3 +17,13 @@
 明示步長820/10000日=0.082日。單純等長336步的乘積為336×820/10000=27.552日。這是名義網格跨度的算術，不是已校得歷史月行週期終值，不證邊界最後一限、少微進位或舍入方法。與[13XN](TIANWEN-13XN-HUANG-RECEIVED-SHOU-SHI-JIEF-820-OPERAND-AND-WEI-XIAN-FIREWALL-R1.json)既有三個操作分開：邢卷45第一捷法為損益/日率；第二為820/遲行度；黃氏受讀為損益分/820。此處第四層只說明限長及限數，不給數表逐行係數。不得用同一數字820將操作、量綱及文本互相代替。沒有L132二/三裁決、疾捷法或少微進位新證據。
 
 12詞全庫字面查重請求待回執，根registry、八字史綱及廣度checkpoint未見目標書名及電子標識不等於全庫語義唯一。只保存候選，不新增來源或傳承邊，不關閉TW-OPEN-0005。named controls 5/6、final historical adjudications 0/6，core CLOSED。TRANSMISSION_IMPACT=NONE。NEXT：領查重後保留接受史分層，不擴展後世重述；優先可取得的獨立原表與元明官方計時證據。
+
+## 4. 2026-12-08｜全庫查重回執及局部收束
+
+精確HEAD 3dfd7178ad1e7df740717b96d9e841b93107b51a，continuity 48011394250/job147289921552成功。實際完整回執：
+
+```json
+{"query_id":"15ff-r11-fang-zhonglv-lunar-limit-reception-20261208","checkpoint_id":"TW-CHECKPOINT-15FF-R11-TAOKAI-YEAR-DAY-ADMISSION-20261208","request_blob_sha":"c6a1791aec91031426e5810867e885d2f0402cb2","registry_manifest_blob_sha":"ff8bcfc57ddd9782cd11ccb1254fa8badc0d9441","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":350,"records":1752,"matching_files":0,"per_term_matching_files":{"古今釋疑":0,"古今释疑":0,"方中履":0,"CADAL02056426":0,"1lmqfl61bkgmh":0,"BB1082483X":0,"BB19610959":0,"0005406459":0,"611885E":0,"三百三十六限":0,"汗青閣":0,"汗青阁":0},"hits":[],"truncated":false}
+```
+
+12詞零字面命中，僅不重複文字，非新獨立元代原表；候選後出受讀不准入。保持G893 5/6 named controls、0/6 finals，TW-OPEN-0005不變，不重複後世轉述。轉[崇禎地方時刻專題](TIANWEN-15FF-R11-CHONGZHEN1641-ECLIPSE-LOCAL-CLOCK-CONTROL-R1.md)。
