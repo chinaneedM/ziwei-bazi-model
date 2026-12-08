@@ -21,3 +21,7 @@
 ## 3. 事务范围、待验收
 本轮五条为受读章节身份审定，并用现有只读通用准备器合批预检；本轮真实新增研究结构两项+一个候选准入事务，合计三实质单元，未达5–10下限，不把五条身份分成五次独立研究。纠偏为收束已有积压并补两项独立控制，后续领取精确回执、无失败才发布，不反复重查。预检不动六权威对象；正式目标1773来源/353片、1.1666.0仅待验证，未发布。未改Matrix、graph、63 OPEN五P0、core CLOSED、预测范围或独立古本数。无可靠墙钟及上下文指标。TRANSMISSION_IMPACT=NONE。
 
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five bounded Sanchen, Xingxue and Xingping received-section records; 1773 sources/353 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse registered book objects and old image routes. No independent ancient copy, physical glyph authority, new lineage, predictive validation or final acceptance. Resume early Ziwei and Song-Yuan operational evidence.
