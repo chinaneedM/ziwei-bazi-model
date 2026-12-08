@@ -96,3 +96,30 @@ NEXT：优先找已登记《全书》实物目标页（长生与博士分段）�
 ## 2026-12-04｜同本命图长生方向的交叉控制
 
 见[南阳堂193/194幅专题新增对读](TIANWEN-15FF-R11-NANYANGTANG-CHARTS-193-194-DIRECT-REPLAY-R1.md)。七卷卷三电子受读的长生段只明五局起宫，博士另明阴阳男女；三卷电子受读则明确男顺女逆。实见同本孔图阳男土五长沐冠临在申酉戌亥，子路及颜图阴男木三在亥戌酉申，三图12项中阴阳性别法12合、男顺女逆6合。该阴男逆排操作证据与1581捷览及R.293候选相容，不等于传承链、古口诀原字或女性方向已证。R.293初读、原图字节、黎氏身份等限制保持。复用既有来源，不重复登记，不改算法或风险。
+
+## 2026-12-08｜R.293第6–11幅新增目視範圍及長生起宮局部核讀
+
+精確基線 f326d02808149c8e1d75a0befbfcaddeafc8097c / tree 996b907c6b19655f7e25d513c0282d4e026b588b；19/20 push Actions success、主CI47983392974仍運行，相關開放PR0。[continuity 47983392783/job147197844341](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47983392783/job/147197844341)實際同HEAD SHARDED bootstrap PASS、ledger 22792e3e38c3756565ca3ef49f898511a3bb9a57/4761166 bytes、父63/63、1748/348 registry、6848 bytes R2 view PASS。五非ledger bindings、storage、parts tree、view與本會話已核1.1661.0相同，沿用已核manifest及五P0，不宣稱本輪本地重組或主CI成功。Matrix222/222、graph819/581、63 OPEN五P0、core CLOSED。
+
+### 1. 既有館藏去重及本輪直接目視
+
+中研院4992《紫微斗數》、AB.316/552《解音》、VHb.165《紫微數》均為本13ZV既有登記，2026會議稿亦早見15Y及范氏專題，不重計；Paris.SA.HM.2106新搜索未找到可綁定目標圖的第一方入口，Volkov PDF直開返回機器人驗證頁，未讀新圖。此輪不依賴該PDF或其他整期PDF作原頁證據。復用[館方R.293目錄](https://lib.nomfoundation.org/collection/1/volume/666/)的54幅、26×14cm、匿名無年手抄本、2008-08-15影像日期；不能將影像日期當抄年。
+
+經每幅館方查看器實際點擊Image，取得新目視範圍6–11（相對本13ZV先前所列頁群；非全庫未見證明），並重開1–3、20。各幅為約680像素寬的展示JPEG，無本次原始字節、SHA或完整喃文轉寫：
+
+|頁位|具體可見內容及限制|
+|---|---|
+|[6](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-006.jpg)|漢喃韻文夾官祿、命宮、天機、火星、武曲等字，非星曜表|
+|[7](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-007.jpg)|可辨官宮、天刑、羊陀等字及星宮組合，未定句義|
+|[8](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-008.jpg)|可見夫妻宮、命宮、化忌字樣，非明示四化起干表|
+|[9](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-009.jpg)|可見福宮、天同、太陰等星宮字樣，未轉寫歌訣|
+|[10](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-010.jpg)|可見命身、日月等字；仍為連續韻文|
+|[11](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-011.jpg)|可見子女宮、天刑等字；不認定各欄完整術義|
+
+上述只作頁位定位與可辨術語索引，不把整個漢喃段落譯為漢文，更不從現行公式反補文字。新6幅沒有可確定的完整安星公式，不能以增加閱覽頁數增加規則覆蓋率。
+
+### 2. 第2幅長生起宮有限控制
+
+重開[第2幅](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-002.jpg)左頁上部長生行與相鄰行。上一節已錄陽男陰女順、陰男陽女逆的工作釋讀，本次不重計方向觀察。相鄰行可作「金巳」「火寅」「水土於申」四項起宮工作釋讀；亥字附近木局表述與中間小字仍不夠清楚，**不補木亥為已直接讀出**。按已辨元素與宮支分組，讀精確HEAD rings.py blob e4a5adaab7fe84262df6762dd29551e393d10b9b 中 CHANGSHENG_ANCHOR_BY_ELEMENT 的金巳、木亥、火寅、水土申；獨立JS比較4個工作釋讀4/4相合，木一項未列入分母。這是低分辨率工作釋讀、非hash綁定原字終校，且四起宮中水土共宮，不是四件獨立物證。不擴展為全五局、完整環序或新命圖證據；與已核南陽堂及TN208分開。
+
+第20幅女命圖再見，仍無足夠清楚的完整十二宮名，不提升原先辰巨蟹、酉金牛、戌白羊三處候選的證據等級，不據任何現代規則回填。第1幅黎氏稱謂及第3幅其他雜曜起例未終校。未得新獨立可定年明刻或早期原葉；原有0063及所有P0保留。這輪實際增量為六幅連續頁的目視定位及四項長生起宮工作釋讀，不新增正式source、圖譜邊、Matrix、風險關閉或算法，TRANSMISSION_IMPACT=NONE。NEXT優先有新原件的早期術式、定年及版本關係；不循環同樣館目或低清女命圖探針，不終驗。

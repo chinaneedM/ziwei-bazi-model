@@ -1336,3 +1336,7 @@ CiNii BB26426235著录1979.7台南西北出版社及琉球大学馆藏，母丛�
 ### 2026-12-08｜TW-OPEN-0061正式前向同步
 
 [發布回執](research/TIANWEN-15FF-R11-NANYANGTANG-BUREAU-EVIDENCE-REVISION-RECEIPT-R1.md)：1.1661.0已於cad554e81260be8941964496f0be7d8069831ff1正式發布，9/9預檢blob與實際遠端樹一致，63風險＋26 R2測試通過；0061保留OPEN並追加SCOPE_REVISION，不裁古字形成環節，不變排盤算法。正式bot HEAD獨立CI未觸發；同批退役兩個一次性workflow後須核精確HEAD連續性。
+
+### 2026-12-08｜越南R.293長生起宮及連續漢喃韻文的局部定位
+
+[13ZV續補](research/TIANWEN-13ZV-VIETNAM-HAN-NOM-ZIWEI-BAZI-TRANSMISSION-R1.md)：實取新目視範圍6–11幅，辨星宮術語但無完整安星公式。2幅相鄰長生行工作讀金巳、火寅、水土申，與固定rings.py四項4/4，木未清不補；既有陰陽男女方向不重計。20女圖仍不足全格校讀；館目已登、抄年不詳、無影像原始字節hash，不提高證據等級。無新正式源、傳承邊、風險關閉或算法，CLOSED保持。
