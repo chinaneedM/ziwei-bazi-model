@@ -116,3 +116,7 @@ query_id=15ff-r11-taokai-zhangboda-year-day-20261208，checkpoint TW-CHECKPOINT-
 ```
 
 選四項限定記錄：固定WYG受讀、NGJ另本轉錄（不作獨立完整日干見證）、故宮套書館目、神戶適園本館目。SK1662、維基及0815影印索引作同系定位或候選不另計；06696、06698等未得目標原頁亦暫不列正式候選。非四件獨立古本，不提升原字權威或確切成文日期。選擇最可追溯的四條，保留其他線索及全部五P0。候選分片與固定R11 case進只讀sharded preflight，尚未發布權威registry、state、ledger、view；1752/349只為預期數，不是現行實績。無新圖譜邊、算法、風險關閉或預測驗證。NEXT領取精確候選預檢回執，經獨立SHA核對後方可發布，轉獨立早期紫微及宋元實際日干術式，不再重試同失敗原影。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Tao Kai year/day reference received-text and catalogue records (two received, two metadata); 1752 sources/349 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No original glyph, exact composition date, independent ancient manuscript, direct lineage, empirical validation or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.
