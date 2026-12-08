@@ -30,3 +30,7 @@ NEXT：先取精确HEAD查询及连续性回执；复用已登记项，只有独
 
 ## 后续主线：宋代书目异文的直接图页控制（不纳入本次4条）
 已知22952《通志略》印页94/零基95早在旧专题目验，本轮复核相同页，不计新物证。不同数字载体[SSID-12633546《崇文總目》第3册](https://upload.wikimedia.org/wikipedia/commons/0/06/SSID-12633546_%E5%B4%87%E6%96%87%E7%B8%BD%E7%9B%AE_3.pdf) 实际截图零基25、印页251，直接见书名“西天陰府紫微七政論一卷”，按语“錫鬯按”而非提取层“錫彥按”；按语说《通志略》多經、宋志同且陰府作陰符。未取原PDF字节、原生像素或印次说明，不当北宋原叶。与既有22952印页94“西天陰符紫微七政經論一卷”及《宋史》卷206受读同题相合；为两个书目传载的差异而非两部佚书正文。CADAL04201270拆分标点及經綸异文仍是受读问题；不推断十四星、四化或南印度直传。SSID-12379373 p140与国史经籍志256768 p48截图失败，仅提取，不得代替原叶。新SSID号尚未完成当前全库查重，后续定点查询后判级。既有题名专题已收束，不重复22952或张之论文检索。NEXT：继续独立早期斗数技术与宋元日干实际术式，有合格证据才升级；保留五P0及全部未决。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Song bibliography and Yuan natal reception records (two received texts, two modern metadata/report sources); 1763 sources/351 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse prior Zhang 2024 candidate and Zhao 2023 abstract; no new independent ancient witness, direct lineage, day-stem or Ziwei algorithm authority, predictive validation or final acceptance. Resume early Ziwei and Song-Yuan operational evidence.
