@@ -28,3 +28,22 @@
 實際讀命中分片10756a3a867f51876591c74fe93f06cc9cafbe34：EXT-TIANWEN-15FF-R11-WUZIMU-MENGLIANGLU-MARKET已正式登記（2026-12-01），卷13夜市五星、三命、易課職業並列，使用NGJ892411999011385101432等受讀。這是同一作品不同段落，非本輪首次發現夢粱錄，沿用舊ID及[13ZX](TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md)；婚帖卷20與夜市卷13證據範圍不同，不能當兩個獨立作品。其餘書號及目標短語零字面命中，不證語義唯一、不同傳承。26431與04064仍為候選，不正式准入。
 
 實開[Commons 04064](https://commons.wikimedia.org/wiki/File:NCL-04064_夢粱錄.pdf) l107,123–127,167,213–233：國家圖書館210.8 04064、清朱點手鈔本20卷6冊，12行22字，甲戌序；上傳記07743_1.pdf，298幅，精確資料量49263257 bytes，SHA1 6935b738b9a28c85bf1999a19b9d405e49d173fd。實點Original file返回https://upload.wikimedia.org/wikipedia/commons/5/55/NCL-04064_%E5%A4%A2%E7%B2%B1%E9%8C%84.pdf ，web開啟失敗，未見目標原頁。新增一次性只讀工作流，固定原件URL、SHA1、bytes、298幅門檻；上限48MiB，僅末30幅269–298（未證卷20所在）生成5張6幅定位圖，不OCR、不保留PDF、臨時artifact3天、單路徑觸發、contents:read。待實取回執及核對定位圖後再選高清頁；不能先宣告卷20目驗、原字或兩物件獨立底本。若目標不在該範圍只有限擴一次。正式1752/349、222/222、819/581、63 OPEN五P0、core CLOSED不變。TRANSMISSION_IMPACT=NONE。NEXT：領取04064定位圖，核目標婚帖，與26431對勘後收束。
+
+
+## 五、2026-12-08｜04064取源成功與卷二十定位
+
+基線HEAD 8f38a591ee8039eb4fded05a14e387a6740b6e55／tree eb1f3e58444a95e4a43970256d1bd7809b7ba4b7。21精確HEAD Actions 20 success、clean-training-system in_progress；[continuity 48018357626/job147312911571](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48018357626/job/147312911571) 實際SHARDED PASS，邏輯台賬820c0553cd6a046dabbf689712cd70753aa34225／4777543 bytes，父63/63、6803 bytes R2 view PASS；固定view fcd73d5f854d23de3964586872cb11429b28c310，沿用已核治理及P0，未在連接器獨立重組21片。
+
+[locator 48018357954/job147312912483](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48018357954/job/147312912483) success，實際HTTP200、application/pdf、49263257 bytes、298幅、SHA1 6935b738b9a28c85bf1999a19b9d405e49d173fd與館源鏡像著錄相符；首次實測PDF SHA256 c0fbfd0342f4a940e7275e702e392e73069316f59ac60237167afdc0ec93b89f。artifact16147822686（2783342 bytes）實際下載至容器，Python解壓及逐一重新計算五張定位圖SHA256全部相符：
+
+| 範圍（PDF一基） | 定位圖SHA256 |
+| --- | --- |
+| 269–274 | b2632e0854cb2d32ade971ca4b3402b922b14d8295afefbcd2b7fab3b3e11032 |
+| 275–280 | e2f8493c8567664630944c4dd10ef6b55eff8d73948f208ba5f96bf04bd2b82a |
+| 281–286 | 92b681e845eb0b4621a661d6af63106794e890c62b43005101b05573482b83d3 |
+| 287–292 | 28c2b81c45076e0750ed844db5c37a14263db89204ff90e2d7811b68f7c104cf |
+| 293–298 | b3aad219bd2ac75209f17cf4542d336bcefa2dc014c49b2dc6193bca21ed3c96 |
+
+本輪實際開啟前三張定位圖269、275、281；後兩張僅完整性檢查，未目讀。279右明見夢粱錄卷之十九終題，280左明見夢粱錄卷之二十、錢塘吳自牧著、嫁娶，男家定帖段；281右接女家定帖，候選可辨「年甲月日吉時」附近文字但低分辨率不裁字。283–284迎親段作定點候選。原紙館方水印保留，定位圖不作終校或古字A；PDF實取及兩件藏本分立不等於兩本獨立祖本或成書確年。
+
+新增只讀固定SHA256、49263257 bytes及298幅門檻的高清工作流，僅280、281、283、284四幅（0-based279,280,282,283），最大邊3200像素，48MiB限額，無OCR、無整PDF入庫、臨時artifact3天，contents:read，單路徑觸發。新請求未得執行回執，不宣告高清取證或異文終校。後續以四幅逐字核對26431原頁，確認男女出生字段及報時；不擴大民俗支線。正式1752/349、Matrix222/222、graph819/581、63 OPEN五P0、core CLOSED維持，無新增正式source、傳承邊、風險關閉或runtime變更，TRANSMISSION_IMPACT=NONE。NEXT：領取高清四幅及逐幅hash核對，收束異本比較。
