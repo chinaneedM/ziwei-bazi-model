@@ -1,0 +1,54 @@
+name: research-snu-mingjingge-official-list-r1
+on:
+  push:
+    branches: [agent/fusion-chart-core-r1-20260822]
+    paths:
+      - '.github/workflows/research-snu-mingjingge-official-list-r1.yml'
+permissions:
+  contents: read
+jobs:
+  public-list-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Obtain one publicly indexed catalogue page, not a bulk book
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.error, json, hashlib, pathlib, re, os
+          from html.parser import HTMLParser
+          url = 'https://kyudb.snu.ac.kr/book/list.do?book_cate=SIC0105&mid=GDS'
+          out = pathlib.Path(os.environ['RUNNER_TEMP'])/'snu-list-receipt'
+          out.mkdir()
+          receipt = {'url':url,'scope':'ONE_PUBLIC_CATALOGUE_HTML_NO_LOGIN_NO_IMAGE_DOWNLOAD','max_bytes':1500000}
+          try:
+              req = urllib.request.Request(url, headers={'User-Agent':'Mozilla/5.0 (compatible; Tianwen-public-catalogue-research/1.0)'})
+              with urllib.request.urlopen(req, timeout=18) as response:
+                  raw = response.read(1500001)
+                  receipt.update(http_status=response.status,final_url=response.url,bytes=len(raw),content_type=response.headers.get('Content-Type'),sha256=hashlib.sha256(raw).hexdigest())
+              if len(raw)>1500000:
+                  receipt['status']='SIZE_LIMIT'
+              else:
+                  html=raw.decode('utf-8','replace')
+                  hits=list(re.finditer(r'飛星策天紫微斗數全集|J562b|비성책천자미두수전집',html))
+                  receipt['matching_occurrences']=len(hits)
+                  receipt['status']='PUBLIC_HTML_WITH_TARGET' if hits else 'PUBLIC_HTML_NO_TARGET_OR_DYNAMIC_SHELL'
+                  if hits:
+                      # Limit local context to visible target rows; no navigation,
+                      # authentication, arbitrary identifier guessing or session data.
+                      snippets=[]
+                      for hit in hits[:12]:
+                          snippets.append(html[max(0,hit.start()-2200):min(len(html),hit.end()+2400)])
+                      (out/'target-row-snippets.txt').write_text('\n\n--- TARGET CONTEXT ---\n\n'.join(snippets),encoding='utf-8')
+          except urllib.error.HTTPError as exc:
+              receipt.update(status='HTTP_ACCESS_BOUNDARY',http_status=exc.code,detail=str(exc)[:400])
+          except Exception as exc:
+              receipt.update(status='TRANSPORT_ACCESS_BOUNDARY',detail=str(exc)[:400])
+          (out/'receipt.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print(json.dumps(receipt,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snu-mingjingge-official-list-receipt
+          path: ${{ runner.temp }}/snu-list-receipt/
+          retention-days: 3

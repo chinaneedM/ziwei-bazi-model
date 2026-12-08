@@ -1,0 +1,17 @@
+# 15FF-R11｜奎章閣明經閣本公開原文入口定點取證（TW-OPEN-0006）
+
+2026-12-08 基線 6903e6661f23d10aa2052ee5dbaae49ddadcd86d / tree 0a737060f0ec7e905d945895ac2c6358b9c502b4；精確HEAD 19/20 push Actions success、主CI47985474716仍運行，無相關開放PR。[continuity 47985474714/job147204745832](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47985474714/job/147204745832)實際同HEAD SHARDED bootstrap PASS、ledger 22792e3e38c3756565ca3ef49f898511a3bb9a57/4761166 bytes、父63/63、registry1748/348、6848 bytes R2 view PASS；五非ledger bindings、storage及parts tree同1.1661.0，manifest 8ca135a7ce7ca976852c0aa3d329178620602071、21片、五P0保留。沿用精確CI重建而非本地重組，不宣稱主CI已完。222/222、819/581、63 OPEN五P0、core CLOSED。
+
+## 先去重、後定位
+
+先查根registry既有EXT-SNU-ILSA-MINGJINGGE-ZWDSQJ-DIGITIZATION-DERIVATIVE、EXT-HANYANG-MINGJINGGE-ZIWEI-QUANJI-V4-1870、EXT-AKS-SILLOKWIKI-HANYANG-MINGJINGGE-ZWDSQJ-HOLDING，實讀[原SNU證據JSON](ZIWEI-MINGJINGGE-SNU-PHYSICAL-COPY-PROVENANCE-R1.json)。既有v1明經閣1870牌記與v4 0001–0005目驗，**未得五凶神目標頁**；同館Pduola、Scribd、Shenjige等為同源掃描，不重計。原官方通用list入口GitHub runner34176383486 TLS reset，保留該限制。本次不再訪問CAPTCHA、付費預覽或同源鏡像。
+
+真正具體的定點入口：[首爾大學奎章閣古圖書SIC0105](https://kyudb.snu.ac.kr/book/list.do?book_cate=SIC0105&mid=GDS)實際讀l319–327、356–369，館方列飛星策天紫微斗數全集、書號一簑古523.5-J562b-v.1-6、陳博(宋)著、木版本、1870；[SIC0206](https://kyudb.snu.ac.kr/book/list.do?book_cate=SIC0206&mid=GDS)搜索索引同一書號、原文影像標記。這是既有藏本的第一方定位，不增獨立古本。陳博為館目原錄，不自行改為陳摶或證真撰。實際開啟SIC0105網頁，詳細信息/中國本控件連結在文本層指向通用登錄項，圖像部分顯示Loading，沒有直接可讀目標葉或書件ID；不將該控件當已取得影像。容器直接curl該確切URL域名解析失敗。
+
+## 只讀單頁取證
+
+新增一次性workflow .github/workflows/research-snu-mingjingge-official-list-r1.yml，僅取已實見的固定公開分類URL一次，HTTP timeout18秒、上限1.5MB、job3分鐘，contents:read，不抓全書、不猜ID、不登入、不下載圖像或穿透訪問限制。保存HTTP/傳輸結果及HTML實際字節摘要；若目標書號/題名可見，只輸出最多12段目標行上下文，不保存整個頁面或會話資料。三日artifact，實際回執尚未領取，不能聲稱已獲影像。若公開HTML包含可確認的詳細書目/原文路徑，僅依官方已發出的鏈接續查；若傳輸失敗/動態壳/登錄要求，保留現有原頁未得結論並停止此路徑。
+
+## 考據作用域
+
+TW-OPEN-0006仍OPEN；優先核同治本卷四五凶神上五刻屬昨夜與南陽堂上五刻屬昨夜亥時是否同文，前者即使有前夜分派也不自動等於亥支。既有HPA-ZDATE-006候選、紫微與八字獨立換日、歷法政策及所有五P0保持。此次沒有新原頁、正式來源、譜系邊或算法改動；不以館目年份裁定宋明術式年代。TRANSMISSION_IMPACT=NONE。NEXT：讀精確取源run實際receipt與目標行片段，成功才續定點，不重試已知障礙。
