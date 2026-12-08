@@ -3,6 +3,17 @@ on:
   push:
     branches:
       - agent/fusion-chart-core-r1-20260822
+    paths:
+      - '.github/workflows/verify-tianwen-13ha-seasonal-day14-keys.yml'
+      - '.github/workflows/ci.yml'
+      - 'pyproject.toml'
+      - 'scripts/verify-tianwen-13ha-seasonal-day14-row-keys.py'
+      - 'tests/test_tianwen_13ha*'
+      - 'docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json'
+      - 'docs/research/TIANWEN-13HA-GORYEOSA-DOUBLE-D14-SEASONAL-ROW-KEY-FIREWALL-R1.json'
+      - 'docs/research/TIANWEN-12YZ-GORYEOSA-D14-D20-INTRATABLE-THREE-COLUMN-RECEIVED-ARITHMETIC-R1.json'
+      - 'docs/research/TIANWEN-13FG-NIKH-JUAN52-PHOTO-D5-FIVE-VS-NCL-CIRCLE-BOUNDED-COLLATION-R1.json'
+      - 'docs/research/TIANWEN-13GZ-D14-ORIGINAL-SOURCE-TILE-REPLAY-R1.json'
   workflow_dispatch:
 permissions:
   contents: read
