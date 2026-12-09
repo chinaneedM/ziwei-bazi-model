@@ -105,3 +105,42 @@ class HistoricalEquivalenceScope(unittest.TestCase):
         self.actual[self.query]="b"*40
         with self.assertRaisesRegex(ValueError,"historical equivalence mismatch"):
             MOD["verify_historical_equivalence"](self.actual,expected)
+
+
+class ShardedPayloadBoundary(unittest.TestCase):
+    def setUp(self):
+        self.ledger="logical-ledger"
+        self.repl={self.ledger:b"x", **{f"file-{i}":b"x" for i in range(5)}}
+        self.expected=set(self.repl)
+
+    def check(self, *, sharded=False):
+        MOD["validate_replacement_payload"](
+            self.repl, self.expected, self.ledger, sharded_ledger=sharded)
+
+    def test_exact_legacy_limit(self):
+        self.repl[self.ledger]=b"x"*5000000
+        self.check()
+
+    def test_legacy_rejects_above_limit(self):
+        self.repl[self.ledger]=b"x"*5000001
+        with self.assertRaisesRegex(ValueError,"bounded output"):
+            self.check()
+
+    def test_sharded_accepts_large_logical_projection(self):
+        self.repl[self.ledger]=b"x"*5000001
+        self.check(sharded=True)
+
+    def test_sharded_keeps_other_blob_limits(self):
+        self.repl["file-0"]=b"x"*5000001
+        with self.assertRaisesRegex(ValueError,"bounded output"):
+            self.check(sharded=True)
+
+    def test_sharded_rejects_unexpected_path(self):
+        self.repl["extra"]=b"x"
+        with self.assertRaisesRegex(ValueError,"bounded output scope"):
+            self.check(sharded=True)
+
+    def test_sharded_rejects_missing_path(self):
+        del self.repl["file-0"]
+        with self.assertRaisesRegex(ValueError,"bounded output scope"):
+            self.check(sharded=True)

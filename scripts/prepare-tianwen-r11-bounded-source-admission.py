@@ -92,7 +92,22 @@ def validate_direct_folio(root, sp, item, blob):
     need(isinstance(e.get("limitations"),list) and bool(e["limitations"]), "direct limitations")
 
 
-def prepare(root, sp):
+def validate_replacement_payload(repl, expected, ledger, *, sharded_ledger=False):
+    """The legacy per-blob cap applies to physical outputs, not a sharded projection.
+
+    Only the verified SHARDED preflight lane may exempt its logical ledger.
+    That lane must still split it, verify exact reconstruction, and enforce
+    the existing 256 KiB limit on every physical storage blob.
+    """
+    need(set(repl)==expected and len(repl)==6 and ledger in expected,
+         "bounded output scope")
+    need(all(len(raw)<=5000000
+             for path, raw in repl.items()
+             if not (sharded_ledger and path==ledger)),
+         "bounded output")
+
+
+def prepare(root, sp, *, sharded_ledger=False):
     helper=runpy.run_path(str(root/"scripts/prepare-tianwen-r11-case-risk.py"))
     encode=helper["encode"]
     ctx=runpy.run_path(str(root/"scripts/project-context-r2.py"))
@@ -169,7 +184,10 @@ def prepare(root, sp):
     repl[ctx["VIEW"]]=ctx["encode"](ctx["project"](data,bindings))
     repl[QUERY]=repin_query_request((root/QUERY).read_bytes(),sp["checkpoint"],bindings[paths["manifest"]])
     repl[doc]=(root/doc).read_bytes()+("\n## 正式有限准入\n\n"+focus+"\n").encode()
-    need(set(repl)=={paths["state"],paths["ledger"],paths["manifest"],ctx["VIEW"],QUERY,doc} and len(repl)==6 and all(len(v)<=5000000 for v in repl.values()),"bounded output")
+    validate_replacement_payload(
+        repl, {paths["state"],paths["ledger"],paths["manifest"],ctx["VIEW"],QUERY,doc},
+        paths["ledger"], sharded_ledger=sharded_ledger)
+
     return repl
 
 def candidate_blobs(root, repl):
@@ -213,7 +231,7 @@ def preflight_sharded(root, sp, case="catalogwenshan"):
     original=ctx["read_revision_ledger"](root,head)
     need(ctx["blob_sha"](original)==sp["pins"][ledger], "logical parent pin mismatch")
     ctx["bootstrap_ledger"](root,head)
-    repl=prepare(root,sp)
+    repl=prepare(root,sp,sharded_ledger=True)
     logical=candidate_blobs(root,repl)
     physical={p:raw for p,raw in repl.items() if p!=ledger}
     storage=ctx["prepare_ledger_storage_payload"](repl[ledger])
