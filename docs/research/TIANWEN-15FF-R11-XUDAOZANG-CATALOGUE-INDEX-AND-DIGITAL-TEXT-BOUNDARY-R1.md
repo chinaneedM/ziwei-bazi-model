@@ -91,3 +91,15 @@ HEAD 6b8ec4933d88a1f22bcc329cc5050d7ec9ff167a / tree 52510a3f278ddcb69587231741b
 ### F3. 准入边界与后续
 
 目标目录条目和题记的直接阅图合为一个书目证据单元；四库电子目录截止范围为另一独立对照单元。保持紫微与四柱独立、核心CLOSED；本节不改变1807计数、63 OPEN、五P0、权威图谱与矩阵。新HEAD的CI和全库字面查重须实测；候选分支保存不等于正式史料准入。
+
+## G. 2026-12-09｜英五原影字节固定与数字同源实证
+
+正式HEAD c20d9f6ee747e7c579fdb042b737ab973827f446 / tree c5bd70eb728bfe6f9a5ace0506b83ab19570b0ae：精确continuity run48251163742 成功，SHARDED 4974963 bytes、logical blob 296fe9059fe0758167e1f65a858e5635e5d4acb6，63旧issue全保留，六绑定核验相符；1807来源/361片，222/222，819/581，63 OPEN五P0，core CLOSED。post-admission query 362文件1807条，命中卷三既登及新卷四五分片两个文件，预期准入条目3个章节ID均命中。主CI末次观察尚在Full unittest，勿冒称全绿。
+
+本地DNS仍不能解析upload.wikimedia.org，web直开PDF和Commons入口失败；改用隔离候选分支、contents:read、固定公开URL、64MiB硬限、PyMuPDF 1.26.7、仅渲染页1/11/12/13，无OCR及整本PDF留存，取源[run48252335836/job148125544822](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48252335836/job/148125544822) success。artifact16259027938 (39491613 bytes) 实际下载，容器重算ZIP SHA256 e64e3c5e9ee8af768df83a564f454ffb1234649b5ab4f8fe21489193ce3473ae 与官方一致；八PNG长度及SHA256逐项8/8一致。两PDF SHA256由runner取得，分别2577930 bytes / 9bfbf404e5a8d25c6740ddd2c370ade01511faf7af172de1d343e55676558ad9 与2499823 bytes / 7bbd5fd8c83bd17a6b6e165b900e820ffe61a66b4ac9ffacf14c0b0908c386aa；本地未独立重取PDF原字节，不混称本地PDF hash核验。完整取源回执及独立比较见[证据JSON](TIANWEN-15FF-R11-XUDAOZANG-YING5-ORIGINAL-CATALOGUE-EVIDENCE-R1.json)。
+
+实测四对RGB渲染图尺寸相同，ImageChops.difference 非零差异全部局限于中央水印矩形（各页边界详证据JSON），矩形外逐像素完全相等。故不是两独立古本；仅判断4/14幅同源，不声称整PDF字节相同或确定数字派生方向。实际目读国图封面英五、卷五；两版本第11/12幅均确认前述书名徽字、驅字號三卷及1607刊梓题记，另见「靈佑宮供奉」。不把供奉记等同于藏书机构或版本来历。此次是真实图像固定及数字同源验证，已核原字不重复计算为新发现；尚无独立早期术式原页。保留原先两份受读差异与F1–F3记录。
+
+另实读[白雲深處人家海外站目錄書籤](https://homeinmists.ilotus.org/道藏匯編/正統道藏/正統道藏-明正統十年內府刊本-目錄書籤/) l1638–1655：分卷「續道藏.02」标万历三十五年，紫微斗數三卷定位3922，前吕祖志3644、后老子翼4175；网站总标题正统十年不等于该分卷年代。仅现代书签坐标，未访问其合编灰度胶片字节，不作另一古本或三条独立日期证据。复用既有目录研究，目标Kalinowski p105仍未取到，不做新结论。
+
+工作范围：原影字节固定与同源像素差分、封面及刊梓复核作为一组新增证据质量升级，现代书签作用域作为辅助；不将八张图、八次哈希、两个URL或复核步骤分别计为研究单元。下一步在候选合并后领1807条全库查重，限定目录影像证据的正式准入；当前正式来源数不变。不保留活动取源workflow，历史commit可回放；原PDF与大体积PNG不入Git。TRANSMISSION_IMPACT=NONE。
