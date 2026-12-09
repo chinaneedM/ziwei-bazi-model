@@ -27,3 +27,7 @@
 ## 6. 结算及下一步
 
 候选实质工作单元4：跋的日主归因及三元范围、雜氣锚点重放、韩两本校勘候选、民国影印OCR反证。辅助检索、上轮回执、已见序首和旧四家注隐显不计。未取得独立早期紫微术式新见证；仍需优先核1581原刻目标叶或其他独立明前机械证据，不将子平增量冒称双线完成。新24词全登记库查询与本记录同提交，待精确CI后复核，候选不等于正式准入。新增正式史料0、传承边0、未决关闭0，权威状态与核心算法不动；transmission_impact=NONE。实际执行耗时未知，不以耗时或零命中推质量。未达常规15项，不拆重复项目凑数。
+
+## 7. 精确全库查重回执（2026-12-09续接）
+
+HEAD c5e80340d730c0110f9d11de100f8bbfe1524dab，continuity run48311503363/job148329576005，request blob e0a5182dae010f15d92e0747454a93be37a96b12，manifest dcd3f6565510c3b265507d2b30ad046eaeedd10d，checkpoint TW-CHECKPOINT-15FF-R11-JINGJI-KINSHIP-ADMISSION-20261209，query 15ff-r11-ziping-yuanyuan-postface-xiji-20261209；PASS，363文件/1815记录，5命中文件，未截断。逐词非零：200000198572=1，99036=1，15jh007754=1，9900014379=2，121839=1，411999013121=1；其余请求词0，仅字面范围。已读命中：EXT-TIANWEN-14G-DCOLLECTION-KIM-2019-NLK-ZIPING-FIG10，EXT-TIANWEN-15FF-R11-NLC416-99036-YUANHAI-COMPOSITE，EXT-TIANWEN-15FF-R11-LUOLUZI-NGJ121839-V1与EXT-TIANWEN-15FF-R11-LUOLUZI-NLC-411999013121-LOCATOR；9900014379命中根及渊海日主分片，保留既有对象，不另准入。民国p72/印54是既有99036物件的增量定位，不增物件/古本票。零字面命中不等于独立来源。语义状态不变。
