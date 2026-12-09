@@ -29,3 +29,7 @@ https://www11.ihp.sinica.edu.tw/storage/w2_file/3202UEkMChs.pdf#page=1 ，原刊
 ## 6. 结算与准入边界
 
 实际学术史实质工作：赵文期刊稿约/论证边界；何氏1996复算与不一致反例；1993书目冲突；聂翟摘要及所引底本定位；太乙安命/宫序/限法依赖关系对比。五组，其中四组形成来源候选，两条部分受读、两条书目摘要；太乙部分需新查重和原图；不能将重复检索、提交、CI计工作。前轮两种安命固定重标反证仍有效于所选候选，未重算或另计。无新增独立古代原页、图谱边或算法更改，五P0及全部未决保留。当前仅只读预检，不增正式计数；学术原创性待核，研究课题与发表资格独立判断，不正式写稿/投稿/实验。后续先验收本批再领新请求，回到独立早期紫微与宋元日干术式；实际有效耗时未知。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four bounded modern scholarly records (Zhao 2021, Ho 1996, Ho 1993 bibliography, Nie/Zhai 2010 abstract). 1821 sources/364 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve citations, historical-calculation method and competing transmission hypothesis without ancient glyph, lineage, priority, prediction or algorithm adjudication. Taiyi Rendaofa v698 operational comparison remains a separate received candidate pending registry lookup; continue independent early Ziwei and Song-Yuan evidence.
