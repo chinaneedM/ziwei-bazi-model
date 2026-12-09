@@ -175,3 +175,7 @@ Wikisource现代转录；https://zh.wikisource.org/wiki/乾元秘旨。
 
 ## 4. 结算与门禁
 本批五条限定来源候选（3书目/摘要、2受读），并有一组实际历法算术复核。无新增独立古本、宋元日干直接算法或早期紫微安星原叶。正式入库须经只读预检、实际产物哈希和树校验后原子发布；未完成不提前计数。例行恢复、查重、复核旧材料不算独立研究单元。实际耗时未知；本轮为积压候选清理及新增局部复算，不宣称达到5–10独立历史研究单元。优先解决累积候选准入，再选择独立早期紫微和宋元日干直接证据，停止扩大晚清外围。所有未决保持，transmission_impact=NONE，无正式写作/预测/付费。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five bounded records for Joseon exceptional recruitment clause, Kim 2012/2026 abstracts, Qianyuan NCL06601 catalogue and received blade/Santai/timekeeping text; 1830 sources/366 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse 1555, 1865 initial-exam, 2014 and AKS prior records; preserve 100/96 ke and conditional precession arithmetic without ancient glyph, lineage, historical time mapping, predictive or runtime adjudication. Resume early independent Ziwei and Song-Yuan day-stem evidence.
