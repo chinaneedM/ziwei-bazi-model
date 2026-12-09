@@ -111,3 +111,7 @@ E. 第二批名录2009-05-22实际截图零基325，印323，05761–05763，同
 实际打开 https://sndmp.com/library/quanshu/scan l5–33，新阅读器提供南阳堂子060-0001同一物件266幅、2000px替身、6300px原图及两册IIIF。实际点击上册manifest https://www.digital.archives.go.jp/api/iiif/4468520/manifest.json 返回JSON，首幅6300px链接 https://www.digital.archives.go.jp/api/content/item/da12/C102812178400/iiif/M2019050811103249305_0001.jp2/full/max/0/native.jpg 直开失败，未取得字节或目标叶。此为新的导航路线候选，非独立版、非新证据等级。东洋文库旧馆目检索结果显示《新刊希夷陳先生紫微斗數全集》写本；直开转维护页 https://www.toyo-bunko.org/maintenance.html ，馆方指出新汉籍数据库 https://kanseki.toyobunko-lab.jp/ 和 https://opac.tbopac.com/ 可用，新数据库公告2026-10-08开放；本工具直接打开主页失败，不能声称目标馆目已取得。后续优先针对东洋文库益轩本/写本身份的新馆目查询，不以同本南阳堂重复替代。
 ## 5. 本轮结算
 已完成书目反证及撤回过度修复候选；两篇独立现代摘要、吴莱元末和1522目录两组形成五条候选（前轮候选复审不重复计数），正式准入待只读preflight和发布；三组旧证据去重、两个早期紫微导航路线受阻，不作新古籍见证或正式新增。保留全部P0及历史记录。主动纠偏：停止无价值根修复、复用既有G892直接原页与查重、以实际名录截图和KCI页面充实候选；不为凑数继续外围。正式预检使用既有受控只读R11准备器，仅本次配置与固定case，不触及运行时或正式权威。实际有效耗时未知。transmission_impact=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five bounded records, two Korean academic abstracts (2014 Siyu and 2012 eclipse supplements), three Wu Lai official catalogue pages (one late-Yuan and seven 1522 holding entries). 1835 sources/367 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Withdraw overbroad deletion of two legitimate secondary citation links; preserve root 1998 official record and limits. No ancient glyph, independent technical witness, direct lineage, predictive validation or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
