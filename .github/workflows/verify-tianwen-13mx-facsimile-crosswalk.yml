@@ -1,4 +1,6 @@
 name: verify-tianwen-13mx-facsimile-crosswalk
+# Common state/ledger changes remain covered by main full unittest and continuity gates.
+# Direct evidence, script, test, self-change and manual triggers remain (2026-12-09).
 on:
   push:
     branches: [agent/fusion-chart-core-r1-20260822]
@@ -7,11 +9,8 @@ on:
       - docs/research/TIANWEN-13MX-2019-DATONG-FACSIMILE-CROSSWALK-R1.md
       - scripts/verify-tianwen-13mx-facsimile-crosswalk.py
       - tests/test_tianwen_13mx_facsimile_crosswalk.py
-      - docs/PROJECT-CURRENT-STATE-R1.json
-      - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - '.github/workflows/verify-tianwen-13mx-facsimile-crosswalk.yml'
+      - .github/workflows/verify-tianwen-13mx-facsimile-crosswalk.yml
   workflow_dispatch:
 permissions: {contents: read}
 jobs:

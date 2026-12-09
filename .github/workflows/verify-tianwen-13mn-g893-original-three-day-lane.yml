@@ -1,4 +1,6 @@
 name: verify-tianwen-13mn-g893-original-three-day-lane
+# Common state/ledger changes remain covered by main full unittest and continuity gates.
+# Direct evidence, script, test, self-change and manual triggers remain (2026-12-09).
 on:
   push:
     branches: [agent/fusion-chart-core-r1-20260822]
@@ -7,10 +9,6 @@ on:
       - tests/test_tianwen_13mn_g893_original_three_day_lane.py
       - docs/research/TIANWEN-13MN-G893-D15-D17-DIRECT-ORIGINAL-NUMERIC-LANE-R1.json
       - docs/research/TIANWEN-13MN-G893-D15-D17-DIRECT-ORIGINAL-NUMERIC-LANE-R1.md
-      - docs/PROJECT-CURRENT-STATE-R1.json
-      - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - .github/workflows/verify-tianwen-13mn-g893-original-three-day-lane.yml
   workflow_dispatch:
 permissions: {contents: read}

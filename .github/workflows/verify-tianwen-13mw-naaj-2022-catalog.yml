@@ -1,4 +1,6 @@
 name: verify-tianwen-13mw-naaj-2022-catalog
+# Common state/ledger changes remain covered by main full unittest and continuity gates.
+# Direct evidence, script, test, self-change and manual triggers remain (2026-12-09).
 on:
   push:
     branches: [agent/fusion-chart-core-r1-20260822]
@@ -7,10 +9,6 @@ on:
       - docs/research/TIANWEN-13MW-NAJ-2022-FACSIMILE-CATALOG-SCOPE-R1.md
       - scripts/verify-tianwen-13mw-naaj-catalog.py
       - tests/test_tianwen_13mw_naaj_catalog.py
-      - docs/PROJECT-CURRENT-STATE-R1.json
-      - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - .github/workflows/verify-tianwen-13mw-naaj-2022-catalog.yml
   workflow_dispatch:
 permissions: {contents: read}

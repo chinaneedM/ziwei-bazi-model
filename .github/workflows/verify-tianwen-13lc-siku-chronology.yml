@@ -1,15 +1,17 @@
 name: verify-tianwen-13lc-siku-chronology
+# Common state/ledger changes remain covered by main full unittest and continuity gates.
+# Keep direct evidence, script, test, self-change and manual triggers (2026-12-09).
 on:
   push:
     branches: [agent/fusion-chart-core-r1-20260822]
     paths:
-      - docs/PROJECT-CURRENT-STATE-R1.json
-      - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - docs/research/TIANWEN-13LC-*
       - scripts/verify-tianwen-13lc-siku-chronology.py
       - tests/test_tianwen_13lc_siku_chronology.py
+      - docs/research/TIANWEN-13LB-*
+      - docs/research/TIANWEN-13KY-*
+      - scripts/verify-tianwen-13lb-cadal-siku-native.py
+      - tests/test_tianwen_13lb_cadal_siku_native.py
       - .github/workflows/verify-tianwen-13lc-siku-chronology.yml
   workflow_dispatch:
 permissions: {contents: read}
