@@ -33,3 +33,51 @@
 
 ## 6. 保存与计数
 本轮实质研究候选分五项：化气财与本干财对照、四时与真鬼参照分层、720组合原表反例、两条四柱复算、外部任官纪年控制；不计恢复、重复检索、工具调用、写入次数为研究单元。仅候选文档及现有R2查重请求（含上一杨慎候选词），待实际全库回执和证据独立性核查。没有新正式来源、传承边、古字权威、运行时、风险关闭、预测或终验变更。TRANSMISSION_IMPACT=NONE。继续独立宋元日干机制或早期紫微原叶，停止重复探测同一PDF。
+
+## 7. 精确HEAD全库字面查询回执（2026-12-09）
+
+[continuity run48241317532/job148088809031](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48241317532/job/148088809031)，HEAD `9e602383d97b39d16ec1c4c6fde73c863fcfe7d8`，tree `b7a9e43221e900a8baeb797ae1ea6079fea1df59`。实际日志中如下回执，24词、361文件、1804记录，无字面命中、无截断；旧对象及同本异名仍需语义核对。该查询包含杨慎候选，未构成正式准入，未增加任何古籍见证。
+
+```json
+{
+  "query_id": "15ff-r11-jingji-v4-direction-transformed-wealth-yangshen-20261209",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-BEIDOU-JAPAN-ADMISSION-20261209",
+  "request_blob_sha": "3d5529c55bffd78c96bb8cd5dded1753a27d9037",
+  "registry_manifest_blob_sha": "4e851877145e43aa5e12686765e380c7b479c0ff",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 361,
+  "records": 1804,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "13382617": 0,
+    "13916775": 0,
+    "71023628": 0,
+    "天元喜納音為財": 0,
+    "天元喜纳音为财": 0,
+    "轉角進化": 0,
+    "转角进化": 0,
+    "轉正進化": 0,
+    "轉角退化": 0,
+    "转角退化": 0,
+    "董德元": 0,
+    "1l9qoa6uelkc3": 0,
+    "1l9qoa6uelwz7": 0,
+    "1lnvyv1jjj20w": 0,
+    "戊戌癸亥": 0,
+    "辛酉丙申": 0,
+    "五行真旺": 0,
+    "春秋例": 0,
+    "楊慎": 0,
+    "杨慎": 0,
+    "NA13338": 0,
+    "1m48l2grpmsrf": 0,
+    "NGJ89241199900964022833": 0,
+    "1lnz6x7plj38i": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+
+该HEAD 19项push Actions均success。保留此前候选，不据CI或字面零命中自动判定文献独立。下一请求合并已保存卷四至五替代专题与卷三鬼合差分，保持最多24词。
