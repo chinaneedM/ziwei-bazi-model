@@ -6817,6 +6817,129 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "wulaikoreacitations": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "071b1ca0acaf66040a3bbf39b0ca6371868cb68f",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "f58b7408e519eb857c33460e7a159c7ba9423b1f",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "2fc19f3a210a530d403c83783a213c79539a1b9e",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-WULAI-CATALOG-AND-KOREAN-STUDIES-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "9308751851879111fc12d223efef99841a0b408b",
+      "doc": "docs/research/TIANWEN-15FF-R11-WULAI-CATALOG-AND-KOREAN-CITATION-REASSESSMENT-R1.md",
+      "doc_sha": "92eae6f5f66e95865f40b96622eae7a55fdd6842",
+      "query_sha": "49378758a6a493d1b0c8bd753d31bee8452e41e6",
+      "receipt": {
+        "query_id": "15ff-r11-lee-erratum-preflight-and-wulai-catalog-20261209",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-JOSEON-QIANYUAN-FIVE-ADMISSION-20261209",
+        "request_blob_sha": "49378758a6a493d1b0c8bd753d31bee8452e41e6",
+        "registry_manifest_blob_sha": "2fc19f3a210a530d403c83783a213c79539a1b9e",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 367,
+        "records": 1830,
+        "matching_files": 7,
+        "per_term_matching_files": {
+          "3078148": 0,
+          "3292048": 0,
+          "ART001942876": 1,
+          "ART001656319": 0,
+          "NODE09072416": 0,
+          "bea836e445ff951f47de9c1710b0298d": 1,
+          "87b40b61164b8c11dd28d11c2d09e4e4": 0,
+          "abb8fa2789fce632c85d2949c297615a": 0,
+          "GK00892_00": 2,
+          "奎貴892": 1,
+          "奎20981": 1,
+          "P020210226596285772201": 0,
+          "U020141217513656781431": 0,
+          "P020240123412781272352": 1,
+          "王氏範圍要訣後序": 1,
+          "王氏范围要诀后序": 0,
+          "1l9o0xtyystuz": 0,
+          "10.29933/SHSS.201105.0005": 1,
+          "shixingji.club/library/ziweidoushujielan": 1,
+          "changxianyi.com/guji/ziwei/": 0,
+          "사여(四餘)의 중국 전래와 동서 천문학의 교류": 0,
+          "조선 초 간행의 교식가령": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "ART001942876",
+              "bea836e445ff951f47de9c1710b0298d",
+              "奎20981"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-13TY-GK00892-FIRSTPARTY-CATALOG-SOURCE-SHARD-R1.json",
+            "blob_sha": "144a142d82f7deec6d9c45c1fb4ff6afcd7f84d0",
+            "terms": [
+              "GK00892_00",
+              "奎貴892"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-13UC-G892-DIRECT-ORIGINAL-SOURCE-SHARD-R1.json",
+            "blob_sha": "5c4ffe1208ab932d653994ddc8f35be5bf5569c6",
+            "terms": [
+              "GK00892_00"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-ZIPING-YISHU-SOURCE-SHARD-R1.json",
+            "blob_sha": "1e8a856ebcc25e95c8c0e4b6c6088ca2bf877881",
+            "terms": [
+              "P020240123412781272352"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SONGYUAN-KOREAN-SOURCE-SHARD-R1.json",
+            "blob_sha": "6c2d58323c461836ca405b14b574d6783a2bfb3a",
+            "terms": [
+              "王氏範圍要訣後序"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-MODERN-ZIPING-CHRONOLOGY-SOURCE-SHARD-R1.json",
+            "blob_sha": "c1e518b3d334816050911a184102a94542409e8a",
+            "terms": [
+              "10.29933/SHSS.201105.0005"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-ORIGIN-HISTORIOGRAPHY-AND-JIELAN-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "6d8a11907b49c25b925957820e68c9d1380b3fd1",
+            "terms": [
+              "shixingji.club/library/ziweidoushujielan"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1679.0",
+      "old_manifest_version": "1.346.0",
+      "old_sources": 1830,
+      "old_shards": 366,
+      "open_issues": 63,
+      "version": "1.1680.0",
+      "manifest_version": "1.347.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-WULAI-KOREAN-CITATION-ADMISSION-20261209",
+      "date": "2026-12-09",
+      "focus": "13CU CURRENT ACTION 15FF-R11: five bounded records, two Korean academic abstracts (2014 Siyu and 2012 eclipse supplements), three Wu Lai official catalogue pages (one late-Yuan and seven 1522 holding entries). 1835 sources/367 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Withdraw overbroad deletion of two legitimate secondary citation links; preserve root 1998 official record and limits. No ancient glyph, independent technical witness, direct lineage, predictive validation or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_wulai_korean_citations",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
