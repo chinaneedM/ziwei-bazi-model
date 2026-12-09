@@ -7013,6 +7013,99 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "ligangfields": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "d2a37d90928390c5f5a68638cedecbcb44f02e04",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "a73c36ed23c2f18624bf7749fc11a2d44a918d05",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9feb006964a3744bc06aba05fe1590a6e67f391f",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-LIGANG-NATAL-FIELDS-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "98b56a7fee320443b069d9ef1f0c0f17b53e6f00",
+      "doc": "docs/research/TIANWEN-15FF-R11-LIGANG-NATAL-FIELDS-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "d2b84aa20fbf0fe45617a61bff817ebbb0bf7c70",
+      "query_sha": "d488a75aa6c283d9466779db361797ef4a12ca64",
+      "receipt": {
+        "query_id": "15ff-r11-li-gang-edition-scope-20261210",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-WU-WEI-BIRTH-FIELDS-ADMISSION-20261210",
+        "request_blob_sha": "d488a75aa6c283d9466779db361797ef4a12ca64",
+        "registry_manifest_blob_sha": "9feb006964a3744bc06aba05fe1590a6e67f391f",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 369,
+        "records": 1841,
+        "matching_files": 3,
+        "per_term_matching_files": {
+          "10377": 1,
+          "77975": 0,
+          "106559": 0,
+          "112999": 0,
+          "415201": 0,
+          "681054": 0,
+          "914736": 0,
+          "1230404": 0,
+          "日者賦": 0,
+          "日者赋": 0,
+          "梁溪集": 0,
+          "梁谿集": 0,
+          "梁溪先生文集": 0,
+          "梁谿先生文集": 0,
+          "01126": 0,
+          "P020141217510201045887": 1,
+          "苗潤博": 0,
+          "苗润博": 0,
+          "李綱《梁溪集》版本源流再探": 0,
+          "411999008472": 0,
+          "儒藏": 1,
+          "DF244468F967B37F": 0,
+          "00368-80": 0,
+          "李子既抵沙陽": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "10377"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-13WX-TAIZHOU-NCL-YUANSHI-CATALOG-SOURCE-SHARD-R1.json",
+            "blob_sha": "9d44e457df7c2d52f02ba0d5802a73d3585bd918",
+            "terms": [
+              "P020141217510201045887"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SONG-ASTROLOGY-TRANSMISSION-SOURCE-SHARD-R1.json",
+            "blob_sha": "10756a3a867f51876591c74fe93f06cc9cafbe34",
+            "terms": [
+              "儒藏"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1681.0",
+      "old_manifest_version": "1.348.0",
+      "old_sources": 1841,
+      "old_shards": 368,
+      "open_issues": 63,
+      "version": "1.1682.0",
+      "manifest_version": "1.349.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-LIGANG-NATAL-FIELDS-ADMISSION-20261210",
+      "date": "2026-12-10",
+      "focus": "13CU CURRENT ACTION 15FF-R11: four scoped Li Gang received-text and edition records; 1845 sources/369 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Song residual 37/38 and vol152 discrepancy, no vol1 original glyph, independent ancient witness, day-stem algorithm, direct lineage or prediction change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_ligang_natal_fields",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
