@@ -1,0 +1,70 @@
+name: research-tianwen-xudaozang-ying5-catalogue-folio-r1
+on:
+  push:
+    branches: [agent/tianwen-xudaozang-catalogue-folio-20261209]
+    paths:
+      - '.github/workflows/research-tianwen-xudaozang-ying5-catalogue-folio-r1.yml'
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Acquire fixed public catalogue scans and render selected pages
+        run: |
+          set -euo pipefail
+          python -m pip install --quiet pymupdf==1.26.7
+          python - <<'PY'
+          import hashlib, json, urllib.request, urllib.error
+          from pathlib import Path
+          import fitz
+          out=Path("probe")
+          out.mkdir()
+          sources=[
+              ("nlc10642","https://upload.wikimedia.org/wikipedia/commons/5/54/NLC892-411999005947-10642_%E9%81%93%E8%97%8F_%E7%AC%AC4568%E5%86%8A.pdf"),
+              ("rearranged","https://upload.wikimedia.org/wikipedia/commons/7/79/%E6%AD%A3%E7%B5%B1%E9%81%93%E8%97%8F.00-07.%E7%9B%AE%E9%8C%84.%E8%8B%B1%E4%BA%94.%E7%BA%8C%E9%81%93%E8%97%8F%E7%B6%93%E7%9B%AE%E9%8C%B2%E5%8D%B7%E4%BA%94.%E6%98%8E%E6%AD%A3%E7%B5%B1%E5%8D%81%E5%B9%B4%E5%85%A7%E5%BA%9C%E5%88%8A%E6%9C%AC.pdf")
+          ]
+          receipt={"schema":"TIANWEN-XUDAOZANG-YING5-CATALOGUE-FOLIO-R1","pdf_retained":False,"visual_adjudication":False,"ocr":False,"sources":[]}
+          for tag,url in sources:
+              item={"id":tag,"url":url,"pages":[]}
+              receipt["sources"].append(item)
+              try:
+                  req=urllib.request.Request(url,headers={"User-Agent":"Tianwen provenance research/1.0 (public historical catalogue comparison)"})
+                  with urllib.request.urlopen(req,timeout=70) as response:
+                      item.update(http_status=response.status,final_url=response.geturl(),content_type=response.headers.get("Content-Type"))
+                      data=response.read(64*1024*1024+1)
+                  item.update(pdf_bytes=len(data),pdf_sha256=hashlib.sha256(data).hexdigest())
+                  if len(data)>64*1024*1024:
+                      item["result"]="SIZE_LIMIT"
+                      continue
+                  with fitz.open(stream=data,filetype="pdf") as pdf:
+                      item["pdf_pages"]=pdf.page_count
+                      if pdf.page_count!=14:
+                          item["result"]="PAGE_COUNT_MISMATCH"
+                          continue
+                      for i in (0,10,11,12):
+                          page=pdf[i]
+                          scale=min(4,3200/max(page.rect.width,page.rect.height))
+                          pix=page.get_pixmap(matrix=fitz.Matrix(scale,scale),alpha=False)
+                          name=f"{tag}-page-{i+1:03}.png"
+                          png=pix.tobytes("png")
+                          (out/name).write_bytes(png)
+                          item["pages"].append({"pdf_page":i+1,"file":name,"width":pix.width,"height":pix.height,"bytes":len(png),"sha256":hashlib.sha256(png).hexdigest()})
+                      item["result"]="PAGES_RENDERED_NOT_REVIEWED"
+              except urllib.error.HTTPError as e:
+                  item.update(result="HTTP_BOUNDARY",http_status=e.code)
+              except Exception as e:
+                  item.update(result="ACQUISITION_OR_RENDER_BOUNDARY",error=type(e).__name__+": "+str(e)[:300])
+              finally:
+                  if "data" in locals():
+                      del data
+          (out/"receipt.json").write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(json.dumps(receipt,ensure_ascii=False,separators=(",",":")))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tianwen-xudaozang-ying5-catalogue-target-pages
+          path: probe/
+          retention-days: 3
+          if-no-files-found: error
