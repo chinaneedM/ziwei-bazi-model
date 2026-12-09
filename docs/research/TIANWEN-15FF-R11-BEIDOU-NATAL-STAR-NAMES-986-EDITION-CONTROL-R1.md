@@ -165,3 +165,7 @@ DILA https://authority.dila.edu.tw/catalog/search.php?code=CA0000283 l24–51 �
 - CiNii https://ci.nii.ac.jp/ncid/BB06569590?l=ja l118–181：京都大学Q||59 196082BI，合订书目1673、丛书字段享和12、版心题、10行20字、内匡郭及藏印皆实际可核。未见目标版刻原页，不认证单经确切印年或与DILA底本同一。
 
 候选分片仍六项：4 RECEIVED_TEXT_VERIFIED +2 BIBLIOGRAPHIC_METADATA_ONLY。仅修改未准入候选notes以绑定本轮新增边界，原版本在Git保留。没有提高原字权限、没有新增已证明图谱边。准入案例beidoujapan复用现有R11只读prepare入口和现行分片物理验证，不改prepare算法/权限、不增加任意写入器。预检目标1.1673.0、1804/360、63 OPEN五P0、222/222、819/581、CLOSED。目标不是实际状态，待受控预检与正式远端事务后再确认。高复杂度候选验收复核6条，新增独立实质差异为指尾方异常、T2536补抄及引用依赖、隐二星异名三项；不把这三项与同一六条来源复核叠加计数。正式准入仍0；主CI未完成时仅可准备只读候选。后续按实际preflight回执、固定SHA及适用门禁推进正式准入，继续宋元日干及独立早期紫微，不以本专题替代八字。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six scoped Japanese ritual and edition records (four SAT received-text loci, two institutional catalogues); 1804 sources/360 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Explicit natal year-branch mapping, separate annual nine-luminary and monthly pointer coordinates, preserve eighth-month endpoint variant, internal quotation dependence, recopy note and two-star terminology; no ancient glyph, independent ancient copy, direct lineage, predictive validation or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
