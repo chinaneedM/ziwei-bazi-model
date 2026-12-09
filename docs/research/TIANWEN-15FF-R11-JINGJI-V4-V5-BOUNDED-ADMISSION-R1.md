@@ -70,3 +70,7 @@ HEAD `ba38a27446e6a0a4c59df33e7c2604bbafb52831`，tree `8f36982f6a237820d050a418
 ## 4. 后续及门禁
 
 本组将三个章节记录送既有只读预检（非正式准入）；预检通过、实际payload逐blob核验、父HEAD必要检查通过后才能原子发布。新术式差分两项，候选来源记录三项（来源数与工作单元分开）。候选余项：续道藏目录及数字归属、杨慎格局批评、卷四方向控制均未正式准入；不遗失先前回执。常规目标15未达到；本轮优先清理候选积压，不重复同书检索凑数。后续应回独立早期紫微实际术式与宋元独立日干证据；五P0与63 OPEN全部保留，原叶未得，不终验，不修改算法。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three scoped Jingji v4/v5 received-section records; reuse 06857/2621 physical holdings and existing v3 source. 1807 sources/361 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve context-dependent substitution, food and officer reference, glyph ambiguity and ghost-combination distinction; no independent ancient copy, original glyph authority, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.
