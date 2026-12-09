@@ -14,3 +14,7 @@
 ## 预检边界
 只读既有R11 sharded preflight case wuweibirthfields，沿用原prepare、风险/连续性/父比较、artifact路径规则；候选六条均physical_glyph_authority=false。预检不等于发布。前一检查点主CI未完成，正式发布必须先核实适用门禁、实际预检artifact及blob树。不变六权威、五P0、63 OPEN、Matrix222/222、graph819/581、core CLOSED。无直接传承、前唐日主、独立原叶或预测裁决，TRANSMISSION_IMPACT=NONE。
 本轮实质：六条候选成组准入准备（1）；史书依赖反证（1）；现代紫微学术史原刊页复审（待查重、1候选）；原图和现行实现重复检查不计；CI例行领取不计；12WB/12WK未完成不计。有效3组低于高复杂5–10，纠偏为将重复取源退出计数、把上一轮真实候选转向只读预检而非扩大外围检索。实际有效耗时未知。NEXT先领只读预检、独立复验artifact；其余宋代候选、早期紫微独立原叶、宋元日干实际操作继续，不重复同图同源。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six bounded records, three Wu Zhenfang union catalogue holdings and three received text loci for Wei Ning and Zhao Yi. 1841 sources/368 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve birth-month versus birth-day citation variation and possible BeiQiShu abridgment/recopy; no independent ancient witness, original glyph, chronology of day-master, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
