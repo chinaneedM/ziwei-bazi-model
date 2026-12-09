@@ -1,0 +1,46 @@
+{
+  "schema": "TIANWEN-XUDAOZANG-YING5-TITLE-FOLIO-EVIDENCE-R1",
+  "status": "CANDIDATE_NOT_ADMITTED",
+  "date": "2026-12-09",
+  "research_doc": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-CATALOGUE-INDEX-AND-DIGITAL-TEXT-BOUNDARY-R1.md",
+  "witness": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/NLC892-411999005947-10642_%E9%81%93%E8%97%8F_%E7%AC%AC4568%E5%86%8A.pdf",
+    "source_sha256": "9bfbf404e5a8d25c6740ddd2c370ade01511faf7af172de1d343e55676558ad9",
+    "pdf_bytes": 2577930,
+    "pdf_pages": 14,
+    "catalog_object_locator": "NLC892-411999005947-10642 / 4568 / 英五 / 册标02607",
+    "edition_impression_date_bound": false,
+    "physical_copy_catalog_identity_bound": false,
+    "manually_collated_pages": [
+      {
+        "page": 11,
+        "sha256": "95790f9b445404641c5e92a91c779261bd4568d0f5acf3ba54df24451eb73a76",
+        "width": 2202,
+        "height": 3200,
+        "scope": "target catalogue lines and adjacent titles",
+        "transcription": "驅字號計三卷；紫徽斗數",
+        "punctuation_supplied": true
+      }
+    ]
+  },
+  "acquisition": {
+    "run_id": 48252335836,
+    "job_id": 148125544822,
+    "artifact_id": 16259027938,
+    "source_hash_verified_in_receipt": true,
+    "rendered_page_hashes_recomputed_on_download": true,
+    "ocr": false,
+    "pdf_retained": false
+  },
+  "registry_preflight": {
+    "status": "PENDING_EXACT_CURRENT_REGISTRY_QUERY",
+    "previous_manifest_receipt_ref": "docs/research/TIANWEN-15FF-R11-JINGJI-V24-V26-V28-V29-V30-RELATIVE-ANCHOR-CANDIDATE-R1.md §1; 1807 records only"
+  },
+  "limitations": [
+    "This is a scoped derivative of prior visual review, not new image acquisition. Prior full evidence: docs/research/TIANWEN-15FF-R11-XUDAOZANG-YING5-ORIGINAL-CATALOGUE-EVIDENCE-R1.json blob 552a7129e2e5b6ab7b698d54614cc5bbf1a3612a.",
+    "Only p11 is selected for direct glyph authority; p12 1607 colophon is context in the existing evidence record, not another formally admitted glyph folio in this candidate.",
+    "The 1607 colophon is not a certified impression date, composition date, or proof of inclusion in 1445; no Chen Tuan authorship or mature fourteen-star rule adjudication.",
+    "Four sampled corresponding pages show watermark-only differences; no additional independent physical witness.",
+    "No registry receipt for current 1815 records yet; cannot pass direct admission before real query replay. No chart, graph or risk changes."
+  ]
+}
