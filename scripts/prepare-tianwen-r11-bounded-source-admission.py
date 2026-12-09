@@ -92,7 +92,20 @@ def validate_direct_folio(root, sp, item, blob):
     need(isinstance(e.get("limitations"),list) and bool(e["limitations"]), "direct limitations")
 
 
-def prepare(root, sp):
+def validate_prepared_output(repl, required, ledger, *, sharded=False):
+    """Apply single-object transport budget only to actual single-blob outputs.
+
+    The verified sharded preflight immediately splits and validates the logical
+    ledger using prepare_ledger_storage_payload; never relax other objects or
+    legacy/historical replay.
+    """
+    need(set(repl)==required and len(repl)==6 and
+         all(0 < len(v)<=5000000 for p,v in repl.items()
+             if not (sharded and p==ledger)) and
+         (not sharded or len(repl[ledger])>0), "bounded output")
+
+
+def prepare(root, sp, *, sharded=False):
     helper=runpy.run_path(str(root/"scripts/prepare-tianwen-r11-case-risk.py"))
     encode=helper["encode"]
     ctx=runpy.run_path(str(root/"scripts/project-context-r2.py"))
@@ -169,7 +182,7 @@ def prepare(root, sp):
     repl[ctx["VIEW"]]=ctx["encode"](ctx["project"](data,bindings))
     repl[QUERY]=repin_query_request((root/QUERY).read_bytes(),sp["checkpoint"],bindings[paths["manifest"]])
     repl[doc]=(root/doc).read_bytes()+("\n## 正式有限准入\n\n"+focus+"\n").encode()
-    need(set(repl)=={paths["state"],paths["ledger"],paths["manifest"],ctx["VIEW"],QUERY,doc} and len(repl)==6 and all(len(v)<=5000000 for v in repl.values()),"bounded output")
+    validate_prepared_output(repl, {paths["state"],paths["ledger"],paths["manifest"],ctx["VIEW"],QUERY,doc}, paths["ledger"], sharded=sharded)
     return repl
 
 def candidate_blobs(root, repl):
@@ -213,7 +226,7 @@ def preflight_sharded(root, sp, case="catalogwenshan"):
     original=ctx["read_revision_ledger"](root,head)
     need(ctx["blob_sha"](original)==sp["pins"][ledger], "logical parent pin mismatch")
     ctx["bootstrap_ledger"](root,head)
-    repl=prepare(root,sp)
+    repl=prepare(root,sp,sharded=True)
     logical=candidate_blobs(root,repl)
     physical={p:raw for p,raw in repl.items() if p!=ledger}
     storage=ctx["prepare_ledger_storage_payload"](repl[ledger])

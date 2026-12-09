@@ -6441,6 +6441,89 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "xuexingming": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "e21f47d50266f97e5f332a569b825d1dadbdb64a",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "5812e87eadbda78ec10b025a936efbeddeef2808",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "dcd3f6565510c3b265507d2b30ad046eaeedd10d",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-XUE-XINGMING-ANCHOR-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "b32d532f69befd2b4f5f23c05c8e99dec80b664c",
+      "doc": "docs/research/TIANWEN-15FF-R11-XUE-XINGMING-ANCHOR-ADMISSION-CANDIDATE-R1.md",
+      "doc_sha": "56b09148ba72919cb3d7df8e06b3cc02a5d90971",
+      "query_sha": "981bb531e949832af5cd01731586c206d833623b",
+      "receipt": {
+        "query_id": "15ff-r11-xudaozang-digital-identity-day-year-controls-20261209",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-JINGJI-KINSHIP-ADMISSION-20261209",
+        "request_blob_sha": "981bb531e949832af5cd01731586c206d833623b",
+        "registry_manifest_blob_sha": "dcd3f6565510c3b265507d2b30ad046eaeedd10d",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 363,
+        "records": 1815,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "139580": 1,
+          "c-a1d8e3948bb2": 0,
+          "taoacademy.com.au": 0,
+          "lhttjdr.github.io/calendar/docs/folk/ziwei": 0,
+          "wheeldivination.com/method-ziwei": 0,
+          "02608": 1,
+          "1jupab3rh9xrq": 0,
+          "SK1603": 0,
+          "星命溯源": 1,
+          "本生日干化曜": 0,
+          "重在日之干支": 0,
+          "CADAL02034245": 0,
+          "1l6wsk3q0gdgu": 0,
+          "曆學會通": 0,
+          "历学会通": 0,
+          "薛鳳祚": 0,
+          "薛凤祚": 0,
+          "張莊愚": 0,
+          "张庄愚": 0,
+          "五星之理": 0,
+          "元祿立星": 0,
+          "元禄立星": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-13ZW-TANG-SONG-NATAL-SOURCE-SHARD-R1.json",
+            "blob_sha": "35ba14024d22fd90c948bb5daf37c4dbc2710773",
+            "terms": [
+              "星命溯源"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+            "blob_sha": "f8c877975061c4c1519a2e13426931a842e65daf",
+            "terms": [
+              "139580",
+              "02608"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1675.0",
+      "old_manifest_version": "1.342.0",
+      "old_sources": 1815,
+      "old_shards": 362,
+      "open_issues": 63,
+      "version": "1.1676.0",
+      "manifest_version": "1.343.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-XUE-XINGMING-ANCHOR-ADMISSION-20261209",
+      "date": "2026-12-09",
+      "focus": "13CU CURRENT ACTION 15FF-R11: two scoped received-section records for Xingming Suyuan v4 and Xue Fengzuo Mingli. 1817 sources/363 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve day-stem transformation, day-branch occupancy, year/day reference and unequal twelve-palace durations 100.5 as received; no original glyph, independent ancient copy, Song-Yuan chronology, lineage, prediction or algorithm change. Academic bibliography and NLC target folio remain candidates pending separate verification. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_xue_xingming_anchors",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }

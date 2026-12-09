@@ -105,3 +105,27 @@ class HistoricalEquivalenceScope(unittest.TestCase):
         self.actual[self.query]="b"*40
         with self.assertRaisesRegex(ValueError,"historical equivalence mismatch"):
             MOD["verify_historical_equivalence"](self.actual,expected)
+
+
+class PreparedOutputBudgetScope(unittest.TestCase):
+    def setUp(self):
+        self.ledger="logical-ledger"
+        self.repl={self.ledger:b"x"*5000001, **{f"file-{i}":b"x" for i in range(5)}}
+        self.required=set(self.repl)
+
+    def test_legacy_logical_blob_still_rejected(self):
+        with self.assertRaisesRegex(ValueError,"bounded output"):
+            MOD["validate_prepared_output"](self.repl,self.required,self.ledger)
+
+    def test_sharded_logical_blob_is_not_transport_blob(self):
+        MOD["validate_prepared_output"](self.repl,self.required,self.ledger,sharded=True)
+
+    def test_sharded_other_blob_still_rejected(self):
+        self.repl["file-0"]=b"x"*5000001
+        with self.assertRaisesRegex(ValueError,"bounded output"):
+            MOD["validate_prepared_output"](self.repl,self.required,self.ledger,sharded=True)
+
+    def test_sharded_missing_path_still_rejected(self):
+        del self.repl["file-0"]
+        with self.assertRaisesRegex(ValueError,"bounded output"):
+            MOD["validate_prepared_output"](self.repl,self.required,self.ledger,sharded=True)
