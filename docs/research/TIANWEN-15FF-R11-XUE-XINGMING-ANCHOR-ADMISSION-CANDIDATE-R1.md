@@ -31,3 +31,7 @@
 ## 6. 结算
 
 实质工作五组：星命卷四新增日支/同八字反例作用域、薛氏运限数表与参照对读、新独立原页定位候选、学术史既有研究筛选、分片入库容量缺陷修复候选（待验收）。两条受读记录拟准入，尚非正式新增；新古本原字0，图边0、未决关闭0、算法变更0。实际有效耗时未知。下一步以真实预检及独立发布验收为准，再查重学术书目及目标原页，继续早期紫微与宋元日干主线，不以本批晚期见证替代早期空白。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two scoped received-section records for Xingming Suyuan v4 and Xue Fengzuo Mingli. 1817 sources/363 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve day-stem transformation, day-branch occupancy, year/day reference and unequal twelve-palace durations 100.5 as received; no original glyph, independent ancient copy, Song-Yuan chronology, lineage, prediction or algorithm change. Academic bibliography and NLC target folio remain candidates pending separate verification. Resume independent early Ziwei and Song-Yuan operational evidence.
