@@ -21,3 +21,53 @@ HEAD 6b8ec4933d88a1f22bcc329cc5050d7ec9ff167a / tree 52510a3f278ddcb69587231741b
 上述A/B/C为三组实质限域候选，未完成全部来源查重/现物核对；不得按来源数、检索次数或同一对象重复计数。先用现行R2 request查精确标识；全库结果与原物身份核对后，若为新增可准入范围再按既有原子事务登记；如有既存同对象则复用并保存必要的差异修正。原叶和源始图像定位未完成，尚无SHA，不修改任何古代文本裁决。TRANSMISSION_IMPACT=NONE；保留五P0；不新开算法、不提前终验。下一单元直接寻找独立早期紫微操作文本、宋元日干实际例，不继续无边界现代网站搜集。
 
 本批保存为候选检查点，正式分支发布与全库查询回执待现行主CI及连续性门禁满足；不将候选分支视为唯一权威状态。
+
+## E. 正式研究分支查重回执（2026-12-09）
+
+精确HEAD `bdfad6e17ef86a18ba0f239736eb252ccde696bc`、tree `abd157780117003b457803af9e29ea8fb0f6ceb0`，[continuity run48238538082/job148079576481](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48238538082/job/148079576481) success，实际日志：
+```json
+{
+  "query_id": "15ff-r11-xudaozang-catalogue-index-digital-text-boundary-20261209",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-BEIDOU-JAPAN-ADMISSION-20261209",
+  "request_blob_sha": "d39bdd43b6dee96f14df987e1fa1ae910c51e1cd",
+  "registry_manifest_blob_sha": "4e851877145e43aa5e12686765e380c7b479c0ff",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 361,
+  "records": 1804,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "10489785": 0,
+    "DZ1431b": 0,
+    "DZ1431b_1": 0,
+    "續道藏經目録": 0,
+    "续道藏经目录": 0,
+    "驅字號": 0,
+    "驱字号": 0,
+    "60-48708": 0,
+    "1114驅全004": 0,
+    "swf0997.htm": 0,
+    "oldid=10139": 0,
+    "c-a1d8e3948bb2": 0,
+    "PREGADIO_Daoism_and_Divination": 0,
+    "Daoism and Divination": 0,
+    "10.3406/asie.1989.944": 0,
+    "asie_0766-1177_1989_num_5_1_944": 0,
+    "Kalinowski": 0,
+    "Pregadio": 0,
+    "KR5h0055": 1,
+    "DZ1485": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-SOURCE-SHARD-R1.json",
+      "blob_sha": "4b0a6d105957646a8bebae51f72db4c78dfb58f8",
+      "terms": [
+        "KR5h0055"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+旧KR5h0055复用，不重复登记；其他19词零字面命中不证明语义无重复。19项push Actions复核时17 success、2 in_progress（均主CI）；不作全绿。上批候选已在其父23/23成功后非force合并至正式研究分支，仍未准入新来源；先保存查重回执，不将候选研究文档视为权威registry变更。
