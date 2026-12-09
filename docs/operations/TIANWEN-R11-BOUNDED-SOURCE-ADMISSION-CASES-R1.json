@@ -6940,6 +6940,79 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "wuweibirthfields": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "48b40742f2483e275516e942eacc13056ce2845f",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "30a3c8e6690c8ad72d7d38127b379fa6d3610945",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "094e4de2fa9fbd805689c4ad1acda2deca8fdbc7",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-WU-WEI-BIRTH-FIELD-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "059c3387bb73c585a7a4a7c2456bd3b2d177de91",
+      "doc": "docs/research/TIANWEN-15FF-R11-WU-WEI-BIRTH-FIELD-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "88211cccaa7fbad08324e3f5386cd1d82a2d21ac",
+      "query_sha": "86633d6d7a3719293958c1f394f2791c74aaee07",
+      "receipt": {
+        "query_id": "15ff-r11-wu-catalog-pre-tang-input-crosscheck-20261210",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-WULAI-KOREAN-CITATION-ADMISSION-20261209",
+        "request_blob_sha": "86633d6d7a3719293958c1f394f2791c74aaee07",
+        "registry_manifest_blob_sha": "094e4de2fa9fbd805689c4ad1acda2deca8fdbc7",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 368,
+        "records": 1835,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "BB18432221": 0,
+          "058111981648137": 0,
+          "BB09319341": 0,
+          "0005246475": 0,
+          "0005246483": 0,
+          "BB24721427": 0,
+          "1009832b": 0,
+          "1009832c": 0,
+          "NA06565": 0,
+          "1m8kihgjz8iso": 0,
+          "王錟": 0,
+          "王锬": 0,
+          "魏寧": 0,
+          "魏宁": 0,
+          "LS0015_837": 0,
+          "北齊書/卷49": 0,
+          "北齐书/卷49": 0,
+          "吉士瞻": 0,
+          "LS0014_323": 0,
+          "袁充": 0,
+          "本命行年": 0,
+          "本命與陰陽律呂": 0,
+          "00047974902": 0,
+          "讀書質疑": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1680.0",
+      "old_manifest_version": "1.347.0",
+      "old_sources": 1835,
+      "old_shards": 367,
+      "open_issues": 63,
+      "version": "1.1681.0",
+      "manifest_version": "1.348.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-WU-WEI-BIRTH-FIELDS-ADMISSION-20261210",
+      "date": "2026-12-10",
+      "focus": "13CU CURRENT ACTION 15FF-R11: six bounded records, three Wu Zhenfang union catalogue holdings and three received text loci for Wei Ning and Zhao Yi. 1841 sources/368 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve birth-month versus birth-day citation variation and possible BeiQiShu abridgment/recopy; no independent ancient witness, original glyph, chronology of day-master, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_wu_wei_birth_fields",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
