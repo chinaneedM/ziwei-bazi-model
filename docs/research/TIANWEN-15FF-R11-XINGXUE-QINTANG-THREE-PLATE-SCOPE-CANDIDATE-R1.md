@@ -33,3 +33,50 @@ l131 则另说外盘原躔本度为实、内盘吊起星为虚，且明确非空
 ## 5. 证据查重、限制及下一步
 
 定点实读13ZX、15FF-R总检查点、XINGXUE-V2、XINGXUE-ZHENGZHUAN、XINGXUE-ANNUAL、QIZHENG-EXALTATION六文的特定短语（人盤之法、琴堂虛實、壬申丁未戊戌甲寅等）未命中；不是全库语义无重复证明。新的24词查询与此文件同提交，须领取精确HEAD查询回执并复查既有来源/专题；同一部书不因新图或篇章增加独立物件。候选四组：人盘分柱空图证及重放、地盘通关、旬空限岁重放、内外盘定向虚实；同一图的四柱推导不拆成四个工作单元。编纂自述只为背景不另计。正式准入0，独立古本新增0，五P0原样，transmission_impact=NONE，核心CLOSED。此是古代五星术与四柱的交界证据，非独立早期紫微安星文献、非宋元日主法实证、非二者直传证明；回到独立早期紫微与宋元日干取用主线，并找琴堂独立版本与第二命例，不提前终验。
+
+ 
+## 2026-12-09｜精确查重回执与直接复验
+ 
+基线 7c5a8f45fb88c502f54ac6cfb228248f6d534f5b，18/18 push Actions success；continuity 48273313427/job148196478199 实取日志：SHARDED PASS、63风险及26 R2测试通过。全登记库查询：
+```json
+{
+  "query_id": "15ff-r11-xingxue-qintang-three-plate-scope-20261209",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-JINGJI-KINSHIP-ADMISSION-20261209",
+  "request_blob_sha": "6967cd069c3b4dd3f9ac5a022bee4c4c1bb5412d",
+  "registry_manifest_blob_sha": "dcd3f6565510c3b265507d2b30ad046eaeedd10d",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 363,
+  "records": 1815,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "1m1qptylc5smq": 0,
+    "人盤之法": 0,
+    "人盘之法": 0,
+    "人盤虛實": 0,
+    "人盘虚实": 0,
+    "壬申丁未戊戌甲寅": 0,
+    "未申戌寅": 0,
+    "戌卯辰子": 0,
+    "琴堂虛實": 0,
+    "琴堂虚实": 0,
+    "指金虛實五星": 0,
+    "指金虚实五星": 0,
+    "本四柱以定三盤": 0,
+    "本四柱以定三盘": 0,
+    "季董宗舒": 0,
+    "虛實五星源流序": 0,
+    "虚实五星源流序": 0,
+    "四柱卯戌午未": 0,
+    "吊盤之法": 0,
+    "天地盤中識者稀": 0,
+    "實可克生虛": 0,
+    "实可克生虚": 0,
+    "地盤通關": 0,
+    "地盘通关": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+零字面命中不等于没有旧专题。15FF-R总检查点 §12m 已有17008、1379序、人物及四柱坐实成员判定，全部复用。实际重新打开识典章 1m1qptylc5smq 的链接14 figure_00019，看到中心壬申丁未戊戌甲寅及年实/月实/日实/时实、年空阳/月空阴/日空阳/时空阳；右侧同格日实与年空阳，图未标十二地支，仍由正文和宫序绑定。与前次候选相合，不是第二独立物件或新发现。未计算该图字节哈希，未确认SK1609物理底本。新增参考判别与版本边界见 [本轮补证](./TIANWEN-15FF-R11-QINTANG-VOID-REFERENCE-AND-GEZHI-WITNESS-CONTROL-R1.md)。不正式准入，不改变权威计数。
