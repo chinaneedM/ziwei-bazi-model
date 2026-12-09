@@ -19,3 +19,66 @@
 ## 4. 主线复核与下一步
  
 已读[捷览电子整理本](https://shixingji.club/public/ziweidoushujielan) l43–66、111–133，序例及安身命定局、紫府布星、否定五星过节前提、琴堂对举明确，但属于既有15AK/14G受读或旧影印已覆盖的开篇范围；不重计，也不以现代整理本或其2025修订证明1581原字。 [南阳堂镜像](https://sndmp.com/library/quanshu/scan) 既有女性长生等专题已使用；不重计其266幅的目录声明。[1634五卷渊海卷1](https://www.shidianguji.com/zh/book/NGJ892411999032112149610/chapter/1mk49cmfhrhui) 已被2026-12-06有限准入，日主及月令不冒称新增。未取得独立早期紫微原叶或宋元日主术式新见证。后续停止该外围重复查找，优先已有宋元原页缺口和独立早期紫微见证；新的24词请求包括格致和传授文本身份，待精确CI回执再准入判别。候选实质单位3（参照不可辨识、卷24新增语义对照、格致本新提取范围），均待学术/准入审核，正式新增0；图像复验和例行恢复不另计；实际执行耗时未知，不以时间推断质量。无新增图谱边、未决结案、运行时变更或终验。transmission_impact=NONE。
+
+ 
+## 2026-12-09｜收束回执
+ 
+精确HEAD b1b4d754a27a8cc0c0832bfdf392479db54a14a2，continuity 48309994544/job148324307645 success；17/18 Actions成功，主CI尚运行。SHARDED PASS、63风险及26 R2测试通过，权威六binding（ledger按逻辑SHA）及storage/manifest实际相符。全库查询回执：
+```json
+{
+  "query_id": "15ff-r11-qintang-void-reference-and-gezhi-witness-20261209",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-JINGJI-KINSHIP-ADMISSION-20261209",
+  "request_blob_sha": "7f5dc5ad3aa70dc8add301c216196b0f7367525a",
+  "registry_manifest_blob_sha": "dcd3f6565510c3b265507d2b30ad046eaeedd10d",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 363,
+  "records": 1815,
+  "matching_files": 2,
+  "per_term_matching_files": {
+    "17008": 1,
+    "141225": 0,
+    "141226": 0,
+    "480477": 1,
+    "411999028759": 1,
+    "新刻琴堂五星": 0,
+    "琴堂五星傳授源流": 0,
+    "琴堂五星传授源流": 0,
+    "三合位實": 0,
+    "三合位实": 0,
+    "四柱旬中空": 0,
+    "琴堂易覽": 0,
+    "琴堂易览": 0,
+    "1m1elftaz71uj": 0,
+    "1m1elf2kdhr16": 0,
+    "呂逸齋": 0,
+    "季董宗舒": 0,
+    "蒲庵": 0,
+    "蒲菴": 0,
+    "普稱": 0,
+    "普称": 0,
+    "普澄": 0,
+    "NGJ892411999029099148661": 0,
+    "1l4bwaidq44yr": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-14G-JIELAN-NLK-ZIPING-SOURCE-SHARD-R1.json",
+      "blob_sha": "4236f7db18bb5cf3560466688ed503410e79a7fd",
+      "terms": [
+        "480477"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-WANGDOU-GEZHI-SOURCE-SHARD-R1.json",
+      "blob_sha": "95e9a01881091c27ae3555eb207c3c514d3f7ff6",
+      "terms": [
+        "17008",
+        "411999028759"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+两命中分片均已实际打开。14G的480477为已登记韩国论文/证据载体的哈希字面命中，并非琴堂新物件；15FF-R11-WANGDOU-GEZHI的 EXT-TIANWEN-15FF-R11-WANGDOU-GEZHI-17008-141274 是同母《格致丛书》善本17008第11册望斗经。141225/141226的不同分册不等于另一个物理套书；总检查点12m原有目录线索继续复用。未获琴堂目标原叶，候选不正式准入，保持既有未决，暂停该支线重复检索，转子平原文及独立早期紫微。
