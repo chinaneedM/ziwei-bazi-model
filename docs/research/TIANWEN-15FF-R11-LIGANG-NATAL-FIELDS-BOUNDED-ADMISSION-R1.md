@@ -15,3 +15,7 @@
 
 ## 发布门禁
 复用现有只读 bounded-admission preflight，新增固定case ligangfields，锁六权威、候选、本文、实际query，预计仅在预检及独立artifact校验后由正式原子提交登记四条。当前提交不修改六权威及正式NEXT，不是已准入，先复核适用CI与artifact。实质单元：全库语义消歧1、正文及反证分层1、原目录图像及存卷复算1、点校底本与目录差异1、现代论文身份及摘要限定1，共5组，其中4组为限域待验收证据、去重已核，正式新增0；不把触发预检、例行恢复、提交计入。实际有效执行耗时未知。保留63 OPEN、五P0、222/222、819/581、CLOSED；transmission_impact=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four scoped Li Gang received-text and edition records; 1845 sources/369 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Song residual 37/38 and vol152 discrepancy, no vol1 original glyph, independent ancient witness, day-stem algorithm, direct lineage or prediction change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.

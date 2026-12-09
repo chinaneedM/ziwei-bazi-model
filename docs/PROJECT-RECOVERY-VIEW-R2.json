@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "d2a37d90928390c5f5a68638cedecbcb44f02e04",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "a73c36ed23c2f18624bf7749fc11a2d44a918d05",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9feb006964a3744bc06aba05fe1590a6e67f391f",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "8304c1b1889cbb727df29450e2589f36a72a6bec",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "02b30df7a0c9bed54bb17e5d51c06acd872d4045",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "aa8fa3acfeac0a9a42c3749e670c73f04eff4c00",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1681.0",
+  "state_version": "1.1682.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,9 +23,9 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 1194,
-    "total_sources": 1841,
-    "shards": 368,
+    "extension_sources": 1198,
+    "total_sources": 1845,
+    "shards": 369,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 63,
@@ -47,16 +47,16 @@
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R11-WU-WEI-BIRTH-FIELDS-ADMISSION-20261210",
+    "id": "TW-CHECKPOINT-15FF-R11-LIGANG-NATAL-FIELDS-ADMISSION-20261210",
     "evidence_refs": [
-      "docs/research/TIANWEN-15FF-R11-WU-WEI-BIRTH-FIELD-BOUNDED-ADMISSION-R1.md",
-      "docs/research/TIANWEN-15FF-R11-WU-WEI-BIRTH-FIELD-CANDIDATE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-LIGANG-NATAL-FIELDS-BOUNDED-ADMISSION-R1.md",
+      "docs/research/TIANWEN-15FF-R11-LIGANG-NATAL-FIELDS-CANDIDATE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3376,
-    "text": "13CU CURRENT ACTION 15FF-R11: six bounded records, three Wu Zhenfang union catalogue holdings and three received text loci for Wei Ning and Zhao Yi. 1841 sources/368 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve birth-month versus birth-day citation variation and possible BeiQiShu abridgment/recopy; no independent ancient witness, original glyph, chronology of day-master, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
+    "index": 3377,
+    "text": "13CU CURRENT ACTION 15FF-R11: four scoped Li Gang received-text and edition records; 1845 sources/369 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Song residual 37/38 and vol152 discrepancy, no vol1 original glyph, independent ancient witness, day-stem algorithm, direct lineage or prediction change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
     "truncated": false
   },
   "p0": [
