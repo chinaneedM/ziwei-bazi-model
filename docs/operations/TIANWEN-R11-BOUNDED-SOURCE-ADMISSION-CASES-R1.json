@@ -6288,6 +6288,84 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "jingjiv4v5": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "0dc9d711ab7d6bac14c595cd0bdc738bedfce7ce",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "eee60cb2e6373d7e059a8c48b9a6bdd6323c2226",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "4e851877145e43aa5e12686765e380c7b479c0ff",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-JINGJI-V4-V5-SOURCE-SHARD-R1.json",
+      "shard_sha": "fe0c43d2fce0caa27d41c02881939c3ebc1e6570",
+      "doc": "docs/research/TIANWEN-15FF-R11-JINGJI-V4-V5-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "725fc8b0ba85b08c3a862cf322fe4786c60437ca",
+      "query_sha": "54df77d1d7819c1ca4384152fcb9a19f93b25ac1",
+      "receipt": {
+        "query_id": "15ff-r11-jingji-v3-ghost-combination-v4-v5-substitution-20261209",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-BEIDOU-JAPAN-ADMISSION-20261209",
+        "request_blob_sha": "54df77d1d7819c1ca4384152fcb9a19f93b25ac1",
+        "registry_manifest_blob_sha": "4e851877145e43aa5e12686765e380c7b479c0ff",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 361,
+        "records": 1804,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "1lmyj9xuw16p2": 0,
+          "1lnvyv377eale": 0,
+          "1lmyj9wsa017q": 0,
+          "包成合祿": 0,
+          "包成合禄": 0,
+          "己人正月": 0,
+          "食神之魁": 0,
+          "申卯代": 0,
+          "寅未代": 0,
+          "亥未代": 0,
+          "巳酉代": 0,
+          "六壬己亥不為官": 0,
+          "六壬己亥不为官": 0,
+          "庚四金陽之數": 0,
+          "壬為真木數三": 0,
+          "壬為真水數三": 0,
+          "1lmyj9vmiqjob": 1,
+          "鬼合格": 0,
+          "命鬼合格": 0,
+          "鬼嘯": 0,
+          "鬼啸": 0,
+          "李待制": 0,
+          "王相公": 0,
+          "癸巳年辛酉月庚寅日辛巳時": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-ZHENGZHUAN-JINGJI-V3-SOURCE-SHARD-R1.json",
+            "blob_sha": "416fa8f950895b3b678b7ef92b41628c75a97e49",
+            "terms": [
+              "1lmyj9vmiqjob"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1673.0",
+      "old_manifest_version": "1.340.0",
+      "old_sources": 1804,
+      "old_shards": 360,
+      "open_issues": 63,
+      "version": "1.1674.0",
+      "manifest_version": "1.341.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-JINGJI-V4-V5-ADMISSION-20261209",
+      "date": "2026-12-09",
+      "focus": "13CU CURRENT ACTION 15FF-R11: three scoped Jingji v4/v5 received-section records; reuse 06857/2621 physical holdings and existing v3 source. 1807 sources/361 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve context-dependent substitution, food and officer reference, glyph ambiguity and ghost-combination distinction; no independent ancient copy, original glyph authority, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_jingji_v4_v5",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
