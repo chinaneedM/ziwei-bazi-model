@@ -6707,6 +6707,116 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "joseonqianyuanfive": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "f4f96d1a97b2863b7c760b47e8746c45f97b207c",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "9e62adb3851770da91d784df88891639a07fead0",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "32ea90841d8e841c85c3f6f376e53c6478ce163d",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-JOSEON-QIANYUAN-FIVE-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "247e8cb63690f496144cd0ad046cb6f2b374708c",
+      "doc": "docs/research/TIANWEN-15FF-R11-JOSEON-QIANYUAN-FIVE-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "286843dc5aa28e816392c29f05da51c8f38670b3",
+      "query_sha": "1a5346ff280ba0a7b5740e67d2626fdad6a52410",
+      "receipt": {
+        "query_id": "15ff-r11-joseon-exam-layers-2026-scholarship-20261209",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-ORIGIN-HISTORIOGRAPHY-JIELAN-ADMISSION-20261209",
+        "request_blob_sha": "1a5346ff280ba0a7b5740e67d2626fdad6a52410",
+        "registry_manifest_blob_sha": "32ea90841d8e841c85c3f6f376e53c6478ce163d",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 366,
+        "records": 1825,
+        "matching_files": 5,
+        "per_term_matching_files": {
+          "ART003325382": 0,
+          "조선조 음양과(陰陽科)의 명과학(命課學) 전공에 관한 고찰": 0,
+          "E0080897": 1,
+          "ART001708343": 0,
+          "10.25024/jsg.2012..28.266": 0,
+          "hb_159_02_001276": 0,
+          "ART001923152": 1,
+          "NODE09405483": 0,
+          "hb_188_02_000604": 0,
+          "jlawb_030_0020_0030_0160_0530": 1,
+          "jlawb_030_0020_0030_0160_0480": 1,
+          "jlawb_030r_0020_0030_0160_0550": 0,
+          "jlawa_403_0200_0040_0090": 0,
+          "jlawa_403r_0200_0040_0090": 0,
+          "jlawa_403_0200_0010_0090": 0,
+          "jlawb_060r_0060_0100_0010_0010_0080": 0,
+          "jlawa_403r_0020_0930_0040": 1,
+          "其餘諸書": 0,
+          "東齋徐大升傳授": 1,
+          "玄與子平": 0,
+          "金萬泰": 0,
+          "김만태": 1,
+          "SNUA_000000005185603": 0,
+          "한류문화연구": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15BO-JOSEON-1555-CODE-ANNOTATIONS-SOURCE-SHARD-R1.json",
+            "blob_sha": "dc2129f2bde3b9885574ef2d074234560a85d110",
+            "terms": [
+              "jlawb_030_0020_0030_0160_0530",
+              "jlawb_030_0020_0030_0160_0480",
+              "東齋徐大升傳授"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15BQ-JOSEON-1865-1874-EXAM-CHRONOLOGY-SOURCE-SHARD-R1.json",
+            "blob_sha": "c216740a67710ffec4c57ec33662d132035b6550",
+            "terms": [
+              "jlawa_403r_0020_0930_0040"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15BR-SEONTAEKGIYO-1867-NLK-SOURCE-SHARD-R1.json",
+            "blob_sha": "a09d9be32f439dcb930bc96e79491982040e2065",
+            "terms": [
+              "ART001923152"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15BS-JOSEON-1894-1909-SOURCE-SHARD-R1.json",
+            "blob_sha": "6f0ea385138bc8ff08b04157c1cecf2fbe2f0a06",
+            "terms": [
+              "E0080897"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15CX-GORYEO-KWON-BU-EPITAPH-SOURCE-SHARD-R1.json",
+            "blob_sha": "6e608476c4ae3e05bde5f5e727cdc9324c1b2f49",
+            "terms": [
+              "김만태"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1678.0",
+      "old_manifest_version": "1.345.0",
+      "old_sources": 1825,
+      "old_shards": 365,
+      "open_issues": 63,
+      "version": "1.1679.0",
+      "manifest_version": "1.346.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-JOSEON-QIANYUAN-FIVE-ADMISSION-20261209",
+      "date": "2026-12-09",
+      "focus": "13CU CURRENT ACTION 15FF-R11: five bounded records for Joseon exceptional recruitment clause, Kim 2012/2026 abstracts, Qianyuan NCL06601 catalogue and received blade/Santai/timekeeping text; 1830 sources/366 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse 1555, 1865 initial-exam, 2014 and AKS prior records; preserve 100/96 ke and conditional precession arithmetic without ancient glyph, lineage, historical time mapping, predictive or runtime adjudication. Resume early independent Ziwei and Song-Yuan day-stem evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_joseon_qianyuan_five",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
