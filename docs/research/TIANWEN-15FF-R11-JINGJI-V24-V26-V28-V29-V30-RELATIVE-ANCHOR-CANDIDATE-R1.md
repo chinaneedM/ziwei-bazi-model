@@ -150,3 +150,7 @@ B父=丁戊己庚辛壬癸甲乙丙；
 
 ### 8.6 待准入范围和质量门
 候选分片只准备八个受读作用域：06857卷24/26/28/29/30、四库通会卷7、NGJ8922642210287卷1、NA09025起例章；卷24/29/30属于已完成专题的史料登记补齐，不作为新研究发现，恬裕斋电子入口作平行控制不单独给古本票，既有SDZJ0626、SDZJ0170、HY1442来源复用。全部 physical_glyph_authority=false。原叶、图谱及正式计数不改变，英五目录仍另行按原证据等级处理。提交新的24词查重并等待精确HEAD实际回执；不得把前两次查询跨用。新的候选分片尚未正式登记；下一轮优先限域准入和宋元实际独立日干证据、早期紫微主干。所有63未决及五P0保留，研究不终验，不重开算法。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: eight scoped received-section records for Jingji v24/26/28/29/30, Sanming v7, Yuanhai v1 and Xingxue qili. 1815 sources/362 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse prior spouse, offspring, blade and four-coordinate replay results; father-table five differing entries, mother-combination and year/day anchors remain edition-scoped. No independent ancient copy, glyph adjudication, lineage, predictive validation or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.
