@@ -24,3 +24,6 @@
 ## 5. 结算
 
 本次有效独立候选1（新受读入口的编辑分层、正文/清本校记作用域）；上一轮查重回执领取、现行常量对读和同本导航为辅助复核，不重复计数。未达到高复杂度5–10目标；首轮恢复误输出大对象已改定点投影，公共原叶仍未取得，现有同本与旧规则不拆分凑数。新查询仅用于精确字面查重，未获结果前不入库。无正式来源新增、无新增图边、无风险关闭、无算法改变，transmission_impact=NONE。NEXT：优先取得1581目标原叶或独立明代安星文献；宋元日干实际术式并行，保留前序所有未决；不要反复登记同一南阳堂镜像或现代汇校。
+
+## 6. 查重及候选重新分类（2026-12-09）
+精确HEAD 494ad3e61cc430475e7a8584faad816187be379f，continuity run48313016028/job148334913527，request blob 5399c7d728d258273593bfd1f257de530564b764，manifest dcd3f6565510c3b265507d2b30ad046eaeedd10d，checkpoint TW-CHECKPOINT-15FF-R11-JINGJI-KINSHIP-ADMISSION-20261209；query 15ff-r11-jielan-editorial-layer-20261209 PASS，363文件1815记录、16命中文件、未截断。非零逐词：ziweidoushujielan=1、心一堂=14、虛白廬=2、王氏洛川=1、sndmp.com/library/quanshu/scan=1、KR5h0055=1、子060-0001=1、子０６０－０００１=1；其余0，仅字面。实际读取根记录 EXT-ZIWEI-JIELAN-SHIXINGJI-RECEIVED-RINGS，URL shixingji.club/public/ziweidoushujielan，已有2015编辑及2025网络修订记载；上轮候选降为已登记同源编辑层补充，不新增来源。南阳堂路径复用13ZZ分片，KR5h0055复用R11 Kanripo分片。保留原记录，不把上一轮候选当新物件或正式新增。
