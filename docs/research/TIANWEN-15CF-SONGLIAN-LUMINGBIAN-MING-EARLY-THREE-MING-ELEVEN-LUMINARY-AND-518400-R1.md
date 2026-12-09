@@ -149,3 +149,7 @@ HEAD 1e915f7363d66351a4ce5838d179cc4284adb3b4 / tree 4333028785369ca700a790b91eb
 ```
 
 五個命中檔案均已按基線讀取。15CF原卷十六受讀及館目已登記；15AZ朝鮮受讀、15FF三辰/聿斯旁證是其他證據載體，根11115字面命中不等於相同物件。頁檔名零命中不作新物件或獨立古本證明。三頁有限影印觀察暫留原文書證增強候選，未取得字節、未新增正式來源。NEXT轉卷29五行精紀生日取妻的實際參照，避免擴展同一宋濂目錄。六權威不改，TRANSMISSION_IMPACT=NONE。
+
+## 2026-12-09 館目直接復核增強候選（非新增史料）
+
+原記錄 EXT-TIANWEN-15CF-NCL-MINGLITERATURE-SONGXUESHIWENJI-1514-CATALOG 既有，不重登。此次實際讀取國圖善本詳細館目：https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=6ead8d5260c24397a27267ca1ce8bdbefDQ0MDg10.XSeU_c5iKCpcwapNVUjdVMDw0HlUHY4iltvAbO8F0D4_&page= 。該館目明載1514張縉刊本、七十五卷二十冊、十四行二十三字、19.9×14.6cm、索書號402.6 11115，並載跋與藏印細節。此前只由檢索索引取得的同物件館目，現有可直接讀取的第一方詳細描述支持。原影像入口及先前專題頁仍未成功打開，故不提升為原葉目驗，不據此證明觀槿齋本同版或直接傳承。既有來源快照不改；此為待合入的前向補記，TRANSMISSION_IMPACT=NONE。
