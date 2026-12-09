@@ -7,11 +7,12 @@ on:
       - docs/research/TIANWEN-13MV-ZHOU1569-DAYZERO-THREE-LANE-RECURRENCE-R1.md
       - scripts/verify-tianwen-13mv-dayzero-recurrence.py
       - tests/test_tianwen_13mv_dayzero_recurrence.py
-      - docs/PROJECT-CURRENT-STATE-R1.json
-      - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - .github/workflows/verify-tianwen-13mv-dayzero-recurrence.yml
+      - docs/research/TIANWEN-13MQ-G893-ZHOU1569-D15-SECOND-LANE-ORIGINAL-PRINT-SCOPE-R1.json
+      - docs/research/TIANWEN-13MU-ZHOU1569-G893-D15-D16-THREE-LANE-CROSSWALK-R1.json
+      - docs/research/TIANWEN-13MR-ZHOU1569-ORIGINAL-OPERATOR-PRINTED-FIELD-SCOPE-R1.json
+      - scripts/verify-tianwen-13mu-three-lane-crosswalk.py
+      - tests/test_tianwen_13mu_three_lane_crosswalk.py
   workflow_dispatch:
 permissions: {contents: read}
 jobs:

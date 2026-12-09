@@ -9,11 +9,14 @@ on:
       - tests/test_tianwen_13mt_renderer_bridge.py
       - scripts/verify-tianwen-13mp-g893-archive-pixel-replay.py
       - scripts/verify-tianwen-13mq-g893-zhou-d15-second-lane.py
-      - docs/PROJECT-CURRENT-STATE-R1.json
-      - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - .github/workflows/verify-tianwen-13mt-renderer-digest-closure.yml
+      - docs/research/TIANWEN-13MQ-G893-ZHOU1569-D15-SECOND-LANE-ORIGINAL-PRINT-SCOPE-R1.json
+      - docs/research/TIANWEN-13MS-ZHOU1569-ORIGINAL-SOURCE-ATLAS-AND-NAAJ-HOLDING-R1.json
+      - docs/research/TIANWEN-13MR-ZHOU1569-ORIGINAL-OPERATOR-PRINTED-FIELD-SCOPE-R1.json
+      - scripts/verify-tianwen-13mr-zhou-operator-scope.py
+      - scripts/verify-tianwen-13ms-zhou-source-atlas-provenance.py
+      - tests/test_tianwen_13mr_zhou_operator_scope.py
+      - tests/test_tianwen_13ms_zhou_source_atlas_provenance.py
   workflow_dispatch:
 permissions: {contents: read}
 jobs:

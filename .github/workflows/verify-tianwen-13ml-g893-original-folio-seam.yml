@@ -6,11 +6,14 @@ on:
       - scripts/verify-tianwen-13ml-g893-folio-seam.py
       - scripts/verify-goryeosa-waseda-d18-d20-13bj.py
       - docs/research/TIANWEN-13ML-G893-ORIGINAL-FOLIO-SEAM-D9-D19-HEADER-GEOMETRY-R1.json
-      - docs/PROJECT-CURRENT-STATE-R1.json
-      - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - .github/workflows/verify-tianwen-13ml-g893-original-folio-seam.yml
+      - tests/test_tianwen_13ml_g893_folio_seam.py
+      - tests/test_goryeosa_waseda_d18_d20_13bj.py
+      - docs/research/TIANWEN-13BJ-GORYEOSA-WASEDA-P23-D18-D20-DIRECT-CUMULATIVE-AND-LONG-R1.json
+      - docs/research/TIANWEN-13BE-GORYEOSA-D16-ORIGINAL-LONG-LANE-DUAL-COPY-COLLATION-R1.json
+      - docs/research/TIANWEN-13BG-GORYEOSA-NAJ-ADJACENT-FOLIOS-CUMULATIVE-D17-D19-R1.json
+      - docs/research/TIANWEN-13BH-GORYEOSA-NAJ-ORIGINAL-RECEIVED-CUMULATIVE-FIVEPOINT-OFFSET-R1.json
+      - docs/research/TIANWEN-12YZ-GORYEOSA-D14-D20-INTRATABLE-THREE-COLUMN-RECEIVED-ARITHMETIC-R1.json
   workflow_dispatch:
 permissions: {contents: read}
 jobs:

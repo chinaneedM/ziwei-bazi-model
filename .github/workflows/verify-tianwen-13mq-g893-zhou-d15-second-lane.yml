@@ -15,11 +15,10 @@ on:
       - tests/test_tianwen_13mo_g893_paired_source_comparison.py
       - scripts/verify-tianwen-13mp-g893-archive-pixel-replay.py
       - tests/test_tianwen_13mp_g893_archive_pixel_replay.py
-      - docs/PROJECT-CURRENT-STATE-R1.json
-      - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json'
-      - 'docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/**'
       - .github/workflows/verify-tianwen-13mq-g893-zhou-d15-second-lane.yml
+      - docs/research/TIANWEN-12YG-G893-SEVEN-DAY-SOLAR-DECREASING-LANE-SECOND-ERRATUM-R1.json
+      - docs/research/TIANWEN-13MO-G893-ZHOU1569-PAIRED-LANE-SOURCE-COMPARISON-R1.json
+      - docs/research/TIANWEN-13MP-G893-1569-ARCHIVE-PIXEL-REPLAY-AND-CROSSSOURCE-SCOPE-R1.json
   workflow_dispatch:
 permissions: {contents: read}
 jobs:
