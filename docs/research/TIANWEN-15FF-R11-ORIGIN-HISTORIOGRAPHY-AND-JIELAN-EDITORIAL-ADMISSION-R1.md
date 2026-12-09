@@ -149,3 +149,7 @@ KCI ART001830368；중국학연구 66:361–389；https://www.kci.go.kr/kciporta
 
 ## 3. 实质结算与后续
 四条候选，三书目及一现代整理受读；同一著作多目录合一条记录，不增加古代见证。不裁决太乙/五星/南北派的竞争解释、不将摘要当全文、不宣称首创或预测有效性、不重启排盘。源流研究仍须独立原叶与可定年宋元日干实际术式。高复杂度5–10目标：本轮主要为候选清理与只读预检准备，四个候选来源非四项独立新增历史研究；去重及例行门禁不计独立成果。已纠正重复计数并合批，不新增重复权威系统；有效耗时未知。下一轮核精确预检artifact和实际状态后再正式入库，若不合格修复，不在CI门禁未完成时声称正式准入。transmission_impact=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four bounded modern references (Ho 2003, Guan 2024, Lee 2013 and Jielan editorial note); 1825 sources/365 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse Song Lian, 1514 catalogue, Republican Daozang and Joseon counting records; no independent ancient copy, original glyph, lineage, prediction or algorithm change. Taiyi table discrepancies remain separate candidates; resume independent early Ziwei and Song-Yuan day-stem operational evidence.
