@@ -34,3 +34,7 @@
 ## NEXT与验收边界
 
 五个独立问题形成候选：三会语义、五期层级复算、徐注生日天元与己/巳、曇瑩日干禄元筛选、禄马日时锚不可识别性。旧页重读和旧查重不计新单元。受读卷3/5与补印页增量尚未全库查重；本轮新请求最多24词；已知同一书对象/现代补印/受读须去重，缺古刻靶点不作独立古代证言。搜索早期紫微独立文献仅见既有《续道藏》《全书》《捷览》及现代转述，未取得新古代技术原页，不把现代派生解释登记为早期证据。下一轮先取全库回执再处理最小必要候选；转独立早期紫微及独立宋元术式，不继续无尽扩展同书。五P0、其余未决、Matrix、graph、CLOSED与预测范围不变；TRANSMISSION_IMPACT=NONE。高复杂度目标5–10，本轮5项候选，正式准入0；可靠耗时未知，原古页受阻、待验收状态明确。
+
+
+## 2026-12-11｜精确HEAD全库查重回执
+HEAD `31bf0ce286aea927cdc7268ab0ca232a28d603d2` / tree `c79404345da9994b44a68c30b3d30010a136b7e2`，continuity [48594546390](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48594546390)/job149323385663 success，SHARDED逻辑ledger a1911264d8bd941737a4db0c87b03b65f702d503 / 5134917 bytes，R2 PASS；request blob 9bb2fdc29cca46ce3338e907b0b1b3ece35ec0fe、manifest f4fd56f97899054148aea2e44a6ba3672424a78f。24词、371文件/1848记录、4命中文件、无截断。实际展开全部命中文件：根registry命中EXT-CTEXT-SANMING-V2-ZUOXIA-ZIHUA、EXT-CTEXT-MINGLI-TANYUAN-RELATIONS、EXT-KYUDB-DAEHAKYEONUI-1707-INHERITED-GABINJA-ORIGINAL-COLOPHON-CONTROL、EXT-WIKISOURCE-XINGYUNLU-V1-SHOUSHI-YING-REVISION；三扩展命中EXT-TIANWEN-15FF-R11-ZIPING-A00899-J2-RECEIVED、EXT-TIANWEN-15FF-R11-NLC416-48929-SHENFENG-COMPANION、EXT-TIANWEN-15FF-R11-JINGJI-06857-V4-STEM-SUBSTITUTION。均为甲午/戊申干支字面，不是目标注释位置的同一性证明。旧四家注书对象复用，目标卷3/5 locator字面零命中不证明无同物异名。未正式准入，转独立文献[黄瑜及唐宋十二宫史学控制](TIANWEN-15FF-R11-HUANGYU-TANG-SONG-PALACE-HISTORIOGRAPHY-CONTROLS-R1.md)。
