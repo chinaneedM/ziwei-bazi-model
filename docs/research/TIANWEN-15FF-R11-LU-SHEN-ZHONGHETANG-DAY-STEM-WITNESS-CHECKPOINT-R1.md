@@ -123,3 +123,8 @@ JS實算五對皆合100；整刻授時與大統相差3刻，在等長100刻/24�
 ### C. 保存及下一步
 
 本輪已實際完成前次三項風險正式登記與外部圖像失敗重跑的驗收、陸深跨叢書定位和受讀差異/歷法精度對照。定點讀雙史綱、總checkpoint、根registry、manifest及LUSHEN分片，不以定點結果宣稱完整查重。新發22詞查重 `15ff-r11-lushen-anthology-ke-20261211` 綁定現行checkpoint及manifest，待精確HEAD回執；不因此新增來源、規則、風險或傳承邊。原頁取得受阻，立即停止重複相同大PDF，後續領取查重並轉可得獨立早期原頁；不將新旁證擴成主線。高複雜度原頁任務未達目標下沿，原因是三個目標截圖/物件頁均受阻，已轉現成類書與數理核查，可靠耗時未知；本輪沒有將CI或重試充作歷史新成果。TRANSMISSION_IMPACT=NONE，core CLOSED。
+
+
+### 2026-12-11｜全库字面查重回执
+
+精确HEAD `56b501e785c4269e49d9a0b084d6ac1246ad0b53`，tree `a023ed944cf6692616ff845170e2130cb5c4f7ef`，continuity run [48590047871](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48590047871)/job149307118478 success。请求blob `a422954ed2640f5bbc1623e577f6812f8270d114`，manifest `f4fd56f97899054148aea2e44a6ba3672424a78f`，checkpoint TW-CHECKPOINT-15FF-R11-CHILDHOOD-SHA-DAYNIGHT-RISKS-20261210。实际查重371文件/1848条、21词，1命中文件、无截断；仅89999命中根registry。实际核该条EXT-NLC-WENJIN-WENHUI-2004-1938-1999-13DVD-DETAIL，命中ISBN 7-89999-583-3，非陆深物件。其余字面0命中，不等于不存在同物异名；先前CiNii及陆深传文仍须复用既有来源。原页、古字及印次未裁，不作正式准入。转[三命通会遁月时专题](TIANWEN-15FF-R11-SANMING-MONTH-HOUR-GENERATION-CONTROL-R1.md)，不改权威六绑定。
