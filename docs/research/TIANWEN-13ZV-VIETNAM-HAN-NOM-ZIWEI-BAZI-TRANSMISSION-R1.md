@@ -123,3 +123,41 @@ NEXT：优先找已登记《全书》实物目标页（长生与博士分段）�
 重開[第2幅](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-002.jpg)左頁上部長生行與相鄰行。上一節已錄陽男陰女順、陰男陽女逆的工作釋讀，本次不重計方向觀察。相鄰行可作「金巳」「火寅」「水土於申」四項起宮工作釋讀；亥字附近木局表述與中間小字仍不夠清楚，**不補木亥為已直接讀出**。按已辨元素與宮支分組，讀精確HEAD rings.py blob e4a5adaab7fe84262df6762dd29551e393d10b9b 中 CHANGSHENG_ANCHOR_BY_ELEMENT 的金巳、木亥、火寅、水土申；獨立JS比較4個工作釋讀4/4相合，木一項未列入分母。這是低分辨率工作釋讀、非hash綁定原字終校，且四起宮中水土共宮，不是四件獨立物證。不擴展為全五局、完整環序或新命圖證據；與已核南陽堂及TN208分開。
 
 第20幅女命圖再見，仍無足夠清楚的完整十二宮名，不提升原先辰巨蟹、酉金牛、戌白羊三處候選的證據等級，不據任何現代規則回填。第1幅黎氏稱謂及第3幅其他雜曜起例未終校。未得新獨立可定年明刻或早期原葉；原有0063及所有P0保留。這輪實際增量為六幅連續頁的目視定位及四項長生起宮工作釋讀，不新增正式source、圖譜邊、Matrix、風險關閉或算法，TRANSMISSION_IMPACT=NONE。NEXT優先有新原件的早期術式、定年及版本關係；不循環同樣館目或低清女命圖探針，不終驗。
+
+
+## 2026-12-10｜R.293第22–39幅：星曜属性、十二建月表与百忌日的功能分界
+
+精确基线 `e4ed3a92d9673be9b3900574c99a3b61c9ab87d8` / tree `941acfcd07b96e2c4212b9a766ef752de2f57ee0`。本轮分页实查257/257 push Actions success（主CI48562173520、continuity48562163216），state1.1683.0、1848来源/370片、222/222、819/581、63 OPEN五P0、core CLOSED。同会话续接上一已核权威基线及正式准入预检；不宣称本轮本地重组台账或新运行全量测试。R.293原有馆藏证据复用，不重复登记。
+
+### A. 星曜文字和后接历表（直接展示图限定目视）
+
+实际打开馆方查看器22–39共18幅并逐一点击Image取得可见展示JPEG；此前本专题已列1–11、18–21、40、54等，新增目视范围相对该专题，非全库未读的证明。未获本次原始文件字节或SHA256，非原字终校；无新独立物理本、无抄年。 [22](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-022.jpg)两面连续星曜文字；[23](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-023.jpg)右面可辨文昌金、文曲水、天刑火、天姚木及疑似火星金、铃星水字样，左面近空白。后两项作为原字复核候选，不能据既有通行属性反补或凭展示图确定流派异文。维基文库《紫微斗数全书》全览（https://zh.wikisource.org/zh-hant/紫微斗數全書/全覽 ）搜索摘要列火铃皆火；实际find未取得相同锚点，不作全文原字终裁，更非新古本。待原图/独立版本、相邻上下文和具体星曜身份复核；属性本身不等于安星坐标。不在本轮正式准入新比较入口，不改算法。23左页与24右页空白构成可见功能分界，不能据此断定原始装订、撰者或抄写日期。
+
+### B. 十二月建表的完整页序控制
+
+第24左页起至36右页为连续方格资料，中央明确建月及日、时禁忌类说明。第25至35幅跨页布局可辨地支标签与每支若干神名；例如第25幅顶行从左到右未、申、巳、午，底行子、亥、寅、丑，中间酉、戌、辰、卯，十二支各一，但不是命、兄弟等人事宫标签。第24和36为端部半幅，不按单幅十二宫完整计数。
+
+|月号|目视建支|图幅|
+|---|---|---|
+|1|寅|[24](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-024.jpg)|
+|2|卯|[25](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-025.jpg)|
+|3|辰|[26](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-026.jpg)|
+|4|巳|[27](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-027.jpg)|
+|5|午|[28](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-028.jpg)|
+|6|未|[29](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-029.jpg)|
+|7|申|[30](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-030.jpg)|
+|8|酉|[31](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-031.jpg)|
+|9|戌|[32](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-032.jpg)|
+|10|亥|[33](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-033.jpg)|
+|11|子|[34](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-034.jpg)|
+|12|丑|[35](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-035.jpg)|
+
+独立JS用子=0的十二支序，期望支=(月号+1) mod12，实际比较上述12个目视标签，12/12相合、12个支唯一。只是建月名称的次序验证；不证明节气交界、闰月处理、月干遁法、安星公式或具体黄道吉日有效性。不可将这些按月排列的择日格表当成紫微十二人事宫命盘。第36幅右面承接十二月表，左面另有受死日诗等字样；与23/24分界共同表明该抄本含不同功能的材料。
+
+### C. 日干日支各自为索引，不等于子平日主
+
+[37](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-037.jpg)左面有彭祖百忌日小题，甲至癸及子条；[38](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-038.jpg)右面延续丑至亥禁忌及下列建除等日法，左面另有黄道日/时等。第39幅（https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-039.jpg ）为按春夏秋冬编列的条目，含天解、八墓、四绝等题，非星曜安置表。百忌工作释读甲乙丙丁戊己庚辛壬癸、子丑寅卯辰巳午未申酉戌亥（己/巳等形似字待高清），两轴各10、12，合22个索引位。实际JS独立枚举六十合法干支日，60对而非10×12=120对；两轴的禁忌可组合，不是22天循环或120种合法干支。参[《协纪辨方书》卷35百忌日受读](https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷35)、[《类编历法通书大全》卷11 CADAL02094403受读](https://www.shidianguji.com/book/CADAL02094403/chapter/1l5gfd5j1gcg9)：丁剃头、戊受田、辰哭泣、巳远行、未服药、申安床六项行为工作释读与受读相容；未逐句校后半句、版本、藏本关系，不声称22句完整一致。只证明日干日支可分别用于传统择日规则的索引，不证明该抄本日干用于出生四柱十神或宋元子平机制。新比较入口未跑全库查重，不正式登记或增加独立古证票，不扩大择日专题。
+
+### D. 本轮结论及NEXT
+
+实际增量为三个限域研究单元：星曜文字与表格分界、12项建月索引重放、百忌两轴功能与跨文本有限对照；18幅目视不拆为18个工作单元。均为既有未定年抄本的内容增补，不增加正式source/图谱边/Matrix/风险关闭，不改核心。疑似火铃属性及甲乙等字形保留工作候选，非已裁新规则；如高清确证实质异文，须另作风险台账证据修订。旧唐吴融诗、翟灏、林开及纪昀线索已对照13ZW/13ZE/13ZF，不重复计数；宋元独立日干实算及可定年早期紫微原叶仍待取得。高复杂目标5–10，本轮3个有限成果，原图字节/独立早期资料受限；替代公开图路线成功扩大实际覆盖，下一步从独立定年原叶及宋元实际术式继续，避免反复外围检索。不终验，TRANSMISSION_IMPACT=NONE。
