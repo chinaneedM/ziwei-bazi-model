@@ -97,8 +97,10 @@ def prepare(root,sp,*,sharded=False):
     bindings={p:blob(repl.get(p,raw[p])) for p in paths.values()}
     repl[ctx["VIEW"]]=ctx["encode"](ctx["project"](data,bindings))
     query=json.loads((root/QUERY).read_bytes())
+    # First preflight 48572018246 passed state/registry/65-issue/parent/view gates;
+    # request rejected limit=40. Retain 1..20 contract and narrow literal terms.
     query.update(query_id="15ff-r11-arched-case-risks-20261210",checkpoint_id=CP,manifest_blob_sha=PINS[paths["manifest"]],
-        terms=["壬戌日壬子時","壬戌日壬子时","壬子日見壬寅","壬辰日見壬寅","壬辰壬寅","壬辰𡈼寅","拱貴","拱贵","夾祿","夹禄","CADAL08000350","NGJ892411999032112149610"],limit=40)
+        terms=["壬戌日壬子時","壬戌日壬子时","壬子日見壬寅","壬子日见壬寅","壬辰日見壬寅","壬辰日见壬寅","壬辰壬寅","壬辰𡈼寅","CADAL08000350","NGJ892411999032112149610"],limit=20)
     repl[QUERY]=encode(query)
     repl[DOC]=(root/DOC).read_bytes()+("\n### 风险正式登记回执\n\n"+FOCUS+"\n").encode()
     need(set(repl)=={paths["state"],paths["ledger"],ctx["VIEW"],QUERY,DOC},"risk-only output scope")
