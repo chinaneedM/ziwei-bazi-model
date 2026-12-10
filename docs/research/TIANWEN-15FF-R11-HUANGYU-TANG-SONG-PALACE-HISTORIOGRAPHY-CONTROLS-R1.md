@@ -24,3 +24,7 @@
 
 ## NEXT及保存边界
 本轮候选五项：明代术式分类及归属冲突、1495序与1559物件书目约束、杜牧星命证据类型、李贺诗及宋代引用异读定位（宋目标未直接读，候选未裁）、固定参照相对宫序控制。后两项有索引/条件限制，正式史料准入0；不把旧查重、重复探针计新成果。候选史料两波取数，未得早期紫微独立安星原页及宋元独立日干操作新原页。需先领新全库查重回执并对相关source ID消歧，复用已覆盖证据；可用1559原页或朱翌公开原文核验时再推进，不重复登录/拼图、不付费。继续独立早期紫微实际术式和宋元日干证据。五P0和其余未决保留，TRANSMISSION_IMPACT=NONE，core CLOSED。
+
+
+## 2026-12-11｜全库回执与重复证据前向纠偏
+HEAD `b8bd7cd918fb446d6f475a9d2161489029e97f4a` / tree `d2ab56e9693a3e1ef7bea70694fab3ac482f8f65`，continuity [48595525766](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48595525766)/job149326969066 success；SHARDED逻辑ledger a1911264d8bd941737a4db0c87b03b65f702d503 /5134917 bytes，R2 PASS；请求blob 3cac594d3c5f0736a6db27814f509bd299097936、manifest f4fd56f97899054148aea2e44a6ba3672424a78f；24词、371文件/1848条、5命中文件、无截断。本轮实际展开五分片：13ZW已登记EXT-TIANWEN-13ZW-DU-MU-EPITAPH与清四库转引；15CJ已登记EXT-TIANWEN-15CJ-ZHUYI-SIKU-V2、EXT-TIANWEN-15CJ-ZHUYI-SHIDIAN-TEXT（已明示福德宫数字OCR疑点）、CiNii BB03117683；15CK已登记EXT-TIANWEN-15CK-ZHUYI-SK1789-V2；15FF ZHIMIFU有京都BB20062500合册，JOSEON QIANYUAN有06601及乾元刃星三台受读。故前轮杜牧及朱翌检索不作新独立古代见证，乾元书对象亦复用。原先五项为候选工作量，不等于五项新来源。黄瑜标题、馆号、目标短语字面零命中，不等于无同物异名。新增真实印页证据及引用关系见[本轮专题](TIANWEN-15FF-R11-ZHUYI-PRINTED-PALACE-BEIDOU-AND-ZIPING-RECEPTION-R1.md)。不删除旧候选、不升级其证据等级。
