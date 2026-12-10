@@ -16,3 +16,7 @@ https://jsg.aks.ac.kr/dir/view?dataId=LIB_113711 本次實讀l29–64，李穡13
 
 ## 限定准入與下一步
 兩史傳受讀、一館目，非三份獨立古代見證。physical_glyph_authority=false，無日干機械規則、紫微安星、直接傳承、預測效驗或產品變更。預計1848來源/370片，仍須只讀預檢、候選九物理blob/樹獨立核驗及適用CI才正式更新。現時未改權威。已完成一組語義消歧與三組證據複核（前三批原內容復核不重計為新考據，准入實質增量以正式驗收為準）；未見新古原葉。NEXT：收束本批，不繼續高麗外围摘要，轉獨立早期紫微原頁及宋元日干實算。transmission_impact=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two bounded Goryeo biography received-text loci and one Mokeun holding catalogue; 1848 sources/370 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No natal four-pillar algorithm, Li Saek target poem verified, original glyph, independent ancient copy, direct lineage or prediction change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
