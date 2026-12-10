@@ -188,3 +188,7 @@ NEXT：五组限定研究保存；仍未获得独立可定年早期物理原叶�
 
 基线 `38545b158696fb51157005d860ab8e4c29746c3e` / tree `968cf9fef4999e6a62df6f7f692a0df551210efb`。精确HEAD 17/18 Actions success，continuity48570904119成功、主CI48570904297仍运行。当前1.1683.0、1848/370、63 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。重新实读[CADAL08000350卷上](https://www.shidianguji.com/zh/book/CADAL08000350/chapter/1l1z8uzode2a3) l103–108及[维基文库传文](https://zh.wikisource.org/wiki/珞琭子三命消息賦注)，确见壬戌日壬子时。两路来源系属未证独立。另实读[WUGUO格局](https://wuguo.org/read/156/7839) l356–383，同篇散文壬子日壬寅时、诗诀壬辰壬寅；[1634五卷系卷五受读](https://www.shidianguji.com/zh/book/NGJ892411999032112149610/chapter/1lqbsmnendvkq) l491–517有壬辰𡈼寅、甲申时庚午的提取字面，正文/夹注混排且缺字，不视为原字已校；另[BTKO卷二之二](https://www.btko.net/Show-60)搜索回显散文壬辰，直接打开失败，仅索引证据，证明不能把所有现代散文传录概括为壬子。卷二国图受读的精确拱贵检索未中，不证原书无段落。未获取新可定年原叶；无新物件或直接师承。
 拟分别登记 TW-OPEN-0064（壬戌壬子常规五鼠遁矛盾与子时假设）、TW-OPEN-0065（拱贵散文歌诀壬子/壬辰及甲申时干读法）。两项均为P1史料风险，非软件缺陷，非TW-OPEN-0006紫微专属子时事项，不重开核心、不新增规则、来源、图谱。保留先前63项完整历史与五P0，需经sharded预检并独立发布方成为正式登记。此段先作耐久检查点，未发布的候选ID不计入63。
+
+### 风险正式登记回执
+
+13CU CURRENT ACTION 15FF-R11: register two P1 arched-case textual/structural risks, TW-OPEN-0064 Ren-Xu day Ren-Zi hour and TW-OPEN-0065 Ren-Zi/Ren-Chen arched-noble readings; 1848 sources/370 shards, 65 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No new source, lineage, historical glyph ruling, algorithm, or prediction; continue independent early Ziwei and Song-Yuan operational evidence.
