@@ -1538,3 +1538,7 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 6/6月時與1/1胎元相容；原文當年絕對日期、人物身份、生日、生時及預測結果均未證，亦不消除既有壬午等反例。另鬼嘯明例甲庚丙及己乙辛，假設每一步同陰陽克我，十干遍歷得(參照i,鬼i+6,鬼之鬼i+12) mod10，兩級均七殺、第三干對第一干10/10為食神。這是有限結構等價，不是原文十條實例，更不等同日主食神制殺格；原文兩例的取用錨及支位條件不可省略。與鬼合的第三干為劫財/傷官之結構不同。這兩個增量屬既有受讀專題，不再另登來源或新增不必要風險。
 
 **待正式登記**（先保存候選，不宣稱已生效）：TW-OPEN-0066童限宮序與年齡端點、TW-OPEN-0067流殺與飛天三殺同名不同位置、TW-OPEN-0068晝夜體用癸干及官鬼男女作用域，均P1史料風險，非runtime缺陷。第三項證據詳[卷三專題](research/TIANWEN-15FF-R11-JINGJI-OFFICER-REFERENCE-AND-MONTH-TABLE-CONTROL-R1.md)。原來源數、Matrix、graph、65 OPEN五P0、CLOSED不變，待固定範圍read-only sharded預檢通過及獨立發布後才可將三項計入正式台帳。此次先處理既有候選而非無限增加新受讀；下一步領取實際預檢回執，完成安全發布，保留原葉及傳承未決，然後回到獨立早期證據。可靠耗時未知，TRANSMISSION_IMPACT=NONE。
+
+#### 风险正式登记回执
+
+13CU CURRENT ACTION 15FF-R11: register three P1 historical scope risks, TW-OPEN-0066 childhood limit palace geometry, TW-OPEN-0067 annual three-sha geometries, TW-OPEN-0068 Jingji day-night body/use and official/ghost boundary; 1848 sources/370 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No new source, lineage, glyph adjudication, runtime or prediction; independent early Ziwei and Song-Yuan evidence remain priority.
