@@ -39,3 +39,8 @@ query 15ff-r11-jingji-sanming-reference-cycle-control-20261211；request a5dea27
 ## 八、結算
 
 本輪四項獨立候選：現代收錄說的原刊及限定類目反核；七星與十二辰證據邊界；易衍日時形式控制；五星考度數與原圖/提取反控制。照膽復查、既有13ZX及上輪CI結算不計新工作單元。新18詞全庫查重請求待實際日志與語義去重；暫不准入、不新增權威來源、graph邊、不關閉任何風險，不改算法。TRANSMISSION_IMPACT=NONE；core CLOSED。NEXT：查重及受讀證據定位後，收束現代目錄支線，優先可直接核讀的早期安星及宋元日干用法。候選仍受原葉不足約束，不能把類目缺名視為全書不存在。提交構造前UTC 2026-12-10T17:31:05.882Z，未將工具時鐘換算為連續思考時間。
+
+
+## 2026-12-11｜精確HEAD查重回執
+
+固定 83f52c3687cfe8698a23f7471625fb59cde09a64 / 555fd9347521e6509379bd43529c48da0799dd88，[continuity 48605166097/job149361945815](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48605166097/job/149361945815) success；SHARDED bootstrap PASS，68歷史問題保持，63+26 tests。實際query 15ff-r11-siku-ziwei-catalogue-natal-input-20261211、request 2aa3fe273e4386e4e9a75a07dd7b3b8d7102a7a0、manifest 9f628946a3e0c10ef5ee2a5489ff4b02aa34f3c5；18詞、372文件1854記錄、1命中文件、無截斷。唯一分片 TIANWEN-15FF-R11-ACADEMIC-HISTORY-FOUR-WITNESSES-CANDIDATE-SHARD-R1.json (b866f675a7eca7957f4f9daecf7087f4d47714c0)，實際讀對應EXT-TIANWEN-15FF-R11-YUNTECH-ZHAO-2021-ZIWEI-ORIGIN，復用已登論文，不增來源數。其餘字面零命中不表示同本異名或語義未收。原候選仍待具體書目原葉與等級核驗；主線轉獨立術式，不延展目錄支線。
