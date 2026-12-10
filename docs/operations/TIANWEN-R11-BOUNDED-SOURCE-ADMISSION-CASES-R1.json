@@ -7106,6 +7106,92 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "goryeobiographies": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "8304c1b1889cbb727df29450e2589f36a72a6bec",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "02b30df7a0c9bed54bb17e5d51c06acd872d4045",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "aa8fa3acfeac0a9a42c3749e670c73f04eff4c00",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-GORYEO-XINGMING-BIOGRAPHIES-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "6e037e844b1db3e46aa766c4f01f3cff0037aad2",
+      "doc": "docs/research/TIANWEN-15FF-R11-GORYEO-XINGMING-BIOGRAPHIES-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "2a3091d2df80cc1985fa4ea5db54f55472c700c2",
+      "query_sha": "5f4022fbaf93d9cca141926908fe22ae4a866849",
+      "receipt": {
+        "query_id": "15ff-r11-goryeo-xingming-biographies-20261210",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LIGANG-NATAL-FIELDS-ADMISSION-20261210",
+        "request_blob_sha": "5f4022fbaf93d9cca141926908fe22ae4a866849",
+        "registry_manifest_blob_sha": "aa8fa3acfeac0a9a42c3749e670c73f04eff4c00",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 370,
+        "records": 1845,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "金之岱": 0,
+          "김지대": 0,
+          "kr_102_0010_0180": 0,
+          "kr_102r_0010_0180": 0,
+          "善星命": 0,
+          "朴尚衷": 0,
+          "朴尙衷": 0,
+          "박상충": 0,
+          "kr_112_0010_0130": 0,
+          "兼通星命": 0,
+          "0466冊.djvu/544": 0,
+          "牧隱集": 0,
+          "牧隐集": 0,
+          "牧隱詩藁": 0,
+          "李穡": 0,
+          "이색": 0,
+          "LIB_113711": 0,
+          "K4-6003": 0,
+          "MF35-2265": 0,
+          "T13036392": 0,
+          "서금석": 2,
+          "ART001975159": 1,
+          "星官曆翁": 0,
+          "星官历翁": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-13QF-GYOSIK-2018-GAPJA-LATITUDE-SCHOLARSHIP-SOURCE-SHARD-R1.json",
+            "blob_sha": "16a7a6d0040c2e35909089344c070bbcd1d86453",
+            "terms": [
+              "서금석"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15CX-GORYEO-KWON-BU-EPITAPH-SOURCE-SHARD-R1.json",
+            "blob_sha": "6e608476c4ae3e05bde5f5e727cdc9324c1b2f49",
+            "terms": [
+              "서금석",
+              "ART001975159"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1682.0",
+      "old_manifest_version": "1.349.0",
+      "old_sources": 1845,
+      "old_shards": 369,
+      "open_issues": 63,
+      "version": "1.1683.0",
+      "manifest_version": "1.350.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-GORYEO-XINGMING-BIOGRAPHIES-ADMISSION-20261210",
+      "date": "2026-12-10",
+      "focus": "13CU CURRENT ACTION 15FF-R11: two bounded Goryeo biography received-text loci and one Mokeun holding catalogue; 1848 sources/370 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No natal four-pillar algorithm, Li Saek target poem verified, original glyph, independent ancient copy, direct lineage or prediction change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_goryeo_xingming_biographies",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
