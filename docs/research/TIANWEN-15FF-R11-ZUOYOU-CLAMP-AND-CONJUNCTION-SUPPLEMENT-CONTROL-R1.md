@@ -54,3 +54,7 @@
 實讀[奎章閣第一方深谷秘訣](https://kyudb.snu.ac.kr/book/view.do?book_cd=GR30482_00) l226–265：古1430-9-v.1-5、三卷五冊、33.5×20.9cm、17世紀以後、筆寫本、M/F85-16-4-B，目次列布身、十二宮、定五局、安紫府、安輔弼、化星及廟旺。與國圖CNTS-00053735536兩冊28.7×18.5cm的公開Commons書志分開；這補具第一方目次定位，未確認同底本或獨立古字。原文圖像按鈕為登入路徑，不操作。兩冊頁14–16直接圖及頁面入口均失敗，本輪不假稱目驗新圖，不重複同一路徑；既有《深谷秘訣》研究及TW-OPEN-0013/0059保持。宋元候補搜索命中西蜀四干迭相官印及趙江紅2023既有專題，已確認重複，不計新研究。轉其他可得早期術式或宋元日干實際取用。
 
 封存前UTC 2026-12-10T17:40:20.870Z；計時僅工具同環境觀測跨度，不是純思考時間。實質候選按獨立成果計3項：同宮／會照完整集合、火鈴夾位範圍、空劫四項幾何及反例；§3既有現代解說的复查不另計。SNU館目細節僅定位候選，不虛增獨立古證。低於高複雜5–10目標；已轉可取得的受讀與獨立負控制、去除重複，不補造原頁或增加無效工作。此為可恢復候選，無正式新來源或圖譜邊、無風險關閉及權威state/Matrix/算法改動，TRANSMISSION_IMPACT=NONE；core CLOSED。新查重待精確HEAD日誌。NEXT：優先原頁可得的早期紫微操作及宋元獨立日干用法，勿將補文問題無限外延。
+
+
+## 2026-12-11｜精確HEAD查重結算
+固定 da2cdbc0644676755535230153a47edffe4afcb1 / 1387175bf4fd027bea8543739c34dff3cd94a31a，continuity [48607035188/job149368727394](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48607035188/job/149368727394) success，SHARDED PASS、68/68保留、63+26 tests。query 15ff-r11-zuoyou-clamp-geometry-supplement-20261211、request deb6860bf4f190103656789be77b8558b8fa89e3、manifest 9f628946a3e0c10ef5ee2a5489ff4b02aa34f3c5；20詞、372文件1854記錄、2命中文件、無截斷。根registry ea2ab50479450c39ce3fc7a00ea91cd713bf4a60 及 TIANWEN-15FF-R11-ORIGIN-HISTORIOGRAPHY-AND-JIELAN-CANDIDATE-SHARD-R1.json 6d8a11907b49c25b925957820e68c9d1380b3fd1 俱只命中ziweidoushujielan。實際讀兩表相關记录，復用原EXT-ZIWEI-JIELAN-SHIXINGJI-RECEIVED-RINGS與EXT-TIANWEN-15FF-R11-SHIXINGJI-JIELAN-EDITORIAL；不增同一整理本身份。GR30482_00及古1430-9字面零中，新候選另行和舊國圖/奎章閣著錄作語義去重，非古本獨立性證明。研究結果及證據邊界保持。
