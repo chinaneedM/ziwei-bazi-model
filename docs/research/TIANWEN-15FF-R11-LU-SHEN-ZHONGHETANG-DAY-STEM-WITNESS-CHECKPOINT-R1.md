@@ -87,3 +87,39 @@ R2全庫字面查重請求 `15ff-r11-lu-shen-zhonghetang-day-stem-20261206` 綁�
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: two scoped Lu Shen Zhonghetang received-text carriers (Ming-edition system j27 and Siku j22); 1704 sources/334 shards, 62 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Both attest day-stem emphasis in received text; preserve 日主/主 difference, no original glyph, independent early physical witness, Song-Yuan origin, full algorithm, direct lineage or predictive validity. Return to independently dated early Ziwei mechanics and Song-Yuan day-stem use.
+
+
+## 2026-12-11｜叢書異題定位及晝夜刻地域、精度分層（候選）
+
+基線 `421e6816c1af63e59ac7d1985b0c36aec674c09a` / tree `8e64d7bb7c26710d3a483e5091d91af8e87f0ad0`，state1.1685.0，1848來源/370片、Matrix222/222、graph819/581、68 OPEN五P0、core CLOSED。實際讀issues第二片確認TW-OPEN-0066/0067/0068三項P1已正式登記。精確HEAD連續性48587717695/job149298737717 success；SHARDED ledger logical blob a1911264d8bd941737a4db0c87b03b65f702d503、5134917 bytes；63風險、26 R2測試及24詞371文件1848記錄查重PASS（零命中、無截斷；query d5c5b7aa67ddd3f99007b40b2a0de3fa83115a7c）。257個Actions實際分三頁核查255成功、1主CI運行、1圖像任務失敗。失敗 run48587703586/job149298687240於官方photo4下載發生TimeoutError/URLError，既有固定圖像校驗不改；只重跑失敗工作流，實際attempt2 success（主CI仍運行）。未將運輸故障推為史料或算法缺陷；不宣稱全套驗收已完成。以上為既有正式登記與工程門禁復核，不重算新歷史成果。
+
+### A. 兩叢書及合刊書的異題定位
+
+重新讀既有LUSHEN source shard，兩個識典受讀載體及12-06專題已正式准入。此次新的定位：
+- [NLC892-411999015965-71859《明世學山五十種》第5冊](https://upload.wikimedia.org/wikipedia/commons/8/87/NLC892-411999015965-71859_%E6%98%8E%E4%B8%96%E5%AD%B8%E5%B1%B1%E4%BA%94%E5%8D%81%E7%A8%AE_%E7%AC%AC5%E5%86%8A.pdf#page=10)，提取層l72–74有陸深子淵、題被識別為「傀山寰錄」等疑字；l139見日主及日干重語，l143卷完後接他作《廣矩》。PDF p10零基9截圖失敗。
+- [NLC892-411999017644-39700《百陵學山一百種》第4冊](https://upload.wikimedia.org/wikipedia/commons/f/f9/NLC892-411999017644-39700_%E7%99%BE%E9%99%B5%E5%AD%B8%E5%B1%B1%E4%B8%80%E7%99%BE%E7%A8%AE_%E7%AC%AC4%E5%86%8A.pdf#page=11)，提取層l53、71題名疑識及作者；l122日主及日干重語，l126卷完後接鄭善夫《要談》。PDF p11零基10截圖失敗。
+- [NCL-002577422《傳疑錄；儼山纂錄》](https://upload.wikimedia.org/wikipedia/commons/2/2e/NCL-002577422_%E5%82%B3%E7%96%91%E9%8C%84_%3B_%E5%84%BC%E5%B1%B1%E7%BA%82%E9%8C%84.pdf#page=29)，搜索回顯指向p29日主段，但實際打開的提取正文查「歸重」無命中，目標p29零基28截圖亦失敗；不算已讀該段或缺文。三PDF對應Commons物件頁本輪直接開啟皆失敗，未取得原始文件/圖像SHA、印章或可鑑定刻年。第三入口僅候選，不以搜索摘要代替原文。
+- [維基《百陵學山》目錄](https://zh.wikisource.org/zh-hant/百陵學山)與[開源古籍目錄](https://www.openguji.com/read/d59f2nig6e4g/001)索引列陸深《儼山纂錄》、鄭善夫《經世要談》；CiNii BA55201559已在前批定位，此輪實讀l108–144，1967藝文影印，37館，書目同時列中和堂隨筆/儼山外集。叢書所收節錄與外集章題可能不同，不能只憑CiNii書名將同一叢書所有印次的題名統一為中和堂隨筆。上兩PDF節錄相鄰文段次序高度類似，日主/日干論後均接西域日月食論與卷完；證同篇內容可跨節錄載體定位，不證兩物件版片、同底本、印次或全部段落一致。
+- 另有南京圖書館NJlib-0115008-0002萬曆刻本索引及ctext chapter2285607節錄入口；尚未得到目標頁，僅保留定位，不作獨立原件。沒有新獨立古代作者或宋元術式；原始日字仍未裁。
+
+### B. 受讀異文與漏刻旁證的界限
+
+兩件PDF提取層另有日躔/日曜、十二時/二時、最為重/最為重要等差異，前部曆家段的六十/三十、六十二/六十一、三十九/三千九百等更顯示提取錯誤風險。這些只作提取差異，不能視作古本真正改字。與既有SK1943及NGJ46638的日主/主疑文並存；待可視原葉後裁定。
+
+另定位[《儼山外集》卷四四庫受讀](https://zh.wikisource.org/wiki/儼山外集_(四庫全書本)/卷04)及[NGJ892411999011549100248卷四](https://www.shidianguji.com/zh/book/NGJ892411999011549100248/chapter/1lv0b8wv2qiwa)漏刻段（搜索回顯有數值，兩入口實開find未中，故非本輪完整正文讀取），實讀[《元明事類鈔》卷3](https://zh.wikisource.org/zh/元明事類鈔_(四庫全書本)/卷03) l316–320：引陸深燕閒録一般60/40、正統己巳39晝/61夜、授時62/38並提燕地偏北；另引鄭世子曆書大統南京59/41與授時大都62/38。正統己巳（1449）為文內回顧年，不是陸深親測或現存物件刻年；土木之變與陰過的歷史敘述不作因果驗證。此處只是後出類書引文，與原作者文本及引述題名需分別校核。
+
+復用root既有EXT-YUANSHI-V55-SHOUSHI-JIUFU-LOCALITY、EXT-WIKISOURCE-YUANSHI-V55-SHOUSHI-DADU-JIUFU-LOUKE、EXT-XINGYUNLU-GUJIN-LVLIKAO-V47-NANJING-59-41、EXT-NLC-XINGYUNLU-MING-WANLI-V2-DATONG-ENDPOINT-BINDING、EXT-SHIDIAN-ZHUZAIYU-HUANGZHONG-LIYI-LOUKE-DADU-NANJING。朱載堉、邢雲路及元史原有研究不重計，類書不充當獨立觀測。另[元史卷52受讀](https://zh.wikisource.org/wiki/元史_(四庫全書本)/卷052)索引明示百刻一日、京師整刻62/38和地域差；[卷55](https://zh.wikisource.org/wiki/元史/卷055)索引給冬晝夏夜3815.92分、夏晝冬夜6184.08分，屬更細精度的既有體系。以下純以一日100刻、10000分作有條件數值復算，與歷史原圖無關：
+
+|來源/作用域|較長值(刻)|較短值(刻)|合計|
+|---|---:|---:|---:|
+|陸深一般極限說|60|40|100|
+|陸深正統己巳回顧|61|39|100|
+|授時整刻|62|38|100|
+|大統南京整刻|59|41|100|
+|元史卷55大都精數|61.8408|38.1592|100|
+
+JS實算五對皆合100；整刻授時與大統相差3刻，在等長100刻/24小時的純換算條件下43.2分鐘；大都精數與62刻顯示差0.1592刻，條件換算2.29248分鐘。不能將整刻/精數視為同一測量精度，不能以刻數之差直接認定兩地出生時辰差、歷法換日政策、經度差或用此替代地方日出入模型；不推正統己巳就是某一套實際曆表。歷法地方化與古命術晝夜取用邊界相互關聯，但不據陸深說改紫微或八字的時界。TW-OPEN-0005/0007及0068保留OPEN，此為P0旁證而非六項直接目標數值新增。
+
+### C. 保存及下一步
+
+本輪已實際完成前次三項風險正式登記與外部圖像失敗重跑的驗收、陸深跨叢書定位和受讀差異/歷法精度對照。定點讀雙史綱、總checkpoint、根registry、manifest及LUSHEN分片，不以定點結果宣稱完整查重。新發22詞查重 `15ff-r11-lushen-anthology-ke-20261211` 綁定現行checkpoint及manifest，待精確HEAD回執；不因此新增來源、規則、風險或傳承邊。原頁取得受阻，立即停止重複相同大PDF，後續領取查重並轉可得獨立早期原頁；不將新旁證擴成主線。高複雜度原頁任務未達目標下沿，原因是三個目標截圖/物件頁均受阻，已轉現成類書與數理核查，可靠耗時未知；本輪沒有將CI或重試充作歷史新成果。TRANSMISSION_IMPACT=NONE，core CLOSED。
