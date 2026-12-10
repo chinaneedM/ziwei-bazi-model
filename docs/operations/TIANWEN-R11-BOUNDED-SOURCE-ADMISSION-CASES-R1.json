@@ -7280,6 +7280,87 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "luoluzijingjisixloci": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "6886f10c6b4a472ce04b623a85c8b36f6c0973bd",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "6a43f49099159086f92de3193c2e47b31051dab2",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9f628946a3e0c10ef5ee2a5489ff4b02aa34f3c5",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "3e00e0a946f7c7afb634a41c6c32fe703574e5e1",
+      "doc": "docs/research/TIANWEN-15FF-R11-LUOLUZI-V5-KINSHIP-PHASE-AND-TIMING-REFERENCE-CONTROLS-R1.md",
+      "doc_sha": "0568765db91ddbaf7e7ea4f72ab5ca6575207f01",
+      "query_sha": "0e141837c36c3ceb19de25064381d2dc0d64a573",
+      "receipt": {
+        "query_id": "15ff-r11-luoluzi-jingji-six-loci-20261211",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-HUANGYU-ZHUYI-RECEPTION-ADMISSION-20261211",
+        "request_blob_sha": "0e141837c36c3ceb19de25064381d2dc0d64a573",
+        "registry_manifest_blob_sha": "9f628946a3e0c10ef5ee2a5489ff4b02aa34f3c5",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 372,
+        "records": 1854,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "11199669": 0,
+          "1lmyhwu06760a": 0,
+          "1lmyhwyddgbo3": 0,
+          "1lmyja469rqk3": 0,
+          "1lnvyvc5tli5f": 0,
+          "GR30482_00": 0,
+          "古1430-9": 0,
+          "乙木病于巳": 0,
+          "乙木病於巳": 0,
+          "父病推其子祿": 0,
+          "父病推其子禄": 0,
+          "克我者為父": 0,
+          "克我者为父": 0,
+          "主本兩勝": 0,
+          "主本两胜": 1,
+          "不使相還": 0,
+          "不使相还": 0,
+          "逆匹配": 0,
+          "天年之法": 0,
+          "宅墓受殺": 0,
+          "宅墓受杀": 0,
+          "命前五辰": 0,
+          "歲星之位": 0,
+          "岁星之位": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SANCHE-JINGJI-REFERENCE-SOURCE-SHARD-R1.json",
+            "blob_sha": "a358a8d367b806adef5d79c921350d4e241ded2f",
+            "terms": [
+              "主本两胜"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1686.0",
+      "old_manifest_version": "1.351.0",
+      "old_sources": 1854,
+      "old_shards": 371,
+      "open_issues": 68,
+      "version": "1.1687.0",
+      "manifest_version": "1.352.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-ADMISSION-20261211",
+      "date": "2026-12-11",
+      "focus": "13CU CURRENT ACTION 15FF-R11: six bounded Luoluzi, Jingji and Simkok loci (four received technical loci, one modern printed reception locus, one first-party catalogue); 1860 sources/372 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse existing book objects and master/base passage; preserve OCR, lineage, historical edition, original glyph and printed reissue uncertainty. No new independent ancient copy, runtime or prediction. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_luoluzi_jingji_six_loci",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
