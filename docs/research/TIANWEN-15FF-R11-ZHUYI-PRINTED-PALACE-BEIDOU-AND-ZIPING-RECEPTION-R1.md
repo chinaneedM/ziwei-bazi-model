@@ -19,3 +19,6 @@
 
 ## NEXT
 本轮实际新增候选5项：1939印页数字控制、北斗十二时文字控制、逸史转引依赖、黄瑜中山大学物件入口、都穆清钞载体线索。前3项有直接印页或实际正文，后2项原页失败，仅定位，不等同已验收。旧登记重复消歧不另计。新查重绑定同checkpoint/manifest，待精确HEAD回执。原件、旧图谱和68未决五P0不变，TRANSMISSION_IMPACT=NONE，core CLOSED。暂收束朱翌/黄瑜外围，继续独立早期紫微机械原文及宋元日干操作；本轮未得二者新原页。不为凑工作量继续同PDF探针，可靠耗时未知。
+
+## 2026-12-11｜查重回执及限域准入准备
+精确HEAD 617aa8ddeb03174656465dfff271a9ec783e64a6 / tree 5b17597024371d7d7045df7b83d8372f4a7ab41b，continuity48596441985/job149330287580成功；24词371文件1848记录、2命中文件、无截断。13ZW通俗编及15BV徐居易均复用已登ID。六条有实际正文或目录复核的候选集中至[准入专题](TIANWEN-15FF-R11-HUANGYU-ZHUYI-RECEPTION-BOUNDED-ADMISSION-R1.md)，不将古原页未得的都穆候选升级。既有来源数、graph、ledger及core CLOSED不变，先行只读sharded预检。

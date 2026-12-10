@@ -7192,6 +7192,94 @@
         "RECEIVED_TEXT_VERIFIED",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "huangyuzhuyireception": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "0b3cfeced3833af0dbc344451efe7c3fb909f276",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "a1911264d8bd941737a4db0c87b03b65f702d503",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "f4fd56f97899054148aea2e44a6ba3672424a78f",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-HUANGYU-ZHUYI-RECEPTION-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "e511eca0cef3b536c2c0a74bb884a051ddb7938b",
+      "doc": "docs/research/TIANWEN-15FF-R11-HUANGYU-ZHUYI-RECEPTION-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "0e2a068731266617959846deeffebea6d462e4ad",
+      "query_sha": "86ff0260c31e3ab0df3d28b45e3f3eba8101e94e",
+      "receipt": {
+        "query_id": "15ff-r11-zhuyi-printed-palace-beidou-ziping-reception-20261211",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-CHILDHOOD-SHA-DAYNIGHT-RISKS-20261210",
+        "request_blob_sha": "86ff0260c31e3ab0df3d28b45e3f3eba8101e94e",
+        "registry_manifest_blob_sha": "f4fd56f97899054148aea2e44a6ba3672424a78f",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 371,
+        "records": 1848,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "16524": 0,
+          "970595": 0,
+          "12518630": 0,
+          "NLC416-06jh007249-16524": 0,
+          "GZDD035001004": 0,
+          "0005059": 0,
+          "都公譚纂": 0,
+          "都公谭纂": 0,
+          "北斗七星以十二時": 0,
+          "北斗七星以十二时": 0,
+          "廉正將軍": 0,
+          "廉貞將軍": 0,
+          "廉贞将军": 0,
+          "裴度": 0,
+          "裴令公": 0,
+          "NA06616": 0,
+          "1m8ly3sy9lurk": 0,
+          "通俗編": 0,
+          "通俗编": 1,
+          "沈希明": 0,
+          "徐居易": 1,
+          "徐彥升": 0,
+          "徐彦升": 0,
+          "中山大學圖書館": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-13ZW-TANG-SONG-NATAL-SOURCE-SHARD-R1.json",
+            "blob_sha": "35ba14024d22fd90c948bb5daf37c4dbc2710773",
+            "terms": [
+              "通俗编"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15BV-ZIPING-MING-RETROSPECTIVE-SOURCE-SHARD-R1.json",
+            "blob_sha": "1a9dd466aa8e63bbbff34d2562ed0f2481f278fb",
+            "terms": [
+              "徐居易"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1685.0",
+      "old_manifest_version": "1.350.0",
+      "old_sources": 1848,
+      "old_shards": 370,
+      "open_issues": 68,
+      "version": "1.1686.0",
+      "manifest_version": "1.351.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-HUANGYU-ZHUYI-RECEPTION-ADMISSION-20261211",
+      "date": "2026-12-11",
+      "focus": "13CU CURRENT ACTION 15FF-R11: six bounded Huang Yu and Zhu Yi reception records (five received loci including a 1939 printed text and two dependent Yishi narrative carriers, one facsimile metadata); 1854 sources/371 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No ancient glyph adjudication, independent ancient witness, day-stem or Ziwei algorithm, direct lineage or prediction. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_huangyu_zhuyi_reception",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
