@@ -17,3 +17,7 @@
 
 ## 不准入及NEXT
 都公譚纂清鈔原頁未取；只保留候選。黃瑜1559原葉、朱翌古原頁、徐氏身份、北斗時辰分配表仍未裁。其餘數輪待准入《珞琭子》《三命通會》候選保留，不能因此次六項消失。主線仍是早期紫微實際安星及宋元日干操作，續做已有候選的限域准入而不無限擴大旁證。TRANSMISSION_IMPACT=NONE、五P0及全部68未決維持、core CLOSED，無預測驗證、算法重開。這次僅準備6項來源，不把反覆核讀、預檢或CI算作6項全新歷史研究。待實際只讀預檢回執與主CI驗收，再按既有原子發布合同处理。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six bounded Huang Yu and Zhu Yi reception records (five received loci including a 1939 printed text and two dependent Yishi narrative carriers, one facsimile metadata); 1854 sources/371 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No ancient glyph adjudication, independent ancient witness, day-stem or Ziwei algorithm, direct lineage or prediction. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
