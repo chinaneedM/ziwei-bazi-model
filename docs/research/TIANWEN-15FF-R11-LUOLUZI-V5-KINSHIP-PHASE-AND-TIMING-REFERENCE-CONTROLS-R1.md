@@ -49,3 +49,7 @@
 ## 7. 實質單元與邊界
 
 實質新候選5項（§1–5），準入整備為依賴治理另列，不重計本輪已復核候選。可得新早期紫微術式原葉仍受阻，轉宋元歸屬文獻的局部受讀運算，不確證原葉、成書年代、師承或獨立歷史傳本。以上模型皆形式研究、不驗證預測、不加入產品。未增正式來源/圖譜、風險關閉、算法重開，全部68 OPEN及5P0保留，TRANSMISSION_IMPACT=NONE，core CLOSED。封存UTC 2026-12-10T17:48:34.682Z，不是純思考時間。NEXT：領取新查重，六候選最小准入預檢，減少待准入積壓；繼續可定年早期安星/日干操作，避免無限延伸單一篇章。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six bounded Luoluzi, Jingji and Simkok loci (four received technical loci, one modern printed reception locus, one first-party catalogue); 1860 sources/372 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse existing book objects and master/base passage; preserve OCR, lineage, historical edition, original glyph and printed reissue uncertainty. No new independent ancient copy, runtime or prediction. Resume independent early Ziwei and Song-Yuan operational evidence.
