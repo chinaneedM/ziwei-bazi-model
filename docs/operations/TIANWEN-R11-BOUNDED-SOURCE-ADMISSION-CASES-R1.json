@@ -7700,6 +7700,95 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "cha_bian_chunshu_yuanchong": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "af13e29d298dfe9f90c03a866861259bd35d377e",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "57d6c094f5e8cc73c48948994f3ade9c53efa620",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "75c1cd4bdac2fa7b714c9864924fa482683b075f",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-CHA-BIAN-CHUNSHU-YUANCHONG-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "68dec740e2d0ebb305b2d23e951a97a61ae01e3a",
+      "doc": "docs/research/TIANWEN-15FF-R11-CHA-BIAN-CHUNSHU-YUANCHONG-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "7e7fbc3290045169d1d513811b4d4779016bed47",
+      "query_sha": "f25e97c7eaffdbfd7d79618c4eb58e8903f84977",
+      "receipt": {
+        "query_id": "15ff-r11-chunshuzhai-yuanchong-postscript-20261211",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-XINGMING-HAJAE-ZHAODAN-ADMISSION-20261211",
+        "request_blob_sha": "f25e97c7eaffdbfd7d79618c4eb58e8903f84977",
+        "registry_manifest_blob_sha": "75c1cd4bdac2fa7b714c9864924fa482683b075f",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 377,
+        "records": 1884,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "2654706": 0,
+          "春樹齋": 0,
+          "春树斋": 0,
+          "溫葆深": 0,
+          "温葆深": 0,
+          "CADAL02031739": 0,
+          "1l6uzvocet5p6": 0,
+          "程瑤田": 0,
+          "程瑶田": 0,
+          "程易田": 0,
+          "通藝錄": 0,
+          "通艺录": 0,
+          "7530387640169644041": 0,
+          "BD03125471": 0,
+          "袁充": 0,
+          "NGJ89241200000289765846": 0,
+          "LS0015_587": 0,
+          "HY2504": 0,
+          "吳青壇": 0,
+          "吴青坛": 0,
+          "BB18432221": 1,
+          "CSSG049": 0,
+          "1kxra03q4b31h": 0,
+          "虞士常": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-WU-WEI-BIRTH-FIELD-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "059c3387bb73c585a7a4a7c2456bd3b2d177de91",
+            "terms": [
+              "BB18432221"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1691.0",
+      "old_manifest_version": "1.356.0",
+      "old_sources": 1884,
+      "old_shards": 376,
+      "open_issues": 68,
+      "version": "1.1692.0",
+      "manifest_version": "1.357.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-CHA-BIAN-CHUNSHU-YUANCHONG-ADMISSION-20261211",
+      "date": "2026-12-11",
+      "focus": "13CU CURRENT ACTION 15FF-R11: fourteen bounded Cha Sik, Bianhuobian, Chunshuzhai and Yuan Chong records (ten received texts, four bibliographic controls); 1898 sources/377 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse previously registered Cha and Wu holdings and Xu Du narrative; preserve chronology, electronic contamination, original-glyph, local-time and astronomical-coordinate uncertainties. No independent ancient technical witness, direct transmission, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_cha_bian_chunshu_yuanchong",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
