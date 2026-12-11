@@ -50,3 +50,7 @@
 因此A丙申不是两种合法时柱之异文，而是一个合法与一个不相容的字面时柱；仍不能凭现行规则裁古字。B丁亥另有两个入口均合法但不同的选择（如壬寅与庚子），所以即便过滤不相容项，异读仍影响表成员。上述勘误不改变§2实际计算所用维基原字面月表、170去重配对及43200形式计算。JSON source.previous_candidate_blob 字段内容是前轮正式基线commit而非blob；具体前轮候选由本记录§1的固定commit和文件定位，保留原JSON并说明字段语义。
 
 另为恢复独立早期紫微证据，核到《读画斋丛书》GBZX0301010955-253419第39册目标影像索引，以及SSID-12637508《文淵閣書目》2印页189附近索引；PDF文本索引可见紫微千金赋缺目，但实际截图零基11、71均失败，未目验题名、版心和缺字。与已登记13ZY/13ZZ传文、283595第38册及15K现代印本先分层；不得把两个索引算作新增古本或确证安星术式，不因此另增来源计数。原页路线待可得时再查，本次停止重复探针。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one Jingji received technical locus and two bounded catalogue mirror loci; 1863 sources/373 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve transcription variants, original glyph and independent copy uncertainty. Resume independent early Ziwei and Song-Yuan operational evidence.

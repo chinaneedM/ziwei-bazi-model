@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "8f3f72494b6d8aab2235aefdc7ca2749865cdf2b",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "798d1be33030bcc388aa71975da57ce7d1c3853e",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "5c5ab61b9989e2fb195154ca9f9c359ebfa0dfb6",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "4a3cea366aa1b5c3dcdb989d5e12c822139b376e",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "89be8d8716da318aab114205d18f0817caddc033",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "73d462623c543de246666ffc341c488ea2894e55",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1687.0",
+  "state_version": "1.1688.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,9 +23,9 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 1213,
-    "total_sources": 1860,
-    "shards": 372,
+    "extension_sources": 1216,
+    "total_sources": 1863,
+    "shards": 373,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 68,
@@ -47,16 +47,16 @@
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-ADMISSION-20261211",
+    "id": "TW-CHECKPOINT-15FF-R11-JINGJI-DAYHOUR-MONTH-ADMISSION-20261211",
     "evidence_refs": [
-      "docs/research/TIANWEN-15FF-R11-LUOLUZI-V5-KINSHIP-PHASE-AND-TIMING-REFERENCE-CONTROLS-R1.md",
-      "docs/research/TIANWEN-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-CANDIDATE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-JINGJI-MONTH-DAY-HOUR-REFERENCE-CONTROL-R1.md",
+      "docs/research/TIANWEN-15FF-R11-JINGJI-DAYHOUR-MONTH-CANDIDATE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3382,
-    "text": "13CU CURRENT ACTION 15FF-R11: six bounded Luoluzi, Jingji and Simkok loci (four received technical loci, one modern printed reception locus, one first-party catalogue); 1860 sources/372 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse existing book objects and master/base passage; preserve OCR, lineage, historical edition, original glyph and printed reissue uncertainty. No new independent ancient copy, runtime or prediction. Resume independent early Ziwei and Song-Yuan operational evidence.",
+    "index": 3383,
+    "text": "13CU CURRENT ACTION 15FF-R11: one Jingji received technical locus and two bounded catalogue mirror loci; 1863 sources/373 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve transcription variants, original glyph and independent copy uncertainty. Resume independent early Ziwei and Song-Yuan operational evidence.",
     "truncated": false
   },
   "p0": [
