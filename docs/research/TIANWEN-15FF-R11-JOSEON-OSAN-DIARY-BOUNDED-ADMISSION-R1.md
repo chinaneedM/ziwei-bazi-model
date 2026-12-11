@@ -85,3 +85,7 @@
 ## 4 发布边界
 
 原始两篇候选研究与本稿同PR368保存。只有基线及候选门禁完成、固定内容进入正式分支且现有只读预检通过后，才可原子准入八条；预计1878/375、1.1690.0，不是已完成状态。预检草案不主动触发正式分支写入；核对查询/文档/分片实际blob后加入正式case配置。P0/风险/图谱/运行时全部不变。下一步优先独立宋元日干运算与早期紫微安星机制，不重复已证外围著录。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: eight bounded Joseon Osan Seolrim and Hajae diary controls (one received quotation, seven bibliographic controls); 1878 sources/375 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse Lee dissertation and Sillokwiki; preserve K3-631 direct-view locator without hash-bound glyph grade, Cha family intermediary as unadmitted lead, diary target folio and early independent mechanical transmission unproved. Resume independent early Ziwei and Song-Yuan operational evidence.
