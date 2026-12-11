@@ -28,3 +28,7 @@
 ## 4. 准入与续接边界
 
 本批仅七条受读/馆目候选，等级四条 RECEIVED_TEXT_VERIFIED（三条技术/人物受读与一条书目受读）及三条 BIBLIOGRAPHIC_METADATA_ONLY。未读原叶、未确定独立古本、未证新增直接传承；TRANSMISSION_IMPACT=NONE。正式来源计数、台账及状态在精确候选预检与原子提交前保持不变。全部五P0不关闭。继续优先独立早期紫微实际安星、宋元可定年日干机制；现代壬戌异读保留候选，非本次准入对象。七来源候选不等于七个独立研究单元。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: seven bounded Jingji month-stem, Xu Biji attribution and Baowentang catalogue records (four received loci, three bibliographic controls); 1870 sources/374 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve modern Ren-Xu hour variant as separate unadmitted lead, all original glyph, independent copy, direct lineage, runtime and prediction uncertainties. Resume early Ziwei and Song-Yuan operational evidence.
