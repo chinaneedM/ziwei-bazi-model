@@ -1,0 +1,102 @@
+{
+  "status": "DRAFT_NOT_ACTIVE",
+  "base": "9c906715cfca93755833d3ad5f7886c648637817",
+  "case_name": "joseon_osan_diary",
+  "case": {
+    "pins": {
+      "docs/PROJECT-CURRENT-STATE-R1.json": "455e04a169f91ea8a1715ccd6d730f5e333b1558",
+      "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "13bf4058fd7f9da2604529bdf3b7028cd50048ec",
+      "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "641ad76b6bef1b91d909b5ed1a63a366e46b3aa4",
+      "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+      "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+    },
+    "shard": "docs/research/TIANWEN-15FF-R11-JOSEON-OSAN-DIARY-CANDIDATE-SHARD-R1.json",
+    "shard_sha": "4d789bd1e5ac0363189749164d38f6992b795d62",
+    "doc": "docs/research/TIANWEN-15FF-R11-JOSEON-OSAN-DIARY-BOUNDED-ADMISSION-R1.md",
+    "doc_sha": "d29c1f6403609c598b74842a4e42c3efe163d089",
+    "query_sha": "de6c3377865f17fd4313469b6ea0f7b983bfebf2",
+    "receipt": {
+      "query_id": "15ff-r11-joseon-osanseolrim-diary-20261211",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-JINGJI-XUBIJING-BAOWENTANG-ADMISSION-20261211",
+      "request_blob_sha": "de6c3377865f17fd4313469b6ea0f7b983bfebf2",
+      "registry_manifest_blob_sha": "641ad76b6bef1b91d909b5ed1a63a366e46b3aa4",
+      "status": "PASS",
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "files": 375,
+      "records": 1870,
+      "matching_files": 3,
+      "per_term_matching_files": {
+        "24145": 1,
+        "576225": 0,
+        "T13097958": 0,
+        "이수동": 1,
+        "李洙銅": 1,
+        "조선시대 음양과에 관한 연구": 0,
+        "算命紫微數": 0,
+        "算命紫微数": 0,
+        "荷齋日記": 0,
+        "荷斋日记": 0,
+        "GR33289_00": 0,
+        "池圭植": 0,
+        "池主植": 0,
+        "五山說林": 0,
+        "五山说林": 0,
+        "K3-631": 0,
+        "MF35-165": 0,
+        "H_bgh_KJM_0210_0020_0010": 0,
+        "E0038309": 0,
+        "E0055194": 0,
+        "GR35590_00": 0,
+        "ITKC_BT_1441A": 0,
+        "diaryUsrView.do?idx=733": 0,
+        "VII-5-1023": 0
+      },
+      "hits": [
+        {
+          "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+          "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+          "terms": [
+            "24145"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-14F-JOSEON-ZIPING-ZIWEI-SOURCE-SHARD-R1.json",
+          "blob_sha": "f7be6405a22853e1a8708be18063e14035a0bf0c",
+          "terms": [
+            "李洙銅"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-14Y-AKS-SANCHE-SILLOKWIKI-SOURCE-SHARD-R1.json",
+          "blob_sha": "5b76ab2ad5e85442425d56dffa32584c45427d13",
+          "terms": [
+            "이수동"
+          ]
+        }
+      ],
+      "truncated": false
+    },
+    "old_version": "1.1689.0",
+    "old_manifest_version": "1.354.0",
+    "old_sources": 1870,
+    "old_shards": 374,
+    "open_issues": 68,
+    "version": "1.1690.0",
+    "manifest_version": "1.355.0",
+    "checkpoint": "TW-CHECKPOINT-15FF-R11-JOSEON-OSAN-DIARY-ADMISSION-20261211",
+    "date": "2026-12-11",
+    "focus": "13CU CURRENT ACTION 15FF-R11: eight bounded Joseon Osan Seolrim and Hajae diary controls (one received quotation, seven bibliographic controls); 1878 sources/375 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse Lee dissertation and Sillokwiki; preserve K3-631 direct-view locator without hash-bound glyph grade, Cha family intermediary as unadmitted lead, diary target folio and early independent mechanical transmission unproved. Resume independent early Ziwei and Song-Yuan operational evidence.",
+    "manifest_key": "additional_research_evidence_15ff_r11_joseon_osan_diary",
+    "grades": [
+      "BIBLIOGRAPHIC_METADATA_ONLY",
+      "RECEIVED_TEXT_VERIFIED",
+      "BIBLIOGRAPHIC_METADATA_ONLY",
+      "BIBLIOGRAPHIC_METADATA_ONLY",
+      "BIBLIOGRAPHIC_METADATA_ONLY",
+      "BIBLIOGRAPHIC_METADATA_ONLY",
+      "BIBLIOGRAPHIC_METADATA_ONLY",
+      "BIBLIOGRAPHIC_METADATA_ONLY"
+    ]
+  }
+}
