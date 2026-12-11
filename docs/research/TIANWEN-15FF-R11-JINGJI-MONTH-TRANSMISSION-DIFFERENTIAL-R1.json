@@ -1,0 +1,240 @@
+{
+  "schema": "TIANWEN-JINGJI-MONTH-TRANSMISSION-DIFFERENTIAL-R1",
+  "date": "2026-12-11",
+  "status": "CANDIDATE_ONLY",
+  "base_blob": "41bab7bd2c5dac0b5dd97eeb2e4dd258a13fda36",
+  "base_url": "https://zh.wikisource.org/zh-hant/五行精紀",
+  "alternate_url": "https://www.shidianguji.com/book/NGJ892411999013122114408/chapter/1lmyja58xnlzu",
+  "comparison": [
+    {
+      "key": "乙丑",
+      "base": [
+        "丙寅",
+        "己未",
+        "甲戌",
+        "己丑"
+      ],
+      "alternate": [
+        "丙寅",
+        "乙未"
+      ],
+      "exactRemoved": [
+        "己未",
+        "甲戌",
+        "己丑"
+      ],
+      "exactAdded": [
+        "乙未"
+      ],
+      "branchRemoved": [
+        "戌",
+        "丑"
+      ],
+      "branchAdded": []
+    },
+    {
+      "key": "丙寅",
+      "base": [
+        "癸巳",
+        "乙酉"
+      ],
+      "alternate": [
+        "癸巳",
+        "癸亥",
+        "乙酉"
+      ],
+      "exactRemoved": [],
+      "exactAdded": [
+        "癸亥"
+      ],
+      "branchRemoved": [],
+      "branchAdded": [
+        "亥"
+      ]
+    },
+    {
+      "key": "丁丑",
+      "base": [
+        "戊寅",
+        "辛丑"
+      ],
+      "alternate": [
+        "戊寅"
+      ],
+      "exactRemoved": [
+        "辛丑"
+      ],
+      "exactAdded": [],
+      "branchRemoved": [
+        "丑"
+      ],
+      "branchAdded": []
+    },
+    {
+      "key": "丁未",
+      "base": [
+        "戊申",
+        "庚戌",
+        "辛丑"
+      ],
+      "alternate": [
+        "戊申",
+        "丙戌",
+        "辛丑"
+      ],
+      "exactRemoved": [
+        "庚戌"
+      ],
+      "exactAdded": [
+        "丙戌"
+      ],
+      "branchRemoved": [],
+      "branchAdded": []
+    },
+    {
+      "key": "戊子",
+      "base": [
+        "乙卯",
+        "癸巳",
+        "戊午"
+      ],
+      "alternate": [
+        "乙卯",
+        "癸巳",
+        "丙午"
+      ],
+      "exactRemoved": [
+        "戊午"
+      ],
+      "exactAdded": [
+        "丙午"
+      ],
+      "branchRemoved": [],
+      "branchAdded": []
+    },
+    {
+      "key": "壬子",
+      "base": [
+        "辛巳",
+        "辛亥",
+        "壬子"
+      ],
+      "alternate": [
+        "辛巳",
+        "辛亥",
+        "甲子"
+      ],
+      "exactRemoved": [
+        "壬子"
+      ],
+      "exactAdded": [
+        "甲子"
+      ],
+      "branchRemoved": [],
+      "branchAdded": []
+    },
+    {
+      "key": "壬午",
+      "base": [
+        "丙午",
+        "辛酉",
+        "辛亥"
+      ],
+      "alternate": [
+        "甲午",
+        "癸酉",
+        "辛亥"
+      ],
+      "exactRemoved": [
+        "丙午",
+        "辛酉"
+      ],
+      "exactAdded": [
+        "甲午",
+        "癸酉"
+      ],
+      "branchRemoved": [],
+      "branchAdded": []
+    },
+    {
+      "key": "癸卯",
+      "base": [
+        "甲辰",
+        "丙申",
+        "癸丑"
+      ],
+      "alternate": [
+        "甲辰",
+        "丙申",
+        "己丑"
+      ],
+      "exactRemoved": [
+        "癸丑"
+      ],
+      "exactAdded": [
+        "己丑"
+      ],
+      "branchRemoved": [],
+      "branchAdded": []
+    },
+    {
+      "key": "癸未",
+      "base": [
+        "壬申",
+        "庚申",
+        "乙丑"
+      ],
+      "alternate": [
+        "壬申",
+        "庚辰",
+        "乙丑"
+      ],
+      "exactRemoved": [
+        "庚申"
+      ],
+      "exactAdded": [
+        "庚辰"
+      ],
+      "branchRemoved": [],
+      "branchAdded": [
+        "辰"
+      ]
+    }
+  ],
+  "formal": {
+    "original": {
+      "exact": {
+        "neither": 39284,
+        "dayOnly": 1876,
+        "hourOnly": 1876,
+        "both": 164
+      },
+      "branch": {
+        "neither": 26335,
+        "dayOnly": 6785,
+        "hourOnly": 6785,
+        "both": 3295
+      }
+    },
+    "mixed": {
+      "exact": {
+        "neither": 39332,
+        "dayOnly": 1852,
+        "hourOnly": 1852,
+        "both": 164
+      },
+      "branch": {
+        "neither": 26420,
+        "dayOnly": 6760,
+        "hourOnly": 6760,
+        "both": 3260
+      }
+    }
+  },
+  "limitations": [
+    "仅九行可读异文替换的混合表敏感性实验；不代表06857完整表。",
+    "癸卯己丑为电子字形工作读法，非原页判定。",
+    "戊辰、戊午、癸亥电子提取缺项不判物理缺文，不在替换内。",
+    "43,200为形式组合，不是历法实盘或效验统计。"
+  ]
+}

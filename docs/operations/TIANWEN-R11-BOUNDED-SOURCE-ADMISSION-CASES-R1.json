@@ -7361,6 +7361,83 @@
         "RECEIVED_TEXT_VERIFIED",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "jingjidayhourmonth": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "8f3f72494b6d8aab2235aefdc7ca2749865cdf2b",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "798d1be33030bcc388aa71975da57ce7d1c3853e",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "5c5ab61b9989e2fb195154ca9f9c359ebfa0dfb6",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-JINGJI-DAYHOUR-MONTH-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "63e651c48fd10a9d9128809b14a87304864f25fa",
+      "doc": "docs/research/TIANWEN-15FF-R11-JINGJI-MONTH-DAY-HOUR-REFERENCE-CONTROL-R1.md",
+      "doc_sha": "afa5015f699f43c16e4ece94de004269073dea0e",
+      "query_sha": "1836b654d5d9a9e77606c87098f1c13f328b1468",
+      "receipt": {
+        "query_id": "15ff-r11-jingji-dayhour-month-reference-20261211",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-ADMISSION-20261211",
+        "request_blob_sha": "1836b654d5d9a9e77606c87098f1c13f328b1468",
+        "registry_manifest_blob_sha": "5c5ab61b9989e2fb195154ca9f9c359ebfa0dfb6",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 373,
+        "records": 1860,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "114407": 0,
+          "209380": 0,
+          "1lmyja469rqk3": 1,
+          "1lmyja58xnlzu": 0,
+          "1lnvyvc5tli5f": 1,
+          "釋日時貴格": 0,
+          "释日时贵格": 0,
+          "釋日時凶中貴格": 0,
+          "释日时凶中贵格": 0,
+          "釋日時凶中凶格": 0,
+          "释日时凶中凶格": 0,
+          "釋日時犯月中惡殺": 0,
+          "释日时犯月中恶杀": 0,
+          "宰公要訣": 0,
+          "宰公要诀": 0,
+          "須要不犯壞": 0,
+          "须要不犯坏": 0,
+          "日見殺主中年": 0,
+          "日见杀主中年": 0,
+          "辛夘時平": 0,
+          "甲申日己巳時": 0,
+          "甲申日己巳时": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "3e00e0a946f7c7afb634a41c6c32fe703574e5e1",
+            "terms": [
+              "1lmyja469rqk3",
+              "1lnvyvc5tli5f"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1687.0",
+      "old_manifest_version": "1.352.0",
+      "old_sources": 1860,
+      "old_shards": 372,
+      "open_issues": 68,
+      "version": "1.1688.0",
+      "manifest_version": "1.353.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-JINGJI-DAYHOUR-MONTH-ADMISSION-20261211",
+      "date": "2026-12-11",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one Jingji received technical locus and two bounded catalogue mirror loci; 1863 sources/373 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve transcription variants, original glyph and independent copy uncertainty. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_jingji_dayhour_month",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
