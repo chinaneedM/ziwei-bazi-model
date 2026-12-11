@@ -22,3 +22,14 @@
 前兩輪候選已保存在26e5ea30、d7c57262，本次保留實質增量（徐氏節文對照；版本及依賴分類）兩組，不將重見舊劉玉資料、檢索次數、CI等待、圖書館入口失敗算新成果。當前全庫373分片未跑完；準備一組不超24詞查詢，須綁定實際當時checkpoint及manifest、不得以僅state/manifest描述當全庫：
 ["徐氏筆精","徐氏笔精","徐氏筆精鈔","SK1821","1l9npbs5ei90i","1lvnrce65a0xa","CADAL01026782","1l3d7s7cj8bop","07191","019493","BN1242281X","BB12514334","163986","48759","CADAL02053259","1l876cz90gkkp","1lmyj9vmiqjob","1lnvyv01dpw5c","1l9qoa5wcu1p7","SSID13990657","論發用","论发用","月干好弱","貢助"]
 若正式HEAD主CI尚未完成，保持獨立候選，不移動正式分支。全庫查重後依命中內容收束本專題，保留真正新原頁及術式為優先。TRANSMISSION_IMPACT=NONE。
+
+## 6. 2026-12-11 合批全库查询与七项候选冻结
+
+正式基线d67a8adfff6433aec77223c05b532ee400875700 / tree 0bfdb986068cae29438c097deb566ba6d8d4bcac。父9e1fca3e精确257/257 Actions实际成功，含Full unittest及Workbench HTTP smoke；本HEAD连续性 [run48709301353](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48709301353) job149728267911成功，63+26测试。全库回执（工具读取实际日志）如下：
+
+```json
+{"query_id":"15ff-r11-jingji-xubijing-baowentang-combined-20261211","checkpoint_id":"TW-CHECKPOINT-15FF-R11-JINGJI-DAYHOUR-MONTH-ADMISSION-20261211","request_blob_sha":"2f3827af3fd642281197d75490704b14ad237c89","registry_manifest_blob_sha":"73d462623c543de246666ffc341c488ea2894e55","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":374,"records":1863,"matching_files":2,"per_term_matching_files":{"48759":0,"163986":0,"徐氏筆精":1,"徐氏笔精":0,"徐氏筆精鈔":0,"SK1821":1,"1l9npbs5ei90i":1,"1lvnrce65a0xa":0,"CADAL01026782":0,"1l3d7s7cj8bop":0,"07191":1,"019493":0,"BN1242281X":0,"BB12514334":0,"CADAL02053259":0,"1l876cz90gkkp":0,"1lmyj9vmiqjob":1,"1lnvyv01dpw5c":0,"1l9qoa5wcu1p7":0,"SSID13990657":0,"論發用":0,"论发用":0,"月干好弱":0,"貢助":0},"hits":[{"path":"docs/research/TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-SOURCE-SHARD-R1.json","blob_sha":"5300290c2edb2fb8bfa2855e12c58179d475a813","terms":["徐氏筆精","SK1821","1l9npbs5ei90i","07191"]},{"path":"docs/research/TIANWEN-15FF-R11-ZHENGZHUAN-JINGJI-V3-SOURCE-SHARD-R1.json","blob_sha":"416fa8f950895b3b678b7ef92b41628c75a97e49","terms":["1lmyj9vmiqjob"]}],"truncated":false}
+```
+
+实际完整核读两命中分片：15CM既有EXT-TIANWEN-15CM-XU-BIJING-ZIPING及EXT-TIANWEN-15CM-XU-BIJING-1632-CATALOG；R11既有EXT-TIANWEN-15FF-R11-JINGJI-V3-STEM-REFERENCE。全部复用、不重登记。此前15DX NLC72809为同一再刊物件；实际重新截图PDF零基0、110，确认印页405上部首排紫微斗數与同列第二排九曲更漏分立，下半末排四家註珞琭子消息賦元刻与天原發微元刻各列。CADAL受读l343、391、397正好呈横向合并及元刻漏字。此为目录传播及数字提取反证，不是元刻物件或明代安星术式证明；未重新计算PDF/像素哈希。实际重开两徐氏转录、三馆目、2621卷三及CADAL目录，详新分片；06857同物件另入口不重计，SSID13990657原影未获不列入本批。共四条受读及三条馆目，七条独立的限域来源定位，非七个独立古本或本轮七项新研究成果。只读预检准备待执行，未改正式来源数、风险或生产算法；精确全量主CI仍需实际核验后才发布候选事务。
+

@@ -7438,6 +7438,98 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "jingjixubijingcombined": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "4a3cea366aa1b5c3dcdb989d5e12c822139b376e",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "89be8d8716da318aab114205d18f0817caddc033",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "73d462623c543de246666ffc341c488ea2894e55",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-JINGJI-XUBIJING-BAOWENTANG-COMBINED-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "e1f3a61ca2b861148b9cf31150430ca8f0bf4720",
+      "doc": "docs/research/TIANWEN-15FF-R11-XUSHIBIJING-ATTRIBUTION-EDITION-CANDIDATE-R1.md",
+      "doc_sha": "13f0df19ead6c6797e281d57b466a03e9e51c27e",
+      "query_sha": "2f3827af3fd642281197d75490704b14ad237c89",
+      "receipt": {
+        "query_id": "15ff-r11-jingji-xubijing-baowentang-combined-20261211",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-JINGJI-DAYHOUR-MONTH-ADMISSION-20261211",
+        "request_blob_sha": "2f3827af3fd642281197d75490704b14ad237c89",
+        "registry_manifest_blob_sha": "73d462623c543de246666ffc341c488ea2894e55",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 374,
+        "records": 1863,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "48759": 0,
+          "163986": 0,
+          "徐氏筆精": 1,
+          "徐氏笔精": 0,
+          "徐氏筆精鈔": 0,
+          "SK1821": 1,
+          "1l9npbs5ei90i": 1,
+          "1lvnrce65a0xa": 0,
+          "CADAL01026782": 0,
+          "1l3d7s7cj8bop": 0,
+          "07191": 1,
+          "019493": 0,
+          "BN1242281X": 0,
+          "BB12514334": 0,
+          "CADAL02053259": 0,
+          "1l876cz90gkkp": 0,
+          "1lmyj9vmiqjob": 1,
+          "1lnvyv01dpw5c": 0,
+          "1l9qoa5wcu1p7": 0,
+          "SSID13990657": 0,
+          "論發用": 0,
+          "论发用": 0,
+          "月干好弱": 0,
+          "貢助": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-SOURCE-SHARD-R1.json",
+            "blob_sha": "5300290c2edb2fb8bfa2855e12c58179d475a813",
+            "terms": [
+              "徐氏筆精",
+              "SK1821",
+              "1l9npbs5ei90i",
+              "07191"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-ZHENGZHUAN-JINGJI-V3-SOURCE-SHARD-R1.json",
+            "blob_sha": "416fa8f950895b3b678b7ef92b41628c75a97e49",
+            "terms": [
+              "1lmyj9vmiqjob"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1688.0",
+      "old_manifest_version": "1.353.0",
+      "old_sources": 1863,
+      "old_shards": 373,
+      "open_issues": 68,
+      "version": "1.1689.0",
+      "manifest_version": "1.354.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-JINGJI-XUBIJING-BAOWENTANG-ADMISSION-20261211",
+      "date": "2026-12-11",
+      "focus": "13CU CURRENT ACTION 15FF-R11: seven scoped Jingji, Xu Shibijing and Baowentang records (four received loci and three catalogue records); 1870 sources/374 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse prior 15CM, 15DX and Jingji V3 objects; preserve attribution, original glyph, edition and copy dependencies, no independent ancient copy, lineage, predictive validation or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_jingji_xubijing_baowentang",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
