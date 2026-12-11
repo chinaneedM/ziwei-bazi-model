@@ -17,3 +17,7 @@
 - 台湾NCL07696本轮镜像文件页不可达，仅备份目录命中，暂不登记为实际核读馆目或原页。浙江稿本三册仍未完成目标页定位。早稻田两个胡应麟编号未完成馆方页复核，不准入。金史及陆游的独立候选另待全库查重，保留前记录，不直接重复加入。
 - 现代出版社明示收费出版物，本次只使用免费目录，未购买。无新原始物理页校字、独立早期安星/日干算法或直接传承关系，不能改变产品、预测边界、历史五P0。
 - 证据增量为5条接受文本/现代考辨及4条书目元数据；正式准入仍需实际只读预检与原子发布。本批不伪装成九个独立学术发现或原典。NEXT优先兑现该批候选，随后独立早期紫微安星与宋元日干操作证据。所有既有未决保持。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: nine bounded Lai Jizhi, Hong Hao, Bai Juyi, dictionary-reception and Hu Yinglin records (five received texts and four bibliographic controls); 1907 sources/378 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve source dependence, competing Buddhist and natal senses, ritual versus physical birth time, manuscript and edition uncertainty; no independent ancient technical witness, direct transmission, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
