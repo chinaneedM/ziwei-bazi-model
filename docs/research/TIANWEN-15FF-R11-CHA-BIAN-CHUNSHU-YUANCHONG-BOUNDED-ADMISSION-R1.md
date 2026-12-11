@@ -29,3 +29,7 @@
 
 ## 3. 門禁
 四項新實質候選(a–d)；十四條限域候選主要是既有成果准入準備，非十四項新研究。待既有R11只讀預檢、精確回執與逐blob原子發布。預計1898/377及state1.1692.0，非正式計數。保留全部P0及未決，不改圖、矩陣、排盤或預測；下一步早期紫微獨立安星、宋元日干機械證據。可靠整輪耗時未知；高複雜目標5–10，未達下沿，已利用原始受讀新增四個不同機制反控制，未以復算重核及查重湊數。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: fourteen bounded Cha Sik, Bianhuobian, Chunshuzhai and Yuan Chong records (ten received texts, four bibliographic controls); 1898 sources/377 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse previously registered Cha and Wu holdings and Xu Du narrative; preserve chronology, electronic contamination, original-glyph, local-time and astronomical-coordinate uncertainties. No independent ancient technical witness, direct transmission, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.

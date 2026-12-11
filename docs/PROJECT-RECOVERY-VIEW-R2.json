@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "af13e29d298dfe9f90c03a866861259bd35d377e",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "57d6c094f5e8cc73c48948994f3ade9c53efa620",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "75c1cd4bdac2fa7b714c9864924fa482683b075f",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "f7f35b28ab73c7faddf1333f68d3ac25d00cdbdd",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "4b611bab1374e5045a6afc1029570af9d45d77fb",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "c615fc32c841db059d16015583463c9a451ef0d6",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1691.0",
+  "state_version": "1.1692.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,9 +23,9 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 1237,
-    "total_sources": 1884,
-    "shards": 376,
+    "extension_sources": 1251,
+    "total_sources": 1898,
+    "shards": 377,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 68,
@@ -47,16 +47,16 @@
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R11-XINGMING-HAJAE-ZHAODAN-ADMISSION-20261211",
+    "id": "TW-CHECKPOINT-15FF-R11-CHA-BIAN-CHUNSHU-YUANCHONG-ADMISSION-20261211",
     "evidence_refs": [
-      "docs/research/TIANWEN-15FF-R11-XINGMING-HAJAE-ZHAODAN-COMBINED-BOUNDED-ADMISSION-R1.md",
-      "docs/research/TIANWEN-15FF-R11-XINGMING-HAJAE-ZHAODAN-COMBINED-CANDIDATE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-CHA-BIAN-CHUNSHU-YUANCHONG-BOUNDED-ADMISSION-R1.md",
+      "docs/research/TIANWEN-15FF-R11-CHA-BIAN-CHUNSHU-YUANCHONG-CANDIDATE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3386,
-    "text": "13CU CURRENT ACTION 15FF-R11: six bounded Xingming Benyao, Hajae and Zhaodan records (one received text and five bibliographic controls); 1884 sources/376 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse previously registered Yueyan and Zhaodan objects; preserve edition, original glyph, title-identity, chronology, and transmission uncertainty; no independent ancient witness, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.",
+    "index": 3387,
+    "text": "13CU CURRENT ACTION 15FF-R11: fourteen bounded Cha Sik, Bianhuobian, Chunshuzhai and Yuan Chong records (ten received texts, four bibliographic controls); 1898 sources/377 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse previously registered Cha and Wu holdings and Xu Du narrative; preserve chronology, electronic contamination, original-glyph, local-time and astronomical-coordinate uncertainties. No independent ancient technical witness, direct transmission, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
     "truncated": false
   },
   "p0": [
