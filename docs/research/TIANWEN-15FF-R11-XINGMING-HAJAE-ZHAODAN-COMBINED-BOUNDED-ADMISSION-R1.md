@@ -14,3 +14,6 @@ request3e22982b2ad9c202eff0b5e08fa2715adfc1356c、manifest ba786b7adb96184051aac
 
 ## 門禁與下一步
 本文件及候選分片尚未正式准入；保留全部未決及五P0。下一輪精確正式主CI通過後審查合併候選，固定六權威/查重回執/兩文件blob，沿既有R11受限預檢及原子發布；候選計數若准入為1884/376，非現況。不修改源registry、Matrix、graph、state、ledger、runtime，不重開預測。不因六條記錄計六項新研究，屬既存成果的整理與待驗收准入。
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six bounded Xingming Benyao, Hajae and Zhaodan records (one received text and five bibliographic controls); 1884 sources/376 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse previously registered Yueyan and Zhaodan objects; preserve edition, original glyph, title-identity, chronology, and transmission uncertainty; no independent ancient witness, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.
