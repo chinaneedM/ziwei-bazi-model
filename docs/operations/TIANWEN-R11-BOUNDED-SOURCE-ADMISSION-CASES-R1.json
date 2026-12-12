@@ -8064,6 +8064,111 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "sunxingyan_jin_luoluzi": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "e05f5f94ca8c5687056aad6929f605bc5e0de417",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "b1f28ccabd4f3084c9394d0f379a1b6536be057e",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "54b4ae8d61cd15a7932b929af07f3be306d973a9",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-SUNXINGYAN-JIN-LUOLUZI-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "560db07b0dc645d142b926ea155fd6d5ae7a97bf",
+      "doc": "docs/research/TIANWEN-15FF-R11-SUNXINGYAN-JIN-LUOLUZI-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "566ea0e97efdf28e4d320ce5c5c78be39682ad28",
+      "query_sha": "2d60e2025577ce0ed866679ec604752a28c501a7",
+      "receipt": {
+        "query_id": "15ff-r11-sunxingyan-jin-luoluzi-catalog-20261213",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-JINGJI-VOLUME-SUNXINGYAN-ADMISSION-20261212",
+        "request_blob_sha": "2d60e2025577ce0ed866679ec604752a28c501a7",
+        "registry_manifest_blob_sha": "54b4ae8d61cd15a7932b929af07f3be306d973a9",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 381,
+        "records": 1919,
+        "matching_files": 4,
+        "per_term_matching_files": {
+          "107785": 0,
+          "1336038": 0,
+          "夏正加時考": 0,
+          "夏正加时考": 0,
+          "SBCK288_182": 0,
+          "2245.htm": 0,
+          "三曆撮要": 1,
+          "三历撮要": 1,
+          "唐會要/卷042": 0,
+          "新唐書/卷025": 0,
+          "00695": 0,
+          "P020141217510201045887": 2,
+          "00693": 0,
+          "ZHSY000626": 0,
+          "NGJ892411999013119119929": 0,
+          "1lnjogwqy0nc6": 0,
+          "1lmus6l8nv1gr": 0,
+          "BB21432919": 0,
+          "000007566870": 0,
+          "李燕陰陽三命": 0,
+          "李燕阴阳三命": 0,
+          "新雕注疏珞琭子": 0,
+          "東方明": 0,
+          "东方明": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "三曆撮要"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-13WX-TAIZHOU-NCL-YUANSHI-CATALOG-SOURCE-SHARD-R1.json",
+            "blob_sha": "9d44e457df7c2d52f02ba0d5802a73d3585bd918",
+            "terms": [
+              "P020141217510201045887"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-LIGANG-NATAL-FIELDS-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "98b56a7fee320443b069d9ef1f0c0f17b53e6f00",
+            "terms": [
+              "P020141217510201045887"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-JINGJI-VOLUME-SUNXINGYAN-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "2f4fb636fc8d49fc95400c00f1e64c4c26633771",
+            "terms": [
+              "三历撮要"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1695.0",
+      "old_manifest_version": "1.360.0",
+      "old_sources": 1919,
+      "old_shards": 380,
+      "open_issues": 68,
+      "version": "1.1696.0",
+      "manifest_version": "1.361.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-SUNXINGYAN-JIN-LUOLUZI-ADMISSION-20261213",
+      "date": "2026-12-13",
+      "focus": "13CU CURRENT ACTION 15FF-R11: nine bounded Sun Xingyan, Tang calendar day-boundary and Jin Luoluzi/Li Yan catalog/received-text records (four received texts and five bibliographic controls); 1928 sources/381 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve calendar versus natal coordinates, three-plus-two juan, Song/Jin/late shadow-copy and author variants, no original glyph, independent ancient copy, direct lineage, prediction or algorithm change. Resume independent day-stem operations, early Ziwei and horse model/variant candidates.",
+      "manifest_key": "additional_research_evidence_15ff_r11_sunxingyan_jin_luoluzi",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
