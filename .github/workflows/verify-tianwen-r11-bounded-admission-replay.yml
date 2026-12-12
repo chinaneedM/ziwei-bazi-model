@@ -132,11 +132,11 @@ jobs:
       - name: Verify current R11 sharded candidate without publishing
         run: |
           python -m unittest discover -s tests -p test_tianwen_r11_direct_folio_preflight.py
-          python scripts/prepare-tianwen-r11-bounded-source-admission.py --case ritual_birth_hua_reception
+          python scripts/prepare-tianwen-r11-bounded-source-admission.py --case jingji_volume_sunxingyan
       - name: Retain verified candidate delta for independent publication checks
         uses: actions/upload-artifact@v4
         with:
-          name: tianwen-r11-ritual_birth_hua_reception-prepared
-          path: ${{ runner.temp }}/tianwen-r11-ritual_birth_hua_reception-prepared
+          name: tianwen-r11-jingji_volume_sunxingyan-prepared
+          path: ${{ runner.temp }}/tianwen-r11-jingji_volume_sunxingyan-prepared
           retention-days: 1
           if-no-files-found: error

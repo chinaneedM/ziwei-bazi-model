@@ -7946,6 +7946,124 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "jingji_volume_sunxingyan": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "caf7a4e88d9a0d56187dfed8743b4ec4eb87e574",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "d9cdb124dd16d6c494af3f2e166851c7844bf72a",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "1a7a04d5a8a01eee1d23485afe70195a5b814106",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-JINGJI-VOLUME-SUNXINGYAN-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "2f4fb636fc8d49fc95400c00f1e64c4c26633771",
+      "doc": "docs/research/TIANWEN-15FF-R11-JINGJI-VOLUME-SUNXINGYAN-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "7f1246bc0da816e0a9760e28473d4481f123b33f",
+      "query_sha": "034968101f3bbb16b723125ed28a209d7f9ee4fd",
+      "receipt": {
+        "query_id": "15ff-r11-jingji-volume-sunxingyan-20261212",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-RITUAL-BIRTH-HUA-RECEPTION-ADMISSION-20261212",
+        "request_blob_sha": "034968101f3bbb16b723125ed28a209d7f9ee4fd",
+        "registry_manifest_blob_sha": "1a7a04d5a8a01eee1d23485afe70195a5b814106",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 380,
+        "records": 1913,
+        "matching_files": 6,
+        "per_term_matching_files": {
+          "周必大": 0,
+          "周益公": 0,
+          "益公題跋": 0,
+          "益公题跋": 0,
+          "跋廖中精紀": 0,
+          "跋廖中精记": 0,
+          "NLC416-06jh008197-2262": 0,
+          "BB23579568": 0,
+          "BA79851661": 0,
+          "CADAL02053271": 0,
+          "CADAL02091343": 0,
+          "NGJ8922621209348": 4,
+          "錢曾": 0,
+          "钱曾": 0,
+          "瞿鏞": 1,
+          "瞿镛": 1,
+          "孫星衍": 0,
+          "孙星衍": 0,
+          "三曆撮要": 1,
+          "三历撮要": 0,
+          "BB02937659": 0,
+          "9787207084422": 0,
+          "1lb03jo5xvbc4": 1,
+          "1lnvw47q7ls0y": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "瞿鏞",
+              "瞿镛",
+              "三曆撮要"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SANCHEN-YUSI-COMPILATION-SOURCE-SHARD-R1.json",
+            "blob_sha": "3cd7d6d0707676db36e3b2354bcee9cc52fe318b",
+            "terms": [
+              "1lb03jo5xvbc4"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-RETREAT-FOOD-YINGTIAN-ATTRIBUTION-SOURCE-SHARD-R1.json",
+            "blob_sha": "abab496f3fe98f8ad10dad0c7e5122bada46bb63",
+            "terms": [
+              "NGJ8922621209348"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-JINGJI-V4-V5-SOURCE-SHARD-R1.json",
+            "blob_sha": "fe0c43d2fce0caa27d41c02881939c3ebc1e6570",
+            "terms": [
+              "NGJ8922621209348"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "3e00e0a946f7c7afb634a41c6c32fe703574e5e1",
+            "terms": [
+              "NGJ8922621209348"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-JINGJI-XUBIJING-BAOWENTANG-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "08578fc5fb93f7efdffbc5ee8f27ffed182fe8fe",
+            "terms": [
+              "NGJ8922621209348"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1694.0",
+      "old_manifest_version": "1.359.0",
+      "old_sources": 1913,
+      "old_shards": 379,
+      "open_issues": 68,
+      "version": "1.1695.0",
+      "manifest_version": "1.360.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-JINGJI-VOLUME-SUNXINGYAN-ADMISSION-20261212",
+      "date": "2026-12-12",
+      "focus": "13CU CURRENT ACTION 15FF-R11: six bounded Jingji volume and Qing day-boundary reception records (four received texts and two bibliographic controls); 1919 sources/380 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve three/32/33/34 and 22 reading uncertainty, late collation and reprint dependence, historical day-boundary scope, no independent ancient copy, original glyph, direct lineage, prediction or algorithm change. Sun separate essay and Tang calendar controls remain candidates pending separate registry search; resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_jingji_volume_sunxingyan",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
