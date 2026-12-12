@@ -15,3 +15,6 @@
 
 ## 研究边界
 五条馆目、四条受读；同一载体119929只登记一次，目录/影印/受读层不同，不给古本独立票。唐代分日证据与孙氏清代日界异说对照，不从历法推定紫微八字换日。保留李仝/李同/李全、宋刊/金刻与清影金抄各物件及序年、刊年不混。新发现黄丕烈1821跋、瞿氏影钞谱系、晁氏五卷与李燕驿马三层、飞马日干操作另作独立候选回执，待语义/全库查重，不提前塞入本批正式来源。CLOSED、68未决与图谱均不变。
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: nine bounded Sun Xingyan, Tang calendar day-boundary and Jin Luoluzi/Li Yan catalog/received-text records (four received texts and five bibliographic controls); 1928 sources/381 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve calendar versus natal coordinates, three-plus-two juan, Song/Jin/late shadow-copy and author variants, no original glyph, independent ancient copy, direct lineage, prediction or algorithm change. Resume independent day-stem operations, early Ziwei and horse model/variant candidates.
