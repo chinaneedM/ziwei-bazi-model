@@ -15,3 +15,7 @@
 
 ## 新候选不越界
 孙星衍《夏正加时考》SBCK288_182、山大子海书目、唐代历法争议另见上一评论，待新查询与源级准入；孙氏自辨《唐书》《唐会要》异文，不能忽略其引证范围。此次不改变日干换日候选、运行算法、五P0/68未决或传承图谱；六条候选是前两轮证据整理的验收推进，不另冒称六个新发现。NEXT：下一波独立早期紫微安星及宋元日干操作证据，日界文献单独查重。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six bounded Jingji volume and Qing day-boundary reception records (four received texts and two bibliographic controls); 1919 sources/380 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve three/32/33/34 and 22 reading uncertainty, late collation and reprint dependence, historical day-boundary scope, no independent ancient copy, original glyph, direct lineage, prediction or algorithm change. Sun separate essay and Tang calendar controls remain candidates pending separate registry search; resume independent early Ziwei and Song-Yuan operational evidence.
