@@ -18,3 +18,7 @@
 
 ## 去重与发布边界
 当前实际query 15ff-r11-ritual-birth-date-and-hua-lu-reception-20261212，24词、379文件、1907记录；仅生朝一词命中既有来集之/洪皓分片，未截断。四篇现代文章同站同研究链，分篇仅表示不同证据对象；查询为字面，不能证明所有异名无重复。六条候选非六个独立古代见证，不提升古字权威、直接传承、预测验证或运行规则。NEXT收束礼仪日期专题，回到独立早期紫微与宋元实际日干术式；保留五P0与68未决。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: six bounded Lu You, Jinshi and modern transformation reconstruction text records; 1913 sources/379 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve date-type distinction, received text dependency, modern conditional model and three whole-table candidates; no new independent ancient physical witness, original glyph, direct lineage, predictive validation or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
