@@ -98,3 +98,50 @@ A/B均收敛至七号，但44/60不相同；C有43/60超出编号范围；A与D�
 
 ### 5. 冻结十条待准入候选
 新增候选分片 docs/research/TIANWEN-15FF-R11-CHANGSHU-NATAL-NUMBER-AND-JIN-SONGYIN-CANDIDATE-SHARD-R1.json：8条受读（弘治/嘉靖/万历/康熙/常昭五个不同文本范围、宋禧、王行、高启），2条机构馆目（1503/2025及03343）；后出方志依存、数字镜像、影印本不增加古代独立证人。实际复读宋禧SK2876 l5–6，仍是韩文依存＋程氏五星术叙事。新24词query 15ff-r11-changshu-hongzhi-jin-songyin-ten-bounded-20261213（历史归一词可能命中，须以回执为准）。尚未正式准入；此次五组实际研究增量：弘治前名录、嘉靖物件页位和康熙传文、余数反控制、王行序、高启诗（馆目与候选冻结不另计）。非历史终验，无新传承边、风险关闭、算法或六权威变化。下一轮完成查重后限域预检十条（按命中结果缩减）；不再重复寻找相同原PDF，转独立早期证据，保留更早琴川志和目标古叶缺口。state1.1701.0、1957/386、69 OPEN五P0、222/222、819/581、core CLOSED，TRANSMISSION_IMPACT=NONE。
+
+
+## 限域准入预检（2026-12-13）
+
+实际恢复固定HEAD 9be4238ccdf1bac4645fe1827e9c33fc45b46e94 / tree 005984cefd2ccff23f6a835c45d9db8ac4816478；continuity run49124407467/job151112775293 success，实际SHARDED逻辑ledger ad8028b092cfbf239900224ff86c729c61ad5a1c/5417728 bytes，六binding、storage与manifest相符，24正规分片，1957/386、69 OPEN五P0、222/222、819/581、CLOSED。主CI最后查询仍in_progress。24词全库查重回执如下，仅字面查重，非独立性裁决：
+```json
+{
+  "query_id": "15ff-r11-changshu-hongzhi-jin-songyin-ten-bounded-20261213",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-JOSEON-CURRICULUM-CATALOG-ADMISSION-20261213",
+  "request_blob_sha": "62b4a2cb3b965aab3cd3bed885001990fb19a0c6",
+  "registry_manifest_blob_sha": "e6bd1d7b960bed97b8714448d963dd2ffffb293a",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 387,
+  "records": 1957,
+  "matching_files": 0,
+  "per_term_matching_files": {
+    "270513": 0,
+    "趙元行": 0,
+    "赵元行": 0,
+    "金松隱": 0,
+    "金松隐": 0,
+    "金松隠": 0,
+    "1l84cghwev38m": 0,
+    "CADAL02050947": 0,
+    "CADAL02050950": 0,
+    "GJ2306709": 0,
+    "GBZX0301013711": 0,
+    "1m69w24f9yqkp": 0,
+    "1kt8y16wu366h": 0,
+    "1kslhh2vrytd2": 0,
+    "1l4bnbxmsxc7v": 0,
+    "1m1ewzygr3d3d": 0,
+    "程隱微": 0,
+    "程隐微": 0,
+    "半軒集": 0,
+    "半轩集": 0,
+    "1lvp5ee3xq9ln": 0,
+    "1e42ffc6cc2346118d60950d35beab14": 0,
+    "03343": 0,
+    "鬼谷數": 0
+  },
+  "hits": [],
+  "truncated": false
+}
+```
+十项预检资格复核：八项受读、两项馆目；五个时代层方志均为各自限定段落而非五个元代独立证人；宋禧转引韩文非独立唐证；王行、高启不同作者文本只证各自叙述；两馆目非原字票。原初数、除法和余零规则无古例；原叶与传承未证。所有既有风险含五P0保持。沿用13CU族标识，预检目标1967/387，正式计数仍1957/386，未获只读预检及正式原子发布回执前不加计。TRANSMISSION_IMPACT=NONE。下一步独立早期紫微与宋元日干术式。
