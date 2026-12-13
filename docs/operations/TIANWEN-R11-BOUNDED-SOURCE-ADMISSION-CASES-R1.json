@@ -8553,6 +8553,121 @@
         "RECEIVED_TEXT_VERIFIED",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "joseon_curriculum_catalog": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "b4dce34407aa7f5dd146ca802ecdb5028faceba4",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "b5b022918bbb5a9b00012cf66b20a4c0a8c2be52",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "9ad6bc607484d3596a7498c0a723ec7c84b6919c",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-JOSEON-CURRICULUM-CATALOG-SOURCE-SHARD-R1.json",
+      "shard_sha": "ba64071b629ddb2a00e854c211cb95a2350fdf52",
+      "doc": "docs/research/TIANWEN-15FF-R11-JOSEON-CURRICULUM-CATALOG-CANDIDATE-R1.md",
+      "doc_sha": "6920f4e92e95f095b09bcfba31671ebd431e5c38",
+      "query_sha": "ea41b02023443334bbd1d2ec4a683f2899f078da",
+      "receipt": {
+        "query_id": "15ff-r11-nlk-classification-and-joseon-curriculum-crosswalk-20261213",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-WUXING-STRENGTH-UPSTREAM-ADMISSION-20261213",
+        "request_blob_sha": "ea41b02023443334bbd1d2ec4a683f2899f078da",
+        "registry_manifest_blob_sha": "9ad6bc607484d3596a7498c0a723ec7c84b6919c",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 386,
+        "records": 1953,
+        "matching_files": 6,
+        "per_term_matching_files": {
+          "21792462": 0,
+          "CNTS-00047968483": 0,
+          "KOL000000585": 0,
+          "G701:B-00047968483": 0,
+          "M古 023-72-79": 0,
+          "2803259d289b7cc9f40c8cddf3dddbe8b96d9202": 0,
+          "kda_11203018_002": 1,
+          "jlawb_030_0020_0030_0160_0490": 0,
+          "jlawb_030_0020_0030_0160_0500": 1,
+          "jlawb_030r_0020_0030_0160": 0,
+          "jlawb_650_0020_0050": 0,
+          "觀梅數": 0,
+          "观梅数": 0,
+          "欄江綱": 0,
+          "袁天綱五行精紀": 1,
+          "CNTS-00047981941": 0,
+          "KOL000021702": 0,
+          "CNTS-00109610231": 0,
+          "KOL200200680": 2,
+          "자미수": 1,
+          "오행정기": 0,
+          "SK1606": 1,
+          "1kghpl439ynfo": 0,
+          "1l9qoaxg07zm2": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "자미수"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-13ZU-JOSEON-ZIWEI-BAZI-SOURCE-SHARD-R1.json",
+            "blob_sha": "2e2f1d364b2d3239f9fb2ebf98385ed14f0faea4",
+            "terms": [
+              "kda_11203018_002",
+              "jlawb_030_0020_0030_0160_0500"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-14U-NATAL-HISTORY-SOURCE-SHARD-R1.json",
+            "blob_sha": "fcf7a30bedafed3e485be2ab3618207f9f305313",
+            "terms": [
+              "KOL200200680"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-14W-XUANSOU-FANG-SANCHE-SOURCE-SHARD-R1.json",
+            "blob_sha": "ffca6fec24176fb6f53b4e7d1f6d7036c91b133c",
+            "terms": [
+              "KOL200200680"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15BN-JOSEON-EXAM-FOLIOS-SOURCE-SHARD-R1.json",
+            "blob_sha": "e1e0acf12a22db3608dc7fefe8b47ed5f70edab4",
+            "terms": [
+              "袁天綱五行精紀"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-ZHIMIFU-EDITION-AND-RECEIVED-SOURCE-SHARD-R1.json",
+            "blob_sha": "a9e57c4ee71f9f48378b72b9b3fe26d632991a56",
+            "terms": [
+              "SK1606"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1700.0",
+      "old_manifest_version": "1.365.0",
+      "old_sources": 1953,
+      "old_shards": 385,
+      "open_issues": 69,
+      "version": "1.1701.0",
+      "manifest_version": "1.366.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-JOSEON-CURRICULUM-CATALOG-ADMISSION-20261213",
+      "date": "2026-12-13",
+      "focus": "4CU CURRENT ACTION 15FF-R11: four bounded Korean catalogue and curriculum records (two metadata, two received institutional texts); 1957 sources/386 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve NLK classification rather than printing date, distinct holding and text identities, exam categories, original leaves and attribution boundaries; no direct lineage, independent ancient witness, runtime or prediction. Return to independent early Ziwei and Song-Yuan day-stem operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_joseon_curriculum_catalog",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
