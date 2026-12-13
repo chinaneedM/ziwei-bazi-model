@@ -145,3 +145,7 @@ A/B均收敛至七号，但44/60不相同；C有43/60超出编号范围；A与D�
 }
 ```
 十项预检资格复核：八项受读、两项馆目；五个时代层方志均为各自限定段落而非五个元代独立证人；宋禧转引韩文非独立唐证；王行、高启不同作者文本只证各自叙述；两馆目非原字票。原初数、除法和余零规则无古例；原叶与传承未证。所有既有风险含五P0保持。沿用13CU族标识，预检目标1967/387，正式计数仍1957/386，未获只读预检及正式原子发布回执前不加计。TRANSMISSION_IMPACT=NONE。下一步独立早期紫微与宋元日干术式。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: ten bounded Changshu, Song Xi, Wang Xing and Gao Qi records (eight received texts, two bibliographic controls); 1967 sources/387 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Hongzhi name versus Jiajing technique, dependent local retellings, zero remainder and divisor priority alternatives, original glyphs and precise composition dates, Guigu attribution versus direct lineage; no independent ancient copy, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
