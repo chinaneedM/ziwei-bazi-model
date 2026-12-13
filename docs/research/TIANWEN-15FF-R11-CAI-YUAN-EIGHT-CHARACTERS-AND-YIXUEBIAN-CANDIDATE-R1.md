@@ -69,3 +69,57 @@ Commons卷1目录 https://commons.wikimedia.org/wiki/File:NAJDA-299-0010_蔡氏�
 ### F4. 查重申请及质量分层
 
 此前E6为待办24词，本轮采用24词分批请求，纳入新见NGJ号、论文DOI、08608，并保留原蔡氏、徐积及翼学编关键对象；未纳入的别名及BB26839712另按命中范围复核，绝不把单轮文字零命中当全语义无重复。正式后置查重回执已取得且旧查询与当前父同manifest/checkpoint，故仅更新docs/PROJECT-REGISTRY-QUERY-R2.json为15ff-r11-cai-yuan-hanmo-editions-and-song-witnesses-20261213；未实际出具对应CI结果前不宣称零命中。各候选须按不同版/物件/篇章/依赖证据甄别。新实质成果：第二种传文差异及现代校注导航、元明内容系统与年代边界、首图08608目标卷定位；另已登记文翔凤及捷览复用不计，未获独立原叶、独立日干机制不计。无正式新增来源或谱系边。TRANSMISSION_IMPACT=NONE。
+
+## G. 实际查重与九项限定预检（2026-12-13）
+
+固定父 82255e28a6852c3594616164d55c9bee5d2fda54 / 127640efb8ae2b99ecaf7774a5d317f8cec127ca；continuity run49127277020/job151121894116 success，SHARDED bootstrap逻辑ledger4664f8a906d1ad9f61f20bbca696d5d3b8ffd5fb / 5452026 bytes。精确HEAD 17/18 success、主CI进行中。实际全库查重389文件1971记录，唯一命中既有赵江红摘要来源 EXT-TIANWEN-15I-ZHAOJIANGHONG-2023-XINGPING-ACADEMIC-ABSTRACT；已读取命中分片并复用，不另登记。其余词未命中不等同语义全无重复，按对象身份、实际范围限定。回执：
+```json
+{
+  "query_id": "15ff-r11-cai-yuan-hanmo-editions-and-song-witnesses-20261213",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-QINCHUAN-COPY-CONTROLS-ADMISSION-20261213",
+  "request_blob_sha": "4146f1c98833959a6c49977c1ddf4fd9859ddf09",
+  "registry_manifest_blob_sha": "c5a7ff7f6e822b25719b6f5c032262f7d539f964",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 389,
+  "records": 1971,
+  "matching_files": 1,
+  "per_term_matching_files": {
+    "75009": 0,
+    "蔡節齋": 0,
+    "蔡节斋": 0,
+    "余圓機": 0,
+    "余圆机": 0,
+    "HY7187": 0,
+    "1l1b7u9hy1zij": 0,
+    "NGJ89241199900550817051": 0,
+    "1lnhw5vzhi6tl": 0,
+    "299-0010": 0,
+    "BB08449614": 0,
+    "BB19058991": 0,
+    "蔡氏九儒書": 0,
+    "蔡氏全書": 0,
+    "宋代詩人贈相士詩": 0,
+    "649ae383367376274f2e3d06": 0,
+    "節孝集": 0,
+    "送雲鶴山人": 0,
+    "翼學編": 0,
+    "CADAL02057105": 0,
+    "10.16764/b.cnki.ssyjlc.2023.0082": 1,
+    "10.13663/j.cnki.jl.2015.03.019": 0,
+    "08608": 0,
+    "翰墨全书": 0
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-15I-SONG-BREADTH-SECONDARY-SCHOLARSHIP-SOURCE-SHARD-R1.json",
+      "blob_sha": "eb40a0d6fc9608b0e0bdd896d18d2f4170e67247",
+      "terms": [
+        "10.16764/b.cnki.ssyjlc.2023.0082"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+本轮重新打开HY7187、NGJ89241199900550817051、BB08449614、BB19058991、首图08608、节孝集卷八、翼学编卷三、2015全建平论文，后者截图失败，保留文字受读。2015论文另明确元刊大德残卷不可配全、中科院明覆大德205卷、黑龙江明覆大德前集145卷为后续目标定位线索；论文l45说明明初壬集含人伦/人品/人事，不能跨内容系统仅按卷八定位。未把现代研究或机构目录计作独立古代术式。旧文B/C、E4、F2的现代资料限于已读范围。九条候选仅四条受读传文、五条目录/现代研究（非全文效验），不纳未绑定的NAJDA及NLC原页提取、搜韵别名未全查重、赵江红已登记。目标1980/389，正式仍1971/388。直接早期紫微和宋元日干搜索多回到已覆盖渊海、捷览、集成601/630；不重新计，独立实物未获。全建平论文列出大德残本无法配全，下一波应定位覆大德205卷本及145卷本的人品/谈命类，而非无目标卷重复试搜；同本、目标叶与篇章未证。保留69 OPEN五P0及CLOSED，TRANSMISSION_IMPACT=NONE。

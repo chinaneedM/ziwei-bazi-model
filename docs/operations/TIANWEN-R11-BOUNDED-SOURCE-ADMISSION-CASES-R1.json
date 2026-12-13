@@ -8816,6 +8816,90 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "cai_yuan_hanmo_song_witnesses": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "10f169ee6e74646bed85ccc294686c40f1007ca5",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "4664f8a906d1ad9f61f20bbca696d5d3b8ffd5fb",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "c5a7ff7f6e822b25719b6f5c032262f7d539f964",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-CAI-YUAN-HANMO-AND-SONG-WITNESSES-SOURCE-SHARD-R1.json",
+      "shard_sha": "9e3c49d6d65a7ab8e57d313eba8ecbbd11a18106",
+      "doc": "docs/research/TIANWEN-15FF-R11-CAI-YUAN-EIGHT-CHARACTERS-AND-YIXUEBIAN-CANDIDATE-R1.md",
+      "doc_sha": "3fff05ec1b157ce0754266ed183fa1b950946e1d",
+      "query_sha": "4146f1c98833959a6c49977c1ddf4fd9859ddf09",
+      "receipt": {
+        "query_id": "15ff-r11-cai-yuan-hanmo-editions-and-song-witnesses-20261213",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-QINCHUAN-COPY-CONTROLS-ADMISSION-20261213",
+        "request_blob_sha": "4146f1c98833959a6c49977c1ddf4fd9859ddf09",
+        "registry_manifest_blob_sha": "c5a7ff7f6e822b25719b6f5c032262f7d539f964",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 389,
+        "records": 1971,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "75009": 0,
+          "蔡節齋": 0,
+          "蔡节斋": 0,
+          "余圓機": 0,
+          "余圆机": 0,
+          "HY7187": 0,
+          "1l1b7u9hy1zij": 0,
+          "NGJ89241199900550817051": 0,
+          "1lnhw5vzhi6tl": 0,
+          "299-0010": 0,
+          "BB08449614": 0,
+          "BB19058991": 0,
+          "蔡氏九儒書": 0,
+          "蔡氏全書": 0,
+          "宋代詩人贈相士詩": 0,
+          "649ae383367376274f2e3d06": 0,
+          "節孝集": 0,
+          "送雲鶴山人": 0,
+          "翼學編": 0,
+          "CADAL02057105": 0,
+          "10.16764/b.cnki.ssyjlc.2023.0082": 1,
+          "10.13663/j.cnki.jl.2015.03.019": 0,
+          "08608": 0,
+          "翰墨全书": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15I-SONG-BREADTH-SECONDARY-SCHOLARSHIP-SOURCE-SHARD-R1.json",
+            "blob_sha": "eb40a0d6fc9608b0e0bdd896d18d2f4170e67247",
+            "terms": [
+              "10.16764/b.cnki.ssyjlc.2023.0082"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1703.0",
+      "old_manifest_version": "1.368.0",
+      "old_sources": 1971,
+      "old_shards": 388,
+      "open_issues": 69,
+      "version": "1.1704.0",
+      "manifest_version": "1.369.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-CAI-YUAN-HANMO-SONG-WITNESSES-ADMISSION-20261213",
+      "date": "2026-12-13",
+      "focus": "13CU CURRENT ACTION 15FF-R11: nine bounded Cai Yuan, Hanmo recension, Xu Ji, Zhu Yingkui and literary research records (four received texts, five metadata/secondary controls); 1980 sources/389 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse Zhao Jianghong 2023 registered abstract; preserve poem variants, different authors, uncertain underlying editions, received text versus physical glyph, chronology and non-independent citations. No direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_cai_yuan_hanmo_song_witnesses",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
