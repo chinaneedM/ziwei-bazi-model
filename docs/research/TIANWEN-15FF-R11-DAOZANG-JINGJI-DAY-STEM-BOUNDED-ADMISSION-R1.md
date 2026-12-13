@@ -14,3 +14,7 @@ CADAL01047030零基p2、24–29实际截图。刊记民国十五年四月、照�
 
 ## 前向勘误与17项局部对照
 旧PR373评论7659946045的“丙申戊午/戊子皆合”错误：丙日午应甲午，子为戊子；戊午不合，戊子合。按日干index%5×2加时支index模10真实复算17个选定异文，6合11不合。详7670494476全行记录；不改旧原文、原维基三表统计或生产规则。王氏例以纳音多层参照，不将日干遁时等同现代日主独占。无独立宋元原稿、原叶终裁、谱系边、算法或预测改变。NEXT继续李燕驿马与早期独立安星实物、宋元日干术式。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five bounded Daozang reprint locator and Jingji day-hour reference records (one bibliographic control, four received texts); 1933 sources/382 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Retain reprint page hash boundary, reversed polarity and nineteen-star conditional variants, year/day reference distinction and Bing-Shen day hour forward erratum. No ancient glyph, independent ancient copy, direct lineage, prediction or algorithm change. Resume independent early Ziwei, Song-Yuan day-stem and horse candidates.
