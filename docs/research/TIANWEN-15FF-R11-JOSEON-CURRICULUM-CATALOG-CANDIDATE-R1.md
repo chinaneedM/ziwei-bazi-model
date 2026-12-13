@@ -114,3 +114,7 @@
 ## 预检前向勘误（2026-12-13）
 
 精确候选 HEAD cd48d0180a4d478bf8edbeebf595594adc324ad1，run49122438942/job151106567034：17个direct-folio测试通过，state PASS、registry1957/386 PASS；risk gate `latest research family review missing` 拒绝，未生成正式发布回执。配置把本研究族前缀13CU误写成工作数量4CU；本次仅还原既有13CU族标识（四项候选数量不变），保留全部权威、原query、shard、风险及验证逻辑，不改门禁，重新执行只读预检。实际预检与发布结果以新HEAD回执为准。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four bounded Korean catalogue and curriculum records (two metadata, two received institutional texts); 1957 sources/386 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve NLK classification rather than printing date, distinct holding and text identities, exam categories, original leaves and attribution boundaries; no direct lineage, independent ancient witness, runtime or prediction. Return to independent early Ziwei and Song-Yuan day-stem operational evidence.
