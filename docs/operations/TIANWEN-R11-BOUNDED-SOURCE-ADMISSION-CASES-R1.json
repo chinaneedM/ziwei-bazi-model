@@ -8371,6 +8371,108 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "quyishuo_horse_direction": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "55ca53f6cb7e812311c5e54c6d1f90f5b6908f05",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "ccd8c0306120b14b906648d3da427ac331d9dc58",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "ce42fc94c151d50932b78ec33af2e78361432e25",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-QUYISHUO-HORSE-DIRECTION-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "48765aef37dba2792fa83ad7c606bd2a1293280e",
+      "doc": "docs/research/TIANWEN-15FF-R11-QUYISHUO-HORSE-DIRECTION-CANDIDATE-R1.md",
+      "doc_sha": "1c1b656f1dab28cd0640a0c0f1f7bcfb806204ad",
+      "query_sha": "5355b03980dff4198f0b28c5d61c41e59416bade",
+      "receipt": {
+        "query_id": "15ff-r11-quyishuo-horse-direction-20261213",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-JINGJI-HORSE-ADMISSION-20261213",
+        "request_blob_sha": "5355b03980dff4198f0b28c5d61c41e59416bade",
+        "registry_manifest_blob_sha": "ce42fc94c151d50932b78ec33af2e78361432e25",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 384,
+        "records": 1936,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "3935326": 0,
+          "10098117": 0,
+          "10160561": 0,
+          "53100030": 0,
+          "SK1880": 0,
+          "1m1ed66j7w0zu": 0,
+          "祛疑說": 0,
+          "祛疑说": 0,
+          "袪疑說": 0,
+          "1l9llqbf620bn": 0,
+          "1l9lmbur8zvux": 0,
+          "SK1619": 0,
+          "1mgnz8svkr4m3": 0,
+          "NCL07324A": 0,
+          "1lyt8vaqoo1zu": 0,
+          "1lq5mmjh654i1": 0,
+          "1kthxhzvsl7ab": 0,
+          "1000074010015": 0,
+          "BA62843057": 0,
+          "BB01751054": 0,
+          "BB23467655": 0,
+          "370-0033": 0,
+          "370-0035": 0,
+          "先天三合數": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1698.0",
+      "old_manifest_version": "1.363.0",
+      "old_sources": 1936,
+      "old_shards": 383,
+      "open_issues": 68,
+      "version": "1.1699.0",
+      "manifest_version": "1.364.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-QUYISHUO-HORSE-DIRECTION-ADMISSION-20261213",
+      "date": "2026-12-13",
+      "focus": "13CU CURRENT ACTION 15FF-R11: four bounded Quyishuo/Baichuan horse-direction received loci including Xieji quotation; register P1 TW-OPEN-0069 for Yin-group direction and count contradiction. 1940 sources/384 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Wu reverse/forward, Yin coordinates, OCR and quotation dependence; no ancient glyph, independent ancient copy, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_quyishuo_horse_direction",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ],
+      "new_issue": {
+        "id": "TW-OPEN-0069",
+        "title": "《祛疑说》驿马先天三合数午逆／午顺及阴阳计数矛盾",
+        "priority": "P1",
+        "scope": "BAZI_HISTORICAL_HORSE_DIRECTION_AND_COUNT",
+        "status": "OPEN",
+        "origin": "15FF-R11 bounded received-text comparisons and internal circular arithmetic; prior PR373 receipt plus current full-registry scan",
+        "source_refs": [
+          "docs/research/TIANWEN-15FF-R11-QUYISHUO-HORSE-DIRECTION-CANDIDATE-R1.md",
+          "docs/research/TIANWEN-15FF-R11-QUYISHUO-HORSE-DIRECTION-CANDIDATE-SHARD-R1.json"
+        ],
+        "evidence_boundary": "标准地支循环起点计1：子顺21/18得申/巳，午逆21/18得戌/丑而非寅/亥；午顺则四局目标全合。祛疑说、百川与协纪引文保留逆/顺及OCR异文，非宋原叶、作者讹误或预测裁决。",
+        "missing_evidence": "可绑定馆藏和版次的祛疑说、百川学海及协纪辨方书目标原叶、顺逆坐标和计数机制、引文依赖及修订先后。",
+        "next_action": "优先免费原叶，逐字对校逆/顺和戌/成、21/18数值及同书三刑三杀；保持年/月/日参照层及紫微独立，不重复已失败探针。",
+        "closure_criteria": "版本、物件、目标字及步数坐标各自具可复核证据，保留反证和竞争解释；算式相合不替代原叶或证明历史直传。",
+        "matrix_rule_ids": [
+          "HPA-SHENSHA-004"
+        ],
+        "resolution_evidence": [],
+        "history": [
+          {
+            "event": "REGISTERED_UNRESOLVED",
+            "date": "2026-12-13",
+            "basis": "Reviewed all 68 issue headers/values and full-registry literal receipt; bounded received-text and conditional arithmetic, no glyph or chart defect adjudication.",
+            "evidence_refs": [
+              "docs/research/TIANWEN-15FF-R11-QUYISHUO-HORSE-DIRECTION-CANDIDATE-R1.md",
+              "docs/research/TIANWEN-15FF-R11-QUYISHUO-HORSE-DIRECTION-CANDIDATE-SHARD-R1.json"
+            ]
+          }
+        ]
+      }
     }
   }
 }
