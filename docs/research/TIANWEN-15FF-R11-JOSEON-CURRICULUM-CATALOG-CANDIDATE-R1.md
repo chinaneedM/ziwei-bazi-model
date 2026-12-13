@@ -110,3 +110,7 @@
 
 ## 4. 准入规则
 四项均须现有sharded只读preflight复算、输出独立核验和非force发布；不改变矩阵、传承图谱或旧风险。新正式来源目标1957/386，实际正式计数须领取发布回执后再更新。五P0、原叶可取性、具体刷印年代、作者、技术及独立早期紫微安星待证。下一步独立早期技术原证，不重复同一旧书命例。TRANSMISSION_IMPACT=NONE。
+
+## 预检前向勘误（2026-12-13）
+
+精确候选 HEAD cd48d0180a4d478bf8edbeebf595594adc324ad1，run49122438942/job151106567034：17个direct-folio测试通过，state PASS、registry1957/386 PASS；risk gate `latest research family review missing` 拒绝，未生成正式发布回执。配置把本研究族前缀13CU误写成工作数量4CU；本次仅还原既有13CU族标识（四项候选数量不变），保留全部权威、原query、shard、风险及验证逻辑，不改门禁，重新执行只读预检。实际预检与发布结果以新HEAD回执为准。
