@@ -8299,6 +8299,78 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "jingji_horse": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "bbcbcbe0a56ff4d34d719c0e90a9dce14ef66eef",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "2f3e1d1ac073b9446f599ce53718f889c6b0633b",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "39b1821744533e784cba16afb97bd39f19b3ed63",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-JINGJI-HORSE-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "524f821a8c366332d769cdfb49f0265920e15b7c",
+      "doc": "docs/research/TIANWEN-15FF-R11-JINGJI-HORSE-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "310147a0dbc6ed0a9504b2ed24123e5446393c29",
+      "query_sha": "3b1c96ca2ad0eae4e75e10485cb9c9f2af9eeb23",
+      "receipt": {
+        "query_id": "15ff-r11-liyan-jingji-horse-20261213",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-DAOZANG-JINGJI-DAY-STEM-ADMISSION-20261213",
+        "request_blob_sha": "3b1c96ca2ad0eae4e75e10485cb9c9f2af9eeb23",
+        "registry_manifest_blob_sha": "39b1821744533e784cba16afb97bd39f19b3ed63",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 383,
+        "records": 1933,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "119929": 1,
+          "1lmyja9vsz2mz": 0,
+          "1lnvyvlvwqz36": 0,
+          "1l9qoajbh0gfm": 0,
+          "1l9qoajbh2kaa": 0,
+          "7533808921945833506": 0,
+          "1lmus6mko10cm": 1,
+          "驛馬位歌": 0,
+          "驿马位歌": 0,
+          "南方離明馬": 0,
+          "南方离明马": 0,
+          "飛馬食祿": 0,
+          "飞马食禄": 0,
+          "arcview/1157": 0,
+          "丁酉五月": 0,
+          "馬氣": 0,
+          "马气": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SUNXINGYAN-JIN-LUOLUZI-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "560db07b0dc645d142b926ea155fd6d5ae7a97bf",
+            "terms": [
+              "1lmus6mko10cm",
+              "119929"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1697.0",
+      "old_manifest_version": "1.362.0",
+      "old_sources": 1933,
+      "old_shards": 382,
+      "open_issues": 68,
+      "version": "1.1698.0",
+      "manifest_version": "1.363.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-JINGJI-HORSE-ADMISSION-20261213",
+      "date": "2026-12-13",
+      "focus": "13CU CURRENT ACTION 15FF-R11: three bounded Jingji volume16 horse-rule received-text records, reuse existing Liyan 119929. 1936 sources/383 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Jia/Shen, Bing-Zi/Bing-Wu, Wu/Xu and omitted month variants, distinct horse position, horse qi, flying horse and lu reference. Prior separate horse direction contradiction remains OPEN candidate pending its own registry query and risk admission. No ancient glyph, independent ancient copy, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_jingji_horse",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
