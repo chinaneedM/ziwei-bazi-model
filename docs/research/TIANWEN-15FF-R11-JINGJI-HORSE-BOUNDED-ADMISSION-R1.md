@@ -12,3 +12,7 @@
 
 ## 另案风险（不混入本批来源）
 驿马先天三合数午逆/午顺矛盾已在7671192974登记待审风险。现重新核实《袪疑说》SK1880 l8、《说郛》四库卷73上 l160–165、《协纪辨方书》SK1619 1l9llqbf620bn l13；新发现《百川學海》NGJ892411999022698139349 1mgnz8svkr4m3 l496–504受读同逆行；SK1619关联figure_00157驿马天后圆图实际目验，内环12支对应外环通行马位，非正文目标字原叶或独立古本证据，未取hash；明版《百川学海》宫内厅556・129枝0015图书寮目录、哈佛1501本丁集与NAJ370-0033丁1/丁2仅定位，目标原叶未核。单独查重与风险台账准入，不自动新增本批计数、谱系或算法。继续先行双体系历史广度，不把术数理论一致性当经验验证。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three bounded Jingji volume16 horse-rule received-text records, reuse existing Liyan 119929. 1936 sources/383 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Jia/Shen, Bing-Zi/Bing-Wu, Wu/Xu and omitted month variants, distinct horse position, horse qi, flying horse and lu reference. Prior separate horse direction contradiction remains OPEN candidate pending its own registry query and risk admission. No ancient glyph, independent ancient copy, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.
