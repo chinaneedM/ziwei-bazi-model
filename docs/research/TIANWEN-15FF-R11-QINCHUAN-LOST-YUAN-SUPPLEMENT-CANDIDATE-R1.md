@@ -69,3 +69,7 @@
 }
 ```
 本轮另直接复读NCL03276 l35–54、联合目录03275 l42–71、铁琴铜剑楼l184–189：03276旧钞六册，03275明末刻四册；联合目录自动引用误把物件1567–1644区间附于元人卢镇姓名，不能当作作者生卒。晚清目录称至正乙巳（1365）校刊，区别1363卢镇自序及元续志；言氏嘉庆十年跋报告借阅后图缺，区别缺卷复合、续志佚失、补八叶及五图残损四种现象。仅二传文与二目录，03275馆目和镜像著录同一物件；不把各缺损报告视为独立元代实践或确认所有元续志亡佚。新候选四项：docs/research/TIANWEN-15FF-R11-QINCHUAN-LOST-YUAN-SUPPLEMENT-SOURCE-SHARD-R1.json，正式准入目标1971/388，实际正式仍1967/387。69 OPEN五P0、Matrix222/222、graph819/581、CLOSED不变。下一波已另存蔡渊、翰墨大全及翼学编候选，优先独立早期紫微和宋元日干机制。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four bounded Qinchuan preface, catalogue and copy-history records (two received texts, two metadata); 1971 sources/388 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Distinguish lost Yuan supplement, recovered fascicle, supplied leaves and missing maps, catalogue date versus author lifespan, physical holding versus independent text. No ancient target glyph, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
