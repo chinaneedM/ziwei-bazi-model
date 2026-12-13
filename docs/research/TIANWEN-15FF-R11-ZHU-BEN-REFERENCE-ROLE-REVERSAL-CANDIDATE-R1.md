@@ -171,3 +171,115 @@ https://zh.wikisource.org/wiki/五行精紀 （还家段）与H的相近列表�
 
 ### 6. 紫微早期独立证据边界与后续
 TELDAP https://catalog.digitalarchives.tw/item/00/07/ed/4b.html 希夷數06571、12册、占卜类目录入口只作书目线索；未读独立早期紫微安星原文，不因希夷署名归入紫微。仍缺可定年早期操作原证。新请求 15ff-r11-huanjia-yin-zhimifu-cross-controls-20261213 绑定原checkpoint/manifest，24词限20文件；须领精确CI回执并实读命中，若截断拆分。不增史料数，保留原字、版次、传承及命例风险，暂不关闭69 OPEN或修改六权威。下一步以三命指迷赋既有登记范围、韩国原叶可及性及独立紫微早期操作材料为重点。
+
+
+## 续审：目录分类号勘误、朝鲜三术共传环境与旧证据复用（2026-12-13）
+
+固定父 dcea95a3874bcd3af2ef6cb4d0d8517f731652da / tree 9edb85e941a17dda5db7f7056db183c87bf7ba99；本轮实际读取 continuity run49120176152/job151099456839 success，SHARDED ledger b5b022918bbb5a9b00012cf66b20a4c0a8c2be52、5400629 bytes，registry1953及父69项保留/R2 PASS。18 Actions中17 success、clean-training-system最后观测仍in_progress。六权威与view未变，五P0保留；不以历史CI当新提交CI。原查询回执：
+```json
+{
+  "query_id": "15ff-r11-huanjia-yin-zhimifu-cross-controls-20261213",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-WUXING-STRENGTH-UPSTREAM-ADMISSION-20261213",
+  "request_blob_sha": "30a5f98e156aade3a2ce895778ce25ade286bf7f",
+  "registry_manifest_blob_sha": "9ad6bc607484d3596a7498c0a723ec7c84b6919c",
+  "status": "PASS",
+  "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+  "files": 386,
+  "records": 1953,
+  "matching_files": 6,
+  "per_term_matching_files": {
+    "114503": 1,
+    "1kghpkvw4ccvq": 1,
+    "1kghpl439ynfo": 0,
+    "KR3g0038": 1,
+    "SK1606": 1,
+    "故庫018014": 0,
+    "00/12/69/1d": 0,
+    "06571": 1,
+    "00/07/ed/4b": 0,
+    "CNTS-00047968483": 0,
+    "KOL000000585": 0,
+    "M古023-72-79": 0,
+    "CNTS-00047981911": 1,
+    "主本还家": 0,
+    "主本還家": 0,
+    "本主还家": 0,
+    "本主還家": 0,
+    "三命指迷賦": 2,
+    "三命指迷赋": 0,
+    "刼煞弟七位": 0,
+    "甲申月土": 0,
+    "甲申官印": 0,
+    "五行正印": 0,
+    "恬裕齋": 1
+  },
+  "hits": [
+    {
+      "path": "docs/research/TIANWEN-14U-NATAL-HISTORY-SOURCE-SHARD-R1.json",
+      "blob_sha": "fcf7a30bedafed3e485be2ab3618207f9f305313",
+      "terms": [
+        "114503"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15CH-XINGMING-ZONGKUO-PALACE-DEGREE-AND-ATTRIBUTION-SOURCE-SHARD-R1.json",
+      "blob_sha": "a14ec0c934d29c0edd8b2993feb24ea870ce14da",
+      "terms": [
+        "三命指迷賦"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15DH-REPUBLICAN-ZIWEI-GUANCELU-SOURCE-SHARD-R1.json",
+      "blob_sha": "727629df90ab505ff4f3ec33ecae7aefc11ae09d",
+      "terms": [
+        "06571"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json",
+      "blob_sha": "6813fc953f48ac645004945cae149a8e6f5d80e7",
+      "terms": [
+        "CNTS-00047981911"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-ZHIMIFU-EDITION-AND-RECEIVED-SOURCE-SHARD-R1.json",
+      "blob_sha": "a9e57c4ee71f9f48378b72b9b3fe26d632991a56",
+      "terms": [
+        "1kghpkvw4ccvq",
+        "KR3g0038",
+        "SK1606",
+        "三命指迷賦"
+      ]
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-JINGJI-HORSE-CANDIDATE-SHARD-R1.json",
+      "blob_sha": "524f821a8c366332d769cdfb49f0265920e15b7c",
+      "terms": [
+        "恬裕齋"
+      ]
+    }
+  ],
+  "truncated": false
+}
+```
+实读六个命中分片。114503复用EXT-TIANWEN-14U-NLC-06857-WUXING-JINGJI-J32；三命指迷赋复用EXT-TIANWEN-15CH-SIKU-COMBINED-RECEIVED、EXT-TIANWEN-15FF-R11-ZHIMIFU-SHEIDIAN-SIKU-PREFACE、ELUC-KR3G0038、NLC18263-1939等已登记录；CNTS-00047981911复用EXT-TIANWEN-15FF-R11-WUXING-JINGJI-NLK-CNTS-00047981911；恬裕斋复用V16-HORSE；06571在15DH命中实际是jpg文件名数字后缀，不是希夷数馆号匹配。此前电子命例及术语重复项不再计新成果。
+
+### 1. 前向勘误：1495不是本件刊年（新增实质元数据纠错）
+实际打开[韩国国家电子图书馆21792462](https://www.dlibrary.go.kr/content/viewDetail.do?master_bib_no=21792462) l182–235。其发⾏年栏空、发行者未详，1495在分类号栏（한국십진분류표-박봉석편及KDC）。前段§1中“1495乙亥字本目录归属”的措辞可能将分类号误作年代，明确撤回其年代含义；1495不能证明印刷年。实际打开[Commons馆目CNTS-00047968483](https://commons.wikimedia.org/wiki/File:CNTS-00047968483_五行精紀._卷30-33-_寥中(宋)_著.pdf) l122–144、172、224：乙亥字本是该镜像版本字段，1495为otherNumber，正与馆方分类号对应。4卷1册残本，9行17字双行小注，KOL000000585、M古023-72-79；152图页、178182272 bytes及SHA-1 2803259d289b7cc9f40c8cddf3dddbe8b96d9202均为平台公布元数据，未自行下载hash验证。不据版本名称推定具体铸字/刷印时间。另AKS五行精紀条 https://dh.aks.ac.kr/sillokwiki/index.php/오행정기(五行精紀) l19–23、45–51 所述圆光大学另一乙亥字本明确刊年未知、34卷6册，1196/1228是所称序年而非印年，不与国图4卷残本合并。保留旧记录、补正判断。
+
+### 2. 独立目标页目录定位（新增定位，不是原字核读）
+同一国家电子馆条 l227–235 目录：封面0，卷30子息位1，卷31疾病37，卷32杂论71，卷33大运99。仅馆方目录页坐标；若与Commons 152图页一致，卷32应从1-based第72图附近核起，尚未验证偏移。实点原PDF169.93MB返回Internal Error，详细馆目入口重定向通用搜索，Wikimedia由下一页参数推导的page=72预览亦失败；容器公开缩图请求连接失败。未获得目标图像、PDF字节或截图，不声称卷32原字。保留可复取的馆方书目坐标及现有access限制，停止重复同路请求。
+
+### 3. 既有原页与命例证据复用（复审，不重复计数）
+实读 docs/research/TIANWEN-14U-NATAL-HISTORY-FOLIO-EVIDENCE-R1.json：2621卷32 PDF40–41及06857卷32 PDF96–97在2026-11-19已有图像绑定的主本及甲子乙亥戊子庚申复算记录，故前两轮不能将该例当新发现。该证据范围复用，不冒称本轮再次目验；恬裕斋C/D电子入口与物理本关系仍需具体版面对应。实读既有 docs/research/TIANWEN-15FF-R11-SANMING-ZHIMIFU-THREE-REFERENCES-FETAL-PILLAR-CONTROL-R1.md 及TW-OPEN-0062（part-0002）：12-06既有20例100柱、98/100印注、19/20年月、19/20日時、20/20胎元。1939印本甲申月水、时木；WYG收文13b月土、时水；辛亥日癸亥时两载体均保留。12-13实读SK1606正文 https://www.shidianguji.com/zh/book/SK1606/chapter/1kghpl439ynfo l9–10（仅赋文展示）及 https://eluc.app/read/KR3g0038/2 l11–14，保留分段展示边界，不再重复此前命例研究。上述既有工作完整优先于近两轮简略复算，不闭合0062、不新增独立古证。
+
+### 4. 三术共传环境：实际名单差分（新增限定跨术数比较）
+实读[1430世宗实录卷47](https://sillok.history.go.kr/id/kda_11203018_002) l133–139，与[经国大典注解取才全段](https://db.history.go.kr/joseon/item/level.do?allViewYn=Y&levelId=jlawb_030r_0020_0030_0160) l757–894 对照，复用15BN三原图证据（EXT-TIANWEN-15BN-NTUL-TAEBAEK-1430-EXAM-FOLIOS、EXT-TIANWEN-15BN-NLK-EULSA-GYEONGGUK-EXAM-FOLIOS、EXT-TIANWEN-15BN-SNU-GK01298-GYEONGGUK-EXAM-FOLIOS）。1430数字汉文按现有标点列23题（周易占至灵经），后法典命课学列13题（袁天纲背讲、其余12临文）。实用JS作精确字符串交集：6题同名，范围数、紫微数、袁天纲、应天歌、三辰通载、兰台妙选。3组仅近题候选：大定三天数/大定数、六壬占/六壬、五行精纪/五行精记；经此匹配仍余早表14题、后表4题。1430原叶袁天纲五行精纪连写及韩译合名（15BN已记录）意味着23是数字断句模型而非唯一古代计数。观梅数在1430受读列表，未见于此13题法典名单；三车一览与徐子平不得自动归并。这里仅比较两个范围不同的制度名单，不能证明实际传授内容、淘汰术书、传播终止或现代术式相同。
+
+跨仓库只读并固定：梅花 main 00729736efff94a83f8e9a4458dfa85567791e75，docs/KOREAN-WITNESS-AND-CASE-MUTUAL-SELECTION-B101.json blob8789cdd7330bf3fdf9685f952b396ba7da8db02e 与docs/batches/B101-KOREAN-WITNESS-AND-CASE-MUTUAL-SELECTION.md blob e6eaf71efc1f9823886c91d4242f716c24d09291；MH-S-0038/0127/0005同CNTS-00047981941、KOL000021702三册笔写本目录，B101记第一文件印41–42观梅占。未在本轮重读梅花原页，早期题名观梅数与该年代未定书本只是待查联系，非版本同一或传承。六壬 main 621512933bb1e306ba72bdf8a80f9a5f1756420a 与梅花同一CROSS-TRADITION-LITERATURE-LINKING-R1.md blob2562e61126fa0d45d928841d7c34a7a248adedc7，仅共享研究方法；本轮无六壬独立原页或新增该项目源ID。共同制度节点可作为三项目来源导航，但各自术法独立；不改另两库。
+
+### 5. 1555注解归属与后世考试改革反控制（复用与候选定位）
+实读独立六壬注 https://db.history.go.kr/joseon/item/level.do?levelId=jlawb_030_0020_0030_0160_0490 l272–283，题唐不欲子、徐元道符撰，校注法典作六任；只证注解归属传统，不证明两人作品、作者身份或今六壬全套。独立五行精记注 https://db.history.go.kr/joseon/item/level.do?levelId=jlawb_030_0020_0030_0160_0500 l272–278 明列廖仲、伯礼、诸家三命说；复用13ZU/15BO已有来源，现代顿号不能判为两位作者。15BO已证陈抟题归属分别落大定数、范围数条，徐大升格局属徐子平条；不向紫微挪用。AKS紫微数条 https://dh.aks.ac.kr/sillokwiki/index.php/자미수(紫微數) l19–26、43–56直接用1870明经阁十八飞星全集解释1430题名，按15AV/15BN/15BO维持未证明版次关系。书云观志卷一取才 https://db.history.go.kr/joseon/item/level.do?allViewYn=Y&levelId=jlawb_650_0020_0050 l272–276 明见科试受法典限制、祿取才/别取才改协吉通义、旧讲书名除之，且回引大典通编的13题及后革；复用15AY1791与13ZU1797分层，不以编志回述强行裁定同年实施，待对具体法令/编纂年代。该条与六壬具名注为查重候选，未证明此前未登记。紫微独立早期安星原页仍未得，不以同题或考试共现替代。
+
+本轮实质新增限定成果：目录年份勘误、目标卷馆目页位、两个名单的可复算差分及跨项目观梅题名定位（3组，后两者合为一组）；六壬具名注及书云观志为待查重候选，不计已验收新增史料。既有命例、CI、查重不计工作单元。新query 15ff-r11-nlk-classification-and-joseon-curriculum-crosswalk-20261213 24词、limit20，待全库回执后仅准入实际新范围。未改6权威、state1.1700.0、1953/385、69 OPEN五P0、Matrix222/222、graph819/581、core CLOSED，transmission_impact=NONE。下一步领取查重结果，优先补完真实新馆目记录，继续独立早期紫微操作证据；停止无限重复相同旧书受读。
