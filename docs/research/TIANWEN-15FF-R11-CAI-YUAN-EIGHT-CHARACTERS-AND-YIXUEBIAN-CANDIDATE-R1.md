@@ -123,3 +123,7 @@ Commons卷1目录 https://commons.wikimedia.org/wiki/File:NAJDA-299-0010_蔡氏�
 }
 ```
 本轮重新打开HY7187、NGJ89241199900550817051、BB08449614、BB19058991、首图08608、节孝集卷八、翼学编卷三、2015全建平论文，后者截图失败，保留文字受读。2015论文另明确元刊大德残卷不可配全、中科院明覆大德205卷、黑龙江明覆大德前集145卷为后续目标定位线索；论文l45说明明初壬集含人伦/人品/人事，不能跨内容系统仅按卷八定位。未把现代研究或机构目录计作独立古代术式。旧文B/C、E4、F2的现代资料限于已读范围。九条候选仅四条受读传文、五条目录/现代研究（非全文效验），不纳未绑定的NAJDA及NLC原页提取、搜韵别名未全查重、赵江红已登记。目标1980/389，正式仍1971/388。直接早期紫微和宋元日干搜索多回到已覆盖渊海、捷览、集成601/630；不重新计，独立实物未获。全建平论文列出大德残本无法配全，下一波应定位覆大德205卷本及145卷本的人品/谈命类，而非无目标卷重复试搜；同本、目标叶与篇章未证。保留69 OPEN五P0及CLOSED，TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: nine bounded Cai Yuan, Hanmo recension, Xu Ji, Zhu Yingkui and literary research records (four received texts, five metadata/secondary controls); 1980 sources/389 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse Zhao Jianghong 2023 registered abstract; preserve poem variants, different authors, uncertain underlying editions, received text versus physical glyph, chronology and non-independent citations. No direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
