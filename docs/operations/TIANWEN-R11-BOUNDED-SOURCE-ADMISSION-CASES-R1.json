@@ -8169,6 +8169,136 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "daozang_jingji_day_stem": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "8db1b805b0c0075580047b6274d4714a964d8dd5",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "87714fe99524db3906d2cec1fe5741806871e138",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "778bfd91aa940b374c631232425a4c865802b82f",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-DAOZANG-JINGJI-DAY-STEM-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "61de7819f8ed87c61037fbab32b0a085313dab50",
+      "doc": "docs/research/TIANWEN-15FF-R11-DAOZANG-JINGJI-DAY-STEM-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "cb0a3fe00659ec4d373437e44d87f56ea7a85daa",
+      "query_sha": "5ee507e0923c7d71fc58b44f8a8e463691e4bfbc",
+      "receipt": {
+        "query_id": "15ff-r11-daozang-jingji-day-stem-20261213",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SUNXINGYAN-JIN-LUOLUZI-ADMISSION-20261213",
+        "request_blob_sha": "5ee507e0923c7d71fc58b44f8a8e463691e4bfbc",
+        "registry_manifest_blob_sha": "778bfd91aa940b374c631232425a4c865802b82f",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 382,
+        "records": 1928,
+        "matching_files": 8,
+        "per_term_matching_files": {
+          "209456": 1,
+          "CADAL01047030": 0,
+          "rarecatx0428879": 1,
+          "DZ1485_4": 0,
+          "KR5h0055": 1,
+          "照膽經": 2,
+          "照胆经": 2,
+          "午時不過宮": 0,
+          "午时不过宫": 0,
+          "1lmyjaqgpwvfe": 0,
+          "1lnvywcdounu0": 0,
+          "釋日時貴格": 0,
+          "释日時贵格": 0,
+          "釋日時凶中貴格": 0,
+          "释日時凶中贵格": 0,
+          "釋日時凶中凶格": 0,
+          "释日時凶中凶格": 0,
+          "1lmyja469rqk3": 1,
+          "1lmyja58xnlzu": 1,
+          "1kxqej43r3ndn": 0,
+          "CMHJH079": 0,
+          "CADAL08000351": 0,
+          "1l1tgrybgcnxw": 0,
+          "1lmyja9vsz2mz": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-13ZM-WUXING-JINGJI-SOURCE-SHARD-R1.json",
+            "blob_sha": "19733047cc76707ec1c62fc2022006ac46ce73d1",
+            "terms": [
+              "209456"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+            "blob_sha": "f8c877975061c4c1519a2e13426931a842e65daf",
+            "terms": [
+              "照膽經"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15DW-REPUBLICAN-DAOZANG-REPRINT-SOURCE-SHARD-R1.json",
+            "blob_sha": "dc56dd7c0c5e547c6f4b839a17fe8a3b95db7b78",
+            "terms": [
+              "rarecatx0428879"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-MINGSHU-ZHAODAN-CUSTODY-SOURCE-SHARD-R1.json",
+            "blob_sha": "1d36d95350ce39f8f02b52f42f039c25702edce2",
+            "terms": [
+              "照膽經",
+              "照胆经"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-SOURCE-SHARD-R1.json",
+            "blob_sha": "4b0a6d105957646a8bebae51f72db4c78dfb58f8",
+            "terms": [
+              "KR5h0055"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "3e00e0a946f7c7afb634a41c6c32fe703574e5e1",
+            "terms": [
+              "1lmyja469rqk3"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-JINGJI-DAYHOUR-MONTH-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "d8e7422c30ebeb6a3fc8b1dadb6461f12281aca7",
+            "terms": [
+              "1lmyja58xnlzu"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-XINGMING-HAJAE-ZHAODAN-COMBINED-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "5b8dc9eb6b121bb87367ec43cf12b3ee82d7afc6",
+            "terms": [
+              "照胆经"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1696.0",
+      "old_manifest_version": "1.361.0",
+      "old_sources": 1928,
+      "old_shards": 381,
+      "open_issues": 68,
+      "version": "1.1697.0",
+      "manifest_version": "1.362.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-DAOZANG-JINGJI-DAY-STEM-ADMISSION-20261213",
+      "date": "2026-12-13",
+      "focus": "13CU CURRENT ACTION 15FF-R11: five bounded Daozang reprint locator and Jingji day-hour reference records (one bibliographic control, four received texts); 1933 sources/382 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Retain reprint page hash boundary, reversed polarity and nineteen-star conditional variants, year/day reference distinction and Bing-Shen day hour forward erratum. No ancient glyph, independent ancient copy, direct lineage, prediction or algorithm change. Resume independent early Ziwei, Song-Yuan day-stem and horse candidates.",
+      "manifest_key": "additional_research_evidence_15ff_r11_daozang_jingji_day_stem",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
