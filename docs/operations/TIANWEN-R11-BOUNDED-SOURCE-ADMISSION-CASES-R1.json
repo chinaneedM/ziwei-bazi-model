@@ -8473,6 +8473,86 @@
           }
         ]
       }
+    },
+    "wuxing_strength_upstream": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "ae570f04a824c599de65f79d9ed486aa58aaa73a",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "483b4409a1a58ac814d9a4eddfafc8c44ba18c35",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "458929277ab24cea79c6836dcfc9032eaab45a91",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-WUXING-STRENGTH-UPSTREAM-SOURCE-SHARD-R1.json",
+      "shard_sha": "88dfdcad2eff659aabc05314cc6eb5ecada11b39",
+      "doc": "docs/research/TIANWEN-15FF-R11-WUXING-STRENGTH-UPSTREAM-CANDIDATE-R1.md",
+      "doc_sha": "5157a394d48e19f44d1dd1dba4d0947bf18fe394",
+      "query_sha": "287f1818a53dbb551db9b49e83135a2895cabb0e",
+      "receipt": {
+        "query_id": "15ff-r11-day-lu-shishantang-copy-controls-20261213",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-QUYISHUO-HORSE-DIRECTION-ADMISSION-20261213",
+        "request_blob_sha": "287f1818a53dbb551db9b49e83135a2895cabb0e",
+        "registry_manifest_blob_sha": "458929277ab24cea79c6836dcfc9032eaab45a91",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 385,
+        "records": 1940,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "289026": 0,
+          "1lnvyvnn3hh5u": 0,
+          "1lnvyvwb9l4q0": 0,
+          "1lnvyw6dczgv7": 0,
+          "1kf5v6uzk4qpe": 0,
+          "1kf5v7gd65ts9": 0,
+          "1kf5v7vdlr2u2": 0,
+          "时居日禄": 0,
+          "時居日禄": 0,
+          "時居日祿": 0,
+          "日禄归时": 0,
+          "日祿歸時": 0,
+          "青云得路": 0,
+          "青雲得路": 0,
+          "鬼谷遗文": 0,
+          "鬼谷遺文": 0,
+          "GBZX0301012639": 0,
+          "BA47983877": 0,
+          "重編紅雨樓題跋": 0,
+          "知不足齋叢書": 0,
+          "知不足斋丛书": 0,
+          "1lujj71vfxwyq": 0,
+          "1lb3zlnc6qha8": 0,
+          "1kyb2lczi4xej": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1699.0",
+      "old_manifest_version": "1.364.0",
+      "old_sources": 1940,
+      "old_shards": 384,
+      "open_issues": 69,
+      "version": "1.1700.0",
+      "manifest_version": "1.365.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-WUXING-STRENGTH-UPSTREAM-ADMISSION-20261213",
+      "date": "2026-12-13",
+      "focus": "13CU CURRENT ACTION 15FF-R11: thirteen bounded upstream strength, cross-tradition, Shishantang catalogue and day-lu records (eleven received loci, two metadata); 1953 sources/385 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse two R10 articles, existing Wuxing manuscript and 2621 objects; retain electronic lacuna and copy/date/glyph, direct lineage, empirical validation and algorithm boundaries. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_wuxing_strength_upstream",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
