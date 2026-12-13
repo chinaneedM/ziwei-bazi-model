@@ -17,3 +17,7 @@
 精確HEAD 03cc0a8e094c33c246549cf64c78d5facfddd21a，run49108101488/job151061307218 實際成功；query 5355b03980dff4198f0b28c5d61c41e59416bade、manifest ce42fc94c151d50932b78ec33af2e78361432e25，24詞、384文件、1936記錄、0字面命中、無截斷。根庫既有《協紀辨方書》飛廉、解神、天巫不同目標範圍，不重複登記。本輪實讀68個issue的values，五P0全保留；TW-OPEN-0062為《三命指迷賦》具體交合命例，並非本題順逆數位矛盾。擬TW-OPEN-0069 P1 OPEN，未正式入庫。
 
 四條受讀候選：SK1880 l8、SK1619 l13、NGJ892411999022698139349章1mgnz8svkr4m3 l496–504、NCL07324A章1lyt8vaqoo1zu l114–125。詳同名分片。均未核物理原葉、版刻關係或獨立傳本，四條不代表四張古本票；《百川學海》另一電子OCR破損及《古今圖書集成》前次影印頁暫不重計，四庫提要另作編纂候選。以真實讀到的現代文本而非書目或搜索摘要判定受讀級。數位條件矛盾不證古本作者原意、預測效驗或生產缺陷。前序3條《五行精紀》來源已獨立257/257 CI通過。正式仍1936/383及68 OPEN，預檢候選1940/384及69 OPEN五P0。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: four bounded Quyishuo/Baichuan horse-direction received loci including Xieji quotation; register P1 TW-OPEN-0069 for Yin-group direction and count contradiction. 1940 sources/384 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Wu reverse/forward, Yin coordinates, OCR and quotation dependence; no ancient glyph, independent ancient copy, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operational evidence.
