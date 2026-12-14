@@ -9237,6 +9237,85 @@
       "grades": [
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "baibian_1581_holdings": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "c4f5e1cf4dd3c3cdfaeeb8cd39bf98e0971a8b37",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "a4165ef905127ce01b1907bda149692e47aa2af1",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-BAIBIAN-1581-HOLDINGS-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "f242685bbfeaf78ead466be1076a3ffe872fc350",
+      "doc": "docs/research/TIANWEN-15FF-R11-JIURILU-SONG-DAY-FOCUS-TEXTUAL-TRANSMISSION-R1.md",
+      "doc_sha": "faee88876d1399fbac028c695ec35e15428e50c0",
+      "query_sha": "298018e0766dc527e84392d717e5f6fe309c8ae5",
+      "receipt": {
+        "query_id": "15ff-r11-baibian-1581-holding-identity-20261214",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-CHUOGENG-V20-NAYIN-HUAQI-ADMISSION-20261214",
+        "request_blob_sha": "298018e0766dc527e84392d717e5f6fe309c8ae5",
+        "registry_manifest_blob_sha": "a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 394,
+        "records": 1992,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "3205247": 0,
+          "8446332": 0,
+          "28674737": 0,
+          "54275143": 0,
+          "08047": 0,
+          "NCL-08047": 0,
+          "309 08047": 0,
+          "BC05504939": 0,
+          "6403780619": 0,
+          "26-18": 0,
+          "文霞閣": 0,
+          "文霞阁": 0,
+          "A 041 345": 0,
+          "新刊唐荊川先生稗編": 0,
+          "新刊唐荆川先生稗编": 0,
+          "新刋唐荊川先生稗編": 0,
+          "茅一相": 0,
+          "茅坤": 0,
+          "0954冊": 0,
+          "0954册": 0,
+          "06063598": 0,
+          "稗編": 1,
+          "稗编": 0,
+          "BAIBIAN": 1
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "稗編",
+              "BAIBIAN"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1708.0",
+      "old_manifest_version": "1.373.0",
+      "old_sources": 1992,
+      "old_shards": 393,
+      "open_issues": 69,
+      "version": "1.1709.0",
+      "manifest_version": "1.374.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-BAIBIAN-1581-HOLDINGS-ADMISSION-20261214",
+      "date": "2026-12-14",
+      "focus": "13CU CURRENT ACTION 15FF-R11: three bounded Baibian holding catalogues (NCL08047, Sinica A041345, Tokyo BC05504939); 1995 sources/394 shards upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Distinguish 1581 print and 1581 preface, physical holding and textual independence, preserve target folio and glyph uncertainty; no ancient technical witness, lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operations.",
+      "manifest_key": "additional_research_evidence_15ff_r11_baibian_1581_holdings",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
