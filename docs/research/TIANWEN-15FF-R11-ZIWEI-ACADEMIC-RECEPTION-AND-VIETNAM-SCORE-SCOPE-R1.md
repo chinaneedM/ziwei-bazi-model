@@ -21,3 +21,11 @@ Actual screenshots zero-based62/63 (printed59–60), appendix B.1–B.2; Section
 ## 4. 結算與下一步
 
 三個現代學術材料候選（其中一項附限定評分復算）；舊版本/原葉與舊query不重計。頁圖已實際目視，未取得原始PDF字節hash或重新研究其全篇統計；不下載或轉載整篇。保留希臘—印度傳播假說、式盤形制比較、社會接受/自我實現與術式本身區隔。待全庫查重及命中消歧後只作現代學術史層准入；K105仍未讀，無古葉、獨立傳承、預測效驗或產品缺陷增量。未達常規批次目標；停止後期八字版本外圍檢索，本輪沒有取得新宋元日干或早期紫微獨立術式，原NEXT及五P0不變。下一步優先真正可核的獨立早期安星與宋元日干機制。TRANSMISSION_IMPACT=NONE，core CLOSED。
+
+## 5. 精确查重、独立回读与限域准入准备
+
+HEAD 27ec6dbac80d1bddf5241e229165fdcf0ec31be4 continuity run49318108723/job151753550034 success，13/14 Actions success，主CI仍运行。query 15ff-r11-ziwei-academic-reception-vietnam-score-20261214 request eaf24376493e70a397e3c856dd28696feb6653f0 manifest 4ab81f2786bb0cceb783ce175918574e79366005；396 files/2000 records，PASS，7 hits，truncated=false。逐一核读7个命中分片：14N、14P、15AB为既登越南现代著作/书商记述；15CW、15FF-R-UPSTREAM-ASTRAL、15FF-R6为Kotyk既登日本宿曜、印度伊朗占星与唐佛教占星不同作品；15EB仅在1968芳贺书店目录记录质量说明中引用Homola后出学术书目，保留该条，不将本次p6引论与其合并。Steavu、Ciscato、11272、HomolaArt_intro.pdf及精确题名/URL均未命中。三项限定现代研究受读可作候选准入，不算三个独立古代证人。
+
+本轮直接重新打开三PDF并截图Steavu index5 (pp200–201)、Homola index5 (p6)、CESifo index10/62/63 (pp7/59/60)，核上述范围；未保存PDF字节hash，不给古籍字形权。Homola书年另核 [BnF](https://catalogue.bnf.fr/ark%3A/12148/cb47179452k) copyright2023 与 [Berghahn](https://fid.berghahnbooksonline.com/title/HomolaArt) January2023，作为同著作书目信息，不另计一条。注意Homola p6的Kalinowski引文位于道藏保存传统句，不能说她明确以Kalinowski证明印度影响；Steavu明确引用Ho，Ciscato明确引用Kalinowski。Kalinowski 1989目标105页及docAsPDF仍不可访问，[Persée DOI](https://www.persee.fr/doc/asie_0766-1177_1989_num_5_1_944)与[CNRS书目](https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=6111246)仅确认85–114页、法文篇目与身份；不得称已见目标原文，不另准入目标段。上轮144配对复算仅复现分类计数，不称实证准确率或完整逐个体预测一致率。
+
+仅将三条现代学术史材料送只读受限预检；正式登记前仍须匹配产物与原子发布。全部古叶、年代、直接传承、原NEXT及五P0不变。停止重复试探已失败的K105入口，优先独立早期紫微与宋元日干术式。
