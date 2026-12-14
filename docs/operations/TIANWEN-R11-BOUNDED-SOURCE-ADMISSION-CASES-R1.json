@@ -9162,6 +9162,81 @@
       "grades": [
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "chuogeng_v20_nayin_huaqi": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "0aaffd5ecc87474fecf7d53889e9984dee869990",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "ec0014d4b607a89f08d6da2f74ad7bfff4c6f17e",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "14edbf5580ecc06c1b29fb32ff2ebea6826ac389",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-CHUOGENG-V20-NAYIN-HUAQI-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "d09851b2ccc8bad420d9d22bc7bd2bd4ae491710",
+      "doc": "docs/research/TIANWEN-15FF-R11-QIAN-DAXIN-NAYIN-XINGMING-RECEPTION-CONTROL-R1.md",
+      "doc_sha": "d4af6b3173afef54dddec8ed9e09bab90a6aa30c",
+      "query_sha": "8a0128d304e31b3172e975d947bbee497aae2fd1",
+      "receipt": {
+        "query_id": "15ff-r11-chuogeng-huaqi-two-methods-20261214",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-LINKAI-MINGWENHAI-ADMISSION-20261214",
+        "request_blob_sha": "8a0128d304e31b3172e975d947bbee497aae2fd1",
+        "registry_manifest_blob_sha": "14edbf5580ecc06c1b29fb32ff2ebea6826ac389",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 393,
+        "records": 1991,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "160767": 0,
+          "歲首月建": 0,
+          "岁首月建": 0,
+          "遇龍則化": 0,
+          "遇龙则化": 0,
+          "遇龍則化龍辰": 0,
+          "甲己得戊辰": 0,
+          "甲巳得戊辰": 0,
+          "丙作首": 0,
+          "411999029647": 0,
+          "輟耕録": 2,
+          "輟耕錄": 2,
+          "辍耕录": 1
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-SOURCE-SHARD-R1.json",
+            "blob_sha": "dbbe350718fd8e704eb82c5f82781407a353e280",
+            "terms": [
+              "輟耕録",
+              "輟耕錄",
+              "辍耕录"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-14T-CHUOGENG-YUANHAI-SOURCE-SHARD-R1.json",
+            "blob_sha": "dd4bee57d7f5ef54f881d4e718aca6c30863bfaf",
+            "terms": [
+              "輟耕録",
+              "輟耕錄"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1707.0",
+      "old_manifest_version": "1.372.0",
+      "old_sources": 1991,
+      "old_shards": 392,
+      "open_issues": 69,
+      "version": "1.1708.0",
+      "manifest_version": "1.373.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-CHUOGENG-V20-NAYIN-HUAQI-ADMISSION-20261214",
+      "date": "2026-12-14",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one bounded received-text locus for Chuogeng lu juan20 Nayin and nominal stem transformation methods; 1992 sources/393 shards upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Same-work different chapter scope, no new independent physical copy, no Yuan original, no actual transformation success or predictive evidence. Resume independent early Ziwei and Song-Yuan day-stem operations.",
+      "manifest_key": "additional_research_evidence_15ff_r11_chuogeng_v20_nayin_huaqi",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }

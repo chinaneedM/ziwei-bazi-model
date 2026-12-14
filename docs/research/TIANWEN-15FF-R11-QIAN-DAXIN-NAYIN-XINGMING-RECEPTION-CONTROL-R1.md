@@ -110,3 +110,8 @@ JS实际按年干起寅、日干起子复算：癸年寅月甲起，己日酉时
 
 ### 双主线重复检查与收束
 本轮外部检索定位Volkov 2013期刊合刊PDF [extremeorient/270](https://journals.openedition.org/extremeorient/pdf/270#page=104) l4696–4721、5009–5023，截图请求遇站点机器人验证，未绕过。实际tree/史料13ZV及R293-DIRECT-IMAGE-CONTENT-BOUNDARY已覆盖同篇七题、VHb/VHv.163不一致及R.293抄年未详；复用既有研究，不重复登记合刊链接或用目录作为安星首证。其他检索所见渊海、星平汇编的日干文句是后出载体；尚未获得独立宋元日干用法或早期斗数安星新原证。新候选1项（化气两法原页/代数关系），例行查重与复读不计。此前纳音专题在候选层收束，待正式限域准入而不再扩张。全部正式统计与运行时保持1991/392、222/222、819/581、69 OPEN五P0、CLOSED。PR377的研究正文已保存在主线，不直接合并旧查询。TRANSMISSION_IMPACT=NONE_PENDING_ADMISSION。
+
+
+## 9. 2026-12-14｜化气查询回执与限域准入预检
+
+精确HEAD a13821ed5d8914265c39a206ea481ff84a2c1436 / tree d2197712c8f70edfa5fa253470c10ecf86e9930a；continuity run [49234190285](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49234190285) job151465003828 success；主CI49234190254读取时in_progress，不声称全套成功。实际查询 15ff-r11-chuogeng-huaqi-two-methods-20261214，request 8a0128d304e31b3172e975d947bbee497aae2fd1、manifest 14edbf5580ecc06c1b29fb32ff2ebea6826ac389、checkpoint TW-CHECKPOINT-15FF-R11-LINKAI-MINGWENHAI-ADMISSION-20261214，393文件1991记录、13词2命中文件、未截断。輟耕録=2、輟耕錄=2、辍耕录=1，其他0。实读13ZX分片 dbbe350718fd8e704eb82c5f82781407a353e280，既有 EXT-TIANWEN-13ZX-CHUOGENG-V29-ANMING（卷29日家安命）及 EXT-TIANWEN-13ZX-NCL-CHUOGENG-08360（1474馆目）；14T分片 dd4bee57d7f5ef54f881d4e78a8c30963bfaf，EXT-TIANWEN-14T-NCL-CHUOGENG-08361 与 EXT-TIANWEN-14T-NAJDA-CHUOGENG-308-0188 为另馆藏身份。复用作品及这些物件，不重复登记；卷20纳音与化气是不同目标内容，字面查询不证明全部学术史无重复。此次实际复读四库受读卷20 l113–116，明确两条及两种化气解释，支持既有复算。只拟一条 RECEIVED_TEXT_VERIFIED 范围记录（同一卷合并两相邻条），不得称新增元刊或独立物件、不得将160767未绑定原PDF哈希的截图升为直接原叶权威。预检使用现行已有脚本和精确六绑定，旧case历史重放矩阵保留，调整current-preflight固定case，未变六权威输入、未发布正式来源、未声称PASS。既有钱氏、五行大义新增原页、94145馆目等不借本次查询捆绑准入；分别后续处理。下一阶段回归早期紫微安星、宋元日干实操。
