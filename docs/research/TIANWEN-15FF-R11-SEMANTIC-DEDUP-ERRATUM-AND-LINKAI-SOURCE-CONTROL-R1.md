@@ -38,3 +38,7 @@
 前置语义查重实际research tree e7601980469f0faef2199ddee498e03e92647ec6，筛选LINKAI、LIN.KAI、MINGWENHAI、TONGXUAN.TANMING、ZHU.DOUNAN、FIVE.MING、WUMING、FUQING等，并读八字史纲全部相关行、13ZF书目、15CO朱斗南、卷111童轩报告及上轮纠错文档。实际命中两条为EXT-TIANWEN-15CO-WENSHAN-YU-QIANREN（文天祥与朱元炳，提及林开方法）及EXT-TIANWEN-15FF-R11-TONGXUAN-TANMINGBIAN-MINGWENHAI（卷111童轩谈命辨），不是卷419传述。两条旧来源保持原ID，不再登记。同一作品汇编内两篇不同受读范围不能计为两个古刻本。
 
 本轮实际重新打开识典SK3310 1l9hk4ydpgykq l5–6及维基明文海卷419，识典确见皇祐进士林开为秘书给事、传五命秘诀一卷，段末郭萬程曰；依据仅为后出传述，身份、职官确切含义、原字、师承、实刊年未证。皇祐为年号范围不是具体登科年。与旧《郡斋》《通志》一卷及《宋史》五卷目录相照，不能判具体版本演变；与文天祥提及林开并列，不能把朱元炳与林开建立直接师承。前置查重与本轮实际复访通过，选择单一RECEIVED_TEXT_VERIFIED范围、非古叶。保留卷419候选shard的现有精确blob 69f93e8a348d8c7a5950417eca742ff7882e0b77。福清县志不增加未核条目。仅送现有R11 read-only sharded preflight，固定六权威、query、doc、shard SHA及实际日志收据，未宣称通过或正式发布。若通过，拟state1.1707.0、manifest1.372.0、1991/392，待独立核验准备产物及原子发布后才可更新统计。其余候选无足够语义排重或明确新增范围不合并凑数。无新风险、谱系边、算法或预测；TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one bounded received-text Mingwenhai juan419 biographical and bibliographic record for Lin Kai; 1991 sources/392 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Later attribution only; no Song contemporary physical folio, exact degree year, direct teacher chain, new algorithm or prediction. Continue topic-level semantic dedup, independent early Ziwei and Song-Yuan operational evidence.
