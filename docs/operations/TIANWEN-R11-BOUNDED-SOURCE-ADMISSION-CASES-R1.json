@@ -8992,6 +8992,95 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "dianlu_korean_scholarship": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "682bfac6df582add4c5874bc96d17d9b430e3759",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "5af6d50fe85d3a0119b71c561283e4f3a8e4bb70",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "6df62a1ed042d37ef4e515020c0ba92e47cb8bbe",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-DIANLU-TONGKAO-KOREAN-SCHOLARSHIP-SOURCE-SHARD-R1.json",
+      "shard_sha": "345b4ee2f0ad24cda8550221731cf8a98cf4b7e8",
+      "doc": "docs/research/TIANWEN-15FF-R11-JOSEON-DIANLU-TONGKAO-AND-2026-SCHOLARSHIP-CANDIDATE-R1.md",
+      "doc_sha": "8b22c08c5293eaa74ee692f05e12d861b5c21736",
+      "query_sha": "e45ea9d088ae0c0957ec5816badc7c701fe604f8",
+      "receipt": {
+        "query_id": "15ff-r11-lushen-dianlutongkao-korean-2026-controls-20261214",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-HANMO-TAIDING-REN7-ADMISSION-20261214",
+        "request_blob_sha": "e45ea9d088ae0c0957ec5816badc7c701fe604f8",
+        "registry_manifest_blob_sha": "6df62a1ed042d37ef4e515020c0ba92e47cb8bbe",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 391,
+        "records": 1983,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "39700": 0,
+          "75143": 0,
+          "4255766": 0,
+          "52320126": 0,
+          "54134764": 1,
+          "292390969": 0,
+          "陸深": 1,
+          "陆深": 0,
+          "15371-0016": 0,
+          "002577422": 0,
+          "1lv0b9eq0t3qu": 0,
+          "BA55201559": 0,
+          "CADAL02097302": 0,
+          "1laxa5izs5r17": 0,
+          "典錄通考": 0,
+          "典录通考": 0,
+          "GR33828": 0,
+          "jlawb_060r_0060_0100_0010_0010_0080": 0,
+          "GK01164": 0,
+          "BB29421056": 0,
+          "ART003344271": 0,
+          "ART003302983": 0,
+          "ART003356877": 0,
+          "10.35203/EACT.2026.20.97": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-LUSHEN-SOURCE-SHARD-R1.json",
+            "blob_sha": "c1e9b34e5ad89ec356b48368626530f48c6e7864",
+            "terms": [
+              "陸深"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-LAIJIZHI-BAIJUYI-HUYINGLIN-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "e64cd1d128e6d72d521dd32b2b5c11fafaf7432f",
+            "terms": [
+              "54134764"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1705.0",
+      "old_manifest_version": "1.370.0",
+      "old_sources": 1983,
+      "old_shards": 390,
+      "open_issues": 69,
+      "version": "1.1706.0",
+      "manifest_version": "1.371.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-DIANLU-KOREAN-SCHOLARSHIP-ADMISSION-20261214",
+      "date": "2026-12-14",
+      "focus": "13CU CURRENT ACTION 15FF-R11: seven bounded Dianlu Tongkao and Korean modern scholarship records (two received texts, five bibliography/abstract controls); 1990 sources/391 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve compilation dependence, holding identity and modern abstract scope; no ancient target glyph, independent technical lineage, predictive validity or algorithm change. Resume independent Song-Yuan day-stem and early Ziwei mechanics; verify Jingji wealth-sha reference differences.",
+      "manifest_key": "additional_research_evidence_15ff_r11_dianlu_korean_scholarship",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }

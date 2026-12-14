@@ -26,3 +26,14 @@
 - 實開奎章閣館目 https://kyudb.snu.ac.kr/book/view.do?book_cd=GK01164_00 l245–277：奎1164-v.1-7，14卷7冊、戊申字、1707、1706序、金冑等丁亥九月印出，卷3、4、13、14補寫。卷6在第3冊，不等於所有第3冊皆同一版本、同一葉次；同頁還列奎1141、5450、古5120-174及1992影印，GR33828_00與各具體館藏關係須另核。1707為館目刊記報告，不是本輪核古刊原字。
 - 實開CiNii https://ci.nii.ac.jp/ncid/BB29421056?l=en l108–145,152–179：東京大學總合圖書館L11:335七冊，卷5–6具體物件0008209553，朝鮮金屬活字印本，10行18字，金冑校正、卷末丁亥九月日印出，著錄1707。不同館藏定位不證獨立文本源流；東京物件目標頁未得。
 - 以上三項實讀使§2原搜索候選升為限定受讀/館目候選，反駁將1676/1677當作本書編纂及刊行年代。編纂始年1701、序年1706、刊年1707三者分列；舊解題實際印字錯誤或電子提取錯誤尚未裁定。新請求已含GK01164與BB29421056等，不改尚待返回之查重；正式來源及權威狀態未變。沒有新原葉或傳承邊。
+
+
+## 7. 精确查重与有限准入冻结
+
+父 fc53f8b331deb7c354eee4cf141fe9d661d6aec4 / 235f548bf0b2b505515d177232d7e46c0f295d08，continuity run49209118336/job151384412006 成功，63+26测试；18项17成功、主CI仍运行。后置逻辑ledger 5af6d50fe85d3a0119b71c561283e4f3a8e4bb70 / 5486259 bytes。实际24词全库391文件/1983条，两命中、未截断，回执：
+
+```json
+{"query_id":"15ff-r11-lushen-dianlutongkao-korean-2026-controls-20261214","checkpoint_id":"TW-CHECKPOINT-15FF-R11-HANMO-TAIDING-REN7-ADMISSION-20261214","request_blob_sha":"e45ea9d088ae0c0957ec5816badc7c701fe604f8","registry_manifest_blob_sha":"6df62a1ed042d37ef4e515020c0ba92e47cb8bbe","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":391,"records":1983,"matching_files":2,"per_term_matching_files":{"39700":0,"75143":0,"4255766":0,"52320126":0,"54134764":1,"292390969":0,"陸深":1,"陆深":0,"15371-0016":0,"002577422":0,"1lv0b9eq0t3qu":0,"BA55201559":0,"CADAL02097302":0,"1laxa5izs5r17":0,"典錄通考":0,"典录通考":0,"GR33828":0,"jlawb_060r_0060_0100_0010_0010_0080":0,"GK01164":0,"BB29421056":0,"ART003344271":0,"ART003302983":0,"ART003356877":0,"10.35203/EACT.2026.20.97":0},"hits":[{"path":"docs/research/TIANWEN-15FF-R11-LUSHEN-SOURCE-SHARD-R1.json","blob_sha":"c1e9b34e5ad89ec356b48368626530f48c6e7864","terms":["陸深"]},{"path":"docs/research/TIANWEN-15FF-R11-LAIJIZHI-BAIJUYI-HUYINGLIN-CANDIDATE-SHARD-R1.json","blob_sha":"e64cd1d128e6d72d521dd32b2b5c11fafaf7432f","terms":["54134764"]}],"truncated":false}
+```
+
+命中逐条核实：LUSHEN两条旧受读（SK1943-J22、NGJ46638-J27）复用；54134764为已登记EXT-TIANWEN-15FF-R11-LAI-HARVARD-DRS54134764，同数字分册目录不重计。陆深两图仍无hash；不将图像目验升为馆藏身份或直接级。7条限域候选：典录通考条文及序（2受读），奎章阁与东京大学两馆目（2书目），3篇KCI现代摘要（3书目/现代学术意见）。本轮实际重开七入口，KISS 4255766访问失败故陈摶论文暂不准入；不把现代摘要当古籍或有效性证明。全库字面无重复不等于所有别名无重复，依存的法典条文已明确非独立术式。预检前权威1983/390不变；实际准入后方可1990/391，不得提前计数。下一步回独立日干与早期斗数，另见卷19财煞机制新研究。
