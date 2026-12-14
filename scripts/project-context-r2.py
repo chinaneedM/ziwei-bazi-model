@@ -27,6 +27,7 @@ NEXT_PREVIEW_HEAD = 320
 NEXT_PREVIEW_TAIL = 480
 NEXT_PREVIEW_SEPARATOR = "\n[... PREVIEW ONLY: consult full canonical next_deliverable ...]\n"
 MAX_STARTUP_BYTES = 16000
+R1_ARCHIVE = "docs/PROJECT-CONTINUITY-PROTOCOL-R1-FULL-20261214.md"
 GOVERNING_PATHS = (
     "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md",
     "docs/PROJECT-CONTINUITY-PROTOCOL-R2.md",
@@ -401,6 +402,14 @@ def startup_plan(root, commit, previous=None, retained_paths=()):
     need(previous is not None or not retained, "retained paths require a previous commit")
     tree = commit_tree(root, commit)
     current = tree_blobs(root, tree, (*GOVERNING_PATHS, *PATHS.values(), VIEW))
+    # The compact R1 entry can refer to an immutable full-policy archive.
+    # Discover that reference in the pinned entry, never in the worktree.
+    governing = GOVERNING_PATHS
+    entry = read_git_blob(root, current, GOVERNING_PATHS[0])
+    if Path(R1_ARCHIVE).name.encode("utf-8") in entry:
+        current.update(tree_blobs(root, tree, (R1_ARCHIVE,)))
+        snapshot_sha(current, R1_ARCHIVE)  # fail closed if referenced archive is missing
+        governing = (*GOVERNING_PATHS, R1_ARCHIVE)
     raw = read_git_blob(root, current, VIEW)
     need(len(raw) <= MAX_VIEW_BYTES, "stored view exceeds budget")
     view = json.loads(raw)
@@ -422,7 +431,7 @@ def startup_plan(root, commit, previous=None, retained_paths=()):
              and projected.get("canonical_path") == PATHS["state"]
              and projected.get("field") == "research_execution_strategy.next_deliverable",
              "invalid next_deliverable projection")
-    selected = tuple(dict.fromkeys((*GOVERNING_PATHS, *evidence,
+    selected = tuple(dict.fromkeys((*governing, *evidence,
                                     *((PATHS["state"],) if projected is not None else ()))))
     current.update(tree_blobs(root, tree, evidence))
     selected_blobs = {p: snapshot_sha(current, p) for p in selected}
@@ -530,6 +539,79 @@ def run_request(root):
     result = scan_registry(root, q["terms"], q["limit"])
     return {"query_id": q["query_id"], "checkpoint_id": q["checkpoint_id"], "request_blob_sha": blob_sha(raw), "registry_manifest_blob_sha": manifest_sha, **result}
 
+STATE_QUERY_MAX_CODEPOINTS = 3000
+
+def state_query_encode(result):
+    raw = json.dumps(result, ensure_ascii=False, separators=(",", ":")) + "\n"
+    need(len(raw) <= STATE_QUERY_MAX_CODEPOINTS, "state query exceeds codepoint budget")
+    return raw.encode("utf-8")
+
+def pinned_state_query(root, commit):
+    tree = commit_tree(root, commit)
+    path = PATHS["state"]
+    blobs = tree_blobs(root, tree, (path,))
+    raw = read_git_blob(root, blobs, path)
+    need(blob_sha(raw) == blobs[path], "pinned state blob mismatch")
+    state = json.loads(raw)
+    focus = state["historical_audit"]["current_focus"]
+    need(isinstance(focus, list) and bool(focus) and all(isinstance(x, str) for x in focus),
+         "expected nonempty historical focus string array")
+    need(isinstance(state["research_execution_strategy"]["next_deliverable"], str),
+         "expected complete next_deliverable string")
+    return state, {"head": commit, "tree": tree, "state_blob_sha": blobs[path],
+                   "state_version": state["schema_version"]}
+
+def state_page(state, binding, field, index=None, offset=0):
+    need(field in ("focus", "next"), "unknown state query field")
+    if field == "focus":
+        focus = state["historical_audit"]["current_focus"]
+        index = len(focus) - 1 if index is None else index
+        need(type(index) is int and 0 <= index < len(focus), "focus index out of range")
+        full = focus[index]
+        path = "historical_audit.current_focus"
+    else:
+        need(index is None, "next does not accept a focus index")
+        full = state["research_execution_strategy"]["next_deliverable"]
+        path = "research_execution_strategy.next_deliverable"
+    need(isinstance(full, str), "expected state string")
+    need(type(offset) is int and 0 <= offset <= len(full), "page offset out of range")
+    raw = full.encode("utf-8")
+    fixed = {**binding, "field": path, "index": index,
+             "full_codepoints": len(full), "full_utf8_bytes": len(raw),
+             "full_sha256": hashlib.sha256(raw).hexdigest(), "offset": offset}
+    def page(end):
+        return {**fixed, "end": end, "next_offset": end if end < len(full) else None,
+                "text": full[offset:end]}
+    # The actual serialized envelope, including escapes and metadata, is bounded.
+    low, high = offset, min(len(full), offset + STATE_QUERY_MAX_CODEPOINTS)
+    while low < high:
+        mid = (low + high + 1) // 2
+        candidate = json.dumps(page(mid), ensure_ascii=False, separators=(",", ":")) + "\n"
+        if len(candidate) <= STATE_QUERY_MAX_CODEPOINTS:
+            low = mid
+        else:
+            high = mid - 1
+    need(low > offset or offset == len(full), "state page budget cannot fit a character")
+    result = page(low)
+    state_query_encode(result)
+    return result
+
+def focus_search(state, binding, term, start_index=0, limit=20):
+    need(isinstance(term, str) and 1 <= len(term) <= 100, "literal term must have 1 to 100 codepoints")
+    focus = state["historical_audit"]["current_focus"]
+    need(type(start_index) is int and 0 <= start_index <= len(focus), "search index out of range")
+    need(type(limit) is int and 1 <= limit <= 20, "search limit must be 1 to 20")
+    matches = [i for i, value in enumerate(focus) if term in value]
+    remaining = [i for i in matches if i >= start_index]
+    selected = remaining[:limit]
+    result = {**binding, "field": "historical_audit.current_focus",
+              "match_mode": "CASE_SENSITIVE_LITERAL", "term": term,
+              "entries": len(focus), "total_matches": len(matches),
+              "start_index": start_index, "indices": selected,
+              "next_index": selected[-1] + 1 if len(remaining) > limit else None}
+    state_query_encode(result)
+    return result
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=Path, default=ROOT)
@@ -545,6 +627,16 @@ def main():
     startup.add_argument("--previous-head", help="full commit SHA already read in this conversation")
     startup.add_argument("--retained-path", action="append", default=[],
                          help="repeat for previous paths whose required content is still available")
+    page = sub.add_parser("state-page", help="read one exact bounded page from the pinned canonical state")
+    page.add_argument("--head", required=True)
+    page.add_argument("--field", choices=("focus", "next"), required=True)
+    page.add_argument("--index", type=int)
+    page.add_argument("--offset", type=int, default=0)
+    lookup = sub.add_parser("focus-search", help="search all historical focus entries and return bounded indices")
+    lookup.add_argument("--head", required=True)
+    lookup.add_argument("--term", required=True)
+    lookup.add_argument("--start-index", type=int, default=0)
+    lookup.add_argument("--limit", type=int, default=20)
     sub.add_parser("request")
     scan = sub.add_parser("search")
     scan.add_argument("terms", nargs="+")
@@ -568,6 +660,13 @@ def main():
             raw = (json.dumps(plan, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
             need(len(raw) <= MAX_STARTUP_BYTES, "startup plan exceeds budget; use paged canonical recovery")
             sys.stdout.buffer.write(raw)
+            return 0
+        elif args.action in ("state-page", "focus-search"):
+            state, binding = pinned_state_query(args.root, args.head)
+            result = (state_page(state, binding, args.field, args.index, args.offset)
+                      if args.action == "state-page" else
+                      focus_search(state, binding, args.term, args.start_index, args.limit))
+            sys.stdout.buffer.write(state_query_encode(result))
             return 0
         elif args.action == "request":
             result = run_request(args.root)
