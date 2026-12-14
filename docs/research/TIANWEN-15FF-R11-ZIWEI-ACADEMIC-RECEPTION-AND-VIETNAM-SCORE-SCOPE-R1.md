@@ -29,3 +29,7 @@ HEAD 27ec6dbac80d1bddf5241e229165fdcf0ec31be4 continuity run49318108723/job15175
 本轮直接重新打开三PDF并截图Steavu index5 (pp200–201)、Homola index5 (p6)、CESifo index10/62/63 (pp7/59/60)，核上述范围；未保存PDF字节hash，不给古籍字形权。Homola书年另核 [BnF](https://catalogue.bnf.fr/ark%3A/12148/cb47179452k) copyright2023 与 [Berghahn](https://fid.berghahnbooksonline.com/title/HomolaArt) January2023，作为同著作书目信息，不另计一条。注意Homola p6的Kalinowski引文位于道藏保存传统句，不能说她明确以Kalinowski证明印度影响；Steavu明确引用Ho，Ciscato明确引用Kalinowski。Kalinowski 1989目标105页及docAsPDF仍不可访问，[Persée DOI](https://www.persee.fr/doc/asie_0766-1177_1989_num_5_1_944)与[CNRS书目](https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=6111246)仅确认85–114页、法文篇目与身份；不得称已见目标原文，不另准入目标段。上轮144配对复算仅复现分类计数，不称实证准确率或完整逐个体预测一致率。
 
 仅将三条现代学术史材料送只读受限预检；正式登记前仍须匹配产物与原子发布。全部古叶、年代、直接传承、原NEXT及五P0不变。停止重复试探已失败的K105入口，优先独立早期紫微与宋元日干术式。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three bounded modern Ziwei academic reception records, 2003 sources/396 shards upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Distinguish Ho and Kalinowski citation dependence, Homola general transmission statement, Vietnamese year-sign scoring and empirical scope. K105 original target remains unverified; no ancient technical witness, lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operations.
