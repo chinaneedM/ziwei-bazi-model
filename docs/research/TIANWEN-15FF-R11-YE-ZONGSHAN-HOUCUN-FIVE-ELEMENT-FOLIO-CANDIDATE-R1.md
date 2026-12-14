@@ -23,3 +23,48 @@
 (1) 复访原NLC1883零基21截图，右叶确见日者葉宗山行卷、予命火炎而水少、養腎；不重复计上轮原图。新增[适园丛书系题跋CTEXT 813438](https://ctext.org/wiki.pl?chapter=813438&if=gb) 搜索提取作「余命」及「養腎」，全文直接打开失败，故仅搜索层对校，不作为独立原字裁决。
 (2) [西山文集27 CText 565059](https://ctext.org/wiki.pl?chapter=565059&if=gb) 搜索明确丙子谒予于金陵。[故宫人物条](https://www.dpm.org.cn/lemmas/243880.html) 与[北京古籍保护中心馆目](https://www.bjgujibaohu.com/recommend/default/detail?id=203) 搜索著录真德秀1178–1235。干支丙子60年复现，1156、1216、1276中仅1216落此生年范围；另实际读[两朝纲目备要卷15](https://zh.wikisource.org/zh/兩朝綱目備要/卷15) l211、272–273，同嘉定九年丙子载真德秀任江东计度转运副使及奏论边事。后出[江南通志卷112](https://zh.wikisource.org/wiki/江南通志_(四庫全書本)/卷112) 搜索称嘉定八年江东转运副使，与1216任职相容，不能证明具体见面地点。另[国图NLC511-023031404039119-41426第五册PDF](https://upload.wikimedia.org/wikipedia/commons/5/57/NLC511-023031404039119-41426_%E8%A5%BF%E5%B1%B1%E5%85%88%E7%94%9F%E7%9C%9F%E6%96%87%E5%BF%A0%E5%85%AC%E6%96%87%E9%9B%86_%E4%BA%94.pdf) 实开l1028–1030：前篇另见嘉定丙子秋，叶篇提取为丙子及金陵，文字错误甚多，不能把前篇的秋季移作叶篇会面时间。新增仅为另一载体定位、独立编年背景与有界纪年推导：若丙子为年且文字/作者可信，则会面年可约束为1216，不等于序撰写年、原刻年或实际术式首创年。NAJDA316-0026零基6本轮截图仍失败；41426尚未定位精确图幅，不裁原字。
 (3) 陈耆卿卷三的[CTEXT 589383](https://ctext.org/wiki.pl?chapter=589383&if=gb) 搜索第26、30、32–33段与旧受读相容；直接打开失败。新增[四库辑本别集拾遗936819](https://ctext.org/wiki.pl?chapter=936819&if=gb) 搜索明示永乐大典卷3581引筼窗集，但该条非已证命术篇原文，直接开失败，保留辑佚回溯线索、不登记新物理见证。学术线索[廖咸惠2020正学与小道](https://sungshih.asiademo.com/wp-content/uploads/2021/01/正學與小道－真德秀的性命論與術數觀.pdf) 搜索片段讨论叶宗山等及罗一新星度术；仅搜索定位，未读全篇，不作正式来源或新增直接机制。此次不扩展外围，待全库查重（原§4词组另补813438、41426、589383、兩朝綱目備要、936819、正學與小道，在24词上限内分批），不把重复核读或失败截图计为新成果。候选增量为纪年控制一项与新增载体定位一组；未正式登记，未取得独立早期紫微安星或宋元日干中心完整术式。TRANSMISSION_IMPACT=NONE_PENDING_ADMISSION。
+
+
+## 6. 2026-12-14｜版本受读异文补证与查重请求准备
+主线固定 5b2bc4ee6d98b4e46d41a78554a42726f82ee286 / tree c183967cbd64f4ab0a33355cd41467b43f245233。精确主线Actions分页三次共252个唯一run：251 success、主CI49237969398的Full unittest运行中，0失败；continuity 49237964208/job151477298692 success，实际日志 post-admission query 15ff-r11-chuogeng-v20-nayin-huaqi-admission-20261214-post-admission、request decd5ddbd33164fa426cd49fa98b366e62796b54、manifest a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193、checkpoint TW-CHECKPOINT-15FF-R11-CHUOGENG-V20-NAYIN-HUAQI-ADMISSION-20261214，394文件/1992记录/3命中文件/未截断，PASS；三片为13ZX、14T与新卷20分片（d09851b2ccc8bad420d9d22bc7bd2bd4ae491710），非新独立物理见证。未覆盖原正式query。
+本轮实开[四部丛刊系《西山先生眞文忠公文集》卷27](https://zh.wikisource.org/wiki/西山先生眞文忠公文集_(四部叢刊本)/卷第二十七) l114、329–346，题署景江南图书馆藏明正德刊本；[四库系卷27](https://zh.wikisource.org/wiki/西山文集_(四庫全書本)/卷27) l122–123、[识典SK2599卷27](https://www.shidianguji.com/zh/book/SK2599/chapter/1kfv5m1p2cvex) l19–21，三受读入口均含丙子、金陵、五行书及日辰支干。四部丛刊电子文本作「則得之有命」「生勝哀歇之未」，四库系两入口作「得之有命」「生勝衰歇之末」。保留则字、哀/衰、未/末为受读异文及转录疑点，不断定明刊实际字形。上篇嘉定丙子秋仍属萧长夫而非叶篇。新增范围是明确底本题署的电子对校，非重计会面纪年、非独立古本原叶或日主首证。实开[四部丛刊后村大全集卷99](https://zh.wikisource.org/wiki/後村先生大全集_(四部叢刊本)/卷第九十九) l114、257–269，题景涵芬楼藏赐砚堂钞本，电子作「曰者」「宣清心」；不以电子误字覆盖§1书影。2025大阪公立大学论文PDF l218–230引现代箋校两篇，截图失败，仍仅提取层二手导航；不作为独立古证。
+主线独立紫微安星方向：实际完整tree筛NANYANG/QUANSHU/MIRROR/CHANGXIAN等，核读既有15FF-R11-FUBI-CHANGQU、NANYANG-FULLBOOK及女性长生报告。实际复访[常先易](https://changxianyi.com/guji/ziwei/) l151–163及卷三/五/卷首，发现同一子060-0001、266幅及271阅读页重复计数、76/77与84–89幅导航均已见既有辅弼昌曲报告，故明确排除重复候选，不重复登记、未取得新像素或独立紫微安星原证。容器只读Git尝试DNS不可达，不能本地全库查重；不绕开CI、不反复探针。暂收束本旁支。
+以下为绑定当前主线checkpoint及manifest的24词请求草案，**未执行**，不写入旧父候选分支的权威query；待主线验收后原子保存正文/请求，实际CI回执再作逐项命中和身份消歧。当前仅保存一组受读异文控制与底本定位候选，不把重复阅读、全库回执核对、请求准备计为实质新史料。
+
+```json
+{
+  "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+  "query_id": "15ff-r11-ye-zongshan-houcun-scope-20261214",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-CHUOGENG-V20-NAYIN-HUAQI-ADMISSION-20261214",
+  "manifest_blob_sha": "a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193",
+  "terms": [
+    "葉宗山",
+    "叶宗山",
+    "日者葉宗山行卷",
+    "火炎而水少",
+    "日辰支干",
+    "生勝衰歇",
+    "生勝哀歇",
+    "後村先生大全集",
+    "后村先生大全集",
+    "NCL06681A",
+    "10668",
+    "12198",
+    "1883",
+    "316-0026",
+    "565059",
+    "373498",
+    "813438",
+    "41426",
+    "SK2599",
+    "1kfv5m1p2cvex",
+    "陳耆卿",
+    "陈耆卿",
+    "篔窻集",
+    "筼窗集"
+  ],
+  "limit": 20
+}
+```
+
+其他词2006562、589383、936819、两朝纲目备要、正学与小道等另待必要范围，未宣称本批查询覆盖。1992/393、Matrix222/222、graph819/581、69 OPEN五P0、core CLOSED不变；正式新增0，候选1，原叶0；无算法、预测或谱系变更。TRANSMISSION_IMPACT=NONE_PENDING_ADMISSION。
