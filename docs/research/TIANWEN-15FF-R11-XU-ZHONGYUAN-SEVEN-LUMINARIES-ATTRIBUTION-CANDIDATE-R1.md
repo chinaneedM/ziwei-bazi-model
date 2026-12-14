@@ -21,3 +21,13 @@
 ## 4. 結算
 
 1項歸屬/術式外證候選（未完成全片查重），1張集成影印頁圖目驗但未hash綁定，0新正式來源、0獨立古代安星/日干術式、0風險關閉。Korean灰度線索本輪領取回執另記原文檔，不再嘗試失敗入口。保留所有NEXT和五P0，不改算法。未達常規批次目標。TRANSMISSION_IMPACT=NONE。
+
+## 5. 前向去重纠正与文集／类书题署分层（2026-12-14）
+
+精确HEAD dfcba6091dfe6edc8123453c7bf88dd2422013cf continuity run49324394536/job151776148214 success；14项Actions 13 success、主CI查询时仍运行。query 15ff-r11-xu-zhongyuan-attribution-20261214，request 648e986e02659d60251b5428227c2ae124a0ee7f，manifest 6f244940fa6392dc3479f86c5f200cdc7d2b4962，397文件/2003记录，7 hits，PASS，未截断。逐读根及六命中分片，根古今交食考同名，15BZ张果星宗、YUZHAO卷565、GUOLAO卷584、WEN-XIANGFENG卷630、CAOMUZI卷二均非同篇；RETREAT-FOOD-YINGTIAN-ATTRIBUTION-SOURCE-SHARD-R1（abab496f3fe98f8ad10dad0c7e5122bada46bb63）已有 EXT-TIANWEN-15FF-R11-LIUJI-XUZHONGYUAN-SIKU-RECEIVED、EXT-TIANWEN-15FF-R11-LIUYUCHEN-XUZHONGYUAN-JICHENG-RECEIVED 两项正式来源；原准入文档已明确异署。纠正本文件首段候选的新颖性表述：同篇题署分歧及七曜四余外证不是首次发现，既登两条继续复用，本次不再登记、不增加独立证人。上一轮集成影印页目验记录仅为既有受读范围的补核候选，未取得图像哈希，不升级正式证据等级。
+
+本轮实读 [四库册1406/244](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1406冊.djvu/244) l103、117–138，再次确见未校电子行题刘基；图像22点击失败。 [四部丛刊本文集目录](https://zh.wikisource.org/zh-hant/誠意伯劉文成公文集_(四部叢刊本)/目録) l202–206、[卷第五](https://zh.wikisource.org/wiki/誠意伯劉文成公文集_(四部叢刊本)/卷第五) l925–964，篇题、前后篇序与四库全文 l1952–1955 核心相合。邻篇至正甲午不作本篇署年；文集收录不等于每篇单独题名具署。 [八代文鈔卷70 CADAL02069656](https://www.shidianguji.com/zh/book/CADAL02069656/chapter/1lne1i23432na) l6–20、114–123，篇首明确青田刘基，末段七曜四余；电子文字有无不除、卜其等疑识，不拿来裁原字。 [皇明文衡卷38 NA11801](https://www.shidianguji.com/zh/book/NA11801/chapter/1m8o60ylfrdia) l101–110，前灵棋经解序题刘基，目标同篇未另署，后夏小正集解序题王褘，非目标逐篇直接署名；纠正此前简写棋经解序。两类明人文选受读定位可补强刘基归属线索，但未核物理原叶、刊年或直接抄传，不作独立古代见证。
+
+[稗编四库全览3](https://zh.wikisource.org/zh-hant/稗編_(四庫全書本)/全覽3) l175–176、197–200，卷62术数中同篇署刘虞臣，后另题论命术／说海。13ZX关联及既有 TIANWEN-15FF-R11-JIURILU-SONG-DAY-FOCUS-TEXTUAL-TRANSMISSION-R1.md 已记该篇在卷62且署刘虞臣，故非新发现；本轮将既知题署置于同篇异署对照，不另计史料。稗编明人汇编的四库受读不证明现有明刊1581原页确有该署名，亦不证明集成从稗编直接抄录。文集／文选与类书两条传文路径仅供进一步校勘，不能以篇题异署另建两个作者或认定刘虞臣为刘基别名。
+
+本轮新受读定位仅八代文钞CADAL02069656、皇明文衡NA11801（后者较上一轮CTP入口的补核，不另计古本），提交新精确词查询；未完成全片查询前不准入。既有题署、稗编及四库原读不重计；新原叶0，正式来源0，无传承图、算法、风险及NEXT变动。未达批次目标，收束本篇，转向未覆盖的独立早期实际术式。
