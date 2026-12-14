@@ -1072,6 +1072,48 @@ class ContextR2Tests(unittest.TestCase):
         self.assertEqual(page["text"], values[-1][:page["end"]])
         self.assertLessEqual(len(compact(page)), 3000)
 
+    def test_r2_original_archive_binding_fails_closed(self):
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                return subprocess.check_output(["git", "-C", temp,
+                    "-c", "user.name=Context Test", "-c", "user.email=context-test@example.invalid",
+                    *args]).decode().strip()
+            def commit(label):
+                git("add", ".")
+                git("commit", "--no-gpg-sign", "-qm", label)
+                return git("rev-parse", "HEAD")
+            git("init", "-q")
+            r2 = root / mod["GOVERNING_PATHS"][1]
+            archive = root / mod["R2_ORIGINAL_PATH"]
+            r2.parent.mkdir(parents=True)
+            r2.write_text("old layout", encoding="utf-8")
+            def check(head):
+                tree = mod["commit_tree"](root, head)
+                current = mod["tree_blobs"](root, tree, (mod["GOVERNING_PATHS"][1],))
+                return mod["r2_original_binding"](root, tree, current)
+            old = commit("old")
+            self.assertIsNone(check(old))
+            archive.write_bytes((ROOT / mod["R2_ORIGINAL_PATH"]).read_bytes())
+            orphan = commit("orphan")
+            with self.assertRaisesRegex(ValueError, "reference/layout"):
+                check(orphan)
+            r2.write_text(archive.name, encoding="utf-8")
+            good = commit("linked")
+            self.assertEqual(check(good)["blob_sha"], mod["R2_ORIGINAL_BLOB"])
+            archive.write_bytes(b"changed")
+            corrupt = commit("corrupt")
+            with self.assertRaisesRegex(ValueError, "identity mismatch"):
+                check(corrupt)
+            archive.unlink()
+            missing = commit("missing")
+            with self.assertRaisesRegex(ValueError, "reference/layout"):
+                check(missing)
+            self.assertEqual(check(good)["blob_sha"], mod["R2_ORIGINAL_BLOB"])
+            self.assertIsNone(check(old))
+
     def test_budget_fails_closed(self):
         with self.assertRaises(ValueError):
             mod["encode"]({"next": "X" * 13000})

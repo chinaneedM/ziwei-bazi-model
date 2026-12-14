@@ -1,7 +1,7 @@
 name: verify-research-omission-continuity
 on:
   push:
-    branches: [agent/fusion-chart-core-r1-20260822]
+    branches: [agent/fusion-chart-core-r1-20260822, agent/tianwen-context-r2-entry-pilot-20261214]
     paths:
       - docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json
       - docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json
@@ -12,6 +12,7 @@ on:
       - docs/PROJECT-CONTINUITY-PROTOCOL-R1-FULL-20261214.md
       - tests/test_continuity_entry_r3.py
       - docs/PROJECT-CONTINUITY-PROTOCOL-R2.md
+      - docs/PROJECT-CONTINUITY-PROTOCOL-R2-STARTUP-FULL-20261214.md
       - docs/PROJECT-RECOVERY-VIEW-R2.json
       - docs/PROJECT-REGISTRY-QUERY-R2.json
       - 'docs/research/**'
