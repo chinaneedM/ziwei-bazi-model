@@ -16,3 +16,8 @@
 ## 3. 回执
 
 一项现代电子依赖/编辑范围候选，未完成全部语义排重及新查询，0正式来源、0新独立古代原叶、0新历史机械规则。上一轮徐仲远查询结果领取另见既有候选§6，不重复计数。保持2003来源／396片、69 OPEN／五P0、Matrix222/222、graph819/581、确定性排盘CLOSED；不修改六权威输入、算法、候选盘、传承图或NEXT。主CI基线查询时仍在运行，不能宣告全套通过。本轮恢复时误输出两次过大状态字段（数组被误用 slice，随后改为显式单元素、严格3000码点检查）；不将恢复或提交计作研究成果。常规目标未达，后续优先独立早期紫微安星与宋元日干术式，不扩大现代站点外围。无可靠单轮有效耗时记录。
+
+
+## 4. 精确全库查询领取及去重（2026-12-14）
+
+HEAD `7b95f9420bf19d2f57eeac2e34c6121b6ddf057c` / tree `2cff665c624368d947f7dfb7c1fa2c3dda222aff`；[continuity run49326843979](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49326843979) / job151784911720 success。六权威绑定均匹配（ledger为逻辑SHA，通过存储绑定核对）。精确query 15ff-r11-ziwei-electronic-editorial-dependency-20261214，request blob `2b3a68cfe7b5d80b5509d569b1df9e7acf6ae736`，manifest `6f244940fa6392dc3479f86c5f200cdc7d2b4962`，397文件/2003记录，PASS、3命中文件、truncated=false。根“稗編”及 RETREAT-FOOD-YINGTIAN-ATTRIBUTION 分片两词系上一专题已有命中；新 sndmp.com 命中 TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-SOURCE-SHARD-R1.json（ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82），实际源 EXT-TIANWEN-13ZZ-NANYANGTANG-OPENING-J3-VISUAL，https://sndmp.com/library/quanshu/scan，已记录南阳堂镜像。不得把该影像入口再计物件/古本。guoxue.app、ziwei-quanshu、jiaokan、甲戊乙亥、戊戌已亥、壬癸免蛇、桑拓木、火玲、廉真均0字面；仅允许保持现代编辑依赖候选，不视作语义全查或古本独立。新旧电子修订来源关系及原叶仍未证，0正式来源、0历史规则变更。主CI仍在运行。回执是辅助，不重计上一轮成果，暂收束现代站点外围。
