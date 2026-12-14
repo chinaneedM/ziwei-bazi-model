@@ -1086,13 +1086,11 @@ class ContextR2Tests(unittest.TestCase):
 
 
     def test_r2_startup_router_preserves_original_contract(self):
-        import subprocess
         path = "docs/PROJECT-CONTINUITY-PROTOCOL-R2.md"
-        parent = "6b74013ff08b96c75185ee2dd9bb9aa43192cbb7"
         marker = "<!-- TIANWEN-R2-STARTUP-END -->"
         archive_marker = "<!-- TIANWEN-R2-LEGACY-STARTUP-END -->"
         heading = "## 完整启动合同（原文归档；仍有效）"
-        current = (ROOT / path).read_text(encoding="utf-8")
+        current = (ROOT / path).read_bytes().decode("utf-8")
         self.assertEqual(current.count(marker), 1)
         self.assertEqual(current.count(archive_marker), 1)
         active = current.split(marker, 1)[0] + marker
@@ -1100,13 +1098,13 @@ class ContextR2Tests(unittest.TestCase):
         for required in ("完整NEXT", "全部P0", "六绑定", "CLOSED", "双体系独立",
                          "精确HEAD", "完整合同", "质量硬门", "三波次", "3000"):
             self.assertIn(required, active)
-        old = subprocess.check_output(["git", "show", parent + ":" + path], cwd=ROOT).decode("utf-8")
-        original_startup = old.split(marker, 1)[0] + marker
-        archived = current.split(heading + "\n\n", 1)[1].split(archive_marker, 1)[0] + marker
-        self.assertEqual(archived, original_startup)
-        # The existing complete tail remains byte-for-byte available as well.
-        old_tail = old.split(marker, 1)[1]
-        self.assertTrue(current.split(archive_marker, 1)[1].startswith(old_tail))
+        # Reconstruct the immutable baseline bytes without requiring deep Git history
+        # (CI and users may have only a shallow checkout).
+        original = current.split(heading + "\n\n", 1)[1].replace(archive_marker, marker, 1).encode("utf-8")[:95573]
+        self.assertEqual(len(original), 95573)
+        self.assertEqual(mod["blob_sha"](original), "c57432de219db6a191015091fbdc794f9eb835b3")
+        original_startup = original.decode("utf-8").split(marker, 1)[0] + marker
+        self.assertEqual(len(original_startup.encode("utf-8")), 20605)
 
     def test_pinned_state_query_pages_are_exact_and_bounded(self):
         import hashlib
