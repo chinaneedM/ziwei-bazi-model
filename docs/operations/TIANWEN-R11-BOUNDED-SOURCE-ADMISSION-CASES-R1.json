@@ -8900,6 +8900,98 @@
         "RECEIVED_TEXT_VERIFIED",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "hanmo_taiding_ren7": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "07d3d0a9b09ae2e84a3b329e3644f198b72cd481",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "42367551e241b52ca2277f3b1b378cae82b4129a",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "0f6ed614618d661ddab2107bcdb3395baeb7c5d3",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-HANMO-TAIDING-REN7-SOURCE-SHARD-R1.json",
+      "shard_sha": "619ca714c85d74393207ea69e1905902530b6a5a",
+      "doc": "docs/research/TIANWEN-15FF-R11-HANMO-TAIDING-REN7-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "21b05d962a47c5eef1bc3b15aa2c98821f618582",
+      "query_sha": "94fe8d66355231a7372d2a2448330fb9113dc740",
+      "receipt": {
+        "query_id": "15ff-r11-hanmo-dade-taiding-and-ren7-controls-20261214",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-CAI-YUAN-HANMO-SONG-WITNESSES-ADMISSION-20261213",
+        "request_blob_sha": "94fe8d66355231a7372d2a2448330fb9113dc740",
+        "registry_manifest_blob_sha": "0f6ed614618d661ddab2107bcdb3395baeb7c5d3",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 390,
+        "records": 1980,
+        "matching_files": 3,
+        "per_term_matching_files": {
+          "7566": 1,
+          "11196": 1,
+          "75009": 0,
+          "01926": 1,
+          "08609": 0,
+          "07933": 0,
+          "子951/018": 0,
+          "dcdf65vk872": 0,
+          "仝建平": 0,
+          "翰墨全書編纂": 0,
+          "果親王": 0,
+          "SBL212": 0,
+          "A00:6079": 0,
+          "f2dfa1fc-966e-485a-6ca0-cf5a54112e63": 0,
+          "友于堂": 0,
+          "詹友諒": 0,
+          "1l1b7u7bhvpk7": 0,
+          "CADAL02058373": 0,
+          "1l5jezg9tssga": 0,
+          "翁吕濱": 0,
+          "翁呂濱": 0,
+          "熊退叟": 0,
+          "贈孫太史序": 0,
+          "贈熊雲岫": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "01926"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15CG-WUXING-JINGJI-18-FOOD-SPIRIT-REFERENCE-STEM-SOURCE-SHARD-R1.json",
+            "blob_sha": "6d746a750ee5a4100a0f2d3ce13905ef3be0bf3f",
+            "terms": [
+              "11196"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SUNXINGYAN-JIN-LUOLUZI-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "560db07b0dc645d142b926ea155fd6d5ae7a97bf",
+            "terms": [
+              "7566"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1704.0",
+      "old_manifest_version": "1.369.0",
+      "old_sources": 1980,
+      "old_shards": 389,
+      "open_issues": 69,
+      "version": "1.1705.0",
+      "manifest_version": "1.370.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-HANMO-TAIDING-REN7-ADMISSION-20261214",
+      "date": "2026-12-14",
+      "focus": "13CU CURRENT ACTION 15FF-R11: three bounded Hanmo Taiding and Ren-seven controls (two metadata, one received text); 1983 sources/390 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve copy identity, textual variants and social reception; no ancient original glyph, independent ancient mechanical witness, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem evidence, and scoped Lu Shen image followup.",
+      "manifest_key": "additional_research_evidence_15ff_r11_hanmo_taiding_ren7",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
