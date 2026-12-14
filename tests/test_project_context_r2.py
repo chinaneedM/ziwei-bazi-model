@@ -455,6 +455,9 @@ class ContextR2Tests(unittest.TestCase):
                                        "scripts/ledger-storage-probe-r1.py",
                                        "scripts/verify-research-omission-risk-ledger-r1.py")):
                 copy_file(path)
+            # A fixture copying the compact R2 must also carry its pinned policy.
+            if (ROOT / mod["R2_ORIGINAL_PATH"]).is_file():
+                copy_file(mod["R2_ORIGINAL_PATH"])
             fixture_risk = runpy.run_path(str(root / "scripts/verify-research-omission-risk-ledger-r1.py"))
             baselines = {}
             for name in consumers:
@@ -508,6 +511,9 @@ class ContextR2Tests(unittest.TestCase):
             startup = mod["startup_plan"](root, fixture_head, original_head)
             self.assertEqual(startup["status"], "LOCAL_BINDINGS_MATCH")
             self.assertEqual(startup["view"], view)
+            if (ROOT / mod["R2_ORIGINAL_PATH"]).is_file():
+                self.assertEqual(startup["r2_original_policy"]["blob_sha"],
+                                 mod["R2_ORIGINAL_BLOB"])
             expected_paths = set(mod["GOVERNING_PATHS"]) | set(refs)
             if "next_deliverable_projection" in view:
                 expected_paths.add(mod["PATHS"]["state"])
