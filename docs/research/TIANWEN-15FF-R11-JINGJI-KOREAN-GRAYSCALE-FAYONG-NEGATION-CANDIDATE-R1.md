@@ -20,3 +20,7 @@
 ## 4. 結算
 
 本輪有效新線索1（相對既有專題的否定字電子索引定位，尚待全片及語義查重）；原葉增量0、正式來源0、風險關閉0。未達常規批次目標。保留原字與物件身份未決，提交精確查重，下一輪只在可取原頁或新證據時升級，不再重試同一失敗入口。可並行轉回其他早期紫微或宋元日干直接術式；不據此改排盤算法或新增圖邊。TRANSMISSION_IMPACT=NONE。
+
+## 5. 查重回執（2026-12-14）
+
+精確HEAD 17bb69095cf8fa2b19fed08fa6f7b38f81282502 run49323692200/job151773603590 success；query 15ff-r11-jingji-korean-fayong-negation-20261214 request d8e1fa7ad8e9ad8183f85fb832573c6a348c87ba manifest 6f244940fa6392dc3479f86c5f200cdc7d2b4962。397 files/2003 records，4 hits，PASS，truncated=false。逐讀13AA（高麗史朝鮮刊本非精紀）、15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS（三既登韓館）、15FF-R11-JINGJI-XUBIJING-BAOWENTANG（既登2621論發用）、15FF-R11-JOSEON-CURRICULUM（CNTS-00047968483卷30–33殘本與既登CNTS-00047981911分列）。灰度URL、否定字精確詞均零命中，但原圖與藏本關係仍無證，暫不准入。此為舊候選結算，不重計新成果。
