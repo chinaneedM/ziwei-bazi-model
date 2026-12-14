@@ -9316,6 +9316,86 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "yuanhai_late_imprint_holdings": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "f7f01651e0c9f95ce036302988f4fae03227258b",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "c68033a63bb00756da97089d186513f62f8a2e71",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "64519829210144a1fbe481fda4e39245c606b30f",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-YUANHAI-LATE-IMPRINT-HOLDINGS-SOURCE-SHARD-R1.json",
+      "shard_sha": "b2a90ce8851c6dcac9a79ea2ae5bf05db3221e30",
+      "doc": "docs/research/TIANWEN-15FF-R11-YUANHAI-FIVE-JUAN-LATE-IMPRINT-CROSSWALK-R1.md",
+      "doc_sha": "fd683b5bee77193c594c627b9e8b68af12db2929",
+      "query_sha": "ce29605c82ee0192c92fe5e2a9a30c1481d961f5",
+      "receipt": {
+        "query_id": "15ff-r11-yuanhai-late-imprint-crosswalk-20261214",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-BAIBIAN-1581-HOLDINGS-ADMISSION-20261214",
+        "request_blob_sha": "ce29605c82ee0192c92fe5e2a9a30c1481d961f5",
+        "registry_manifest_blob_sha": "64519829210144a1fbe481fda4e39245c606b30f",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 395,
+        "records": 1995,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "973482557": 0,
+          "973482666": 0,
+          "ZJSLib-FLDB-2458": 0,
+          "2458-1": 0,
+          "2458-2": 0,
+          "BB08851308": 0,
+          "BA88832205": 0,
+          "BB1246745X": 0,
+          "BA88839860": 0,
+          "000241357": 0,
+          "000241358": 0,
+          "000241361": 0,
+          "000241365": 0,
+          "0005484753": 0,
+          "0005484761": 0,
+          "000241366": 0,
+          "000241371": 0,
+          "掃葉山房": 0,
+          "扫叶山房": 0,
+          "文光堂": 1,
+          "敬文堂": 0,
+          "三益堂": 0,
+          "千頃堂書局": 0,
+          "諸暨圖書館": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "文光堂"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1709.0",
+      "old_manifest_version": "1.374.0",
+      "old_sources": 1995,
+      "old_shards": 394,
+      "open_issues": 69,
+      "version": "1.1710.0",
+      "manifest_version": "1.375.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-YUANHAI-LATE-IMPRINT-HOLDINGS-ADMISSION-20261214",
+      "date": "2026-12-14",
+      "focus": "13CU CURRENT ACTION 15FF-R11: five bounded Yuanhai five-juan later-imprint holding records, 2000 sources/395 shards upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve catalogue date versus retained 1634 preface, printing versus textual independence, target-folio and glyph uncertainty. Dongli editorial candidate remains pending direct text; no ancient technical witness, lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operations.",
+      "manifest_key": "additional_research_evidence_15ff_r11_yuanhai_late_imprint_holdings",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
