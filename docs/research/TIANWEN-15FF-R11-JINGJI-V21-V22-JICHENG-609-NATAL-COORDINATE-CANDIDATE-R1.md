@@ -44,3 +44,8 @@ J l5811–5820归阎东叟书、沉芝源髓、壶中子；C l201–202后出明
 ## 精确全库字面查询领取（2026-12-14）
 
 HEAD `a522c318aa733b45cbbc999dc1723c4887db539c` / tree `a44996dfe79c1a140a6e2626e4716fc259f60336`；[continuity run49330837805](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49330837805)/job151799223161 success；13/14 Actions success，主CI仍运行。六权威逻辑绑定均相符。query 15ff-r11-jingji-v21-v22-jicheng609-coordinate-20261214，request `8f1c167047209846ab1c73bdb128084eb7da8d01`，manifest `6f244940fa6392dc3479f86c5f200cdc7d2b4962`，397文件/2003记录、PASS、1命中文件、truncated=false。24词仅 DOI 10.16764/b.cnki.ssyjlc.2023.0082 命中 TIANWEN-15I-SONG-BREADTH-SECONDARY-SCHOLARSHIP-SOURCE-SHARD-R1.json（eb40a0d6fc9608b0e0bdd896d18d2f4170e67247）；实际源 EXT-TIANWEN-15I-ZHAOJIANGHONG-2023-XINGPING-ACADEMIC-ABSTRACT，复用，不增加现代学术来源。其他23词零字面命中，不等于完整专题语义查重或独立原本证明。五项条件复算仍候选；未取得原叶，暂收束类书外围，不重算旧结果或准入。无权威变化。
+
+
+## 前向补记：上轮未提交复算及本轮扩展
+
+固定父 `f3f889c01189d4817276e03f2dbeebf72ba45296`，上一轮实际复算未提交，现补录而不重计该轮产出。条件域为六十甲子甲子0至癸亥59，年锚y，前后偏移均1..3，模60；540个有序三柱组合中324个同旬、216跨旬。这个540是外层对照范围，并非原文已给全部9组或预测命格计数。主旺本成两传文按年月日时/胎月日时/年月日时胎分别枚举支冲无序对，精纪1/1/2，通会1/2/2；三种作用域均非无冲，不能凭现行月时遁法定原文。新独立扩展与复核详情见 docs/research/TIANWEN-15FF-R11-JINGJI-V21-V22-RECEIVED-LOCI-PREFLIGHT-R1.md。旧报告中S/C行号有页面版本差异，现行《三命通会》四库卷6 l367为引从，l429为主旺， l377为清贵入堂；识典集成609 l188、210分别为引从及清贵。重开并核实，而非仅复用上次结论。

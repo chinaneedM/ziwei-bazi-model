@@ -23,3 +23,8 @@ B. [金孝庆(김효경)、李惠恩(이혜은) 2013论文正式KCI条ART0018009
 ## 4. 结算与下一步
 
 一项藏书来源背景/统计范围研究候选（两种统计及现代书目定位共同服务同一问题，不按网站数凑单元），未完成全库字面及语义去重。0新古籍原图、0独立古代安星算法、0正式来源、0新增传承边、0风险关闭、0运行时修改。2003来源/396分片、69 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。上一轮奎章阁目录复用勘误为治理辅助，不重计研究。没有取得早期独立安星原叶或宋元新日干术式，实际候选产出低于常规目标；已尝试替代现代收藏史路径，但不继续无限拓展外围。原始取证受阻，下一轮先领取本查询，复用旧源，择真正独立技术证据或现有未验收实质材料。TRANSMISSION_IMPACT=NONE。无可靠有效耗时。
+
+
+## 5. 精确全库字面查询回执及停止点
+
+HEAD `f3f889c01189d4817276e03f2dbeebf72ba45296` / tree `ead19a704f35dcc79bdd86289897e2e5a28544d2`；[continuity run49333110365](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49333110365)/job151807428634 success。query 15ff-r11-xuansou-andingfu-collection-scope-20261214 request `141bac7f109bddd30da23eed9ca96446eae23130`, manifest `6f244940fa6392dc3479f86c5f200cdc7d2b4962`, 397文件/2003条，PASS，4命中文件，truncated=false。22词中玄藪命中14U（fcf7a30bedafed3e485be2ab3618207f9f305313）、14W（ffca6fec24176fb6f53b4e7d1f6d7036c91b133c）、15P（e6419982b8680ba5474cbbc88f3f4af7185c6b5a）；KOL200200680命中14U/14W，CNTS-00047968254、KOL000000354命中14W；GR30482_00命中既登 LUOLUZI-JINGJI-SIX-LOCI 分片（3e00e0a946f7c7afb634a41c6c32fe703574e5e1）。其余词零字面命中。现有具体物件来源复用，不将现代收藏统计作为古代原证。上一轮复查2013论文访问受阻，未扩大该证据级别。未完成命中逐条与所有相关专题语义消歧，不准入。暂收束外围；原件未获，回归精纪实质候选结算。
