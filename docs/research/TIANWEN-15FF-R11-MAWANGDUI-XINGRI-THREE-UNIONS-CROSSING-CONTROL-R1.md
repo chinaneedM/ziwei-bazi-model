@@ -23,3 +23,8 @@ d1序列乙丑、辛未等，d7始戊辰、甲戌，與論文Table7及pp138–13
 
 ## 邊界、查重與NEXT
 一項限定現代學術史候選、一項可復算的交會模型/反控制，二者緊密相關；本批計一組研究候選，正式新增0。不得由四墓辰相同推導八字三刑源於刑日圖，或將本術式直接移植六壬、梅花或紫微。可在跨術數文獻關聯中作為日辰運算方法的有界參照，實際跨倉庫證據另查；未執行跨倉庫寫入。待現行PR379查重結束，另發≤24詞全庫查重（刑日/刑日圖/刑日图/大刑/小刑/馬王堆/马王堆/Mawangdui/Punishment Day/20240004/246892382400004X/程少軒/程少轩/孟仲/墓辰/陰陽五行甲/阴阳五行甲/陰陽五行乙/张婷/張婷/Shaoxuan Cheng/Ting Zhang等按屆時checkpoint/manifest實際綁定），命中後消歧；不把詞組當回執。優先獨立早期紫微安星、宋元日干實際術式；原葉未取得、五P0不變。1992來源/393片、222/222、819/581、69 OPEN五P0、core CLOSED。TRANSMISSION_IMPACT=NONE_PENDING_ADMISSION。
+
+
+## 2026-12-14｜全庫查重實際回執與消歧
+主線 cf7a36ebef0881eba2610b603efa3faf1eacfab8 / tree 68c6378f85942e8aae80dd8b537223a3a32243e6。精確SHA 16 runs（含候選兩次），15 success、主線clean-training-system 49250529568 in_progress。專項continuity 49250529362/job151519152868成功；實取日志09:06:01.3225051Z。query=15ff-r11-mawangdui-xingri-crossing-20261214；checkpoint=TW-CHECKPOINT-15FF-R11-CHUOGENG-V20-NAYIN-HUAQI-ADMISSION-20261214；request blob089ceb19735d67e1965af9dcfa498203696c5acf（已取實際文件核合）；manifest a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193；PASS ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，394 files、1992 records、22 terms、1 matching file、truncated=false。63 risk+26 R2 tests通過。
+唯一命中“墓辰”：WUXING-STRENGTH-UPSTREAM-SOURCE-SHARD-R1.json blob88dfdcad2eff659aabc05314cc6eb5ecada11b39，source EXT-TIANWEN-15FF-R11-LIUREN-V10-TEN-MIXED，內容《六壬大全》卷十土生申墓辰、四季餘氣和初傳作用域；實讀證據WUXING-STRENGTH-UPSTREAM-CANDIDATE-R1.md blob016048f4ad0014a4871ef8d64732f1956c192fbd，明示淮南子、五行大義及協紀辨方書相關三合已有研究，保持獨立。此非2024刑日論文，不能借同一術語構造傳承。其餘21詞均0，包括DOI尾碼、題名、作者及陰陽五行甲。結合前節語義查重，允許保留一條新的現代學術研究候選，尚非原帛書或正式來源准入。不能由字面零命中推出全庫無語義重複；前期上游研究已見馬王堆出行占，故不新增馬王堆物件或五音既有源。待適當預檢及批量准入，先合批保存既有研究與新query；不宣稱新增正式源，不改六權威。恢復視圖7a679b36dea91ee9ead95649c10a8f77b67a0e12，1992/393、222/222、819/581、69 OPEN五P0、CLOSED不變。TRANSMISSION_IMPACT=NONE_PENDING_ADMISSION。
