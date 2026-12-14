@@ -9081,6 +9081,87 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "linkai_mingwenhai": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "7f14dd91345f8754449b999e2e0d0e6621073911",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "f7361b53573ca1dc707c63bb7b27a2a7a9dd6a29",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "fb47773e187ce75ff433d4598358442ce57e9098",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-LINKAI-MINGWENHAI-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "69f93e8a348d8c7a5950417eca742ff7882e0b77",
+      "doc": "docs/research/TIANWEN-15FF-R11-SEMANTIC-DEDUP-ERRATUM-AND-LINKAI-SOURCE-CONTROL-R1.md",
+      "doc_sha": "ba22570035d64213b89e5ed8c67e5b7f5df9fcb9",
+      "query_sha": "327c6b0ab3bbeb530bd2062a71f3ae35f0298567",
+      "receipt": {
+        "query_id": "15ff-r11-linkai-mingwenhai-semantic-control-20261214",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-DIANLU-KOREAN-SCHOLARSHIP-ADMISSION-20261214",
+        "request_blob_sha": "327c6b0ab3bbeb530bd2062a71f3ae35f0298567",
+        "registry_manifest_blob_sha": "fb47773e187ce75ff433d4598358442ce57e9098",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 392,
+        "records": 1990,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "52426": 0,
+          "624247": 0,
+          "905284": 0,
+          "明文海": 1,
+          "SK3310": 0,
+          "1l9hk4ydpgykq": 0,
+          "宋劉太常": 0,
+          "宋刘太常": 0,
+          "郭萬程": 0,
+          "郭万程": 0,
+          "郭萬桯": 0,
+          "皇祐進士林開": 0,
+          "皇佑进士林开": 0,
+          "林開": 1,
+          "林开": 0,
+          "五命秘訣": 0,
+          "五命秘诀": 0,
+          "福清縣志": 0,
+          "福清县志": 0,
+          "312001082548": 0,
+          "NA05240": 0,
+          "1m76wgf15tvz8": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-SOURCE-SHARD-R1.json",
+            "blob_sha": "cfbe1147def38b2bd340d59611c34902b4a6f8c9",
+            "terms": [
+              "林開"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-TONGXUAN-TANMINGBIAN-SOURCE-SHARD-R1.json",
+            "blob_sha": "1dd15396bb5966fadee43df9e57f7a682ad718af",
+            "terms": [
+              "明文海"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1706.0",
+      "old_manifest_version": "1.371.0",
+      "old_sources": 1990,
+      "old_shards": 391,
+      "open_issues": 69,
+      "version": "1.1707.0",
+      "manifest_version": "1.372.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-LINKAI-MINGWENHAI-ADMISSION-20261214",
+      "date": "2026-12-14",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one bounded received-text Mingwenhai juan419 biographical and bibliographic record for Lin Kai; 1991 sources/392 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Later attribution only; no Song contemporary physical folio, exact degree year, direct teacher chain, new algorithm or prediction. Continue topic-level semantic dedup, independent early Ziwei and Song-Yuan operational evidence.",
+      "manifest_key": "additional_research_evidence_15ff_r11_linkai_mingwenhai",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }

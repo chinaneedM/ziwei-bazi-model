@@ -26,3 +26,15 @@
 
 ## 4. 持久化纠偏
 实际读取当前 docs/research tree（docs下实际目录）并筛选 XINGSHI.*YINYUAN、LINKAI、JINGJI.*等；两旧专题不同英文命名是此前漏查根因。恢复协议增加前置专题语义查重门：完整实际文件树筛选＋史纲中全部对应段落＋实际源分片/既有报告；历史报告不是注册表字面查询范围。每次新题先保存旧命中，只有新证据和新有辨别力模型计成果；回执零命中不能宣称无旧研究。此流程补充不修改正式准入程序、权威统计、风险或软件。前两轮重复内容撤回作为新增工作单元，不把纠错拆成凑数的15项。本轮实质新工作为两项回查纠错和一项人物证据实际复核/县志访问尝试；正式准入0、原叶0。待本HEAD连续性及新查询实际通过，再优先处理确属新范围的少量候选，而非继续无限扩张。TRANSMISSION_IMPACT=NONE，69 OPEN五P0，core CLOSED。
+
+## 5. 2026-12-14｜纠错验收及林开单条限域准入预检
+
+父 917a71130ce7b679a4b1d00e5d2705c413c828ea / tree 03b0f2b87a49abf298c5c397f0067b9574420bfb，实际[连续性49215500558](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49215500558) / job151404881957 success。SHARDED实际重建同一父逻辑ledger f7361b53573ca1dc707c63bb7b27a2a7a9dd6a29 /5503389 bytes；63风险、26上下文专项通过，view6862，17/18 Actions成功，主CI运行。实际复核docs tree五非ledger绑定和恢复视图，原69 OPEN五P0、1990/391、222/222、819/581、CLOSED。前轮协议前置门存在、撤销分片sources=0；不计为新史料。实际查询：
+
+```json
+{"query_id":"15ff-r11-linkai-mingwenhai-semantic-control-20261214","checkpoint_id":"TW-CHECKPOINT-15FF-R11-DIANLU-KOREAN-SCHOLARSHIP-ADMISSION-20261214","request_blob_sha":"327c6b0ab3bbeb530bd2062a71f3ae35f0298567","registry_manifest_blob_sha":"fb47773e187ce75ff433d4598358442ce57e9098","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":392,"records":1990,"matching_files":2,"per_term_matching_files":{"52426":0,"624247":0,"905284":0,"明文海":1,"SK3310":0,"1l9hk4ydpgykq":0,"宋劉太常":0,"宋刘太常":0,"郭萬程":0,"郭万程":0,"郭萬桯":0,"皇祐進士林開":0,"皇佑进士林开":0,"林開":1,"林开":0,"五命秘訣":0,"五命秘诀":0,"福清縣志":0,"福清县志":0,"312001082548":0,"NA05240":0,"1m76wgf15tvz8":0},"hits":[{"path":"docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-SOURCE-SHARD-R1.json","blob_sha":"cfbe1147def38b2bd340d59611c34902b4a6f8c9","terms":["林開"]},{"path":"docs/research/TIANWEN-15FF-R11-TONGXUAN-TANMINGBIAN-SOURCE-SHARD-R1.json","blob_sha":"1dd15396bb5966fadee43df9e57f7a682ad718af","terms":["明文海"]}],"truncated":false}
+```
+
+前置语义查重实际research tree e7601980469f0faef2199ddee498e03e92647ec6，筛选LINKAI、LIN.KAI、MINGWENHAI、TONGXUAN.TANMING、ZHU.DOUNAN、FIVE.MING、WUMING、FUQING等，并读八字史纲全部相关行、13ZF书目、15CO朱斗南、卷111童轩报告及上轮纠错文档。实际命中两条为EXT-TIANWEN-15CO-WENSHAN-YU-QIANREN（文天祥与朱元炳，提及林开方法）及EXT-TIANWEN-15FF-R11-TONGXUAN-TANMINGBIAN-MINGWENHAI（卷111童轩谈命辨），不是卷419传述。两条旧来源保持原ID，不再登记。同一作品汇编内两篇不同受读范围不能计为两个古刻本。
+
+本轮实际重新打开识典SK3310 1l9hk4ydpgykq l5–6及维基明文海卷419，识典确见皇祐进士林开为秘书给事、传五命秘诀一卷，段末郭萬程曰；依据仅为后出传述，身份、职官确切含义、原字、师承、实刊年未证。皇祐为年号范围不是具体登科年。与旧《郡斋》《通志》一卷及《宋史》五卷目录相照，不能判具体版本演变；与文天祥提及林开并列，不能把朱元炳与林开建立直接师承。前置查重与本轮实际复访通过，选择单一RECEIVED_TEXT_VERIFIED范围、非古叶。保留卷419候选shard的现有精确blob 69f93e8a348d8c7a5950417eca742ff7882e0b77。福清县志不增加未核条目。仅送现有R11 read-only sharded preflight，固定六权威、query、doc、shard SHA及实际日志收据，未宣称通过或正式发布。若通过，拟state1.1707.0、manifest1.372.0、1991/392，待独立核验准备产物及原子发布后才可更新统计。其余候选无足够语义排重或明确新增范围不合并凑数。无新风险、谱系边、算法或预测；TRANSMISSION_IMPACT=NONE。
