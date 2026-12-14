@@ -44,3 +44,14 @@ S l377在删节歌诀后紧接注称内夹戌、子、寅为官禄财。J l5759�
 ## 4. 候选收束及最小准入范围
 
 旧两批五项+五项分析仍属限域受读及形式复算，不新增古本、预测、权威历史规则或风险终裁。本轮新增三组实质控制：年-月同旬可达性、年-日-时角色交换+同旬、清贵内夹双遁参照。补存上一轮结果、回执与候选整理是辅助不计新单元。新准备三条受读来源：JN卷22、JQ卷22、C卷609的具体范围，使用已知馆藏及作品身份，非三件新增古本；S及J常见受读入口继续复用，不另建来源ID。待当前精确query回执、全专题语义查重后才送现有只读限域准入预检；若重复则剔除。不自动登记、不创建新工作流或写权限。无原叶新取，未达常规15项；当前三项控制虽可复算但未终验。全部六权威、Matrix、graph、69 OPEN五P0、core CLOSED不动。TRANSMISSION_IMPACT=NONE。下一轮优先领取本次查询、有限准入或明确剔除，继续独立早期紫微与宋元日干术式，不继续扩大外围藏书材料。
+
+
+## 5. 精确查重回执与限域准入预检准备（2026-12-15）
+
+固定HEAD `6d81d83ab7df015828647f479c7e0e7e4b6ef710` / tree `b02993d51e4b8756275c5e77eede0cb2095772a8`，research tree b5d1888497a0ad133646d19583a9ddb7770de0dc。[continuity run49334614246](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49334614246)/job151812849058 success；13/14 Actions success，主CI查询时运行中。六权威逻辑binding匹配，五P0保持，完整NEXT复读。精确全库查询回执：query 15ff-r11-jingji-v21-v22-received-loci-preflight-20261215，request `ece46c77c76810364f8135fef3ae747c75b20de4`，manifest `6f244940fa6392dc3479f86c5f200cdc7d2b4962`，397文件/2003记录，PASS、14命中文件、未截断。24项逐词结果及所有命中blob固定在 operations 的新case receipt中。三目标章ID及三候选source_id均零字面命中；不以零命中代替语义核查。
+
+实际逐一解析全部14命中文件并核来源：根registry为 EXT-SHIDIAN-GUJIN-TUSHU-JICHENG-V597-SANMING-REUSE-CONTROL（卷597）；GUOLAO-HOLDINGS-AND-CASE-PREFACES为卷585杜案序；均非卷609。15CG两条为2621/06857卷18原影，复用物件，不增加物理古本。ZHENGZHUAN-JINGJI-V3、RETREAT-FOOD-YINGTIAN（卷19/18）、JINGJI-V4-V5、JINGJI-KINSHIP（24/26/28/29/30）、LUOLUZI-JINGJI-SIX-LOCI（卷10）、DAYHOUR-MONTH（卷11）、XUBIJING-BAOWENTANG（卷3）、VOLUME-SUNXINGYAN（卷首题记）、DAOZANG-JINGJI-DAY-STEM（32/10/11）、JINGJI-HORSE（卷16）、WUXING-STRENGTH-UPSTREAM（卷17）均系相同数字书标识的其他目标章节，不覆盖此次卷22范围。回读当前research tree V21/V22、集成609相关报告与覆盖检查点，复用已完成复算及既登物件；不重计旧研究、新古本或独立见证。全库检索系登记来源范围，未声称穷尽一切未登记历史报告。
+
+本轮实际再次打开 [2621卷22](https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvyvv9vetk8) l63–124、[06857卷22](https://www.shidianguji.com/zh/book/NGJ892411999013122114408/chapter/1lmyjag2jo9bm) l14–38及[集成609](https://www.shidianguji.com/book/GJTS17/chapter/1lpxdj5hu094j) l12–33、187–210；后者明确是通会引文，l188同旬为增强条件、l195五位纳音例、l206明确日时歌诀、l210清贵入堂删节。前二者确认拱印、龙虎、云雨及电子受读疑字；不得称古籍原字核定。清贵入堂另一内夹解释继续保留。三条仅 RECEIVED_TEXT_VERIFIED、physical_glyph_authority=false。源分片仍未进入manifest。
+
+本次决定三条不同目标段落送既有只读受限准入预检；仅增加配置case、将现有工作流 current-preflight 的case及artifact名指向该case，不增加权限、不创建写入工作流、不改历史case或核心脚本。不更新六权威，待预检生成可独立检查的候选差量及精确回执后才另行原子发布。预检目标2006来源/397分片、state1.1712.0、manifest1.377.0，均非当前正式状态。此次为既有成果验收事务而非三项新研究，新增古代原页、独立术式发现均0，低于实质工作目标；先完成积压准入闭环，再恢复独立早期安星及宋元日干实证。TRANSMISSION_IMPACT=NONE。
