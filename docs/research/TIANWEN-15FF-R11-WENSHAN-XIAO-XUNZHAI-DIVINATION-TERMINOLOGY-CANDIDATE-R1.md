@@ -38,3 +38,10 @@
 本轮实际核验主线 HEAD e70d77176f25f35b2270bfc37a073bf6f0f5ee02、tree 7ad9e5d98691642979654e88a092c0b301e7c041，PR374已合并。连续性run [49221712042](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49221712042) job151424609483 success，读取实际日志：query_id=15ff-r11-wenshan-xiao-xunzhai-20261214；request blob 934429fe36eb3e2dfb0a0224cb86c4aa16aea0e1；checkpoint TW-CHECKPOINT-15FF-R11-LINKAI-MINGWENHAI-ADMISSION-20261214；manifest 14edbf5580ecc06c1b29fb32ff2ebea6826ac389；scope=ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY；files=393，records=1991，24词全部0，hits=[]，truncated=false，PASS。该回执仅解除§2–3所列24词字面查重待办，不证明语义上无重叠，也不覆盖§6新增王金斗词组。前置已确认同NLC225193物件及已登记彭叔英等范围，仍不新增独立物理见证。两项 clean-training-system 当时仍运行；未宣称正式准入或全部门禁通过。
 
 保存下一组请求 15ff-r11-wenshan-wang-jindou-20261214，沿既有checkpoint及manifest，含王金斗、题名繁简、异体核心句及物件定位。须在实际主线CI输出后审读全部命中；如物件已登记，复用旧ID并判断篇目范围。候选分支仅保留回执和请求；尚未执行第二组，不得当作零命中。不改六权威、来源、图谱、风险、算法、预测及NEXT；回归独立早期紫微安星和宋元日干实际术式。TRANSMISSION_IMPACT=NONE。
+
+
+## 8. 王金斗精确HEAD字面查重回执（2026-12-14）
+
+本轮实际核验主线 HEAD 5f4e1c3a5b64b0db38511c10857d007fc91b5ff6、tree 0041156b6156a38ce60e06ac3efc2a6383000498。连续性 [run 49225236901](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49225236901) job 151435928186 success；实际读取日志，query_id=15ff-r11-wenshan-wang-jindou-20261214，request blob 039019ad7d2bb2877ea29071314211061119891c，checkpoint TW-CHECKPOINT-15FF-R11-LINKAI-MINGWENHAI-ADMISSION-20261214，manifest 14edbf5580ecc06c1b29fb32ff2ebea6826ac389，scope=ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，files=393，records=1991，9词各0，hits=[]，truncated=false，PASS。仅解除该组字面查重待办；§6已定位同一225193物件及15BC已有研究，故不得据零命中新增独立藏本或宣称全库语义无重叠。未目验王金斗目标原叶；灵龟不是可识别的机械起式，谈命录同名不是术法同一。保持受读候选，暂不正式准入，优先早期紫微安星、宋元独立日干实际术式。
+
+同一精确HEAD push接口实际返回14个已完成成功工作流；风险连续性日志报告分片重建PASS（逻辑blob ec0014d4b607a89f08d6da2f74ad7bfff4c6f17e，5520405 bytes）、registry 1991/392 PASS，复核派生视图列五P0及222/222、819/581、69 OPEN、CLOSED。未将候选或例行恢复计为新增历史证据；未改六权威、风险、图谱、统计、NEXT、运行时或预测。此回执保存不等于新提交CI已经完成。TRANSMISSION_IMPACT=NONE。
