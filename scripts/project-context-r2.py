@@ -464,11 +464,31 @@ def focus_history(root, commit, *, term=None, start=0, limit=10, entry=None, off
     return result
 
 
+R2_ORIGINAL_PATH = "docs/PROJECT-CONTINUITY-PROTOCOL-R2-STARTUP-FULL-20261214.md"
+R2_ORIGINAL_BLOB = "e8fc929cf6b770dd3fd0ba7efdefc4da4249e1b0"
+
+
+def r2_original_binding(root, tree, current):
+    """Optional pinned original-policy archive, not another state authority."""
+    r2 = read_git_blob(root, current, GOVERNING_PATHS[1])
+    archive = tree_blobs(root, tree, (R2_ORIGINAL_PATH,))
+    pointer = R2_ORIGINAL_PATH.rsplit("/", 1)[-1].encode() in r2
+    if not pointer and not archive:
+        return None  # Older snapshots retain their original startup layout.
+    need(pointer and R2_ORIGINAL_PATH in archive, "R2 original archive reference/layout mismatch")
+    raw = read_git_blob(root, archive, R2_ORIGINAL_PATH)
+    need(blob_sha(raw) == archive[R2_ORIGINAL_PATH] == R2_ORIGINAL_BLOB,
+         "R2 original archive identity mismatch")
+    return {"path": R2_ORIGINAL_PATH, "blob_sha": R2_ORIGINAL_BLOB,
+            "read_on_dependency": True}
+
+
 def startup_plan(root, commit, previous=None, retained_paths=()):
     retained = set(retained_paths)
     need(previous is not None or not retained, "retained paths require a previous commit")
     tree = commit_tree(root, commit)
     current = tree_blobs(root, tree, (*GOVERNING_PATHS, *PATHS.values(), VIEW))
+    original_policy = r2_original_binding(root, tree, current)
     raw = read_git_blob(root, current, VIEW)
     need(len(raw) <= MAX_VIEW_BYTES, "stored view exceeds budget")
     view = json.loads(raw)
@@ -521,6 +541,7 @@ def startup_plan(root, commit, previous=None, retained_paths=()):
         "unchanged_paths": unchanged,
         "reusable_paths": [p for p in unchanged if p in reusable],
         "view": view,
+        **({"r2_original_policy": original_policy} if original_policy is not None else {}),
     }
 
 def strings(value):

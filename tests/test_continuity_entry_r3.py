@@ -56,3 +56,60 @@ class ContinuityEntryTests(unittest.TestCase):
                 check(bad, self.original)
         with self.assertRaises(ValueError):
             check(self.raw, self.original + b"\n")
+
+
+R2 = "docs/PROJECT-CONTINUITY-PROTOCOL-R2.md"
+R2_ARCHIVE = "docs/PROJECT-CONTINUITY-PROTOCOL-R2-STARTUP-FULL-20261214.md"
+R2_OLD_BLOB = "2c11d96c2156a630568d56cf35e5d80c5269895d"
+R2_ARCHIVE_BLOB = "e8fc929cf6b770dd3fd0ba7efdefc4da4249e1b0"
+R2_END = "<!-- TIANWEN-R2-STARTUP-END -->"
+R2_RECEIPT = "<!-- TW-R2-COMPACT-RECEIPT-20261214 -->"
+
+
+def git_blob_id(raw):
+    return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+
+
+def check_r2(raw, original):
+    if git_blob_id(original) != R2_ARCHIVE_BLOB:
+        raise ValueError("R2 archive changed")
+    text = raw.decode("utf-8")
+    if text.splitlines().count(R2_END) != 1 or text.splitlines().count(R2_RECEIPT) != 1:
+        raise ValueError("R2 boundary mismatch")
+    prefix, rest = text.split(R2_END + "\n", 1)
+    if len(prefix + R2_END + "\n") > 3000:
+        raise ValueError("R2 active entry exceeds budget")
+    for token in (Path(R2_ARCHIVE).name, "五P0", "完整focus/NEXT", "12000",
+                  "forward-only", "SHARDED", "3000", "6000", "24词/20结果",
+                  "常规15", "低复杂20–25", "高复杂5–10", "三个可比真实新对话",
+                  "回退", "CLOSED", "紫微/八字独立"):
+        if token not in prefix:
+            raise ValueError("missing R2 active obligation: " + token)
+    prior_suffix = rest.split("\n" + R2_RECEIPT + "\n", 1)[0].encode("utf-8")
+    if git_blob_id(original + prior_suffix) != R2_OLD_BLOB:
+        raise ValueError("R2 prior text not losslessly retained")
+
+
+class R2CompactEntryTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        def git(*args):
+            return subprocess.check_output(["git", "--no-replace-objects", *args], cwd=ROOT)
+        head = git("rev-parse", "HEAD").decode().strip()
+        cls.raw, cls.original = (git("cat-file", "blob", head + ":" + path)
+                                 for path in (R2, R2_ARCHIVE))
+
+    def test_r2_exact_original_and_compact_entry(self):
+        check_r2(self.raw, self.original)
+
+    def test_r2_refusals(self):
+        prefix, rest = self.raw.split((R2_END + "\n").encode(), 1)
+        for bad in (prefix + b"x" * 3001 + (R2_END + "\n").encode() + rest,
+                    self.raw.replace(Path(R2_ARCHIVE).name.encode(), b"missing"),
+                    self.raw.replace("五P0".encode(), b""),
+                    self.raw + R2_END.encode() + b"\n",
+                    prefix + (R2_END + "\n").encode() + b"x" + rest):
+            with self.subTest(), self.assertRaises(ValueError):
+                check_r2(bad, self.original)
+        with self.assertRaises(ValueError):
+            check_r2(self.raw, self.original + b"\n")
