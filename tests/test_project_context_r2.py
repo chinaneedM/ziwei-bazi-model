@@ -8,53 +8,6 @@ ROOT = Path(__file__).resolve().parents[1]
 mod = runpy.run_path(str(ROOT / "scripts/project-context-r2.py"))
 
 class ContextR2Tests(unittest.TestCase):
-    def test_focus_history_pinned_bounded_and_lossless(self):
-        import hashlib
-        import subprocess
-        import tempfile
-        with tempfile.TemporaryDirectory() as temp:
-            root = Path(temp)
-            def git(*args):
-                return subprocess.check_output(["git", "-C", temp,
-                    "-c", "user.name=Context Test", "-c", "user.email=context-test@example.invalid",
-                    *args]).decode().strip()
-            git("init", "-q")
-            path = root / mod["PATHS"]["state"]
-            path.parent.mkdir(parents=True)
-            values = ["old marker", "漢字😀" * 900, "old marker again", "latest"]
-            raw = json.dumps({"historical_audit": {"current_focus": values}},
-                             ensure_ascii=False).encode()
-            path.write_bytes(raw)
-            git("add", ".")
-            git("commit", "--no-gpg-sign", "-qm", "pinned")
-            head = git("rev-parse", "HEAD")
-            path.write_text("changed worktree", encoding="utf-8")
-            read = mod["focus_history"]
-            first = read(root, head, term="old marker", limit=1)
-            self.assertEqual(first["state_blob_sha"], mod["blob_sha"](raw))
-            self.assertEqual(first["focus_count"], 4)
-            self.assertEqual(first["matching_entries"], 2)
-            self.assertEqual(first["hits"][0]["index"], 0)
-            self.assertEqual(first["next_start"], 2)
-            second = read(root, head, term="old marker", start=first["next_start"])
-            self.assertEqual([x["index"] for x in second["hits"]], [2])
-            self.assertIsNone(second["next_start"])
-            self.assertEqual(read(root, head, term="absent")["matching_entries"], 0)
-            self.assertTrue(read(root, head, start=1, limit=1)["hits"][0]["preview_truncated"])
-            offset, parts = 0, []
-            while offset is not None:
-                page = read(root, head, entry=1, offset=offset)
-                parts.append(page["text"])
-                self.assertEqual(page["entry_sha256"], hashlib.sha256(values[1].encode()).hexdigest())
-                offset = page["next_offset"]
-            self.assertEqual("".join(parts), values[1])
-            self.assertEqual(path.read_text(encoding="utf-8"), "changed worktree")
-            for kwargs in ({"limit": 11}, {"entry": 4}, {"entry": 1, "term": "x"},
-                           {"entry": 0, "offset": 9999}, {"offset": 1}, {"term": ""},
-                           {"start": -1}):
-                with self.subTest(kwargs=kwargs), self.assertRaises(ValueError):
-                    read(root, head, **kwargs)
-
     def test_bounded_admission_cli_uses_validated_config_case_names(self):
         from unittest.mock import patch
         import io
@@ -1023,6 +976,102 @@ class ContextR2Tests(unittest.TestCase):
         self.assertLessEqual(len(mod["encode"](view)), mod["MAX_VIEW_BYTES"])
         self.assertNotIn("next_deliverable_projection", mod["next_projection"]("1.1638.0", full))
 
+    def test_focus_history_pinned_bounded_and_lossless(self):
+        import hashlib
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                return subprocess.check_output(["git", "-C", temp,
+                    "-c", "user.name=Context Test", "-c", "user.email=context-test@example.invalid",
+                    *args]).decode().strip()
+            git("init", "-q")
+            path = root / mod["PATHS"]["state"]
+            path.parent.mkdir(parents=True)
+            values = ["old marker", "漢字😀" * 900, "old marker again", "latest"]
+            raw = json.dumps({"historical_audit": {"current_focus": values}},
+                             ensure_ascii=False).encode()
+            path.write_bytes(raw)
+            git("add", ".")
+            git("commit", "--no-gpg-sign", "-qm", "pinned")
+            head = git("rev-parse", "HEAD")
+            path.write_text("changed worktree", encoding="utf-8")
+            read = mod["focus_history"]
+            first = read(root, head, term="old marker", limit=1)
+            self.assertEqual(first["state_blob_sha"], mod["blob_sha"](raw))
+            self.assertEqual(first["focus_count"], 4)
+            self.assertEqual(first["matching_entries"], 2)
+            self.assertEqual(first["hits"][0]["index"], 0)
+            self.assertEqual(first["next_start"], 2)
+            second = read(root, head, term="old marker", start=first["next_start"])
+            self.assertEqual([x["index"] for x in second["hits"]], [2])
+            self.assertIsNone(second["next_start"])
+            self.assertEqual(read(root, head, term="absent")["matching_entries"], 0)
+            self.assertTrue(read(root, head, start=1, limit=1)["hits"][0]["preview_truncated"])
+            offset, parts = 0, []
+            while offset is not None:
+                page = read(root, head, entry=1, offset=offset)
+                parts.append(page["text"])
+                self.assertEqual(page["entry_sha256"], hashlib.sha256(values[1].encode()).hexdigest())
+                offset = page["next_offset"]
+            self.assertEqual("".join(parts), values[1])
+            self.assertEqual(path.read_text(encoding="utf-8"), "changed worktree")
+            for kwargs in ({"limit": 11}, {"entry": 4}, {"entry": 1, "term": "x"},
+                           {"entry": 0, "offset": 9999}, {"offset": 1}, {"term": ""},
+                           {"start": -1}):
+                with self.subTest(kwargs=kwargs), self.assertRaises(ValueError):
+                    read(root, head, **kwargs)
+
+    def test_focus_history_escaped_budget_and_real_snapshot(self):
+        import hashlib
+        import subprocess
+        import tempfile
+        def compact(value):
+            return json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n"
+        def git(root, *args):
+            return subprocess.check_output(["git", "-C", str(root),
+                "-c", "user.name=Context Test", "-c", "user.email=context-test@example.invalid",
+                *args])
+        read = mod["focus_history"]
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            git(root, "init", "-q")
+            path = root / mod["PATHS"]["state"]
+            path.parent.mkdir(parents=True)
+            values = ["marker" + chr(0) * 1600 + str(i) for i in range(15)]
+            path.write_bytes(compact({"historical_audit": {"current_focus": values}}).encode())
+            git(root, "add", ".")
+            git(root, "commit", "--no-gpg-sign", "-qm", "escaped")
+            head = git(root, "rev-parse", "HEAD").decode().strip()
+            start, found = 0, []
+            while start is not None:
+                page = read(root, head, term="marker", start=start)
+                self.assertLessEqual(len(compact(page)), 3000)
+                found.extend(hit["index"] for hit in page["hits"])
+                if page["next_start"] is not None:
+                    self.assertGreater(page["next_start"], start)
+                start = page["next_start"]
+            self.assertEqual(found, list(range(len(values))))
+            offset, chunks = 0, []
+            while offset is not None:
+                page = read(root, head, entry=0, offset=offset)
+                self.assertLessEqual(len(compact(page)), 3000)
+                chunks.append(page["text"])
+                if page["next_offset"] is not None:
+                    self.assertGreater(page["next_offset"], offset)
+                offset = page["next_offset"]
+            self.assertEqual("".join(chunks), values[0])
+        head = git(ROOT, "rev-parse", "HEAD").decode().strip()
+        raw = git(ROOT, "show", head + ":" + mod["PATHS"]["state"])
+        values = json.loads(raw)["historical_audit"]["current_focus"]
+        page = read(ROOT, head, entry=len(values)-1)
+        self.assertEqual(page["focus_count"], len(values))
+        self.assertEqual(page["state_blob_sha"], mod["blob_sha"](raw))
+        self.assertEqual(page["entry_sha256"], hashlib.sha256(values[-1].encode()).hexdigest())
+        self.assertEqual(page["text"], values[-1][:page["end"]])
+        self.assertLessEqual(len(compact(page)), 3000)
+
     def test_budget_fails_closed(self):
         with self.assertRaises(ValueError):
             mod["encode"]({"next": "X" * 13000})
@@ -1088,6 +1137,8 @@ class ContextR2Tests(unittest.TestCase):
             "ledger_fields": ["checkpoint_log", "reviewed_state_version",
                               "source_focus_count", "record_statuses("],
             "verifier_entrypoint": ["verify-research-omission-risk-ledger-r1.py"],
+            "focus_history_consumers": ["current_focus", "source_focus_count",
+                                        "latest_research_focus_prefix"],
         }
         report = {"head": head, "scope": "ALL_TRACKED_TEXT_STATIC_LITERAL_REFERENCES"}
         for key, terms in groups.items():
@@ -1105,6 +1156,27 @@ class ContextR2Tests(unittest.TestCase):
         self.assertIn("scripts/project-context-r2.py", direct)
         self.assertIn("scripts/verify-research-omission-risk-ledger-r1.py", direct)
         self.assertIn(".github/workflows/verify-research-omission-continuity.yml", direct)
+        focus_paths = report["focus_history_consumers"]["other_paths"]
+        self.assertIn("scripts/project-context-r2.py", focus_paths)
+        self.assertIn("scripts/verify-project-continuity-state-r1.py", focus_paths)
+        self.assertIn("scripts/verify-research-omission-risk-ledger-r1.py", focus_paths)
+        state_path = "docs/PROJECT-CURRENT-STATE-R1.json"
+        raw = subprocess.run(["git", "show", head + ":" + state_path], cwd=ROOT,
+                             capture_output=True, check=True).stdout
+        state = json.loads(raw)
+        focus = state["historical_audit"]["current_focus"]
+        self.assertIsInstance(focus, list)
+        self.assertTrue(focus)
+        self.assertTrue(all(isinstance(entry, str) for entry in focus))
+        report["focus_history_baseline"] = {
+            "state_bytes": len(raw),
+            "state_codepoints": len(raw.decode("utf-8")),
+            "entries": len(focus),
+            "compact_focus_codepoints": len(json.dumps(focus, ensure_ascii=False, separators=(",", ":"))),
+            "latest_focus_codepoints": len(focus[-1]),
+            "next_codepoints": len(state["research_execution_strategy"]["next_deliverable"]),
+            "scope": "STATIC_INVENTORY_ONLY_DYNAMIC_READERS_AND_WRITERS_REQUIRE_REVIEW",
+        }
         print("TIANWEN_LEDGER_DEPENDENCY_INVENTORY " +
               json.dumps(report, ensure_ascii=False, separators=(",", ":")), flush=True)
 

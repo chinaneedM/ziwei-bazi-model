@@ -424,29 +424,43 @@ def focus_history(root, commit, *, term=None, start=0, limit=10, entry=None, off
               "state_bytes": len(raw), "focus_count": len(values),
               "focus_compact_bytes": len(history),
               "focus_sha256": hashlib.sha256(history).hexdigest()}
+    def fits():
+        raw = json.dumps(result, ensure_ascii=False, separators=(",", ":")) + "\n"
+        return len(raw) <= 3000 and len(raw.encode("utf-8")) <= MAX_STARTUP_BYTES
+
     if entry is not None:
         need(entry < len(values), "focus entry out of range")
         value = values[entry]
         need(offset <= len(value), "focus offset out of range")
         end = min(offset + 800, len(value))
-        result.update({"entry": entry, "offset": offset, "end": end,
-                       "length": len(value), "text": value[offset:end],
-                       "next_offset": end if end < len(value) else None,
-                       "entry_sha256": hashlib.sha256(value.encode("utf-8")).hexdigest()})
+        digest = hashlib.sha256(value.encode("utf-8")).hexdigest()
+        while True:
+            result.update({"entry": entry, "offset": offset, "end": end,
+                           "length": len(value), "text": value[offset:end],
+                           "next_offset": end if end < len(value) else None,
+                           "entry_sha256": digest})
+            if fits():
+                break
+            need(end - offset > 1, "focus entry page cannot fit budget")
+            end = offset + (end - offset) // 2
     else:
         need(start <= len(values), "focus start out of range")
         matches = [i for i, value in enumerate(values)
                    if term is None or term in value]
         pending = [i for i in matches if i >= start]
         page = pending[:limit]
-        result.update({"term": term, "start": start, "matching_entries": len(matches),
-                       "hits": [{"index": i, "length": len(values[i]),
-                                 "preview": values[i][:160],
-                                 "preview_truncated": len(values[i]) > 160}
-                                for i in page],
-                       "next_start": pending[limit] if len(pending) > limit else None})
-    need(len(json.dumps(result, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
-         <= MAX_STARTUP_BYTES - 1, "focus output exceeds budget")
+        while True:
+            result.update({"term": term, "start": start, "matching_entries": len(matches),
+                           "hits": [{"index": i, "length": len(values[i]),
+                                     "preview": values[i][:160],
+                                     "preview_truncated": len(values[i]) > 160}
+                                    for i in page],
+                           "next_start": pending[len(page)] if len(pending) > len(page) else None})
+            if fits():
+                break
+            need(len(page) > 1, "focus search page cannot fit budget")
+            page.pop()
+    need(fits(), "focus output exceeds budget")
     return result
 
 
@@ -633,6 +647,9 @@ def main():
         elif args.action == "focus-history":
             result = focus_history(args.root, args.head, term=args.term, start=args.start,
                                    limit=args.limit, entry=args.entry, offset=args.offset)
+            sys.stdout.buffer.write((json.dumps(result, ensure_ascii=False,
+                                    separators=(",", ":")) + "\n").encode("utf-8"))
+            return 0
         elif args.action == "request":
             result = run_request(args.root)
         else:

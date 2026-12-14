@@ -43,6 +43,8 @@
 
 在既有批次回执中抽查最近3–5个同类可比批次的证据链、异文/反证覆盖、复算、误归属、重复计数、验收率及实质返工；新发现的质量问题立即修复或保留未决，不靠CI全绿替代学术审查。样本不足、时间不可可靠取得或任务复杂度不同时明确标注，不据时间变化推断精度。可压缩重复恢复、重复检索、传输及等待，不能省略必要阅读、推演、反证和验证；发现准确度/深度下降即暂停扩大、纠正根因、必要时回退批次并复验受影响成果。只有质量证据稳定且存在独立有效任务，才逐步扩大；不以人为拖延证明思考深度。常规15、低复杂20–25、高复杂5–10仍为弹性参考，不作质量门的例外。该条与低产出执行门并行，出现冲突时质量门优先。无需用户逐轮提醒；不另建台账，不承诺平台计时、后台执行或固定成果量。
 
+**2026-12-14｜专项A取数硬限幅试点**：Chat连接器先在工具层解析精确HEAD的响应，显式选择字段，再以 `JSON.stringify` 序列化并按 Unicode 码点核对常规3000字符预算，超限拒绝输出并分字段/分页，不自动截断；禁止直接 `text(response)`、`text(state)` 或输出整个commit diff/历史数组。完整NEXT、全部P0和必要证据单独保留并核对，不以预览替代权威值。实际例：`function bounded(o){if(!o||Array.isArray(o)||typeof o!=="object")throw Error("expected projection");const s=JSON.stringify(o);if([...s].length>3000)throw Error("page required");return s;}`；仅对明确白名单投影调用 `text(bounded(projection))`。本门可迁移到其他项目，不能约束工具宿主内部传输或证明平台容量增加。专项A/B回执见本文末；历史焦点迁移前须核全消费者、写入路径及回放，不先改权威状态。
+
 <!-- TIANWEN-R2-STARTUP-END -->
 
 以下保留 R2 的专题合同、试点过程和历史回执。续接只按已触发的事项调取对应章节，历次回执中的 HEAD、进度与待办均以其当时基线理解。
@@ -318,9 +320,25 @@ Chat 在工具层按同一规则，取精确 tree 中 blob 相同且正文当前
 - 保持各仓库、研究/工程边界和既有质量、隐私、来源、零付费及验收门禁；不修改实质NEXT，不计政策文字为研究或功能成果。此次是可回退的复现实验，不是已验证的运行时长解决方案。
 
 
-## 2026-12-14｜兩項專項 A/B：current_focus 消費者與有界讀取試點（待驗收）
-依R1顶部有效治理，暫停新增實質研究；保留實質NEXT、所有舊史、P0及候選。基線 62050d81a76ee4cbda51b73945697ea76c257f21 / tree 447f1709f366e753c99264b8d7d4ad7274cd6de5；新治理提交只改R1/R2。精確14 runs：13 success、49254265595 full CI in_progress；continuity49254265602 success。PR381舊父cf7a36eb，兩測試未完，不合併、不覆蓋並發。共同合同 cd161323f56ac02847d3be51ef22835708d5267e 已讀；天問獨立適配，不以六壬試點替代。
-- 問題與舊基線：state blob c4f5e1cf4dd3c3cdfaeeb8cd39bf98e0971a8b37 實際工具內解析（未向模型輸出歷史全文）：1916988 UTF-8 bytes（工具返回字串），current_focus 3404條全字符串，compact UTF-8 1664967 bytes，原NEXT 2826字符。整體compact state 1889028 bytes。實測拆分3403歷史+1活動，歷史compact1664524 bytes、活動444 bytes，重新拼接完整序列化、join全文、末項前綴及NEXT完全一致；假設僅活動留state，其compact 224505 bytes（縮減約88.1%，不是正式遷移或平台上下文收益）。反例：直接只讀末項與原join不等，原Batch12DU標記命中2條，末項不足。
-- 消費者定點實讀：project-context-r2.py b626f09b 的len與末項投影；verify-project-continuity-state-r1.py c97ff06e 第6347行join整個focus，五處後續包含歷史fragment檢查；verify-research-omission-risk-ledger-r1.py e3d39e57 第304–310行綁定count、末項前綴及G893 action；historical-provenance verifier、ledger-storage-probe本次未見current_focus直引。test_project_context_r2、test_research_omission_risk_ledger亦有count/prefix門禁。尚未全掃所有發布器、CI、程序、文檔與歷史回放依賴，禁止正式拆字段。
-- 最小可回退改進：在既有project-context-r2.py新增只讀focus-history子命令，復用commit_tree/tree_blobs/read_git_blob/blob_sha，固定完整SHA、核state blob身份；結果包含focus count、UTF-8大小、compact SHA256、字面檢索命中數/索引/160碼點預覽、下一索引；精確entry以800碼點分頁，entry SHA256及下一offset；顯式限10條、200碼點term、MAX_STARTUP_BYTES、無寫入、無網絡、不依賴worktree。不是完整恢復或全庫語義檢索。示例：python scripts/project-context-r2.py focus-history --head <SHA> --term "Batch 12DU"；再按命中index --entry <index> --offset 0。新增真實臨時Git fixture測試，Unicode/多頁無損、變更worktree、零命中、非法參數、分頁。尚未執行Python CI，候選不能宣稱通過；工具層真實JS拆分/重組試驗已通過。若CI失敗回退此獨立小提交；權威state、R1/R2派生view、ledger、所有歷史及查重請求未改。
-- B閉環：已接受拒絕破壞性截短的結論；只讀查詢方案待精確CI、實際當前HEAD查詢回執與可比CHAT觀察；不宣稱完成三新對話或改善模型實際容量。跨項目原則可遷移至六壬長字符串、梅花歷史義務、石器模組檔案，但各自資料結構及驗收獨立，不複製成共同資料庫。下步先核本候選測試，補查所有寫入消費者及既有歸檔可逆機制；只有全消費者兼容、無損完整值/路徑/義務及實際回滾驗收後再考慮真實存儲遷移。樣本不足；禁止用試點文字、文件大小或CI本身當平台修復。研究仍暫停。
+## 2026-12-14 专项A/B｜历史焦点消费者与有界取数首轮回执
+
+- 基线HEAD `62050d81a76ee4cbda51b73945697ea76c257f21`，tree `447f1709f366e753c99264b8d7d4ad7274cd6de5`，state 1.1708.0。14/14 exact-HEAD Actions成功；continuity run 49254265602/job 151531814680，真实SHARDED bootstrap PASS，逻辑ledger a4165ef905127ce01b1907bda149692e47aa2af1（5537433 bytes，24片），registry 1992/393 PASS，63风险及26上下文测试通过。五个非ledger binding与tree一致；storage/manifest及逻辑ledger与view一致；全部五P0读回。权威state及其研究NEXT不动。
+- 问题与旧基线：实际工具层首次将完整巨型状态和commit响应混入输出，发生截断（工具警告约492833 token原输出，非平台实际上下文余量）。精确state 1847127 Unicode码点；historical_audit.current_focus 3404项，其紧凑JSON 1603656码点（约86.8%，序列化口径不同，不是精确文件字节占比）；最新焦点440码点，完整NEXT 2826码点。现有view 5090码点。不能以文件体积直接推断平台故障因果。
+- 消费者初审：project-context-r2.py project() 用len(current_focus)及最后一项；verify-research-omission-risk-ledger-r1.py 304–305行校验数量与最新family；verify-project-continuity-state-r1.py 6347行起拼接全部历史并断言早期证据marker（Batch 12DU等）。因此拒绝只留最后一项、按前缀或分隔符删旧项。沿用既有CI静态依赖清单，增加focus/history精确字面grep组及全state形态指标；它只盘点，不能证明动态消费者无遗漏。迁移暂不实施，待逐一审计读/写、CI和历史回放，选择可逆兼容方案。
+- 最小纠偏/真实对照：工具层在同一HEAD用对象投影序列化硬限幅，焦点投影486码点，完整NEXT独立输出2837码点；实测拒绝全state、整个focus数组、3000个汉字加包装和未知字符串；view最新焦点等于state最后项。继续保留原义务，拒绝截断替代完整NEXT。采用该操作门；新CI库存报告待验收，未声称状态迁移完成或3次新CHAT稳定验收通过。
+- 专项B闭环：本次发现实际误回显→测量同一基线→执行最小限幅并以反例验证→接受操作层防护、拒绝历史裁剪→把方法及库存试验保存于现有协议/测试。其他项目可独立复用白名单序列化和硬预算；不复用本仓3404项数组或六binding语义。回退时只前向撤回本新增操作条款/库存试验，禁止重置远端或改历史state、ledger、P0和核心。后续复验新HEAD CI并读完整静态库存，按需审计生产写入/动态引用；另记录至少3个可比真实新对话结果。研究与功能仍暂停，全部实质NEXT保留，治理成果不充作研究单元。
+
+
+## 2026-12-14 专项A/B｜首次工具输出复发与入口前置纠偏
+
+- 当前新启动样本：HEAD `8f2186783c5bced2c55fcbacdb8fe5022bbbdc0c`，tree `3ef7be5b09acd48004a9981a7f8ce920e04088e7`。首次工具批次错误并行读R1和巨型state并原样输出，宿主警告原输出485703 tokens、截断；非平台剩余上下文指标。随后静态库存输出完整路径又复发。故不能计为稳定新对话通过；用户实际触限原因未单独确认。已知失败是读取顺序和输出执行，不是文件字节数等同上下文。
+- 同一基线纠偏：先只读分支SHA/tree、固定R1，再取R2及必要证据；工具层白名单对象先序列化、超3000码点拒绝并分字段分页。禁止输出原始包装及完整路径库存；库存按计数、分类、必要路径定向分页。新入口把英文FIRST TOOL约束置于生效段之前，测试拒绝移除该门，4096字节上限及原档摘要门不变。此为可回退操作层措施，不是宿主强制限流，也不能保证模型始终遵守。
+- 本轮精确HEAD实际14/14 push Actions成功；continuity run 49259585998/job 151549883904日志含SHARDED bootstrap PASS、逻辑ledger a4165ef905127ce01b1907bda149692e47aa2af1/5537433 bytes、registry 1992/393 PASS、63风险测试及26 R2测试（1既有跳过），entry 2测试通过；五非ledger绑定及storage/manifest、24分片路径和字节数一致，无双权威。完整NEXT已取2826码点，五P0保留；未在本轮独立计算NEXT摘要，不冒称快路径全部手续终验。静态库存565路径（26 docs/data），仍需动态写入/读取审计。PR #382 的旧基线焦点历史只读试点仅clean-training-system的push/PR成功，未合入、未迁移，不能替代精确主分支continuity验收。
+- 专项B：复发→同基线测量→前置限幅并加回归拒绝测试→新HEAD CI待验收；拒绝删除3404项历史或将静态引用等同完整消费者清单。其他项目可采用先分支摘要、后入口、再定向解析的顺序，不强制共享天问实现。回退只前向撤回本次入口/测试与操作增量，不动权威状态、原档、NEXT、P0、生产CLOSED。至少三个可比真实新对话无超额输出并完成同等门禁才认定稳定；本样本失败，不重置既有证据。研究与功能继续暂停。
+
+
+## 2026-12-14 专项A/B｜只读历史焦点分页试点修订
+
+- 原候选PR #382（d71552e）基于旧HEAD，直接使用其测试文件会丢失主分支静态库存新增断言；其16,000字节预算也不等于常规3000码点硬门。基于当前 098e26a4bb886daae877a3ef181b93548400d86a 精确树移植独立新增命令和测试，不替换现有测试、不删除历史。此次发布目标为既有草稿PR分支（原HEAD clean-training-system尚未全部通过，主分支保持）。
+- `python scripts/project-context-r2.py focus-history --head <完整SHA> [--term <literal> --start <index> --limit 1..10 | --entry <index> --offset <codepoint>]` 从精确Git blob读取完整焦点，仅返回有界预览/完整条目的分页，带state blob、历史摘要、条目摘要、游标及总数；每页JSON连换行≤3000码点，并保留原字节预算。JSON转义导致超额时自动缩页，游标基于实际返回长度，拒绝无进展。搜索是区分大小写的字面匹配，不是全库语义查重，不替代完整NEXT/P0/六绑定和continuity。仅本地Git对象可用时运行，Chat无checkout仍执行前置白名单取数。
+- 新增隔离Git固定快照及真实仓库HEAD绑定测试，含工作树污染、多页重建、零命中、错误参数、控制字符转义及游标完整性；待精确候选CI实测。保留全部既有库存、风险、权威状态、历史回放及生产门禁。反例修正仅优化读路径；不宣称缩减了仓库历史、平台实际容量或稳定性已终验。回退可前向撤销新增命令、测试及该回执，旧读路径不变；其他项目可独立借鉴有界JSON游标，不共享本仓历史结构。
