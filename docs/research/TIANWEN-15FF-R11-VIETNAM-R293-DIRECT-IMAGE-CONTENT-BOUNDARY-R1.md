@@ -8,3 +8,13 @@
 - [Digitizing Vietnam R.293](https://www.digitizingvietnam.com/en/our-collections/han-nom-collection/d8-y5p5-tj53)登记54页、26×14、NLV、Nôm、CLIO15757942、DLC cul:6t1g1jwvzw；[TN208](https://www.digitizingvietnam.com/en/our-collections/han-nom-collection/d8-xtfb-1d55)登记57页、27×14、汉文、CLIO15759210、DLC cul:sqv9s4mzfj。Columbia CLIO/DLC 链实际访问 Access Denied/Anubis，未绕过。聚合元数据可关联既有物件，非独立古本，无字节同一性验证。
 
 TN208 的 p6安身命、p7–8定局、p9–12五局表及p13星序已经在15CY/15S保存，五局150/150亦已核。本轮重复显示不计新读页或新研究成果，不再次扩张。R.293新增仅为直接图幅工作观察；对其目录与聚合入口尚无本轮全库字面查重，暂不正式登记、不改变既有条目等级。下一阶段优先早期可定年独立紫微和宋元日干操作证据；不以海外匿名抄本建立年代或师承。TRANSMISSION_IMPACT=NONE；全部未决保持。
+
+## 2026-12-14｜R.1189独立物件定位及R.293同载马前法原影对读（限域候选）
+
+固定当前工作主线 5f4e1c3a5b64b0db38511c10857d007fc91b5ff6 / tree 0041156b6156a38ce60e06ac3efc2a6383000498，13/14 Actions success，continuity49225236901/job151435928186 success；主CI49225237210仍运行。候选分支沿既有独立非权威检查点续存，不宣称已合并。state及权威维持1991/392、222/222、819/581、69 OPEN五P0、core CLOSED。实际定向检查双史纲、15ER、15R及本报告；已登AB.316/552、AB.424、VHb.165等馆目不重计；未完成全库新词查重。扩大候选仅因取得独立目标影像，非另起外围普查。
+
+1. [越南国家图书馆／Nôm Foundation R.1189](https://lib.nomfoundation.org/collection/1/volume/822/) l6–46 明列马前卜法，NLVNPF-0654，匿名、未断年、29×17cm、47页手写本、2009-02-25拍摄。与R.293的NLVNPF-0508、54页、26×14cm、2008-08-15拍摄分属不同目录物件。未核纸张、抄成年代或底本关系，不由拍摄年推古本年代。[现代文章](https://huyenhocvietnam.com.vn/di-san/lich-su-tu-vi-viet-nam/bai-26) l39–61提示目标幅，以下判断独立以馆方图片实际目读为限，不将现代文章视为古本或本项目全本校勘。
+2. 通过阅览器实际点击Image，取得[R.1189 p11](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0654/jpeg/nlvnpf-0654-011.jpg)、[R.293 p43](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-043.jpg)，两图约700px宽。前者题馬前卜法，右页明确求财起子至生产起亥；后者右页题工作读馬前掌法，逐项同列起支，但若干词字缩写。工作转录对照：子求财、丑望信、寅婚姻、卯出行、辰求名、巳失脱、午逃走、未杂事、申官讼/讼、酉疾病、戌交易、亥生产。实际JS对上述人工核读条目按十二支次序比较，归一官讼/讼后12/12一致；不声称逐字同文或整段相同。R.1189 p11另有五画求财例，甲子子、甲丑丑条；R.293 p43同见甲子子、甲寅寅等标签及简短语句，尚未逐条核其诗解。只能确认特定占事法结构相近，不能推直接抄承、传播方向、共同作者、年代，亦不能把十二起支当作紫微十二命宫。
+3. 实际点击[R.1189 p12](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0654/jpeg/nlvnpf-0654-012.jpg) 可见甲寅寅、甲卯卯、甲辰辰、甲巳巳等条及大字诗、小字解曰；[p47](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0654/jpeg/nlvnpf-0654-047.jpg)见馬前卜法終与左侧己酉年記候选读法，干支年循环60年，前置小字、抄者及绝对纪年未裁。不能由此认定具体年份或R.293先后。
+4. 实际点击[R.293 p20](https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-020.jpg)，左页上部两组方形十二格有男女命标签及白羊、金牛等名目，下部另有较密方格图；其格局、星名、输入及细字尚未可靠核读，不把两组方图当作十四主星命盘或南阳堂命身复算样本。p20与p43、既有p51不同掌图表明应逐段区分文本类型，不能以总题名覆盖每页。总计本轮实际显示5幅（R.1189三幅、R.293两幅），无原始图像字节hash及完整喃文释读，未新增可定年早期安星原证。
+5. 本专题仅记1项独立原影对读候选；年代与图式边界为同批附带控制，不拆分为多项凑数。待下一次可消费的R2查询，建议词 R.1189、NLVNPF-0654、nlvnpf-0654、馬前卜法、马前卜法、馬前掌法、马前掌法、望信起丑、望信起丑、volume/822（去重后执行，不替换尚需归档的现行请求）；先核全库及旧对象再准入。跨术数索引可提示梅花/六壬项目注意合抄与起支法，但本轮未改其他仓库、未判为梅花或六壬。保留原始史料范围及早期紫微/宋元日干主线，不增正式来源、算法、风险、图谱及预测。TRANSMISSION_IMPACT=NONE。
