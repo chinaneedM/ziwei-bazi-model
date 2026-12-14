@@ -32,3 +32,7 @@
 6. [NA06598卷2](https://www.shidianguji.com/book/NA06598/chapter/1kcu837p5ryfd) l8–9實讀窮困有命，為事機與命運論述，非目標李虛中或可操作日主術式；[CADAL02038306卷7](https://www.shidianguji.com/book/CADAL02038306/chapter/1l7mxdyoyll4j) l22–38實讀蘇長公命相，轉述韓/蘇命身宮，非早期紫微安星機械證據，亦非目標引句。兩局部不能否定全八卷。維基文庫首頁明示未完成；CTP3596520直接開啟失敗，索引不是完整陰性查核。
 
 新候選範圍：版本/序年核對一組、局部正文語義反控制一組；無獨立古代術式或原字裁決。送新24詞查重，尚未完成全歷史語義消歧，不作正式來源准入。原問題保留三種可能，收束本題，返回早期獨立紫微安星與宋元可定年日干操作。未變權威、NEXT、五P0、統計、圖譜、runtime；TRANSMISSION_IMPACT=NONE。實際新增候選2組，正式0，低於高複雜目標；CI與台帳例行驗收不計。
+
+## 第二組查重領取與階段收束（2026-12-15）
+精確HEAD 34e1a64c626252f7442d8c7066f56729153c04ff，tree c507feada9e7cde7d35fce7f8109616fa931ea41，14 Actions中13成功、clean-training-system未完成。實讀 [continuity 49341843968](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49341843968) job151839004479 日誌：query_id=15ff-r11-wenhaipisha-holdings-and-loci-20261215，request a6b6a5d6466fee031078ab8169f3e81e325b3bc7，manifest 1e21166d70856c72b826b3535bc3366d7c57dd6a，398 files/2006 records，24詞，5命中文件，PASS，未截斷。
+實讀全部5個命中文件：根的 EXT-NCL-GUOSHI-JINGJIZHI-WANLI30-1602-V3-ZHUNZHAI-AUTHOR 是焦竑書目、非目標文本；13ZW的 EXT-TIANWEN-13ZW-ZHAI-HAO-TONGSUBIAN 與15FF的 EXT-TIANWEN-15FF-R11-WUZAZU-CADAL02095777 已登；15BV的 EXT-TIANWEN-15BV-SIKU-SANMING-V7-ZIPINGSHUOBIAN-RECEIVED 為明代子平說辯；15CJ的 EXT-TIANWEN-15CJ-ZHUYI-SIKU-V2 為朱翌論李虛中及生時。後二均不替代目標引書原葉。兩館目與局部篇章的零字面命中不證全部歷史語義無重疊，上一批公開取證本輪未逐一重做。保留三候選，暫停本題，既有權威及NEXT不變，無正式新增。TRANSMISSION_IMPACT=NONE。
