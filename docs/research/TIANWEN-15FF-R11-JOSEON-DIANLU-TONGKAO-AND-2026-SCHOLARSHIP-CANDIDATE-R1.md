@@ -37,3 +37,6 @@
 ```
 
 命中逐条核实：LUSHEN两条旧受读（SK1943-J22、NGJ46638-J27）复用；54134764为已登记EXT-TIANWEN-15FF-R11-LAI-HARVARD-DRS54134764，同数字分册目录不重计。陆深两图仍无hash；不将图像目验升为馆藏身份或直接级。7条限域候选：典录通考条文及序（2受读），奎章阁与东京大学两馆目（2书目），3篇KCI现代摘要（3书目/现代学术意见）。本轮实际重开七入口，KISS 4255766访问失败故陈摶论文暂不准入；不把现代摘要当古籍或有效性证明。全库字面无重复不等于所有别名无重复，依存的法典条文已明确非独立术式。预检前权威1983/390不变；实际准入后方可1990/391，不得提前计数。下一步回独立日干与早期斗数，另见卷19财煞机制新研究。
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: seven bounded Dianlu Tongkao and Korean modern scholarship records (two received texts, five bibliography/abstract controls); 1990 sources/391 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve compilation dependence, holding identity and modern abstract scope; no ancient target glyph, independent technical lineage, predictive validity or algorithm change. Resume independent Song-Yuan day-stem and early Ziwei mechanics; verify Jingji wealth-sha reference differences.
