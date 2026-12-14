@@ -64,3 +64,28 @@
 ## F. 2026-12-11｜补印本专题精确HEAD查重及书页复核
 
 精确HEAD `7aa87829bc319bf1a07ac9ea9892affa92f05186` / tree `24d54b2d6ca1a2a5db5609b9618fcf0c6f2e2f04`，连续性[48593151390](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/48593151390)/job149318359935 success。请求blob 3c6f1a1b867bbbf70162aed7977e5d6cd1bf089b、manifest f4fd56f97899054148aea2e44a6ba3672424a78f；371文件1848记录、21词、3命中文件、无截断。命中13ZO的曇瑩折除受读、R11 EDITION的1939印本及R11 WEIZHAI的旧四家注馆目，已实际复核对应source IDs。SSID11199669等目标字面0命中，不等同无同本异名。原PDF直开失败后改由公开搜索精确命中打开同URL；本次重新取得零基2/4/5/6/10截图，确认1939十二月初版、1959十月补印、甲日亥长生、顺逆生月、三千六百日/一百二十岁、甲子乙亥戊子庚申及年本日主字形。旧证据复查不计新研究单元。新目标印页34–35、四家注卷3/5及五期复算见[新专题](TIANWEN-15FF-R11-LUOLUZI-FOUR-COMMENTARY-REFERENCE-CONTROLS-R1.md)，未正式准入。
+
+
+## 2026-12-14：文明书局秦慎安校勘本94145的三主三限目标页定位（候选）
+
+基线 0278f1b5ed5f1df41bd131ad8f2109f792b0640d、tree 5d5d1e1be96a58ffbe0c6436b510f8d7cb395336。精确HEAD 14 push runs中13 success、主CI clean-training-system 49228231123 in_progress（复查时）；连续性49228231049 success，未冒称全套验收。与同会话上轮已核R2 view/state及五非ledger权威绑定相同，五P0及69 OPEN保持。当前候选不改权威输入。前置语义查重：实际递归tree未截断，筛选94145、SANMING/TONGHUI、BENZHU、MONTH-HOUR、THREE-LIMIT、HENG等；实际读本篇及 SANMING-BENZHU-HUANJIA-NAYIN-CONTROL、SANMING-BENZHU-IMAGE-AND-STEM-COMPATIBILITY、SANMING-BENZHU-UNIQUE-NAYIN-STAGE-CONTROL、SANCHEN-ZHULUO-THREE-LIMIT-AGE-PALACE-REPLAY、15I及相关既有Matrix。既有三主三限结构、25/25/50年、日干历史归属分歧、NGJ识典脱字及本主互易均复用，不重算计新。另从同树实际复查 KOREA-FANGSHU-CHANGSHENG-CROSS-WITNESS、NANYANGTANG-FEMALE-CHANGSHENG-LOCATOR、JIELAN-MODERN-EDITORIAL-LAYER-AND-RULE-CONTROLS：拾星集八干生死/五局顺逆早已覆盖，HPA-ZIWEI-017天伤天使±5几何也有正式旧审计；全部跳过，不作为新增。
+
+本次限于可能新增的1926物件定位和目标页提取层差异：
+- [Commons物件目录](https://commons.wikimedia.org/wiki/File:NLC416-13jh000156-94145_三命通會.pdf) 著录NLC 13jh000156 / 94145、秦慎安校勘、文明书局发行、1926、2册、MG/B992.3/15/:1,:3；数字替身455页、18,622,972 bytes，供应方列SHA1 0585bf97a47dedbcadf78e657a896bfdd20c0550（未自行计算）。2023上传，不等于刊印年或明刊原书。根表实读秦慎安/文明書局命中 EXT-NTL-9900014379-YHZP-TEN-GOD-TABLE（同校勘者/发行机构/著录年而为《渊海子平子平真诠》v1，207页、NTL号不同），不是同一作品或同一物件，不能把旧本原页作为94145的目标页证据。根表未见94145完整物件标识，仍须执行根及全部392分片查重。
+- [94145 PDF p111](https://upload.wikimedia.org/wikipedia/commons/2/23/NLC416-13jh000156-94145_%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83.pdf#page=111) 本次实际取得提取层l1928–1933：可定位年月、月日、日时三对及25/25/50，惟中限提取作“生日時”，与[四库卷二受读](https://zh.wikisource.org/zh-hant/三命通會_(四庫全書本)/卷02) 和[识典SK1610](https://www.shidianguji.com/zh/book/SK1610/chapter/1kf5v6ol1ufqd) l6 的生日有差别；后一识典NGJ l302则只剩生字。PDF还出现重复片段与缺漏；p111截图（零基110）、Commons页参数、852px页图及另一阅读器页均失败，容器DNS失败，未读图、未获字节。不称“生日時”是1926本原字异文，优先列提取层疑点，须独立目读目标页。比较对象为旧知三限的同段后出物件，非新规则、非唐宋原证。月/日/时单柱分限与三主两柱配对分立，任何中限字形变化亦不改变已知后出传文年数，端点未决；本轮不重复计算100年或作预测。
+- 独立历史优先：该1926本仅为版本传播/电子提取质量控制候选；优先独立早期紫微原叶与宋元实际日干操作，不继续耗费外围重复截图探针。若找到可访问原图，核中限日/日時及同页本主、衡器文字，确认目标页与具体馆号后才讨论准入。不增加古代物理见证或谱系边。
+
+保留1项待查重的范围候选，不计完成的新增历史证据。当前全库请求与此文原子保存于候选分支，未执行前不得声称全库零命中；1991来源/392分片、222/222、819/581、69 OPEN五P0、core CLOSED及NEXT不变。TRANSMISSION_IMPACT=NONE。
+
+
+### 2026-12-14 重查边界
+本轮实际重开Commons 94145馆目，l107、124–126、268、286–289、324再次确认455页、秦慎安校勘、文明书局、1926、2册及物件号。点击原PDF链接实际失败；未重现上一轮p111提取，故其「生日時」仍是待核候选，不能提高等级或作原叶异文。停止重复下载。PR377及主线clean-training-system实际均in_progress，未合并；既有查询请求保持不变，不冒称完成。另附钱大昕独立受读候选，另组查询待本组真实回执。
+
+
+### 2026-12-14｜94145 全库字面检索实证及语义消歧（候选）
+精确HEAD 33f9a0705fefb2c0f3bbcb4bd43b4eee38198682 / tree 5adc6c9f021afdab5a504e6e59c107586590757b；[continuity 49231828959](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49231828959) job151457300630 success。日志实际返回 query_id 15ff-r11-sanming-qin-shenan-94145-20261214、request eed5d4315fa089d1139d81c66a46dc4919af35e4、manifest 14edbf5580ecc06c1b29fb32ff2ebea6826ac389、checkpoint TW-CHECKPOINT-15FF-R11-LINKAI-MINGWENHAI-ADMISSION-20261214；ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，393文件1991记录，14词4命中文件，未截断。94145=1、秦慎安=4、文明書局=3，其余0。逐一实读四命中文件：
+- 根表ea2ab50479450c39ce3fc7a00ea91cd713bf4a60：94145只在EXT-SANCAI-HARVARD-1697-V8-LUMING的workflow run34559414507内；数字偶合，非馆号。秦慎安、文明書局命中EXT-NTL-9900014379-YHZP-TEN-GOD-TABLE，为1926《淵海子平子平真詮》v1，非目标。
+- 14D 007e059e5199106545d0693595c63c81a5cfc869：EXT-TIANWEN-14D-NLC416-SHENFENG-1926、EXT-TIANWEN-14D-NLC511-SHENFENG-1929-V1，均《神峰通考》。
+- HE-RUCHENG dda8ecaea2ac9c447fcef94e739a78d3de8b7bc1：EXT-TIANWEN-15FF-R11-NTL-9900014378-YAPAISHENSHU-1925，《牙牌神數》。
+- REPUBLICAN-FU-WENSHAN 2ba8e544439df7338e75454b0434c89be83189a5：EXT-TIANWEN-15FF-R11-NLC416-99036-YUANHAI-COMPOSITE及EXT-TIANWEN-15FF-R11-NLC416-48929-SHENFENG-COMPANION，分别为《淵海子平子平真詮》与《神峰通考》。
+在此命中范围无目标物件同一性证据，非全语义唯一证明。馆目候选可待限域准入，p111原字仍未见，不裁「生日時」。主CI49231829088读取时仍运行；仅保存查重回执及已有候选，不提前登记来源、不改变权威文件或算法。后续查询钱氏与上游纳音，保留本回执，不将全库字面未命中当作传承结论。TRANSMISSION_IMPACT=NONE。
