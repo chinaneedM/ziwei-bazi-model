@@ -18,6 +18,9 @@ def check(raw, original):
     if text.splitlines().count(END) != 1:
         raise ValueError("ambiguous governance boundary")
     prefix = text.split(END)[0]
+    guard = "FIRST TOOL: HEAD SHA/tree only, then pinned R1. Never print raw connector envelopes/state/tree/logs."
+    if guard not in prefix or "reject >3000 code points" not in prefix:
+        raise ValueError("missing pre-fetch output guard")
     if not all(k in prefix for k in ("专项", "暂停新增实质考据及功能开发", "P0", "NEXT", "current_focus", "回退")):
         raise ValueError("missing active obligations")
     for key in (Path(ARCHIVE).name, "PROJECT-CONTINUITY-PROTOCOL-R2.md",
@@ -46,6 +49,7 @@ class ContinuityEntryTests(unittest.TestCase):
 
     def test_entry_refusals(self):
         for bad in (self.raw + b"\xff", self.raw + "𠮷".encode()*1025,
+                    self.raw.replace(b"FIRST TOOL:", b""),
                     self.raw.replace(b"P0", b""), self.raw + END.encode(),
                     self.raw.replace(b"CLOSED", b""), self.raw.replace(END.encode(), b"")):
             with self.assertRaises(ValueError):

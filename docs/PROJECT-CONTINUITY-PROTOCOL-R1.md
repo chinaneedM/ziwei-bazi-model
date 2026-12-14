@@ -1,5 +1,7 @@
 # 2026-12-14 当前生效｜两项专项最高优先（用户明确指令）
 
+FIRST TOOL: HEAD SHA/tree only, then pinned R1. Never print raw connector envelopes/state/tree/logs. Parse then whitelist; reject >3000 code points and page before output.
+
 暂停新增实质考据及功能开发，保留研究NEXT、全部历史、P0、双体系独立、CLOSED及生产/权限边界；用户明确决定后恢复。优先A上下文治理、B长期持续优化机制。并发对话不能由协议自动停止，遇分支变化先复核、禁止覆盖。
 
 A：精确HEAD、tree、适用CI、有界恢复、完整NEXT及P0；按本仓瓶颈做可回退优化，至少三个可比真实新对话观察稳定性。B：在既有记录保存问题、旧基线、方案、证据反例、对照结果、接受/拒绝/待证、复验及回退路径；至少一次真实改进闭环及跨项目适用性评估。共同原则共享，内部实现独立，质量门禁不变。
