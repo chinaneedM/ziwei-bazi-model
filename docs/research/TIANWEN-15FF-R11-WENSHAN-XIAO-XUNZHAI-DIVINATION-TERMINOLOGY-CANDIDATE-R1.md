@@ -32,3 +32,9 @@
 [NLC892-412000000686-225193第四册PDF](https://upload.wikimedia.org/wikipedia/commons/7/72/NLC892-412000000686-225193_%E5%AE%8B%E4%B8%9E%E7%9B%B8%E6%96%87%E5%B1%B1%E5%85%88%E7%94%9F%E5%85%A8%E9%9B%86_%E7%AC%AC4%E5%86%8A.pdf#page=68) 实际打开提取层l872–876给出定位候选，零基67截图失败，提取有明显误字，不用来裁原字或声称原页已核。原先候选的萧才夫身份问题另见同卷十目录l114及正文占位l529–531作“贈蕭才叔談命”，正文空缺；四库系卷十四l225–226作才夫及五纬。增加题名异文候选而非确定两人或原字。此前查询已含蕭才叔/萧才叔；王金斗范围需要另组查询，建议王金斗、跋王金斗談命錄、萬鍾浮雲、万钟浮云、225193、1lqib3y3n8rh6、937050，保持现有24词请求不变，待实际回执再提交下一组，不以未执行查询作零命中。
 
 本轮该项只形成受读反例及题名补充；不把外围文学材料扩展为新主线，不增正式来源/图谱/算法、不改69 OPEN五P0。下一波转独立早期紫微安星及宋元日干可复算术式。主线run49219447439检查仍in_progress，候选PR374保持draft，不合并。TRANSMISSION_IMPACT=NONE。
+
+## 7. 精确HEAD查重回执与后续查询（2026-12-14）
+
+本轮实际核验主线 HEAD e70d77176f25f35b2270bfc37a073bf6f0f5ee02、tree 7ad9e5d98691642979654e88a092c0b301e7c041，PR374已合并。连续性run [49221712042](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49221712042) job151424609483 success，读取实际日志：query_id=15ff-r11-wenshan-xiao-xunzhai-20261214；request blob 934429fe36eb3e2dfb0a0224cb86c4aa16aea0e1；checkpoint TW-CHECKPOINT-15FF-R11-LINKAI-MINGWENHAI-ADMISSION-20261214；manifest 14edbf5580ecc06c1b29fb32ff2ebea6826ac389；scope=ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY；files=393，records=1991，24词全部0，hits=[]，truncated=false，PASS。该回执仅解除§2–3所列24词字面查重待办，不证明语义上无重叠，也不覆盖§6新增王金斗词组。前置已确认同NLC225193物件及已登记彭叔英等范围，仍不新增独立物理见证。两项 clean-training-system 当时仍运行；未宣称正式准入或全部门禁通过。
+
+保存下一组请求 15ff-r11-wenshan-wang-jindou-20261214，沿既有checkpoint及manifest，含王金斗、题名繁简、异体核心句及物件定位。须在实际主线CI输出后审读全部命中；如物件已登记，复用旧ID并判断篇目范围。候选分支仅保留回执和请求；尚未执行第二组，不得当作零命中。不改六权威、来源、图谱、风险、算法、预测及NEXT；回归独立早期紫微安星和宋元日干实际术式。TRANSMISSION_IMPACT=NONE。
