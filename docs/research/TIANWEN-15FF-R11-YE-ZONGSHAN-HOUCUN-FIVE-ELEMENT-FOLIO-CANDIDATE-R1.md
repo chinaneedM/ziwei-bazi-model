@@ -1,0 +1,70 @@
+# 15FF-R11｜叶宗山、刘克庄五行谈命与南宋术式辨界（候选）
+2026-12-14。固定主线 2c96052f675671f32df5723e0ebe28383eaf67f3，tree fdb3c9cff6f80c62c1eadfc67f06b0b9fd4b59f6。精确HEAD 14/15 push runs成功；主CI 49235028089 仍在Full unittest。卷20辍耕录准入预检通过但未正式发布，本候选隔离保存，不改变预检父树、权威对象、query或主线。
+
+## 前置语义排重
+实际递归tree完整，按 CHEN.QIQING/CHENQI、XUSHAN、LIU.KEZHUANG、HOUCUN、YE.ZONGSHAN、ZHENDEXIU、XISHAN、SONG-YUAN-NATAL-SOCIAL、WEIZHAI 等筛选；定向查两史纲及双体系覆盖台账的耆卿、徐山、良夫、三衢、宗山、刘克庄、316-0026、565059、2006562、平田等异名和编号。核读既有15FF-R11-SONG-YUAN-NATAL-SOCIAL-SEMANTIC-BOUNDARY、GUIERJI-NATAL-PRACTICE-AND-SOCIAL-CONTEXT、LIUYUESHEN-ZHENDEXIU-ATTRIBUTION-CONTROLS及其来源分片。复用既有张端义职业实践、熊禾制度类象和真德秀其他作品控制；不重复计赵江红2023研究。上述定点范围未发现叶宗山目标篇或陈耆卿目标篇的既有覆盖，但全库语义及根+392分片查重未执行，仍标可能重复候选，不送正式准入。
+
+## 1. 刘克庄：火水判断的图版控制
+实际打开[NLC411-12198-1883《后村集》第5册 PDF](https://upload.wikimedia.org/wikipedia/commons/0/08/NLC411-12198-1883_%E5%BE%8C%E6%9D%91%E9%9B%86_%E7%AC%AC5%E5%86%8A.pdf#page=22)，实际取得零基21截图，右半页可直接读篇题日者葉宗山行卷，核心「予命火炎而水少」「息怒以養腎」，开头上饒葉君宗山、余素不曉支干，末称西山先生以严君平比之。图版与提取层首句误作工餘、识典[后村题跋卷二 NCL06681A](https://www.shidianguji.com/zh/book/NCL06681A/chapter/1lytfnlr5m49m) l47–49 的「養賢」差别明确，所见具体图版可控制腎字，不能推广所有版系。未取得原PDF/页图SHA，馆藏版本与年代尚未核定，不能称宋刊或hash绑定原叶。篇题亦见[四部丛刊系卷99](https://zh.wikisource.org/wiki/後村先生大全集_(四部叢刊本)/卷第九十九)检索及[CText卷99](https://ctext.org/wiki.pl?chapter=373498&if=gb)第15段检索；保留题跋卷二与大全集卷99的编排区别。同一叙事不因多入口增独立事件票。
+
+## 2. 另一当事人及藏本
+[真德秀西山文集卷27 CText](https://ctext.org/wiki.pl?chapter=565059&if=gb)检索见赠上饶叶宗山序，明示通五行书、丙子金陵相见及日辰支干生胜衰歇与儒家知命不同的论述。实际打开[NAJDA316-0026卷27–29 PDF](https://upload.wikimedia.org/wikipedia/commons/3/33/NAJDA-316-0026_%E8%A5%BF%E5%B1%B1%E5%85%88%E7%94%9F%E7%9C%9F%E6%96%87%E5%BF%A0%E5%85%AC%E6%96%87%E9%9B%86_%E5%B7%BB27-29.pdf#page=7) l181–188定位，零基6截图失败，自动提取误字很多，未见原字；丙子只保留干支日期候选，未独立考定年份。两作者记述同一术士不同交往，不是独立算法票；刘篇明确提及西山评价。
+另实际打开[NCL10668第8册 PDF](https://upload.wikimedia.org/wikipedia/commons/a/a5/NCL-10668_08_%E5%BE%8C%E6%9D%91%E5%85%88%E7%94%9F%E5%A4%A7%E5%85%A8%E9%9B%86.pdf#page=130) l1355–1357，零基129截图失败；[数位联合目录1657475](https://catalog.digitalarchives.tw/item/00/19/4a/83.html) l42–64 明载NCL书号10668、旧钞本、60册，未定抄年。目录不是目标页原字证明。2025年12月大阪公立大学东洋史论丛25号[平田论文PDF](https://omu.repo.nii.ac.jp/record/2006562/files/2025000654.pdf#page=8) l218–230 引两篇并从行卷交往角度讨论，零基7截图失败，只作现代提取层导航，不作新的南宋事件或独立古本票。
+
+## 3. 同时代其他术式区分
+实际读[陈耆卿《筼窗集》四库系卷3](https://wk.100ke.info/zh-hans/筼窗集_(四库全书本)/卷03) l138–147：送徐山序明确谈五星；送朱生序仅述谈祸福、视其子之命；重赠陈良夫序为回顾性具体日期声称；赠三衢叶生序批评以五行附会和揣摩求利。四篇同一汇编受读，未核各原叶，不将其当作四件独立藏本或可重复预测验证。三衢叶生与上饶叶宗山不可因同姓同业合一。四库提要受读称原集散佚、永乐大典辑为十卷，非宋刻页证。
+## 4. 裁决与NEXT
+刘篇具明确干支语境与火水失衡输出，仍无四柱、日干、年命纳音、月令、计数或旺衰权重的输入链。日辰支干亦不能直接解释为日干中心。不能逆推日主或十神、调候、用神首创；养神养肾是历史叙述不是医疗或实证预测。陈篇五星与泛五行不能混同紫微安星，作者回顾的应验及未验均不作盲测统计。保持一组有实际页图的候选、另一组受读语义控制，未入库。待主线完成辍耕录事务后依现行checkpoint/manifest请求不超过24词全库查重（叶宗山/葉宗山、火炎而水少、日者葉宗山行卷、后村/後村、NCL06681A、10668、1883、12198、316-0026、565059、373498、2006562、耆卿、篔窻/筼窗、徐山、三衢葉生等），再消歧；不重复已有证据，不把候选数计正式成果。未新增风险、谱系边、算法或预测；1991/392、69 OPEN五P0、Matrix222/222、graph819/581、CLOSED不变。TRANSMISSION_IMPACT=NONE_PENDING_ADMISSION。
+
+
+## 5. 2026-12-14｜丙子纪年交叉约束与新载体定位
+主线已正式变为5b2bc4ee6d98b4e46d41a78554a42726f82ee286 / tree c183967cbd64f4ab0a33355cd41467b43f245233，state1.1708.0、1992来源/393片、69 OPEN五P0、222/222、819/581、CLOSED。精确主线Actions首查total252，首100中27 success/71 queued/2 in_progress，主CI49237969398 queued，不以第一页冒充全量终验。当前PR378隔离，沿新checkpoint与manifest a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193等待全库查重，不覆盖主线已准入query。实际新tree完整，筛LIU.KEZHUANG/HOUCUN/YE.ZONGSHAN/CHEN.QIQING/ZHENDEXIU/LIAO/LIANGCHAO/GANGMU及两史纲、覆盖图的叶宗山、刘克庄、两朝纲目、廖咸惠、正学与小道、813438、41426、12198、936819；除既有真德秀专题与廖氏2018学术线索外定点未见本篇，非全库零命中。
+
+(1) 复访原NLC1883零基21截图，右叶确见日者葉宗山行卷、予命火炎而水少、養腎；不重复计上轮原图。新增[适园丛书系题跋CTEXT 813438](https://ctext.org/wiki.pl?chapter=813438&if=gb) 搜索提取作「余命」及「養腎」，全文直接打开失败，故仅搜索层对校，不作为独立原字裁决。
+(2) [西山文集27 CText 565059](https://ctext.org/wiki.pl?chapter=565059&if=gb) 搜索明确丙子谒予于金陵。[故宫人物条](https://www.dpm.org.cn/lemmas/243880.html) 与[北京古籍保护中心馆目](https://www.bjgujibaohu.com/recommend/default/detail?id=203) 搜索著录真德秀1178–1235。干支丙子60年复现，1156、1216、1276中仅1216落此生年范围；另实际读[两朝纲目备要卷15](https://zh.wikisource.org/zh/兩朝綱目備要/卷15) l211、272–273，同嘉定九年丙子载真德秀任江东计度转运副使及奏论边事。后出[江南通志卷112](https://zh.wikisource.org/wiki/江南通志_(四庫全書本)/卷112) 搜索称嘉定八年江东转运副使，与1216任职相容，不能证明具体见面地点。另[国图NLC511-023031404039119-41426第五册PDF](https://upload.wikimedia.org/wikipedia/commons/5/57/NLC511-023031404039119-41426_%E8%A5%BF%E5%B1%B1%E5%85%88%E7%94%9F%E7%9C%9F%E6%96%87%E5%BF%A0%E5%85%AC%E6%96%87%E9%9B%86_%E4%BA%94.pdf) 实开l1028–1030：前篇另见嘉定丙子秋，叶篇提取为丙子及金陵，文字错误甚多，不能把前篇的秋季移作叶篇会面时间。新增仅为另一载体定位、独立编年背景与有界纪年推导：若丙子为年且文字/作者可信，则会面年可约束为1216，不等于序撰写年、原刻年或实际术式首创年。NAJDA316-0026零基6本轮截图仍失败；41426尚未定位精确图幅，不裁原字。
+(3) 陈耆卿卷三的[CTEXT 589383](https://ctext.org/wiki.pl?chapter=589383&if=gb) 搜索第26、30、32–33段与旧受读相容；直接打开失败。新增[四库辑本别集拾遗936819](https://ctext.org/wiki.pl?chapter=936819&if=gb) 搜索明示永乐大典卷3581引筼窗集，但该条非已证命术篇原文，直接开失败，保留辑佚回溯线索、不登记新物理见证。学术线索[廖咸惠2020正学与小道](https://sungshih.asiademo.com/wp-content/uploads/2021/01/正學與小道－真德秀的性命論與術數觀.pdf) 搜索片段讨论叶宗山等及罗一新星度术；仅搜索定位，未读全篇，不作正式来源或新增直接机制。此次不扩展外围，待全库查重（原§4词组另补813438、41426、589383、兩朝綱目備要、936819、正學與小道，在24词上限内分批），不把重复核读或失败截图计为新成果。候选增量为纪年控制一项与新增载体定位一组；未正式登记，未取得独立早期紫微安星或宋元日干中心完整术式。TRANSMISSION_IMPACT=NONE_PENDING_ADMISSION。
+
+
+## 6. 2026-12-14｜版本受读异文补证与查重请求准备
+主线固定 5b2bc4ee6d98b4e46d41a78554a42726f82ee286 / tree c183967cbd64f4ab0a33355cd41467b43f245233。精确主线Actions分页三次共252个唯一run：251 success、主CI49237969398的Full unittest运行中，0失败；continuity 49237964208/job151477298692 success，实际日志 post-admission query 15ff-r11-chuogeng-v20-nayin-huaqi-admission-20261214-post-admission、request decd5ddbd33164fa426cd49fa98b366e62796b54、manifest a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193、checkpoint TW-CHECKPOINT-15FF-R11-CHUOGENG-V20-NAYIN-HUAQI-ADMISSION-20261214，394文件/1992记录/3命中文件/未截断，PASS；三片为13ZX、14T与新卷20分片（d09851b2ccc8bad420d9d22bc7bd2bd4ae491710），非新独立物理见证。未覆盖原正式query。
+本轮实开[四部丛刊系《西山先生眞文忠公文集》卷27](https://zh.wikisource.org/wiki/西山先生眞文忠公文集_(四部叢刊本)/卷第二十七) l114、329–346，题署景江南图书馆藏明正德刊本；[四库系卷27](https://zh.wikisource.org/wiki/西山文集_(四庫全書本)/卷27) l122–123、[识典SK2599卷27](https://www.shidianguji.com/zh/book/SK2599/chapter/1kfv5m1p2cvex) l19–21，三受读入口均含丙子、金陵、五行书及日辰支干。四部丛刊电子文本作「則得之有命」「生勝哀歇之未」，四库系两入口作「得之有命」「生勝衰歇之末」。保留则字、哀/衰、未/末为受读异文及转录疑点，不断定明刊实际字形。上篇嘉定丙子秋仍属萧长夫而非叶篇。新增范围是明确底本题署的电子对校，非重计会面纪年、非独立古本原叶或日主首证。实开[四部丛刊后村大全集卷99](https://zh.wikisource.org/wiki/後村先生大全集_(四部叢刊本)/卷第九十九) l114、257–269，题景涵芬楼藏赐砚堂钞本，电子作「曰者」「宣清心」；不以电子误字覆盖§1书影。2025大阪公立大学论文PDF l218–230引现代箋校两篇，截图失败，仍仅提取层二手导航；不作为独立古证。
+主线独立紫微安星方向：实际完整tree筛NANYANG/QUANSHU/MIRROR/CHANGXIAN等，核读既有15FF-R11-FUBI-CHANGQU、NANYANG-FULLBOOK及女性长生报告。实际复访[常先易](https://changxianyi.com/guji/ziwei/) l151–163及卷三/五/卷首，发现同一子060-0001、266幅及271阅读页重复计数、76/77与84–89幅导航均已见既有辅弼昌曲报告，故明确排除重复候选，不重复登记、未取得新像素或独立紫微安星原证。容器只读Git尝试DNS不可达，不能本地全库查重；不绕开CI、不反复探针。暂收束本旁支。
+以下为绑定当前主线checkpoint及manifest的24词请求草案，**未执行**，不写入旧父候选分支的权威query；待主线验收后原子保存正文/请求，实际CI回执再作逐项命中和身份消歧。当前仅保存一组受读异文控制与底本定位候选，不把重复阅读、全库回执核对、请求准备计为实质新史料。
+
+```json
+{
+  "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+  "query_id": "15ff-r11-ye-zongshan-houcun-scope-20261214",
+  "checkpoint_id": "TW-CHECKPOINT-15FF-R11-CHUOGENG-V20-NAYIN-HUAQI-ADMISSION-20261214",
+  "manifest_blob_sha": "a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193",
+  "terms": [
+    "葉宗山",
+    "叶宗山",
+    "日者葉宗山行卷",
+    "火炎而水少",
+    "日辰支干",
+    "生勝衰歇",
+    "生勝哀歇",
+    "後村先生大全集",
+    "后村先生大全集",
+    "NCL06681A",
+    "10668",
+    "12198",
+    "1883",
+    "316-0026",
+    "565059",
+    "373498",
+    "813438",
+    "41426",
+    "SK2599",
+    "1kfv5m1p2cvex",
+    "陳耆卿",
+    "陈耆卿",
+    "篔窻集",
+    "筼窗集"
+  ],
+  "limit": 20
+}
+```
+
+其他词2006562、589383、936819、两朝纲目备要、正学与小道等另待必要范围，未宣称本批查询覆盖。1992/393、Matrix222/222、graph819/581、69 OPEN五P0、core CLOSED不变；正式新增0，候选1，原叶0；无算法、预测或谱系变更。TRANSMISSION_IMPACT=NONE_PENDING_ADMISSION。
