@@ -195,3 +195,12 @@ HEAD `a522c318aa733b45cbbc999dc1723c4887db539c` / tree `a44996dfe79c1a140a6e2626
 ### 结算
 
 一项馆藏定位候选（含编目技术范围与既有物件区分），0新古代原叶、0独立古代安星算法、0正式来源、0新增传承边、0运行时变动。新全库查询以馆号、微片号、书名、目录术语和前轮相关馆目ID为锚；查重后仍须限定准入。2003来源/396分片、69 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。原图点击受阻、未达常规目标，避免重复访问同一失败入口。NEXT先领取查重并查合法公开册页，另寻独立早期紫微和宋元日干实际术式；不再仅扩展现代研究外围。TRANSMISSION_IMPACT=NONE。
+
+
+## 9. 全库查重回执：撤销§8的新颖性判断（2026-12-14）
+
+精确HEAD `125ca97f5ffd248f07bf39b2919786f33f297b3c` / tree `4dc008b7848fee9395ad4b2b392f7987638fd62a`，[continuity run49331865845](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49331865845)/job151802956841 success；14项Actions中13 success，主CI查询时仍运行。六逻辑权威binding均匹配。query 15ff-r11-simgok-kyujanggak-GR30482-20261214，request `a4f24d3f8373978d6bd9cb9ed52166072b30aa4f`，manifest `6f244940fa6392dc3479f86c5f200cdc7d2b4962`，397文件/2003记录、PASS、5命中文件、truncated=false。逐读五命中分片。GR30482_00、GR30482、古1430-9、M/F85-16-4-B、85-16-4-B、深谷秘诀命中 TIANWEN-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-CANDIDATE-SHARD-R1（3e00e0a946f7c7afb634a41c6c32fe703574e5e1），正式源 EXT-TIANWEN-15FF-R11-SNU-SIMGOK-GR30482，2026-12-11，BIBLIOGRAPHIC_METADATA_ONLY，quality_notes明确已覆盖本馆号、三卷五册、17世纪以后、尺寸、微片和技术目次。对应证据 TIANWEN-15FF-R11-LUOLUZI-V5-KINSHIP-PHASE-AND-TIMING-REFERENCE-CONTROLS-R1.md 的正式准入段已复核。§8的目录/馆号是同对象同范围，必须撤回新馆藏候选身份及上一轮1项新增成果计数，保留实际复读作为旧证据补验，不再登记。CNTS-00053735536、KOL000030402命中 RECENT-CANDIDATE 分片中 EXT-NLK-CNTS-00053735536-SIMGOK-TWO-FASCICLE-DIGITAL-CARRIER，亦已正式登记；15P、15BX百科和KCI为旧源，15AW为旧研究语境。目录中的个别词零字面不能覆盖相同物件的已登记语义范围。前置门未查到跨主题LUOLUZI报告，属实际漏检，后续同类主题除文件名外先复用全部最近相关查重命中、查正文内物件号和已知作品名，不能靠专题名推断未登记。保留全部历史记录，forward-only。0新来源、0新原叶、0新术式；不改权威或算法。
+
+### 可用取证路线与停止点
+
+本轮重新核官方目录 https://kyudb.snu.ac.kr/book/view.do?book_cd=GR30482_00 l222–265。公开原文图和微片按钮均未产生可读目标叶。馆方公开复制公告 https://kyudb.snu.ac.kr/brd/viewBrd.do?menuId=280&postSeq=21422&siteCd=KYU l201–213 说明未公开材料的审批复制路径及扫描PDF；旧 KYUJANGGAK-G893-IMAGE-ACCESS-TOPOLOGY-R1.json 已登记同政策，复用，不称新增政策源。旧浏览器插件说明 https://kyudb.snu.ac.kr/brd/viewBrd.do?menuId=280&postSeq=18088&siteCd=KYU l194–219 首行明确该旧系统不再使用，不以其插件、兼容设置或开放端口建议当现行获取要求；未安装旧插件、未申请、未付费。特定五册的原文图、微片PDF及费用状态仍未知，不能据目录按钮认定已开放或免费。另有其他馆藏13IZ的公开卷次接口证据，但未从本册页面取得同一真实参数，故不猜测调用或卷页链接。暂收束此原叶重复探针，改《玄藪》藏本流转背景控制及真正独立早期术式。
