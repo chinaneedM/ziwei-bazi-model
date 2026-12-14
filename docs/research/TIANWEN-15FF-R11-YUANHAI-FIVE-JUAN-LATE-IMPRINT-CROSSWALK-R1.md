@@ -29,3 +29,7 @@ query 15ff-r11-yuanhai-dongli-editorial-control-20261214，request 33ab7520320fc
 ## 5. 全库查询回执与限域准入准备
 
 精确候选HEAD cb6af3936a513aa2766bc8a81ba7d163be095c00；continuity run49314550690/job151740866528 success。query 15ff-r11-yuanhai-late-imprint-crosswalk-20261214，request ce29605c82ee0192c92fe5e2a9a30c1481d961f5，manifest 64519829210144a1fbe481fda4e39245c606b30f，395 files/1995 records，PASS，truncated=false。仅根registry ea2ab50479450c39ce3fc7a00ea91cd713bf4a60 命中文光堂；实际核读 EXT-XINYITANG-ZWDSQS-WENGUANG-FACSIMILE-2017、EXT-XINYITANG-ZWDSQS-WENCHENGTANG-COLLATION、EXT-GOOGLE-BOOKS-PAN-ZWDSQS-GUJUE-BIANZHENG-2017，均为紫微全书非本八字物件；五组精确馆号/书目ID零命中。复核现行Commons两册馆目及CiNii四条；固定诸暨旧版入口不可访，采用现行馆目，不冒称目验原图。五组仅 BIBLIOGRAPHIC_METADATA_ONLY。预检候选，不正式准入；前轮东里校记仍仅搜索摘要、暂缓准入。另见Commons同类页天一阁330000-1705-0005007明崇祯本，未做专题全库查重，不计新增。保留全部历史NEXT和五P0；停止本组外围扩展，优先原叶及独立早期紫微、宋元日干机制。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five bounded Yuanhai five-juan later-imprint holding records, 2000 sources/395 shards upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve catalogue date versus retained 1634 preface, printing versus textual independence, target-folio and glyph uncertainty. Dongli editorial candidate remains pending direct text; no ancient technical witness, lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operations.
