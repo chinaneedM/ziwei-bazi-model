@@ -66,3 +66,42 @@
 | 13MV | `a19177dc3c9035d996b2c3f3b96c4cbf413c6e4c` | `ac5cdb5fd659630bfc7ad60af483d671ad126d50` | 9/0 |
 
 实际按三项+三项拆分构建，精确树校验全部新增专题证据/依赖路径存在；各工作流仅移除4个通用state/ledger触发路径，新增直接证据、CLI与测试触发路径。workflow_dispatch及其后全部执行步骤/权限字符串逐字不变。中间tree 4bb36a40cbbade6466f29e8e0458e2888abc7514，六专项合并tree 39a26e507ed40b653d13cad85d3a0a546d48e112。累计21专项，既有测试覆盖153项成功、另3项条件跳过（仅本体计数，依赖不重复）。这是预计减少21次重复专项run的候选边界，而非已测得节约数；下一正式准入事务验证实际触发差异，不能由纯workflow变更的32项run与上一正式史料278项直接相减。父验收全部成功，复核分支后按非force和expected_sha发布，精确新HEAD须检查六专项自身触发、主CI，并按§3处理回退。未修改权威对象、算法、P0、史料与图谱，不声称历史研究新增。工具调用上限纠偏为受控小批次构建和紧凑结果，不因批量限制放宽门禁。下一步回归独立早期紫微及宋元日干实证，必要时在下一正式史料准入检查优化真实收益。有效工程候选六项，正式验收以新HEAD为准。
+
+
+## 2026-12-14｜正式准入实际扇出收敛与13IU后续门禁
+
+实际正式父 a0828753946abf64ee571371e7813b2d72fec0e9 / tree 43fb58970ff105533e1f91843d2e32487e899bc7，与上一预检tree完全相同，state1.1707.0、1991来源/392分片、Matrix222/222、graph819/581、69 OPEN五P0、core CLOSED。林开准入独立[continuity run49216537651](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49216537651) job151408169469 success，实际SHARDED bootstrap同HEAD，逻辑ledger ec0014d4b607a89f08d6da2f74ad7bfff4c6f17e /5520405 bytes，63风险、26上下文通过，view6748 bytes；实际post-admission query如下：
+
+```json
+{"query_id":"15ff-r11-linkai-mingwenhai-admission-20261214-post-admission","checkpoint_id":"TW-CHECKPOINT-15FF-R11-LINKAI-MINGWENHAI-ADMISSION-20261214","request_blob_sha":"49e273593052f96f8d7c53388e8e15d8069dc91b","registry_manifest_blob_sha":"14edbf5580ecc06c1b29fb32ff2ebea6826ac389","status":"PASS","scope":"ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY","files":393,"records":1991,"matching_files":3,"per_term_matching_files":{"明文海":2,"SK3310":1,"1l9hk4ydpgykq":1,"905284":0,"宋劉太常":1,"宋刘太常":0,"郭萬程":1,"郭万程":0,"郭萬桯":0,"皇祐進士林開":0,"皇佑进士林开":0,"林開":1,"林开":1,"五命秘訣":0,"五命秘诀":1,"福清縣志":0,"福清县志":0,"312001082548":0,"52426":0,"NA05240":0,"1m76wgf15tvz8":0,"624247":0},"hits":[{"path":"docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-SOURCE-SHARD-R1.json","blob_sha":"cfbe1147def38b2bd340d59611c34902b4a6f8c9","terms":["林開"]},{"path":"docs/research/TIANWEN-15FF-R11-TONGXUAN-TANMINGBIAN-SOURCE-SHARD-R1.json","blob_sha":"1dd15396bb5966fadee43df9e57f7a682ad718af","terms":["明文海"]},{"path":"docs/research/TIANWEN-15FF-R11-LINKAI-MINGWENHAI-CANDIDATE-SHARD-R1.json","blob_sha":"69f93e8a348d8c7a5950417eca742ff7882e0b77","terms":["明文海","SK3310","1l9hk4ydpgykq","宋劉太常","郭萬程","林开","五命秘诀"]}],"truncated":false}
+```
+
+**实际扇出对照，不重复计12月9日候选。** 同一repo、push事件、精确HEAD、100条/页分页1–3，按实际workflow path去重：42e3c75cb4ecb0e732433edc62dd868ca9bc34db 278，34cef6e1ff021a2599f441ff0e0e79edc59a2043 257（257 success），当前HEAD初见256后来257，末次检查246 success/11 in_progress/0 failure，主CI49216537688仍运行。当前与上一正式准入的257路径集合完全相等；对12月9日278集合差为以下21条，无新路径：
+
+- `.github/workflows/verify-tianwen-13kq-daily-limit-rounding.yml`
+- `.github/workflows/verify-tianwen-13mx-facsimile-crosswalk.yml`
+- `.github/workflows/verify-tianwen-13ml-g893-original-folio-seam.yml`
+- `.github/workflows/verify-tianwen-13le-naaj-original-p6.yml`
+- `.github/workflows/verify-tianwen-13mu-three-lane-source-crosswalk.yml`
+- `.github/workflows/verify-tianwen-13lc-siku-chronology.yml`
+- `.github/workflows/verify-tianwen-13mp-g893-archive-pixel-replay.yml`
+- `.github/workflows/verify-tianwen-13ln-naaj-p7-native-source.yml`
+- `.github/workflows/verify-tianwen-13lb-cadal-siku-native.yml`
+- `.github/workflows/verify-tianwen-13ms-zhou-original-provenance.yml`
+- `.github/workflows/verify-tianwen-13mq-g893-zhou-d15-second-lane.yml`
+- `.github/workflows/verify-tianwen-13mo-g893-paired-source-comparison.yml`
+- `.github/workflows/verify-tianwen-13lg-naaj-book10-native.yml`
+- `.github/workflows/verify-tianwen-13mn-g893-original-three-day-lane.yml`
+- `.github/workflows/verify-tianwen-13ld-naaj-mingshi-juan35-source-route.yml`
+- `.github/workflows/verify-tianwen-13mt-renderer-digest-closure.yml`
+- `.github/workflows/verify-tianwen-13lq-bsb-firstparty-iiif.yml`
+- `.github/workflows/verify-tianwen-13lf-naaj-2810037-scope.yml`
+- `.github/workflows/verify-tianwen-13mm-goryeosa-d16-received-print-gate.yml`
+- `.github/workflows/verify-tianwen-13mv-dayzero-recurrence.yml`
+- `.github/workflows/verify-tianwen-13mw-naaj-2022-catalog.yml`
+
+实际减少21/278=7.5539568%独立run数；不把路径集合差推成等比例耗时节省，也不把所有剩余专项视为可省略。当前workflow tree1120条目；样本12GY明确含state通用触发及三个中央验证器、内嵌专题断言，不能自动删掉。前一正式HEAD主CI [49210134138](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49210134138) job151387671497实际全量6321项、4 skip、835.879秒，OK；日志13IU 10/10、13IR 4/4。当前13IU独立run49216535556、13IR run49216535753成功。不是当前主CI已通过的证据。
+
+**下一有限试点保持未发布。** 复核12月11日既有13IU候选（不冒称首次发现）workflow6d5eb3aca7f4421588e1da2c780c5372be2f8552及13IU CLI c3e4bda65a8eed08389f01dc3b16ddfb98960031、13IR CLI e688493e02f7ed556d1329d6b2c6d925892c6538；测试b748f282589f4d85b121afca545a372f54a5bf35、a24e782920ce79f49186b4ba9ac95544254a8fa7，实际test_genuine/test_current_active_controls直接检查check(load())的当前数据。13IU读不可变前序 docs/research/TIANWEN-13IT-GK5553-5554-HERITAGE-COPY-CROSSWALK-R1.json（证据记录SHA1971191f8717bf6beaf5d26340e295d160c50df9），13IR读 docs/research/TIANWEN-13IR-P0-ACTIVE-FIELD-CONTROL-RECONCILIATION-R1.json，两者均读当前state/ledger并使用 scripts/_tianwen_historical_action_r1.py。若后续正式试点，保留原job、Python3.12、read权限、bootstrap、CLI、测试、workflow_dispatch和本体路径；另补13IT/13IR证据、13IR脚本和测试、helper、scripts/project-context-r2.py、主CI定义及必要运行配置的触发；只在当前主CI实证14项及必需检查合同核实后考虑缩减4个全局state/ledger触发。不取消P0检查，不碰其余未证等价工作流，双真实案例验证、失败前向恢复。未修改任何workflow。本轮以治理收据和确切未决门禁为新增，不复算或重登记既有《捷览》/林开材料。
+
+**研究查重前置门执行。** 当前research tree 3c1d4e0f5423e4588152b3d72128c16945e9a92d（2860条目），按JIELAN/ANHUI/XINYITANG/SHIXINGJI筛选并核紫微史纲相关段落，15AN、15AO和既有R11馆藏/编辑层控制已覆盖子4051、安徽博物院、2020普查ISBN及现代转录相依性，不新增重复史料。实际尝试国家古籍普查入口 https://gjpc.nlc.cn/xlsworkbench/publish 仍无法访问；科学史所公开导航 https://ihns.cas.cn/njgsz/zcbm/lytsg/zydh/sjkdh/zwdj/202303/t20230322_6705925.html l104–120仅说明字段及公开入口，不提供目标登记项。未得新《捷览》馆号或古叶，不计研究增量，不新增来源。新宋元日干直接术式本轮未取得，保持独立研究主线。未达常规15单元；优先解决验收阻塞而非重复内容，当前不再发布新的权威变更。可靠耗时未知。全部正式统计及排盘CLOSED不变，TRANSMISSION_IMPACT=NONE。
