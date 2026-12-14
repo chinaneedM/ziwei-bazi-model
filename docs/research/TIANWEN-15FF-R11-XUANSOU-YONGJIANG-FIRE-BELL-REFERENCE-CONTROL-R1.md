@@ -20,3 +20,12 @@
 
 ## 邊界
 兩項新的條件差分候選（非原頁、非獨立早期原本），另上一批計數撤銷一項；晚期接受史候選僅存一組。本輪新24詞定向查重及本筆記同樹保存，尚待實際回執、語義審核、原葉及正式准入。既有乙亥字/玄藪物件及五P0、69 OPEN、完整NEXT、CLOSED、1992/393不變。未達5–10參考目標：主要因重複排除、獨立物件原頁受阻；本次不將重查目錄、勘誤、同一公式子步拆計。下一批優先獨立安星原頁和宋元日干運算，不再循環同源電子轉錄。TRANSMISSION_IMPACT=NONE_PENDING_ADMISSION。
+
+
+### 2026-12-14｜定向查重完成回執（不新增實質成果）
+
+候選HEAD c44ab5024b40bb9bf8774458dc72bc69e55d0cdf 3/3 CI success；實讀continuity run49299818524/job151688847641日誌，query 15ff-r11-xuansou-yongjiang-fire-bell-reference-20261214，request 6536e94d27ecdef70fd731f90da664a04da79665（固定blob一致）、manifest a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193，394 files/1992 records，3 matching files、truncated=false、PASS。三分片實讀及命中ID：
+- 14U fcf7a30bedafed3e485be2ab3618207f9f305313：EXT-TIANWEN-14U-NLK-XUANSOU-1131324-CATALOG。
+- 14W ffca6fec24176fb6f53b4e7d1f6d7036c91b133c：EXT-TIANWEN-14W-NLK-XUANSOU-CNTS-00047968254-SCAN、EXT-TIANWEN-14W-NLK-XUANSOU-KOL000000354-ANNOTATED-CATALOG。
+- 15P e6419982b8680ba5474cbbc88f3f4af7185c6b5a：EXT-TIANWEN-15P-AKS-JANGSEOGAK-C9A23-ZIWEI-BUYI（不同館藏補遺的相關文字，不把它與玄藪物件合併）。
+全部既有物件復用，先後勇/勇將/正馬術名0字面命中不證全語義首見；原影仍未核此節。保留先前兩條條件差分為候選，不正式准入。舊query可按本commit、job及既有blob重放；切換下一獨立研究的定向請求，不在主線改動。此回執僅為例行驗收，不新增研究單元。
