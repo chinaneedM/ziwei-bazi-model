@@ -3,6 +3,16 @@ on:
   push:
     branches:
       - agent/fusion-chart-core-r1-20260822
+    paths:
+      - 'docs/research/TIANWEN-13GW-*'
+      - 'docs/research/TIANWEN-13GV-*'
+      - 'docs/research/TIANWEN-13GS-*'
+      - 'docs/research/TIANWEN-13GQ-*'
+      - 'scripts/verify-tianwen-13gw-paired-column-headings.py'
+      - 'tests/test_tianwen_13gw*'
+      - '.github/workflows/verify-tianwen-13gw-paired-headings.yml'
+      - '.github/workflows/ci.yml'
+      - 'pyproject.toml'
   workflow_dispatch:
 permissions:
   contents: read

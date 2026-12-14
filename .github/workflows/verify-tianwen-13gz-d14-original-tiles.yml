@@ -3,6 +3,18 @@ on:
   push:
     branches:
       - agent/fusion-chart-core-r1-20260822
+    paths:
+      - 'docs/research/TIANWEN-13GZ-*'
+      - 'docs/research/TIANWEN-13GQ-*'
+      - 'docs/research/TIANWEN-13GR-*'
+      - 'docs/research/TIANWEN-13GS-*'
+      - 'docs/research/TIANWEN-13GW-*'
+      - 'docs/research/TIANWEN-13GY-*'
+      - 'scripts/verify-tianwen-13gz-native-segmentation.py'
+      - 'tests/test_tianwen_13gz*'
+      - '.github/workflows/verify-tianwen-13gz-d14-original-tiles.yml'
+      - '.github/workflows/ci.yml'
+      - 'pyproject.toml'
   workflow_dispatch:
 permissions:
   contents: read
