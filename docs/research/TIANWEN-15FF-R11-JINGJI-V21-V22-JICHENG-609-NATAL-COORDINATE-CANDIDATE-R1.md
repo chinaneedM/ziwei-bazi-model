@@ -39,3 +39,8 @@ J l5811–5820归阎东叟书、沉芝源髓、壶中子；C l201–202后出明
 ## 回执与续接
 
 五个不同问题的条件复算候选实际形成，旧拱揖五项及词句查询回执不重复计；未完成专题语义排重、新查询、原叶和正式准入。0新正式来源，0独立古代原图，0风险关闭，0运行时变更。保持2003来源/396片、69 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。提交本候选及24词查重请求，后续领取精确CI并核命中原条目；优先独立早期紫微实际安星、宋元独立原页日干术式，不因后出类书扩展而偏离。常规15项未达；本轮部分工具批量扫描受调用上限，未承诺完整历史搜索，无可靠有效耗时。未获得新原叶，不能终验。TRANSMISSION_IMPACT=NONE。
+
+
+## 精确全库字面查询领取（2026-12-14）
+
+HEAD `a522c318aa733b45cbbc999dc1723c4887db539c` / tree `a44996dfe79c1a140a6e2626e4716fc259f60336`；[continuity run49330837805](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49330837805)/job151799223161 success；13/14 Actions success，主CI仍运行。六权威逻辑绑定均相符。query 15ff-r11-jingji-v21-v22-jicheng609-coordinate-20261214，request `8f1c167047209846ab1c73bdb128084eb7da8d01`，manifest `6f244940fa6392dc3479f86c5f200cdc7d2b4962`，397文件/2003记录、PASS、1命中文件、truncated=false。24词仅 DOI 10.16764/b.cnki.ssyjlc.2023.0082 命中 TIANWEN-15I-SONG-BREADTH-SECONDARY-SCHOLARSHIP-SOURCE-SHARD-R1.json（eb40a0d6fc9608b0e0bdd896d18d2f4170e67247）；实际源 EXT-TIANWEN-15I-ZHAOJIANGHONG-2023-XINGPING-ACADEMIC-ABSTRACT，复用，不增加现代学术来源。其他23词零字面命中，不等于完整专题语义查重或独立原本证明。五项条件复算仍候选；未取得原叶，暂收束类书外围，不重算旧结果或准入。无权威变化。
