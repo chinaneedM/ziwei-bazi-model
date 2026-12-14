@@ -9,6 +9,8 @@ on:
       - docs/PROJECT-CURRENT-STATE-R1.json
       - docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json
       - docs/PROJECT-CONTINUITY-PROTOCOL-R1.md
+      - docs/PROJECT-CONTINUITY-PROTOCOL-R1-FULL-20261214.md
+      - tests/test_continuity_entry_r3.py
       - docs/PROJECT-CONTINUITY-PROTOCOL-R2.md
       - docs/PROJECT-RECOVERY-VIEW-R2.json
       - docs/PROJECT-REGISTRY-QUERY-R2.json
@@ -74,6 +76,8 @@ jobs:
           python-version: '3.12'
       - name: Verify or project pinned research ledger before consumers
         run: python scripts/project-context-r2.py bootstrap-ledger --head "$(git rev-parse HEAD)"
+      - name: Verify active protocol and immutable policy archive
+        run: python -m unittest discover -s tests -p 'test_continuity_entry_r3.py' -v
       - name: Install declared project dependencies for runtime-backed research replay
         run: python -m pip install -e .
       - name: Verify historic continuity and open research issue preservation
