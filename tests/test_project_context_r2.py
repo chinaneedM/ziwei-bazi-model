@@ -869,6 +869,11 @@ class ContextR2Tests(unittest.TestCase):
             )
             self.assertEqual(json.loads(recovered), json.loads((ROOT / mod["VIEW"]).read_bytes()))
 
+            # The dirty worktree was intentional for the pinned-read checks above.
+            # Restore those two fixture files before commit() stages the entire tree.
+            git("restore", "--source", after, "--", mod["VIEW"], mod["PATHS"]["ledger"])
+            self.assertEqual(git("status", "--porcelain"), "")
+
             # A policy archive referenced by the pinned compact entry must be
             # read at first appearance, tracked on change, and fail closed if absent.
             archive = mod["R1_ARCHIVE"]
