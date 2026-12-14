@@ -10,3 +10,6 @@
 2. 官方名录01926 https://guji.library.hb.cn/gywm/gjzggjml/202401/P020240123406888489282.pdf#page=182 ，此次成功实际目验零基181（印页181）目录图，l4253–4260：黑龙江省图书馆明初刻刘应李编、前十集145卷、壬集17卷全。现代官方名录图并非古本目标原叶；仅定位物件。与08608壬12卷系统不能默认同内容。
 3. CADAL02058373壬七 https://www.shidianguji.com/zh/book/CADAL02058373/chapter/1l5jezg9tssga ，本轮直接读l145–210。三篇传文分别涉及同生辰推验差异、性命/气命与科举制度反问、五行/甲子解释。标题字面熊竹谷、熊退割、翁言濱及余圓被皆保留受读污染，不据以裁原字。HY7187壬七此次复开文本由521行变成136行，未稳定返回同段，暂不单独准入，保留上一轮对读候选。三篇只计一个电子章节来源，不能充三独立古本。没有实际日干取用或紫微安星规则。
 2010论文下载本次失败，仍留前案候选，不准入；普林斯顿验证边界及07933目标叶未变，不重复探针。无新原叶、独立古本投票、预测验证或直接传承。TRANSMISSION_IMPACT=NONE。下一步优先陆深新书影的全库查重与宋元独立日干、早期斗数实际术式。
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three bounded Hanmo Taiding and Ren-seven controls (two metadata, one received text); 1983 sources/390 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve copy identity, textual variants and social reception; no ancient original glyph, independent ancient mechanical witness, direct lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem evidence, and scoped Lu Shen image followup.
