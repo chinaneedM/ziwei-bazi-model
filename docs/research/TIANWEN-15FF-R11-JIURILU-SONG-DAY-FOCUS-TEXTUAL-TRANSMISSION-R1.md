@@ -71,3 +71,12 @@ HEAD `bf2d1805feac4ec85d82b36bf847d715cd04fd26` / tree `f9b9845e0661ca28e023e155
 另實際核[Commons類別](https://commons.wikimedia.org/wiki/Category:稗編)所列CADAL06063598 170頁、957×1359、4.95MB；物件頁直接重開失敗，故上一節公布SHA-1在本輪未能獨立複驗，不能把它記為本輪已核hash。芬蘭國家圖書館Finna [nelli06_oa.3790000000408811](https://kansalliskirjasto.finna.fi/Record/nelli06_oa.3790000000408811) l19–40列同卷名、中文電子書及全文入口；不證明獨立古本，也不另登此目錄。CTP物件目錄find失敗。未取得原圖，停止同物件重複探針。
 
 本輪一項實質勘誤候選（四承載對校合計一次），零原葉、零正式來源、零新術式。固定主線14/14成功；完整邏輯台帳再讀嘗試遇單次工具調用上限，尚未完成，禁止正式准入。全部69 OPEN、五P0、完整NEXT、六權威及核心CLOSED不變。後續轉獨立早期紫微安星和宋元可定年日干實際操作，不把就日錄外圍持續擴大。
+
+
+## 2026-12-14｜候選驗收分流與精確查重請求（仍待回執）
+
+固定主HEAD 99ffef87a6084694cffdead339f2111268976e50、tree 0c10639aea177219c0ec3c73a55f97b03f93671b，14/14 push CI成功。候選前HEAD 74a9bf9e4f618b2c3f03d33d0e8d216b817fc136，clean-training-system run49278087776成功，僅工程檢查，非史料准入。此前四電子錄文此次實際再開並定位《古今說海》卷108 L118、《說郛》卷34上 L134、《稗編》卷62 L137、《古今圖書集成》藝術典629 L270；核對二/三元、江西/山西、紀/記及祈禱議論段有無均與前向勘誤表相符，復驗不另計新研究。無新原圖。
+
+按R1專題前置門定點檢索當前主線research tree（JIURILU、BAIBIAN、BAI-BIAN、SHUOHAI、SHUOFU、DAY-FOCUS、XISHANG），實讀原正式《就日錄》專題及分片，復用三個已准入ID：EXT-TIANWEN-15FF-R11-JIURILU-GUJINSHUOHAI-J108、EXT-TIANWEN-15FF-R11-JIURILU-SHUOFU-J34A、EXT-TIANWEN-15FF-R11-JIURILU-XISHANGFUTAN-J2。另命中並讀《TIANWEN-15FF-R11-WULAI-SONGLIAN-DEPENDENCY-AND-BAIBIAN-V62-R1.md》，已覆蓋同卷吳萊、王應麟、宋濂等範圍，不能把卷62作新書系；其記錄的段落與此處L137及L270比較須按篇章作用域分開。根已登EXT-BAIBIAN-V54-DIZHONG-YANDU-DAYNIGHT亦非本卷. 仍待全庫回執及所有匹配來源逐一消歧。
+
+本提交只在候選分支原子保存24詞精確查重請求 15ff-r11-jiurilu-baibian-reception-20261214 與該分支專用既有continuity觸發範圍，不動主線請求、不改六權威、不帶草稿觸發進正式主線。未取得精確HEAD回執前禁止宣稱全庫完成、正式准入或增加來源。此項是候選驗收準備，不冒充新增實質學術成果。後續按實際命中及物件身份處理；不再擴大就日錄旁支。
