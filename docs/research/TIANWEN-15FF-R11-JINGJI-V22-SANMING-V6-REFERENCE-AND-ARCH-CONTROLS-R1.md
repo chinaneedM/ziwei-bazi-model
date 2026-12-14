@@ -81,3 +81,8 @@ JW22 l5864、JQ22 l16、JN22 l82–88的“六丙生人遇卯并巳遁起拱得�
 ### 10.8 回执
 
 五个不同命格/拱印条件范围候选实际演算完成，尚未完整专题语义查重及原叶校读；0新正式来源、0独立古代原图、0历史裁决、0新增关闭风险。各算式只用于识别年/日/时作用域，不计预测验证。保存本附节和新全库字面请求；该请求须领取精确HEAD结果、实际核读命中条目及进一步查重，不能把字面零命中当新增证明。仍2003来源/396片、69未决五P0、Matrix222/222、graph819/581，core CLOSED。新查询未完成、基线主CI未完成，不宣称通过全部验收。未达常规15项，原叶获取受阻且本次保留限域候选；无可靠有效耗时。下一波独立早期紫微安星与宋元日干实际术式，复用已有精纪、三命章节，避免在单一电子版本重复机械比较。TRANSMISSION_IMPACT=NONE。
+
+
+## 11. 卷22查重领取与已登记物件复用（2026-12-14）
+
+精确HEAD `161f356c5971b2daf5308f2356cf81ab89f84841` / tree `0e5ba45297effbe103a4b480c72558e09bb5eea1`，[continuity run49329060594](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49329060594)/job151792863079 success。14项Actions 13 success，主CI查询时仍运行。六逻辑权威binding均匹配。query 15ff-r11-jingji-v22-reference-arch-seal-20261214、request `f2af3327206baea717fcbd5ce8a3c220a986808b`、manifest `6f244940fa6392dc3479f86c5f200cdc7d2b4962`，397文件/2003条、PASS、2命中文件、未截断。24词中209417、114453命中 TIANWEN-15CG-WUXING-JINGJI-18-FOOD-SPIRIT-REFERENCE-STEM-SOURCE-SHARD-R1（6d746a750ee5a4100a0f2d3ce13905ef3be0bf3f），实际两源 EXT-TIANWEN-15CG-NLC2621-WUXING-JINGJI-V18-IMAGE、EXT-TIANWEN-15CG-NLC06857-WUXING-JINGJI-V18-IMAGE 是同两PDF的卷18证据，不能重复计物件，卷22目标叶仍未取得；sndmp.com命中已核南阳堂镜像。其余21词零字面命中，仅表明字面检索，不等于全部语义查重。两件抄本继续复用，五项条件复算仍为候选。后出集成卷609另见本轮候选报告；不重复计五项，不改变权威或算法。
