@@ -8,6 +8,53 @@ ROOT = Path(__file__).resolve().parents[1]
 mod = runpy.run_path(str(ROOT / "scripts/project-context-r2.py"))
 
 class ContextR2Tests(unittest.TestCase):
+    def test_focus_history_pinned_bounded_and_lossless(self):
+        import hashlib
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                return subprocess.check_output(["git", "-C", temp,
+                    "-c", "user.name=Context Test", "-c", "user.email=context-test@example.invalid",
+                    *args]).decode().strip()
+            git("init", "-q")
+            path = root / mod["PATHS"]["state"]
+            path.parent.mkdir(parents=True)
+            values = ["old marker", "漢字😀" * 900, "old marker again", "latest"]
+            raw = json.dumps({"historical_audit": {"current_focus": values}},
+                             ensure_ascii=False).encode()
+            path.write_bytes(raw)
+            git("add", ".")
+            git("commit", "--no-gpg-sign", "-qm", "pinned")
+            head = git("rev-parse", "HEAD")
+            path.write_text("changed worktree", encoding="utf-8")
+            read = mod["focus_history"]
+            first = read(root, head, term="old marker", limit=1)
+            self.assertEqual(first["state_blob_sha"], mod["blob_sha"](raw))
+            self.assertEqual(first["focus_count"], 4)
+            self.assertEqual(first["matching_entries"], 2)
+            self.assertEqual(first["hits"][0]["index"], 0)
+            self.assertEqual(first["next_start"], 2)
+            second = read(root, head, term="old marker", start=first["next_start"])
+            self.assertEqual([x["index"] for x in second["hits"]], [2])
+            self.assertIsNone(second["next_start"])
+            self.assertEqual(read(root, head, term="absent")["matching_entries"], 0)
+            self.assertTrue(read(root, head, start=1, limit=1)["hits"][0]["preview_truncated"])
+            offset, parts = 0, []
+            while offset is not None:
+                page = read(root, head, entry=1, offset=offset)
+                parts.append(page["text"])
+                self.assertEqual(page["entry_sha256"], hashlib.sha256(values[1].encode()).hexdigest())
+                offset = page["next_offset"]
+            self.assertEqual("".join(parts), values[1])
+            self.assertEqual(path.read_text(encoding="utf-8"), "changed worktree")
+            for kwargs in ({"limit": 11}, {"entry": 4}, {"entry": 1, "term": "x"},
+                           {"entry": 0, "offset": 9999}, {"offset": 1}, {"term": ""},
+                           {"start": -1}):
+                with self.subTest(kwargs=kwargs), self.assertRaises(ValueError):
+                    read(root, head, **kwargs)
+
     def test_bounded_admission_cli_uses_validated_config_case_names(self):
         from unittest.mock import patch
         import io

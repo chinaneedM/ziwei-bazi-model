@@ -396,6 +396,60 @@ def recover_commit(root, commit, *, ledger_shadow_parts=None):
     need(view["bindings"] == blobs, "canonical bytes differ from Git tree or verified logical ledger")
     return view
 
+def focus_history(root, commit, *, term=None, start=0, limit=10, entry=None, offset=0):
+    """Bounded access to the unchanged authoritative historical focus array.
+    Not a replacement for startup, full NEXT, or continuity gates.
+    Index and offset count Unicode code points; literal search is case-sensitive.
+    """
+    need(type(start) is int and start >= 0, "invalid focus start")
+    need(type(limit) is int and 1 <= limit <= 10, "invalid focus limit")
+    need(term is None or isinstance(term, str) and 1 <= len(term) <= 200,
+         "invalid literal focus term")
+    need(type(offset) is int and offset >= 0, "invalid focus offset")
+    need(entry is not None or offset == 0, "offset requires entry")
+    need(entry is None or (type(entry) is int and entry >= 0 and term is None
+                           and start == 0), "invalid focus entry selection")
+    tree = commit_tree(root, commit)
+    path = PATHS["state"]
+    blobs = tree_blobs(root, tree, (path,))
+    raw = read_git_blob(root, blobs, path)
+    sha = snapshot_sha(blobs, path)
+    need(blob_sha(raw) == sha, "focus state bytes differ from Git tree")
+    values = json.loads(raw)["historical_audit"]["current_focus"]
+    need(isinstance(values, list) and values and all(isinstance(v, str) for v in values),
+         "invalid canonical focus array")
+    history = json.dumps(values, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    result = {"status": "PASS", "scope": "PINNED_FOCUS_HISTORY_ONLY",
+              "commit": commit, "tree": tree, "state_blob_sha": sha,
+              "state_bytes": len(raw), "focus_count": len(values),
+              "focus_compact_bytes": len(history),
+              "focus_sha256": hashlib.sha256(history).hexdigest()}
+    if entry is not None:
+        need(entry < len(values), "focus entry out of range")
+        value = values[entry]
+        need(offset <= len(value), "focus offset out of range")
+        end = min(offset + 800, len(value))
+        result.update({"entry": entry, "offset": offset, "end": end,
+                       "length": len(value), "text": value[offset:end],
+                       "next_offset": end if end < len(value) else None,
+                       "entry_sha256": hashlib.sha256(value.encode("utf-8")).hexdigest()})
+    else:
+        need(start <= len(values), "focus start out of range")
+        matches = [i for i, value in enumerate(values)
+                   if term is None or term in value]
+        pending = [i for i in matches if i >= start]
+        page = pending[:limit]
+        result.update({"term": term, "start": start, "matching_entries": len(matches),
+                       "hits": [{"index": i, "length": len(values[i]),
+                                 "preview": values[i][:160],
+                                 "preview_truncated": len(values[i]) > 160}
+                                for i in page],
+                       "next_start": pending[limit] if len(pending) > limit else None})
+    need(len(json.dumps(result, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+         <= MAX_STARTUP_BYTES - 1, "focus output exceeds budget")
+    return result
+
+
 def startup_plan(root, commit, previous=None, retained_paths=()):
     retained = set(retained_paths)
     need(previous is not None or not retained, "retained paths require a previous commit")
@@ -545,6 +599,13 @@ def main():
     startup.add_argument("--previous-head", help="full commit SHA already read in this conversation")
     startup.add_argument("--retained-path", action="append", default=[],
                          help="repeat for previous paths whose required content is still available")
+    focus = sub.add_parser("focus-history", help="read bounded historical focus at a pinned commit")
+    focus.add_argument("--head", required=True)
+    focus.add_argument("--term")
+    focus.add_argument("--start", type=int, default=0)
+    focus.add_argument("--limit", type=int, default=10)
+    focus.add_argument("--entry", type=int)
+    focus.add_argument("--offset", type=int, default=0)
     sub.add_parser("request")
     scan = sub.add_parser("search")
     scan.add_argument("terms", nargs="+")
@@ -569,6 +630,9 @@ def main():
             need(len(raw) <= MAX_STARTUP_BYTES, "startup plan exceeds budget; use paged canonical recovery")
             sys.stdout.buffer.write(raw)
             return 0
+        elif args.action == "focus-history":
+            result = focus_history(args.root, args.head, term=args.term, start=args.start,
+                                   limit=args.limit, entry=args.entry, offset=args.offset)
         elif args.action == "request":
             result = run_request(args.root)
         else:
