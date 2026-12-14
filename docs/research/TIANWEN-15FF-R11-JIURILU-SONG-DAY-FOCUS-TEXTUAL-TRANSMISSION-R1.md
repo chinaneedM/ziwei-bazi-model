@@ -80,3 +80,14 @@ HEAD `bf2d1805feac4ec85d82b36bf847d715cd04fd26` / tree `f9b9845e0661ca28e023e155
 按R1專題前置門定點檢索當前主線research tree（JIURILU、BAIBIAN、BAI-BIAN、SHUOHAI、SHUOFU、DAY-FOCUS、XISHANG），實讀原正式《就日錄》專題及分片，復用三個已准入ID：EXT-TIANWEN-15FF-R11-JIURILU-GUJINSHUOHAI-J108、EXT-TIANWEN-15FF-R11-JIURILU-SHUOFU-J34A、EXT-TIANWEN-15FF-R11-JIURILU-XISHANGFUTAN-J2。另命中並讀《TIANWEN-15FF-R11-WULAI-SONGLIAN-DEPENDENCY-AND-BAIBIAN-V62-R1.md》，已覆蓋同卷吳萊、王應麟、宋濂等範圍，不能把卷62作新書系；其記錄的段落與此處L137及L270比較須按篇章作用域分開。根已登EXT-BAIBIAN-V54-DIZHONG-YANDU-DAYNIGHT亦非本卷. 仍待全庫回執及所有匹配來源逐一消歧。
 
 本提交只在候選分支原子保存24詞精確查重請求 15ff-r11-jiurilu-baibian-reception-20261214 與該分支專用既有continuity觸發範圍，不動主線請求、不改六權威、不帶草稿觸發進正式主線。未取得精確HEAD回執前禁止宣稱全庫完成、正式准入或增加來源。此項是候選驗收準備，不冒充新增實質學術成果。後續按實際命中及物件身份處理；不再擴大就日錄旁支。
+
+## 2026-12-14｜第一輪全庫回執與截斷糾偏（未准入）
+
+固定主HEAD 99ffef87a6084694cffdead339f2111268976e50、tree 0c10639aea177219c0ec3c73a55f97b03f93671b，14/14 push CI成功；候選前HEAD 5d30ba6cc46eeb55cda65fe83a4e796be2690d22。實際continuity run49281697270/job151625902364成功，直接解析日誌：query 15ff-r11-jiurilu-baibian-reception-20261214、request 6151cbf9025d6090cce64fcc75c93a9fb12ddb87、manifest a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193、checkpoint TW-CHECKPOINT-15FF-R11-CHUOGENG-V20-NAYIN-HUAQI-ADMISSION-20261214；PASS/ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，394文件/1992記錄，25匹配文件、返回20、truncated=true。不可把通過視為排重完成。五行精記/紀/纪分別命中2/17/7文件（交疊），造成廣詞噪聲；本輪去掉三廣詞並補卷062、識典章ID、Finna物件ID，保留其餘21詞，24詞總數，limit20。原回執可重放，新請求只在候選分支替換，未改主線。
+
+本輪實讀四個匹配來源文件、按具體來源ID消歧：
+- 根 EXT-BAIBIAN-V54-DIZHONG-YANDU-DAYNIGHT 是卷54晝夜刻數，不是卷62論命術。
+- 原《就日錄》分片三已准入ID均復用，不再登《古今說海》108、《說郛》34上及《席上腐談》下。
+- EXT-TIANWEN-15FF-R11-LIUYUCHEN-XUZHONGYUAN-JICHENG-RECEIVED 已使用同一《古今圖書集成》藝術典629卷不同鏡像，範圍是劉虞臣贈徐仲遠序異署；與本篇相鄰，不能按新網址或同卷計獨立物件，若最終准入應在既有載體上追加篇章範圍證據。
+- SONG-FOUR-PILLAR-SOURCE-SHARD 的 CBM1218-371030、NLC511-027032013020324-14397、日本211・182枝0024 均是既有《古今說海》物件，須復用原頁及範圍，不另計。
+原回執中目標物件06063598、論命術、山西廖君、江西廖君、臨安中御街皆零字面命中，未證語義零重複。先取得縮窄後不截斷回執，再核剩餘匹配及同一載體身份。其他未回顯廣詞匹配未逐一審定，不得說已審全25文件。本輪是查重與候選驗收準備，零新增實質研究、零正式來源，原影仍缺，六權威、全部NEXT、五P0與核心CLOSED不變。
