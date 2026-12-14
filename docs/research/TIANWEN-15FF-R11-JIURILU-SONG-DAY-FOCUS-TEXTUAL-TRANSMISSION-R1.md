@@ -33,3 +33,14 @@ HEAD `bf2d1805feac4ec85d82b36bf847d715cd04fd26` / tree `f9b9845e0661ca28e023e155
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: three scoped Jiurilu received-text records (Gujin Shuohai j108, Shuofu j34a and Xishang Futan j2 citation); 1653 sources/321 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no ancient glyph, independent Song witness increment, day-stem rule, definitive authorship/date, direct lineage or predictive validity.
+
+
+## 2026-12-14 恢复正常研究｜《稗編》卷62轉錄範圍及異文候選
+
+固定基線 99ffef87a6084694cffdead339f2111268976e50 / tree 0c10639aea177219c0ec3c73a55f97b03f93671b。本次只是既有《就日錄》專題的待核轉載見證，不另立作者、術式或宋代獨立見證，不計新增正式來源。R1專題門：實際tree以jiurilu/quyishuo/shuohai及semantic-dedup篩選五路徑，讀本文件完整既有段落與已准入三條分片（古今說海108、說郛34上、席上腐談下）；根registry有《稗編》卷54晝夜刻數，不等於本卷62。初查state及checkpoint、根/manifest的繁簡詞存在性不是393分片全庫查重。先發現《稗編》後回查本專題，證實主要日取用材料已做，拒絕把轉載當新發現；前置門應在外查前執行，本次順序需糾正。工具層一次不當回顯manifest全部欄名，超出預期限幅，非平台容量觀測，後續只返回計數/白名單。
+
+- [唐順之《稗編》四庫本卷62](https://zh.wikisource.org/wiki/稗編_(四庫全書本)/卷062)，網頁l136–138，題「論命術 説海」，與既有《就日錄》命術段明顯重合；受讀作「三元九氣」「專取於日」「山西廖君」「五行精記」。緊接臨安中御街術士之敘事，須核摘錄範圍和來源，不能以相鄰段落直接證同一作者。與[《古今圖書集成》藝術典629](https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第629卷)所題《說海·論命術》對讀，後者受讀「三元九氣」「江西」「五行精紀」，不據近似文字推定直接抄襲路徑。山西/江西、紀/記屬傳文異文候選，待原圖，不以電子轉錄裁字。此一對照僅可能增加明清接受/選編證據，非宋代新術式。
+- 再讀既有SSID-11387346零基p26（印頁一二），實際screenshot成功，圖上「三元九氣」「專取於日」「江西」「五行精紀」可辨；文本提取二元的差異不能覆蓋影像。本頁已在12-04目驗，**不計新原頁**。1909年代仍以外部目錄為限。明刊候選NLC892-GBZX0301015676-297225 p30本次screenshot仍不可用；可讀提取文字不算目驗，不改古原字待核。此前三來源ID全部復用。
+- [Commons CADAL06063598《稗編》卷62–63物件入口](https://commons.wikimedia.org/wiki/Category:稗編) 類別列170頁，CTP library res6089 書系指浙江大學圖書館四庫影印、CADAL掃描；未核目標葉，不等同明原刻。識典SK1989章1l9o0xtgyfj27本次只見篇首，不能用以確認目標文字。尚需核CADAL物件頁與目標原圖，明清選編來源、同本/異本關係及全部registry查重（可含稗編/稗编、06063598、SK1989、1l9o0xtgyfj27、論命術/论命术、說海/説海/说海、專取於日/专取于日、山西廖君/江西廖君、五行精記/五行精紀、臨安中御街/临安中御街、就日錄/就日録/就日录）。未清重疊前不送正式准入。
+
+結論：以既有《就日錄》為文本主體，本次保留一組轉載異文候選，零正式新增、零新原頁、零新術式。日取用仍不能等同日干或完整子平法；獨立早期紫微安星及宋元日干操作主線優先，暫不擴大此旁證。完整NEXT、69 OPEN五P0、1992/393、Matrix222/222、graph819/581、CLOSED不變。主HEAD 13/14 Actions成功、clean-training-system未完，僅獨立可恢復候選，不改權威或主分支。
