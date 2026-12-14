@@ -1041,6 +1041,8 @@ class ContextR2Tests(unittest.TestCase):
             "ledger_fields": ["checkpoint_log", "reviewed_state_version",
                               "source_focus_count", "record_statuses("],
             "verifier_entrypoint": ["verify-research-omission-risk-ledger-r1.py"],
+            "focus_history_consumers": ["current_focus", "source_focus_count",
+                                        "latest_research_focus_prefix"],
         }
         report = {"head": head, "scope": "ALL_TRACKED_TEXT_STATIC_LITERAL_REFERENCES"}
         for key, terms in groups.items():
@@ -1058,6 +1060,27 @@ class ContextR2Tests(unittest.TestCase):
         self.assertIn("scripts/project-context-r2.py", direct)
         self.assertIn("scripts/verify-research-omission-risk-ledger-r1.py", direct)
         self.assertIn(".github/workflows/verify-research-omission-continuity.yml", direct)
+        focus_paths = report["focus_history_consumers"]["other_paths"]
+        self.assertIn("scripts/project-context-r2.py", focus_paths)
+        self.assertIn("scripts/verify-project-continuity-state-r1.py", focus_paths)
+        self.assertIn("scripts/verify-research-omission-risk-ledger-r1.py", focus_paths)
+        state_path = "docs/PROJECT-CURRENT-STATE-R1.json"
+        raw = subprocess.run(["git", "show", head + ":" + state_path], cwd=ROOT,
+                             capture_output=True, check=True).stdout
+        state = json.loads(raw)
+        focus = state["historical_audit"]["current_focus"]
+        self.assertIsInstance(focus, list)
+        self.assertTrue(focus)
+        self.assertTrue(all(isinstance(entry, str) for entry in focus))
+        report["focus_history_baseline"] = {
+            "state_bytes": len(raw),
+            "state_codepoints": len(raw.decode("utf-8")),
+            "entries": len(focus),
+            "compact_focus_codepoints": len(json.dumps(focus, ensure_ascii=False, separators=(",", ":"))),
+            "latest_focus_codepoints": len(focus[-1]),
+            "next_codepoints": len(state["research_execution_strategy"]["next_deliverable"]),
+            "scope": "STATIC_INVENTORY_ONLY_DYNAMIC_READERS_AND_WRITERS_REQUIRE_REVIEW",
+        }
         print("TIANWEN_LEDGER_DEPENDENCY_INVENTORY " +
               json.dumps(report, ensure_ascii=False, separators=(",", ":")), flush=True)
 
