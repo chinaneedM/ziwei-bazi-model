@@ -40,6 +40,13 @@ Every new work session must perform these steps in order:
 
 If live GitHub state and any chat summary disagree, **live GitHub wins**.
 
+## 专题语义查重前置门（2026-12-14 纠错补充）
+
+本门与现有 R2 有界恢复、注册表字面查询互补；不改正式准入或核心门禁。每次选择新史料或复算题目，**先**按当前 HEAD 的实际 docs/research tree 文件名（书名/别名的繁简、拼音缩写、卷回数、人物名、核心术语）筛选历史专题；同时查适用史纲/覆盖台账与已知 source ID。必须打开最可能命中的完整相关段落、既有来源分片和正式准入回执，不能只看根 registry、史纲开头、少数关键词或近期候选。发现已做过的工作，复用原定位、异文、结论及未决边界；只计新原页、新对象、新有辨别力模型或新反证，复算同一输入不计新增。只有实际前置查询和语义消歧后才可称新增；未查清则明确“可能重复候选”，不得送正式准入或宣称新发现。
+
+前置执行留痕写入当轮既有研究批次文档：实际 tree/HEAD、筛选词、核读命中路径与既有证据、保留/重叠/新增范围。后续 CI 全库字面 query 仍必需（含可检索别名、物件、具体章ID），不得将零命中解释为所有历史报告均无相关研究。发现重复须前向勘误保留旧文、撤销待准入条目并关联原记录，不能改权威统计或删除正式旧来源。示例：[2026-12-14 两项重复研究纠错](research/TIANWEN-15FF-R11-SEMANTIC-DEDUP-ERRATUM-AND-LINKAI-SOURCE-CONTROL-R1.md)。
+
+
 ## Tianwen transmission-genealogy continuity rule
 
 The project umbrella identity is `天问 / TIANWEN`. Every new historical-research session must preserve the separate layers defined by `docs/TIANWEN-SYSTEM-CHARTER-R1.md`:

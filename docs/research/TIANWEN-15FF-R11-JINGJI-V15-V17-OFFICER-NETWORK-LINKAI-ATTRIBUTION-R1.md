@@ -1,5 +1,7 @@
 # 15FF-R11｜《五行精纪》卷15、17官印网络与林开归属：日主化前史的限域复算（2026-12-14，候选）
 
+> **2026-12-14 前向勘误：** §6两组官印9/9及月时4/4、胎元重放在12月2日[既有专项](TIANWEN-15FF-R11-WUXING-JINGJI-NIAN-RI-ZHUBEN-MECHANICAL-CONTROL-R1.md#2026-12-02卷17四干迭相官印与明代日干格局并存两例有向关系复算)已完成，不计新增；旧专项保留章氏乙亥/丁亥异文及独立《能改斋》证言，本批固定乙亥仅为一个工作读法，不能覆盖旧异文。§2–5、7须分别核语义及物件是否已有；[纠错记录](TIANWEN-15FF-R11-SEMANTIC-DEDUP-ERRATUM-AND-LINKAI-SOURCE-CONTROL-R1.md)。
+
 ## 1. 精确恢复及前批查询
 
 父 02df8c1ae488498dcb9e406b1c639835a9342a43 / fa5f6d1b4881f481d50d7d08fac7be3c4b1fe76d。同会话复用未变权威及治理；state 1.1706.0，1990来源/391分片、Matrix222/222、graph819/581、69 OPEN五P0、core CLOSED。精确连续性[49211730770](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49211730770) job151392753407 success，实际SHARDED bootstrap同一HEAD，逻辑ledger f7361b53573ca1dc707c63bb7b27a2a7a9dd6a29 /5503389 bytes；63风险及26上下文测试，R2 6862字节；17/18 Actions成功，clean-training-system仍运行。五P0不变。本轮实际回收前批查询：

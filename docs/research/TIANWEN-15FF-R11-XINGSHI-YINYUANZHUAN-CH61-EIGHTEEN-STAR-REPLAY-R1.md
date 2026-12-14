@@ -1,5 +1,7 @@
 # 15FF-R11｜《醒世姻缘传》第61回与《续道藏》十八飞星的可检验关系（2026-12-14，候选）
 
+> **2026-12-14 前向勘误／重复研究，禁止准入本批分片：** 12月2日已完成并正式登记同一两则文学命例、1933亚东本目标印页及相关五条来源，参见[既有正式专题](TIANWEN-15FF-R11-XINGSHI-YINYUAN-J61-EIGHTEEN-STAR-REPLAY-R1.md)和[本轮实际查重与勘误](TIANWEN-15FF-R11-SEMANTIC-DEDUP-ERRATUM-AND-LINKAI-SOURCE-CONTROL-R1.md)。原文保留供审计，不再作为新增六组成果或五条准入候选；仅66种交换和144组几何穷举是有限诊断增量，亦不增加来源票。原前批未查全历史专题且未恢复1933印页坐标，属于执行错误。
+
 ## 1. 基线及前批精确查重
 父 7bbd8a610d063f4d8267828fb0658d8455fa2d19 / tree d25d1dc91613ede380af84c119f9b44789eb72f0。同会话复用未变治理及六权威；state1.1706.0，1990来源/391分片、Matrix222/222、graph819/581、69 OPEN五P0、core CLOSED。精确HEAD [continuity run49212635331](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49212635331) / job151395688993 success，实际日志SHARDED bootstrap同一HEAD、逻辑ledger f7361b53573ca1dc707c63bb7b27a2a7a9dd6a29/5503389 bytes，63风险及26 R2测试成功，view6862 bytes，17/18 Actions成功、主CI仍运行。五P0保持。前批官印专题实际查询：
 ```json
