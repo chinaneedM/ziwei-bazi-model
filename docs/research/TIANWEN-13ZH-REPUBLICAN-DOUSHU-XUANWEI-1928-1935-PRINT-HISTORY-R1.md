@@ -39,3 +39,8 @@
 此為1937年3月出版的當時書店目錄，證明此時有題為《紫微斗數宣微》的鉛印二冊書目及標價；不證明已成交、確切刊年、1928初版、1935哪一集/印次、古代安星規則、作者原件或新派師承。相較13ZH中後出出版社敘述、15DI高校藏書目，該同期書業目錄是不同證據類型；仍須確認不是既登物件/同一書目再刊。初查主state與根registry的26608/稽古堂等未見字面命中，不能宣稱全庫首見；本次24詞精確查重同候選樹提交，保留所有既有版次疑點及完整NEXT。沒有下載原PDF字節或hash，沒有取得《宣微》書本原頁。不增加獨立古本、算法、圖譜邊、正式來源或風險裁決。
 
 僅計一組同期出版流通候選，兩組舊目重驗不計數。主線1992來源393分片、69 OPEN五P0、Matrix222/222、graph819/581、CLOSED不變。未達目標，下一波停止書商外圍擴展，回歸原葉與宋元日干操作。
+
+
+### 2026-12-14｜稽古堂候選定向查重回執
+
+精確候選HEAD 61cd52d2d1a81ea4a818815102b6faef05d502e7，continuity run49306126487/job151710943802，實讀日誌及固定request blob 35b13d049ed87dcae14ea2264b1bdc950a4f4329一致，manifest a124b7b2ccb0b84a36ddf9ff16ed546d4f96a193。PASS、394 files/1992 records、4 matching files、truncated=false。全部命中分片及根記錄實際核讀：根EXT-DOUSHUXUANWEI-1935、EXT-XINYI-LEAP-RESEARCH-2013；13ZS EXT-TIANWEN-13ZS-XINYITANG2015-WANG-1948-GUANCE；15DH EXT-TIANWEN-15DH-SHOWWE-131717-GUANCELU-2021；15DX EXT-TIANWEN-15DX-NLC52526-SANYOUTANG-1937。復用既登作者、現代出版及三友堂條目；稽古堂/26608物件各詞無命中，非全語義零重複，仍需正式准入及影像識讀審查。兩clean-training取數時未完。舊請求、回執依commit固定，可重放；此為查重驗收，不另計實質成果。
