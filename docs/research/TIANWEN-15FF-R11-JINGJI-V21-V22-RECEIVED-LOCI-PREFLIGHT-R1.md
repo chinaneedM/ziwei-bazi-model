@@ -55,3 +55,7 @@ S l377在删节歌诀后紧接注称内夹戌、子、寅为官禄财。J l5759�
 本轮实际再次打开 [2621卷22](https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvyvv9vetk8) l63–124、[06857卷22](https://www.shidianguji.com/zh/book/NGJ892411999013122114408/chapter/1lmyjag2jo9bm) l14–38及[集成609](https://www.shidianguji.com/book/GJTS17/chapter/1lpxdj5hu094j) l12–33、187–210；后者明确是通会引文，l188同旬为增强条件、l195五位纳音例、l206明确日时歌诀、l210清贵入堂删节。前二者确认拱印、龙虎、云雨及电子受读疑字；不得称古籍原字核定。清贵入堂另一内夹解释继续保留。三条仅 RECEIVED_TEXT_VERIFIED、physical_glyph_authority=false。源分片仍未进入manifest。
 
 本次决定三条不同目标段落送既有只读受限准入预检；仅增加配置case、将现有工作流 current-preflight 的case及artifact名指向该case，不增加权限、不创建写入工作流、不改历史case或核心脚本。不更新六权威，待预检生成可独立检查的候选差量及精确回执后才另行原子发布。预检目标2006来源/397分片、state1.1712.0、manifest1.377.0，均非当前正式状态。此次为既有成果验收事务而非三项新研究，新增古代原页、独立术式发现均0，低于实质工作目标；先完成积压准入闭环，再恢复独立早期安星及宋元日干实证。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three bounded received-text loci in Jingji volume 22 (2621 and 06857) and Jicheng volume 609 Sanming reception; 2006 sources/397 shards upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Reuse registered physical objects; preserve year/day/hour reference, same-xun scope, fetal-origin and virtual-arch uncertainties; no new original glyph, independent ancient witness, lineage, prediction or runtime change. Resume independent early Ziwei placement and Song-Yuan day-stem operations.
