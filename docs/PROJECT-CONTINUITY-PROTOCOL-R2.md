@@ -45,6 +45,8 @@
 
 **2026-12-14｜专项A取数硬限幅试点**：Chat连接器先在工具层解析精确HEAD的响应，显式选择字段，再以 `JSON.stringify` 序列化并按 Unicode 码点核对常规3000字符预算，超限拒绝输出并分字段/分页，不自动截断；禁止直接 `text(response)`、`text(state)` 或输出整个commit diff/历史数组。完整NEXT、全部P0和必要证据单独保留并核对，不以预览替代权威值。实际例：`function bounded(o){if(!o||Array.isArray(o)||typeof o!=="object")throw Error("expected projection");const s=JSON.stringify(o);if([...s].length>3000)throw Error("page required");return s;}`；仅对明确白名单投影调用 `text(bounded(projection))`。本门可迁移到其他项目，不能约束工具宿主内部传输或证明平台容量增加。专项A/B回执见本文末；历史焦点迁移前须核全消费者、写入路径及回放，不先改权威状态。
 
+**专项A有界权威查询试点**：可写checkout复用 `scripts/project-context-r2.py state-page --head <完整SHA> --field next` 或 `--field focus [--index N]`（默认最新），按返回 `next_offset` 继续；历史查找用 `focus-search --head <完整SHA> --term <字面词> [--start-index N]` 后按命中index读取。绑定同一HEAD/tree/state blob，完整字符串摘要和码点长度贯穿分页，单输出≤3000码点；只有全部连续页和摘要一致才称完整读取。无checkout的Chat继续用同样的工具层有界投影，不声称本地CLI运行。现阶段暂不迁移历史数组；既有消费者和历史义务保持原样。验收须看新提交实际CI及三次可比CHAT观察。
+
 <!-- TIANWEN-R2-STARTUP-END -->
 
 以下保留 R2 的专题合同、试点过程和历史回执。续接只按已触发的事项调取对应章节，历次回执中的 HEAD、进度与待办均以其当时基线理解。
@@ -327,3 +329,11 @@ Chat 在工具层按同一规则，取精确 tree 中 blob 相同且正文当前
 - 消费者初审：project-context-r2.py project() 用len(current_focus)及最后一项；verify-research-omission-risk-ledger-r1.py 304–305行校验数量与最新family；verify-project-continuity-state-r1.py 6347行起拼接全部历史并断言早期证据marker（Batch 12DU等）。因此拒绝只留最后一项、按前缀或分隔符删旧项。沿用既有CI静态依赖清单，增加focus/history精确字面grep组及全state形态指标；它只盘点，不能证明动态消费者无遗漏。迁移暂不实施，待逐一审计读/写、CI和历史回放，选择可逆兼容方案。
 - 最小纠偏/真实对照：工具层在同一HEAD用对象投影序列化硬限幅，焦点投影486码点，完整NEXT独立输出2837码点；实测拒绝全state、整个focus数组、3000个汉字加包装和未知字符串；view最新焦点等于state最后项。继续保留原义务，拒绝截断替代完整NEXT。采用该操作门；新CI库存报告待验收，未声称状态迁移完成或3次新CHAT稳定验收通过。
 - 专项B闭环：本次发现实际误回显→测量同一基线→执行最小限幅并以反例验证→接受操作层防护、拒绝历史裁剪→把方法及库存试验保存于现有协议/测试。其他项目可独立复用白名单序列化和硬预算；不复用本仓3404项数组或六binding语义。回退时只前向撤回本新增操作条款/库存试验，禁止重置远端或改历史state、ledger、P0和核心。后续复验新HEAD CI并读完整静态库存，按需审计生产写入/动态引用；另记录至少3个可比真实新对话结果。研究与功能仍暂停，全部实质NEXT保留，治理成果不充作研究单元。
+
+
+### 2026-12-14 专项A/B第二轮｜历史焦点依赖与最小查询试点
+
+- 固定父HEAD 3df61b5edac87c2492cf731d1e8dcaa1200fca99，continuity run 49256976550/job 151541020396成功，63风险/26上下文测试通过；真实state 1916988 UTF-8字节、1847127码点、3404条focus，完整NEXT 2826码点。静态字面命中563路径：25 docs数据、10 workflow、27其他script、12 prepare script、305 verify script、184 test；并非563独立实际消费者。实际检查R11 bounded-source/case-evidence/case-risk/childhood四写入器均append并重算ledger count，13GF verifier同时用count和历史前缀。动态引用/旧生产脚本未逐个审计。
+- 决策：拒绝当前阶段物理归档迁移；大量历史读写路径直接依赖原数组形状，改动面与收益尚未证实。保留state、六绑定、全部P0/NEXT、历史回放及CLOSED不变。复用已有pinned Git工具，新增只读state-page/focus-search，不新增权威文件；精确commit/tree/blob绑定、原串SHA256/长度、页偏移及实际序列化3000码点硬限幅。搜索仅全数组大小写敏感字面索引，不代替语义查重或完整义务审查；索引分页无正文泄漏。原查询及恢复视图输出不变。
+- Chat真实原型：同HEAD state/view blob匹配；NEXT两页重组等于原串，首/中/末focus各一页；402个CURRENT ACTION字面命中全部索引分页回收；7000码点含非BMP和转义的合成文本六页无损重组，每页实际序列化≤3000码点（摘要位置使用等长占位，仅测包装负载，不冒充摘要或Python运行）。新测试在真实Git HEAD重组完整NEXT、首/中/末focus并核摘要、逐页预算、全匹配及两CLI；合成反例覆盖非BMP、JSON转义、空条、错误索引、offset、无匹配和分页边界。新提交CI未完成前仅为候选，禁止宣称验收。
+- 其他项目可复用精确身份、按索引分页及硬预算，而非本仓字段结构。不合格则前向撤回本增量，原权威读取路径仍可用。后续先验收新CI及至少三次独立新CHAT实际样本；只在仍有证据支持时考虑物理迁移，不为缩文件而扩大风险。候选在主CI未完成时独立保存，主分支不得越门发布。

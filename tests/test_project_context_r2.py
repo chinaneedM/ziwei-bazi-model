@@ -1085,6 +1085,74 @@ class ContextR2Tests(unittest.TestCase):
               json.dumps(report, ensure_ascii=False, separators=(",", ":")), flush=True)
 
 
+    def test_pinned_state_query_pages_are_exact_and_bounded(self):
+        import hashlib
+        import subprocess
+        import sys
+        head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+        state, binding = mod["pinned_state_query"](ROOT, head)
+        raw = subprocess.check_output(["git", "show", head + ":" + mod["PATHS"]["state"]], cwd=ROOT)
+        self.assertEqual(state, json.loads(raw))
+        self.assertEqual(binding["state_blob_sha"], mod["blob_sha"](raw))
+        focus = state["historical_audit"]["current_focus"]
+        for field, index, expected in (
+            ("next", None, state["research_execution_strategy"]["next_deliverable"]),
+            ("focus", 0, focus[0]), ("focus", None, focus[-1]),
+            ("focus", len(focus) // 2, focus[len(focus) // 2]),
+        ):
+            offset, pieces = 0, []
+            while offset is not None:
+                page = mod["state_page"](state, binding, field, index, offset)
+                self.assertEqual(page["head"], head)
+                self.assertEqual(page["offset"], offset)
+                self.assertEqual(page["full_sha256"], hashlib.sha256(expected.encode("utf-8")).hexdigest())
+                self.assertEqual(page["text"], expected[offset:page["end"]])
+                self.assertLessEqual(len(mod["state_query_encode"](page).decode("utf-8")), 3000)
+                pieces.append(page["text"])
+                offset = page["next_offset"]
+            self.assertEqual("".join(pieces), expected)
+        term = "CURRENT ACTION"
+        expected = [i for i, entry in enumerate(focus) if term in entry]
+        indices, cursor = [], 0
+        while cursor is not None:
+            result = mod["focus_search"](state, binding, term, cursor, 20)
+            self.assertEqual(result["total_matches"], len(expected))
+            indices.extend(result["indices"])
+            cursor = result["next_index"]
+        self.assertEqual(indices, expected)
+        with self.assertRaises(ValueError):
+            mod["pinned_state_query"](ROOT, "HEAD")
+        for args in (["state-page", "--field", "focus"], ["focus-search", "--term", term]):
+            out = subprocess.check_output([sys.executable, str(ROOT / "scripts/project-context-r2.py"),
+                                           *args, "--head", head], cwd=ROOT)
+            self.assertEqual(json.loads(out)["state_blob_sha"], binding["state_blob_sha"])
+            self.assertLessEqual(len(out.decode("utf-8")), 3000)
+
+    def test_state_query_unicode_escaping_and_invalid_cursor(self):
+        value = ("甲😀\\n" + chr(0) + chr(10) + chr(34)) * 1000
+        state = {"historical_audit": {"current_focus": ["", value, "甲", "甲"]},
+                 "research_execution_strategy": {"next_deliverable": value}}
+        binding = {"head": "a" * 40, "tree": "b" * 40, "state_blob_sha": "c" * 40}
+        offset, pieces = 0, []
+        while offset is not None:
+            page = mod["state_page"](state, binding, "next", offset=offset)
+            pieces.append(page["text"])
+            self.assertLessEqual(len(mod["state_query_encode"](page).decode("utf-8")), 3000)
+            offset = page["next_offset"]
+        self.assertEqual("".join(pieces), value)
+        self.assertIsNone(mod["state_page"](state, binding, "focus", 0)["next_offset"])
+        for args in [("focus", -1, 0), ("focus", 4, 0), ("next", 0, 0),
+                     ("next", None, -1), ("next", None, len(value) + 1)]:
+            with self.assertRaises(ValueError):
+                mod["state_page"](state, binding, *args)
+        first = mod["focus_search"](state, binding, "甲", limit=1)
+        self.assertEqual((first["indices"], first["total_matches"]), ([1], 3))
+        self.assertEqual(mod["focus_search"](state, binding, "甲", first["next_index"])["indices"], [2, 3])
+        self.assertEqual(mod["focus_search"](state, binding, "不存在")["indices"], [])
+        for args in [("", 0, 20), ("甲", -1, 20), ("甲", 0, 21), ("甲", 5, 20)]:
+            with self.assertRaises(ValueError):
+                mod["focus_search"](state, binding, *args)
+
     def test_pending_r8_admission_replays_existing_full_gates(self):
         """Verify the exact bounded candidate in an isolated local checkout overlay."""
         import os
