@@ -42,3 +42,7 @@ run49446151114/job152207731303，query 15ff-r11-feixing-1995-edition-and-dual-vo
 
 ## 2026-12-15｜兩篇受讀的限域准入預檢
 基線 0e687fea0154e19a3784601c6d004e7bdf19b96a / tree 93cfa2071630924e20d64adedac985411a7f4f89。continuity run49447837253/job152213507863；同一精確HEAD query `15ff-r11-zhu-xi-10495-10496-3150136-copy-controls-20261215`、request `2822d177274edd298c872d5ba97940541c39c892`、manifest `1e21166d70856c72b826b3535bc3366d7c57dd6a`，398文件2006條，0命中，無截斷；其前次更廣22詞查詢亦0，均僅登錄字面範圍。回讀既有史綱與前述宋元納音、日干參照專題：不重計趙江紅摘要或既有術式；按篇目及物件身份排重，未主張窮盡未登錄史料。再次實讀[識典四部叢刊徐序](https://www.shidianguji.com/book/SBCK218/chapter/SBCK218_3055) l6–8及[維基四部叢刊卷75](https://zh.wikisource.org/zh-hant/晦庵先生朱文公文集_(四部叢刊本)/卷第七十五) l268–295、685–712；另[識典晦庵集李序](https://www.shidianguji.com/book/SK2520/chapter/1m1ebh6kbwv1q) l6–8交叉確認五行七政及乾道元年署款。後一入口僅作交叉校核，不單獨登記或主張獨立版本票。兩條源項分屬不同篇目，登記的是可復核受讀範圍，並非兩件獨立古本。1162支持四時間字段、干支納音的歷史記載，1165支持五行七政的歷史記載；無新原葉、日主算法、徐子平關係或效驗。只讀預檢使用既有受限工作流，保留所有歷史case，不更改核心、正式六權威、權限及完整NEXT。預檢目標2008/398、state1.1713.0、manifest1.378.0尚未生效，須獨立核驗候選差量、另行正式原子發布。此為兩項已有候選的驗收推進，不重計新史料研究，正式准入0。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two bounded received-text loci in Zhu Xi dated 1162 and 1165 prefaces; 2008 sources/398 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Document year-month-day-hour stem-branch nayin and five phases/seven luminaries as historical reception, not day-master mechanics, independent ancient glyphs, verified lineage or prediction. Preserve all NEXT.
