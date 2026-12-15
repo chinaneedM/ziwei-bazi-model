@@ -72,3 +72,17 @@
 ## 2026-12-15 综合阅读层候选稿及接续
 
 见[整体框架综合审计与五稿导航](./TIANWEN-R1-ACADEMIC-FRAMEWORK-INTEGRATION-AUDIT.md)。五份阅读、训诂、版本、语境、作者研究准备稿已作为候选研究层保存；尚未通过第一阶段综合终验。下一步复核既有跨轴表的最新覆盖并把重要论断绑定登记来源与证据边界；保留完整NEXT、全部OPEN、五P0及核心CLOSED，不新增权威或重复来源库。
+
+## 2026-12-15｜综合稿证据回接与传播、图谱复核（候选层）
+
+固定研究基线 `1b16ff38e722b14344b475dd484d925cb65b1bc8`。本轮将三个候选工作稿集中接入原有导航；R2证据回接稿完整包含R1文本，故只保存R2，避免两个平行活动版本。
+
+- [TIANWEN-R1-READING-EVIDENCE-CROSSWALK-CANDIDATE-R2.md](./TIANWEN-R1-READING-EVIDENCE-CROSSWALK-CANDIDATE-R2.md)
+- [TIANWEN-R1-RULE-AND-GENEALOGY-COVERAGE-AUDIT.md](./TIANWEN-R1-RULE-AND-GENEALOGY-COVERAGE-AUDIT.md)
+- [TIANWEN-R1-MODERN-SCHOOLS-AND-TEACHING-SYNTHESIS.md](./TIANWEN-R1-MODERN-SCHOOLS-AND-TEACHING-SYNTHESIS.md)
+
+回执：原基线已触发13/13工作流成功；主CI run49527996941/job152484510132的实际日志报固定HEAD完整分片重建PASS，逻辑blob 3c89c03578a3ed38e2b004f0a58f225fed9937a7、5707902字节；来源2023／403分片验证PASS。五非ledger绑定及storage/manifest真实树路径和25分片布局保持一致。独立continuity专项未触发，因此不宣称该基线满足R2完整例行快路径。本次为非权威文档检查点和门禁修复，不改变任何权威输入、69 OPEN、五P0、完整NEXT及core CLOSED。
+
+流程改进记录：原workflow已覆盖docs/research/**与少数顶层史纲，但上轮七个顶层综合文档未触发专项。仅增加 `docs/TIANWEN-*.md` push路径，不改变权限、测试命令、原触发条件或发布规则。工具层等价路径正例8/8、负例5/5；R2候选稿包含R1全文，三份入库稿固定基线链接均存在（28条），不等于原始史证复核。此提交须由真实exact-HEAD CI验收；以后独立纯综合文档提交再次触发方能验证新增glob本身。回退方式为删除新增一行，保留所有既有门禁；若权限拒绝不得绕过。通用经验：新增研究成果类型后复核保存、恢复与自动验收链，供其他术数项目按自身结构借鉴；具体路径不机械复制。
+
+学术状态：24个独立模块已有版本骨架，阅读证据回接仍需补齐实际来源编号与页位；图谱正式边端点581/581有效，显式未证关系中的两外部来源ID已核，另1表族标识待核。近现代教学、著述、题名、实际授受四层保持分立；不凭著者或授课广告新增师承。第一阶段综合终验尚未通过。下一步优先以原读稿的两独立历史篇章为单位纳入已核证据，补真正缺格；不再平行增加同主题综合稿。
