@@ -8,3 +8,7 @@
 - VHb.166：本輪實開[越南原目2921](https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=6662) l38–41，102頁14×13cm，列形性、骨髓、玄機總論賦及紅鸞詩等越文篇名轉寫。前輪中研院0000002517入口此次不可達，故本條以越南第一方館目為主，不冒稱再次核讀中研院。館方[索書號表](https://hannom.vass.gov.vn/ky-hieu?letter=VHb)搜索回顯同一號，非新物件。
 
 公開題名與館號搜索未取得兩件原葉；現代網站整理圖非原件圖。館方通用留言對其他書的回答不作本件拒絕證據。僅書目證據，抄年、序年、原字、術式、文本獨立性及傳入年代均未裁，不登入新傳承邊，不改算法、NEXT、五P0，不主張預測效驗。兩條候選待精確預檢與正式原子發布。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two bounded Vietnam manuscript catalogue records, A.868 and VHb.166; 2012 sources/400 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve unknown dates, source leaves, title and technical transmission uncertainty; no original glyph, lineage, prediction or runtime change. Preserve all NEXT.
