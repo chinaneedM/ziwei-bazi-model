@@ -48,3 +48,26 @@ JS實遍歷12個年/日支×5合法干×4同奇偶異干×12月/時位置：月�
 ### D. 續接與成果範圍
 
 本輪實質增量為家屬行狀目標原影、官方朔日干支及雙曆控制、兩種格名的條件反證；不把同篇各轉錄、CI或查重算獨立來源。原《子平評鑑》書目檢索未得可確認獨立本，柳姓命造未知。新查重request沿原checkpoint/manifest綁定，待回執及已有來源的research_artifact深查；本輪不正式准入、不改權威、風險、圖譜或排盤核心。保留完整NEXT，轉獨立早期紫微與宋元實際術式，不繼續無限追查明代生平。TRANSMISSION_IMPACT=NONE。
+
+
+## 2026-12-15｜續接：飛天祿馬同名異術、正倒分組及原候選回執
+
+基線 7d5de576987fd70095391591d160decdf716b70c / tree 5228c017b755314e24fe7fb4c15d6a242e63f0e7；Actions 13/14 success，continuity [49466856639](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49466856639)/job152277294854 success。上次家屬行狀查重 request d904bd1b22f503f3638d7e32c18f023a7e5cbac1、manifest f9de60de8028cd00532ba1d08082a9fc79891760，ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY PASS，401文件、2012記錄、18詞、0命中文件、不截斷；非全歷史文檔語義零命中。六binding同tree或SHARDED storage及manifest對應；未本地重組。state1.1715.0、2012/400、69 OPEN五P0、222/222、819/581、CLOSED；完整NEXT 2826 codepoints不改。
+
+### 1. 宋代作品傳文中的飛天祿、飛天馬
+
+專題預查：8527 entries tree按JINGJI/V17/LUMA/HORSE/FEITIAN/YAOXIANG/SHENFENG等篩選；讀既有[卷16馬專題](TIANWEN-15FF-R11-JINGJI-HORSE-BOUNDED-ADMISSION-R1.md)、[卷15/17官印](TIANWEN-15FF-R11-JINGJI-V15-V17-OFFICER-NETWORK-LINKAI-ATTRIBUTION-R1.md)、[通會卷10祿馬](TIANWEN-15FF-R11-TONGHUI-V10-DAY-STEM-LUMA-REFERENCE-CONTROL-R1.md)、兩妖祥賦專題及八字史綱相關詞，未定位下述飛天祿/馬雙例比較；仍可能重疊，須續核所指來源分片、原證據，不新增作品或見證票。
+
+[瞿氏卷17受讀](https://www.shidianguji.com/zh/book/NGJ892411999013122114408/chapter/1lmyjab24e2i6) l46–50與[2621卷17](https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvyvnn3hh5u) l96–106：戊祿在巳，遁得丁巳，轉取丁祿午，稱飛天祿；戊申人驛馬寅，遁得甲寅，稱飛天馬。維基[卷17](https://zh.wikisource.org/zh-hant/五行精紀) l4747–4751在後例寫飛天祿馬，括注理愚歌；瞿氏本提取作飛天馬，2621末尾「餘倣此理」疑截。只記受讀差異，不裁古字、引書題署或標點歸屬。三入口非三份獨立宋代證言。按已知常規遁月干及祿/馬表，JS實際復算：戊祿巳→丁巳→丁祿午；戊申馬寅→甲寅，兩例與較完整錄文相合；巳/已按工作規範化。此處「遁」是數值相合的候選解釋，不證作者完整算法、日界或起例歷史。
+
+与明代子平狹義飛天祿馬所取「日干—重支—對宮藏官」不同，此古例是「祿/驛馬定位—遁干—轉取祿或馬」。不能因同名倒推同一格或宋代已具明代全套格局；宋代成書歸屬與清抄受讀分層，原葉及引用文獻年代未核。王忬是否使用早期同名術亦無證據。
+
+### 2. 明代正倒術式的共同上位概念與格名區分
+
+[神峰通考受讀](https://zh.wikisource.org/zh-hant/神峰通考) l1293–1311以飛天祿馬格附倒沖祿馬格為題，明列正飛天四日，敘丙午及丁巳同類虛沖原理；l1328–1336另立倒沖段，作者解釋辰字阻丁巳沖亥並明拒改申，與《三命通會》倒沖段申、辰並列的受讀不同。只證傳文有正倒合論及局部條件差，不據現代標題/受讀裁明刻字、作者年代或精確派別。
+
+[三命通會卷六「沖合祿馬」附近](https://zh.wikisource.org/zh-hant/三命通會/卷六) l207將丙丁配倒沖、庚辛壬癸配飛天，並推甲乙戊己的虛沖官星；[四庫卷05](https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷05)的倒沖段同時列夏月丙午丁巳核心兩日及另說六日，保留適用域差，不將六日覆蓋兩日。正倒共享沖取隱官的概念，並不因此證兩個格名可無條件互換。[淵海子平妖祥賦](https://zh.wikisource.org/zh-hant/淵海子平) l2522–2528標點讓「祿馬飛天」接「離巽丙丁」；[京臺卷四受讀](https://www.shidianguji.com/zh/book/NGJ8922642210287/chapter/1lnh0qswbg9pu)索引呈連續文字「馬飛天離巽丙丁聚巳午倒州天禄」，可候選改分為前句以飛天結、後句以倒沖天祿結；未讀圖，不能把標點當古本格名混用的直接證據。沿既有妖祥賦來源，僅增加本詞域比較。王忬丙午日與狹義四日不合仍成立，廣稱、誤記或異法保留，不宣稱已解矛盾、倒沖成格或效驗。
+
+### 3. 結算
+
+兩項相關實質研究候選：早期同名異術的雙例復算、後世正倒格名與文本分句控制。前次原頁查重已收束，本輪未取新原葉、未找到《子平評鑑》獨立原本。新請求綁現行checkpoint/manifest，保留全部NEXT，正式來源、圖譜、風險、算法均不改；不再以王忬生平或現代命盤擴張外圍，優先獨立早期紫微安星及宋元日干證據。TRANSMISSION_IMPACT=NONE。
