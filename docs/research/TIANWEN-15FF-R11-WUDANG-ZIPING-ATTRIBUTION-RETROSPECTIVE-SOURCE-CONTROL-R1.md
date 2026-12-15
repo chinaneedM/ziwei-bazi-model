@@ -20,3 +20,21 @@
 
 ## 結算
 1組新候選對照（1744志/事物原會及元明反查），舊錦字箋不重計，太黅查重與故障重跑屬驗收非新研究。正式准入0、古籍目標原葉0、圖譜改動0。24詞全庫query待新HEAD回執，不改生產、風險或六權威。未達常規單元目標；保留全部NEXT和P0。TRANSMISSION_IMPACT=NONE。
+
+
+## 2026-12-15 續查｜全庫字面回執及卷七反查（候選，非正式准入）
+
+固定父HEAD `a11da9fc232d4a5315a8ccbf51ef2bba0d9df6f0`，tree `d196bc14453979e2cbdaa31c53e7c79a7c1d5fe1`，無本分支相關開放PR；精確HEAD push runs 14，13 success、clean-training-system 49493732797尚未完成，不能作全綠。continuity run 49493732880/job152366440475 success；實讀workflow，checkout後bootstrap-ledger、verify及request。五非ledger binding一致；ledger由storage blob 6d5b38c018b9e996a69e96c9a89d91aaa46497e5、manifest 2adbc6e5e292cc663777c40cb78375ea3553eedc與25個part構成，storage宣告logical blob 58b551f8948ff3b8dc631f9853e34375f06272a4/5673867 bytes，與view一致；本輪未在Chat逐片重建或核全重建實現，不能聲稱獨立完整恢復。完整權威NEXT已讀（2826字元），五P0 0001/0002/0005/0006/0007保留。初次取數誤輸出完整state造成超限截斷，已改為工具內解析及白名單取數；不把截斷當成讀全，不把恢復取數算研究單元。容器Git DNS不可達，改用精確Git資料API及非破壞lease。
+
+### 上輪武當query實際回執
+query_id 15ff-r11-wudang-ziping-retrospective-attribution-20261215，checkpoint TW-CHECKPOINT-15FF-R11-SONGLIAN-WENCUI-CATALOGUE-ADMISSION-20261215，request blob 4f1221760a54a869ce922b581216bf08da7eadb8，manifest 2e0f32521580a6f83daf16c15acd090fa2b5b2ce。上述精確CI job實際輸出 PASS，scope ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，402 files/2015 records/0 matching files/truncated false。此為24詞字面回執，不否定既有錦字箋專題或全歷史語義重疊；不據零命中自動准入。保留原query及前案證據。
+
+### 任自垣卷七及目錄作用域
+前置重讀本報告及實查父HEAD docs/research tree 2915 entries，WUDANG/TAIHESHAN/TAIHE/HUAYIN/ZIPING-FOUNDER/SONGLIAN-WENCUI命中既有本案與祖師年代專題，沿用上輪已有的卷六及元志反查，不重計。新增待查的僅為卷七具體數字載體；本輪尚未完成其新章ID與語義全庫查重，故不報新正式來源或獨立古本。
+
+- [CADAL06030025卷七](https://www.shidianguji.com/book/CADAL06030025/chapter/1l5eftxalboy1) 實讀49行，L6題采真游，L8起李孤雲，L28孫碧雲，L31李時中，L33邵慶芳，L35王一中。實際find徐子平無命中。
+- [ZWDS0442卷七](https://www.shidianguji.com/book/ZWDS0442/chapter/1lmssgbb6rdpq) 實讀13行，L6長段與前者同序列；實際find徐子平無命中。李孤雲冠劍藏處桃源/榌源、日積/目積等電子轉錄差異不能擅判古版異文，未核原葉與底本同一性。
+- [武當山官方卷次篇目整理](https://www.chinawudang.com/records/7854.html) 明確卷六神仙、卷七高道高士；頁面自述整理校正多處篇次與文字。只作現代導航，不作古葉。[下篇](https://www.chinawudang.com/records/7859.html) 730行實際find徐子平未命中，但未證涵蓋全15卷，且刊布層與1431成書層不同。
+- [明修山志研究](https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/0852a564510b4411d2742b9b999a19b0) 可讀摘要及注釋，區分1431任自垣、1536方升、1556王佐/慎旦（另1561增刻）、1572凌雲翼/盧重華等。不得將1556纂成、1561增刻、1744重修當同一文本時點。慎旦NGJ89241199902378547328總入口本輪不可達，未查全卷；不以卷一或卷七香錢材料代替神仙人物範圍。
+
+判斷：1431任志卷六、卷七電子文本限定未命中，不能由此證徐子平不存在或斷定1744山志首次出現傳說。兩套卷七轉錄不能充兩個獨立史實或原葉。明清後修實際目標葉、異名及底本仍未核；停止外圍重複探針，回到獨立早期紫微安星實際術式及宋元日干取用。常規研究未達15目標：本輪只形成一組候選反查（待審），前案query結算屬驗收不計新單元。限制：全庫新章ID語義查重未完成、核心CI尚未全完成及首次輸出溢出；最小修復為同一HEAD重讀白名單、保存本候選及原有query結果。無新正式准入、無古籍原葉、無圖譜及runtime/預測更動；2015/401、222/222、819/581、69 OPEN五P0、core CLOSED均不改。
