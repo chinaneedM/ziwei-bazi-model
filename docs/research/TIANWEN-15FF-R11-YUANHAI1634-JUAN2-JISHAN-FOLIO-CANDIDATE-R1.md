@@ -17,3 +17,23 @@
 
 ## C. 前置查重、准入限制及續接
 實查主線遞歸tree 8559 entries未截斷，篩YUANHAI/JISHAN/YONGSHEN/MONTH/HIDDEN、JIELAN；核讀上述1634專題、DAY-MASTER-BOUNDED-ADMISSION及其分片、DONGLI-EDITORIAL-LAYER-CONTROL、FIVE-JUAN-LATE-IMPRINT-CROSSWALK、MONTH-COMMAND-PATTERN-CONSTRAINTS、ZIPING-YUANYUAN-POSTFACE-REFERENCE-AND-XIJI-VARIANTS相關段。149611已作同組物件記錄，卷一受讀已正式准入，不重計；本輪差異為卷二2/3幅實際目讀及局部文本控制。root/state字面零命中不能代替已確認的分片命中，全庫新查重與全部史綱核對仍未完成，不能稱正式排除重複。紫微實讀拾星集捷覽L39–241，既有JIELAN-MODERN-EDITORIAL-LAYER-AND-RULE-CONTROLS已覆蓋同編輯層與長生段，無新增獨立紫微安星原葉。宋元檢索仍未取得新的可定年原證。新查重請求僅於本草稿支線，待實際回執及原圖字節後評估。保留所有NEXT、P0及算法凍結；未終驗，三候選未達常規數量目標，正式准入0，新增獨立古本0、傳承邊0。TRANSMISSION_IMPACT=NONE。
+
+
+## D. 2026-12-15 續校：六卷系受讀與《三命通會》的時財／印綬參照（候選）
+
+主線 f5cbe8027269745601726a4192a9f0c21041be2d / c88bb05ca3ea79c538a23af4b1605bc90319f1ca 未變，14 runs 13 success、13HB 49512333888 failure，主CI及continuity success。五實體binding與tree相符，logical ledger依先前同HEAD成功CI及已核投影，非本輪原分片獨立重組；全部NEXT（2826 codepoints）、69 OPEN含五P0、222/222、2023/403、819/581、core CLOSED保留。PR386 head8f97ab2b兩CI仍運行；本PR387 head42ffc5df35c6fa1bb97f09528fd2d2b38c4ab7be 兩主CI49516180270/49516173964 in_progress，無全庫query回執，不冒稱驗收。
+
+### D1. 實讀文本層及依賴
+- [識典SDZJ0626卷二](https://www.shidianguji.com/zh/book/SDZJ0626/chapter/1lctusy1u8lcr) L197–244、270–297：主本不和、取用憑生月及時財畏兄弟，保留相應賦文，但頁面未完整呈現這些段的小注。不可把注缺於數字頁當古本無注。該章物件已登 EXT-TIANWEN-15FF-R11-SDZJ0626-V2-DINGZHEN（shard ddc2cdfc9b4f7be4ec9ddc10801a2b839834b40d），重用不計新物件。
+- [CIALLO六卷系卷二](https://cialloshushu.com/hant/library/SDZJ0626/2.html) L352–391及[版本說明](https://cialloshushu.com/library/SDZJ0626/index.html) L7–16：自報SDZJ0626、1600喬山堂刊本及OCR來源；同編號/同文可能依識典數字底本，非獨立古本。其小注完整度與識典頁不同，尚未核實數字依賴及實物對應。
+- [識典國圖NGJ8922642210287卷二](https://www.shidianguji.com/zh/book/NGJ8922642210287/chapter/1lnh0qlveoysa) L507–556：有嚴重OCR缺字，L548–550仍明見不吉；先前15FF-R11-YUANHAI-YIN-TENGOD-COORDINATE-CONTROL已定位同組國圖210287（萬曆刻本），非新增古籍物件，尚未核目標葉及印次身份。
+- 1600喬山堂06593舊物件已有14U原頁（p35–36）及13ZG館目。此次實開Commons固定目錄[oldid804208547](https://commons.wikimedia.org/w/index.php?title=File:NCL-06593_刻京臺增補淵海子平大全.pdf&oldid=804208547) L101–130、165–167，鏡像自報160頁165.12MB。原PDF連結及page36/37/40導航均未成功；screenshot index35因無有效PDF ref失敗，未取得新像素，不能將CIALLO文字提升為1600原字。舊14U證據保持原等級。無新圖像hash或新獨立物理票。
+
+### D2. 四個具體比對點
+(1) 司令天數：1634識典L15「十九作」且第一數缺字，CIALLO L352與黃文塗L17均7.5+7.5+15=30；1634圖疑十九的舊候選繼續保留。兩個受讀相符支持15日的校勘優先級，不證獨立傳本，不以總數合理性代替原字。若假設固定30日模型及末段19日，7.5+7.5+19=34，差4日，不能直接用於程序，亦不能視為實際節氣間長度。此為前輪問題補證，不另計已存在的天數候選。
+(2) 時財極性：1634識典L50–54正向吉；國圖210287另一數字受讀L546–550及CIALLO L385–387明見否定，與黃文塗先前受讀一致。另[四庫受讀三命通會〈繼善篇〉](https://www.shidianguji.com/zh/book/SK1610/chapter/1kf5v8jlef6ed)有時財畏兄弟的賦文，沒有這段小注；不能將其當作小注逐字同文。詞義與交叉文本支持不吉方向，但原刻是否「不吉」或另一字形仍待清楚原葉。舊候選增強，非新終裁。
+(3) 印綬段新反證：1634識典L56–60正文畏財、小注只見戊午運吉兆；CIALLO L389–391為戊己巳午運不吉，常先現代電子受讀[卷二](https://changxianyi.com/guji/yuanhai/wz-five-20260915/v2-002/) L167–171為戊己辰戌運不吉。常先[版本說明](https://changxianyi.com/guji/yuanhai/)自報電子文字與影印底本可不同；此章是否逐字對圖未核，非獨立古本。兩否定讀法的運支不同，不合成一個古法：辰戌與巳午並非同類。甲乙日主取亥子水為印，土克水提供局部參照；甲日戊午同時含火/土，不能單以印受財克裁整體運勢，不能以合理性補不字或運支。印綬段在前文只是旁證，本輪具體形成極性與運支兩層差異候選。
+(4) 時財的天元透出／支內所藏兩級：[四庫受讀三命通會〈時上偏財〉](https://www.shidianguji.com/book/SK1610/chapter/1kf5v79fbcv8l) L8同列甲日戊辰及甲戍時、乙劫為忌，透干優先、支藏次之；L8還有戊巳疑字，原葉待核。當前五鼠遁對甲日起甲子，辰序4→戊辰、戌序10→甲戌，均合法，後者不是戊戌；辰/戌均藏戊，甲日戊為偏財，故前例透戊、後例為戌內藏戊。由此可區分單純檢查時干與檢查時柱藏干的兩模型：前者只取前例，後者在兼容透干的前提下兩例均可成候選。此只為術式範圍的現代機械對照；原文尚有全局官印、身旺、沖破和他柱再見財的限制，不把候選直接認作格局成立或預測結果。保留戍/戌原字未裁，不建立兩書直接傳承或宋元年代結論。
+
+### D3. 查重、取捨、保存
+實查主線8559 entries，定位13ZG、14U、YUANHAI-YIN-TENGOD-COORDINATE、YUANHAI-MONTH-COMMAND-PATTERN-CONSTRAINTS、DAY-MASTER-SOURCE-SHARD與JINGJI-WEALTH-STORAGE-BI-CASE-REFERENCE。既有06593/SDZJ0626/210287及前次繼善篇兩項直接重用；root/state字面無命中不代表全庫零。印綬與時財範圍的兩個具體候選尚未完成全史綱與分片核驗，未正式准入。保留父query 15ff-r11-yuanhai1634-juan2-jishan-folio-controls-20261215 blob 71fe54dd7d2e62f4ec81fa467f73d5f1ef0a01a5，本次僅在PR387擴詞；舊CIALLO、國圖兩章、SK1610兩章和物件ID需後續真實query結果。無獨立早期紫微新原葉，未開啟新紫微研究題，不宣稱雙線均取得成果。原圖嘗試及例行CI不計，新增實質待查候選2項（印綬運支與極性、時財透藏範圍），舊兩問題只補證；正式准入0、獨立古本0，未達常規目標。未改任何runtime、六權威文件、傳承邊或P0。下一步優先真正可取得的古葉、獨立早期紫微操作及宋元日干證據，不再無限擴展同一章的現代網站。TRANSMISSION_IMPACT=NONE。
