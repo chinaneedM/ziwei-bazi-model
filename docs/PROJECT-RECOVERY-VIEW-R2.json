@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "407298ad8b297b664dad1639e6c10bc785ba80ba",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "ba3914a379a8c6a806f169f4310147ce74f5408f",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "f9de60de8028cd00532ba1d08082a9fc79891760",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "361bd5d5c539ad160cf8714e85ecb31302282b3a",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "58b551f8948ff3b8dc631f9853e34375f06272a4",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "2e0f32521580a6f83daf16c15acd090fa2b5b2ce",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1715.0",
+  "state_version": "1.1716.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,9 +23,9 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 1365,
-    "total_sources": 2012,
-    "shards": 400,
+    "extension_sources": 1368,
+    "total_sources": 2015,
+    "shards": 401,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 69,
@@ -47,16 +47,16 @@
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R11-VIETNAM-A868-VHB166-ADMISSION-20261215",
+    "id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-WENCUI-CATALOGUE-ADMISSION-20261215",
     "evidence_refs": [
-      "docs/research/TIANWEN-15FF-R11-VIETNAM-A868-VHB166-BOUNDED-CATALOGUE-ADMISSION-R1.md",
-      "docs/research/TIANWEN-15FF-R11-VIETNAM-A868-VHB166-CANDIDATE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-SONGLIAN-WENCUI-CATALOGUE-BOUNDED-ADMISSION-R1.md",
+      "docs/research/TIANWEN-15FF-R11-SONGLIAN-WENCUI-CATALOGUE-CANDIDATE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3410,
-    "text": "13CU CURRENT ACTION 15FF-R11: two bounded Vietnam manuscript catalogue records, A.868 and VHb.166; 2012 sources/400 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve unknown dates, source leaves, title and technical transmission uncertainty; no original glyph, lineage, prediction or runtime change. Preserve all NEXT.",
+    "index": 3411,
+    "text": "13CU CURRENT ACTION 15FF-R11: three bounded Wencui catalogue and imprint-study records (NLC02725, Taiwan11111 and 11112); 2015 sources/401 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve 1375 preface vs 1377 imprint, later-copy and layout dating tensions, unverified target folios, original glyphs, textual independence and lineage. No predictive or runtime change. Preserve all NEXT.",
     "truncated": false
   },
   "p0": [

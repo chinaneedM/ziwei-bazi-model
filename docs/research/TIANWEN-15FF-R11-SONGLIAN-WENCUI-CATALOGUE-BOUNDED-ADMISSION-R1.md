@@ -11,3 +11,7 @@
 3. [臺灣國圖11112](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=87c37eb7c71448009ee2e09db7a0eb6afDQ0MDgy0.mzx0Y3XGsrIIRIEc9_37MRk4aHtd5iC7IDg_mJ0v57I_&page=) l35–57：館目1377、13行25字、雙魚尾、包背裝。與前二件行款不同，後刻歧議保留。無正文原葉或hash。
 
 另實際重讀[Commons 11111目錄](https://commons.wikimedia.org/wiki/File:NCL-11111_宋學士文粹.pdf)；與前輪同一數字替身，不另計。未直接核讀1377刻本禄命辨正文；不認作早期日干術式或紫微安星獨立見證。三條僅BIBLIOGRAPHIC_METADATA_ONLY，physical_glyph_authority=false。此次只準備既有受限只讀預檢、固定候選/查重/六權威，不增加寫權限；正式發布待精確預檢與差量驗證。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three bounded Wencui catalogue and imprint-study records (NLC02725, Taiwan11111 and 11112); 2015 sources/401 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve 1375 preface vs 1377 imprint, later-copy and layout dating tensions, unverified target folios, original glyphs, textual independence and lineage. No predictive or runtime change. Preserve all NEXT.
