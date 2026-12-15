@@ -1,0 +1,76 @@
+# 天问·紫微斗数历史源流独立阅读稿 R1（候选，待验收）
+
+2026-12-15｜原阅读稿基线 bc43e64fc74475185a2bb75099459bfc63863d53；本次固定基线 f757df6b8956ded7d43ff22578d3147c74be1d98。
+
+按用户明确要求，独立组织源流、训诂、术式、师承和著书素材。由前一轮正文增订候选提取本体系全部正文，并补充近现代教学史；既有综合稿保留作历史审计与跨体系比较入口，不再作为两门独立著作的正文母稿。共享史料可重复引用同一登记编号，不重复登记，不把相似术式当作直传。证据区分馆目、所见版本、具体原页、受读与后出记述。本稿不是新史料准入、论文定稿或第一阶段终验；不改变69 OPEN、五P0、完整NEXT、六权威绑定和产品CLOSED。
+
+## 一、前史：从宫宿星命到早期斗数问题
+
+紫微斗数的历史不能简单从陈抟祖师说开始。唐宋时代已有以出生信息配置星体、星宿和宫位的星命活动。晚唐杜牧《自撰墓铭》传文载病厄第八宫、福德第十一宫。敦煌写卷 P.4071 的题记可定位至975年（馆目换算），现有替代影像 f.1v、f.2r、f.2v 与 f.8r 支持土星、紫气、黄道宫、星宿、命宫及题记的限定范围。这里所见是宫宿星命知识，不是明刊紫微斗数的十四正曜与四化全套。南宋《直斋书录解题》分录两种《百中经》，元末《南村辍耕录》所引日家安命有生日太阳宿度与生时数至卯之法；1474年松江刊本及相关传本已作局部比对。它们构成观察安命术式变化的前史，但所引书究竟对应哪种《百中经》，以及同后世斗数是否直承，均未明。
+
+**从宫名到操作的三个证据层。** 晚唐宫名的传本文字见 `EXT-TIANWEN-13ZW-DU-MU-EPITAPH`（《樊川文集》卷六），未核墓石；P.4071的馆目将康遵灵州题记换算为975-01-25（`EXT-TIANWEN-13ZW-BNF-P4071-CATALOG`），图像入口为替代件R 26112（`EXT-TIANWEN-13ZW-GAL-P4071-SUBSTITUTE`），同物不重复计数。图中紫气与宫宿配置是具体星命操作线索，不是十四正曜斗数首证。宋代目录记两种《百中经》（`EXT-TIANWEN-13ZX-ZHIZHAI-BAIZHONG`），元末《辍耕录》卷二十九所引〈日家安命法〉（`EXT-TIANWEN-13ZX-CHUOGENG-V29-ANMING`）及1474年松江刊本08360（`EXT-TIANWEN-13ZX-NCL-CHUOGENG-08360`）说明可观察的是以生日太阳宿度和生时确定命位的术式。后出斗数亦称安命，但若输入改为生月与生时，便不能由同名证明算法继承。参见[唐宋前史证据](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-13ZW-TANG-SONG-NATAL-EVIDENCE-DUNHUANG-R1.md)及[宋元命书与安命对读](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md)。
+
+源头研究须区分天文星占、道教星名、印度及其他域外星命传统与中国历法。词汇、宫名、布局相似可构成比较线索，只有年代与文本传递、可复演操作共同支持时，才能进一步主张技术传承。陈抟、白玉蟾、罗洪先等题署应纳入归属史，不能直接充当创制年代的证明。
+
+## 二、明初至明代中期：从术名到可比较的术式
+
+1430年《世宗实录》阴阳学取才书目载《紫微数》；1485定本系统《经国大典》列该书为命课学临文书。1441年《文渊阁书目》的传本又分录《紫微数》《紫微真数》《紫微千金赋》，后见《读画斋》影印的相关条目带“阙”。这些题名说明早期流传与制度接受的调查方向，但并不能确定三书各自的安星规则，亦不能把“阙”回推至明初。1644年《仁祖实录》所述学习紫微斗数、问时月画局，则属于另一层的实践叙事，仍未提供完整独立算法。
+
+**术名首见与文本身份须分开。** 1430年取才条目的实际回查点为1930年太白山本影印《世宗实录》卷47第28a—28b叶（`EXT-TIANWEN-15BN-NTUL-TAEBAEK-1430-EXAM-FOLIOS`）；《经国大典》相关后印本分别登记 `EXT-TIANWEN-15BN-NLK-EULSA-GYEONGGUK-EXAM-FOLIOS`、`EXT-TIANWEN-15BN-SNU-GK01298-GYEONGGUK-EXAM-FOLIOS`，不能把现存本印年等同法典定本年。明内府题名可由后出《读画斋》卷十五46—48页（`EXT-TIANWEN-13ZZ-DUHUAZHAI-WENYUANGE-J15-FOLIOS`）和四库传文（`EXT-TIANWEN-13ZY-WENYUANGE-SIKU-LIE`）核对。两地15世纪记录证明名称的书目或制度存在，不足以鉴定为同一作品，更不能以1870后印本补写15世纪规则。参见[朝鲜取才原页](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BN-JOSEON-1430-1485-ZIWEI-EXAM-FOLIOS-R1.md)及[内府书目与明刊定位](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-FOLIO-COLLATION-R1.md)。
+
+1581年金陵王洛川刻《新刻纂集紫微斗数捷览》（联合目录子4051）是目前底稿的早期明确印本著录锚点。既有 Batch 04–05 对相关传文比较安紫微、天府、四化、火铃、魁钺、命主身主、长生环、博士环及大小限，提示早期可比较规则族已有相当结构，但不能将局部核读与全本原页验证混为一谈。特别是不同文本的命主参照据年支或命宫支可能不同；同名星曜未必共享运算法则。
+
+## 三、明末清代：作品、版本、规则三个层次
+
+日本国立公文书馆子060-0001 著录明刊《新鋟希夷陳先生紫微斗数全書》；现有南阳堂相关影像中已核卷五生时讨论的局部字句。此证据不等于现代午夜换日。另有三卷续道藏《紫微斗数》、题为《紫微斗数全集》的版本和抄本线索。不能把《捷览》《全书》《全集》依题名拼为单一谱系。所谓1550年罗洪先序，只能按具体传本的署序纪年及现代学术争论分别处理；未见1550年原刊便不能断首刊。
+
+**分辨三个明刊术式层。** 《捷览》1581书目及传文分别登记 `EXT-SHANGHAI-LIB-JIELAN-1581`、`EXT-ZIWEI-JIELAN-1581`；南阳堂本书衣、扉页、卷一/三镜像与影像清单为 `EXT-TIANWEN-13ZZ-NANYANGTANG-OPENING-J3-VISUAL`、`EXT-TIANWEN-13ZZ-NAJ-NANYANGTANG-IIIF-CANVASES`，不替代卷五目标页。既有术式复算指出，《捷览》的五行局、生日起紫微和1607《续道藏》生年支起紫微并非同一函数；后者卷一从天杖宫安命，须依其本书的月时输入和身宫步骤独立解释。与其他术数的机械比较另见专项，不作为本书源流判断的必要前提。参见[两种起紫微机制](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AM-JIELAN-FIVE-BUREAU-BIRTHDAY-VS-XUDAOZANG-YEAR-BRANCH-ZIWEI-R1.md)、[安命机械对照](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AU-YUANHAI1600-XUDAOZANG1607-CROSS-SYSTEM-ANMING-MECHANICAL-BRIDGE-R1.md)。罗序1550只作自署纪年；2020论文机构摘要（`EXT-TIANWEN-15AI-NTU-DLBS-FGU-LIAO-2020-ATTRIBUTED-LUO-PREFACE-ABSTRACT`）提出编辑假说，2021考辨另有反方依据；均不能替代1550刊本。[署序争议](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AI-LUO-1550-PREFACE-CONTENTION-AND-TAIWAN-1981-ERRATUM-R1.md)。
+
+清代藏书目录、文光堂相关书坊、文诚堂、经纶堂等节点提供再刻与流传线索。实际研究重点不应停在馆藏数量，而是书名是否同一、卷目是否对应、文本是否从同一底本派生、具体规则是否增删。命身宫、五行局、正辅煞曜、四化、格局、庙旺、运限和时间法均须逐族建立版本索引；早晚子时问题保留原有风险项，不妨碍此处总体叙述。
+
+### 作品、版本与具体传本的辨析
+
+**明清三书系。** 上海图书馆1581年王洛川《捷览》四卷、日本国立公文书馆著录明刊《全书》七卷二册、清经纶堂《全书》四卷、东洋文库《全集》VII-3-157钞／写本，均应按物件、卷数与题名分别定位。2016年出版说明关于《捷览》为唯一明刊的说法，与日本馆目著录明刊《全书》存在范围张力；未核定前不将其中任一描述提升为全部斗数古籍的排他性结论。南阳堂上册所见扉页、目录接〈太微赋〉，未见通行本署1550年罗序，并不证明所有传本无序；卷三则可见安身命、闰月按次月、十二宫与南北斗星序。[版本交叉表](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-13ZP-ZIWEI-MING-QING-THREE-FAMILY-EDITION-CROSSWALK-R1.md)；[南阳堂局部原页](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-FOLIO-COLLATION-R1.md)。
+
+### 规则分化：同名紫微与命身宫的机械证据
+
+**起星所依参照不同。** 现有《捷览》受读层的金四局初三安紫微于丑、初八于卯；国图02608《续道藏》卷一的原页见证（`EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS`）则据生年支从未宫起子，寅年紫微在酉。同年支改变生日，前法可变而后法不变。这是输入变量与函数的反例，不是两个古籍谱系无任何联系的证明；1581原刻该目标叶未获，前法不能冒称明刊逐字证实。[局数生日与年支复算](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AM-JIELAN-FIVE-BUREAU-BIRTHDAY-VS-XUDAOZANG-YEAR-BRANCH-ZIWEI-R1.md)；[道藏原叶](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-ORIGINAL-LEAVES-R1.md)。
+
+**安命、安身与限运不可捆绑断代。** 既有原页复演限定在南阳堂卷三影像73–75及道藏卷一p29–32：前者寅起正月、逆时安命、顺时安身；后者由月定天杖，按时至卯安命，按生日二日半一宫逆数安身。正月子时两法命宫分别为寅、卯，正月申时分别为午、未。该两组是相同月时输入的子函数对照，而非完整生辰、历法与命盘均可互代。道藏十干阴阳字形、小限异例、身宫半日界仍有未决，不应借这些局部结果建立统一的历史算法。[命身与限运独立复演](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AT-XUDAOZANG-VS-NANYANGTANG-MINGSHEN-POLARITY-AND-LIMIT-MECHANICAL-AXES-R1.md)。
+
+### 化曜、宫位关系与参照术语的分化（第三次增订）
+
+**化曜的名义与技术不能混同。** 《星学大成》卷一四库受读传文以禄、暗、福、耗、荫、贵、刑、印、囚、权十类变曜配合十曜，甲年禄火、权罗；《捷览》接受系四化甲廉破武阳，分别为廉贞禄、破军权、武曲科、太阳忌。二者名称部分重叠，但类别数、星曜集合、输入输出均须独立描述；另见天元禄以年干五虎遁及命宫取用，亦不等同直接年干四化。此处比较仅用于紫微术语的上游边界，不能据此判定七政变曜是紫微四化的直接祖先。[15BZ专题](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BZ-XINGXUE-TEN-TRANSFORMATIONS-VS-ZIWEI-FOUR-R1.md)。
+
+《紫微斗数方书》低分辨率预览第9–10幅的四化，既有逐格复核与S08及《捷览》接受系各40/40相合；庚太阴科、天同忌，壬左辅科须保留为该物件图像读法。南阳堂候选四化的差异不能用该表覆盖，也不能把现代表相合解释为历史上的版本同一。方书现存物件、全部原PDF及具体刻抄年代仍待补证。[方书专题§7](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-FANGSHU-NATAL-PALACE-AND-BIRTH-TIME-CONTROL-R1.md)。
+
+**合照、夹照与三方四正。** 朝鲜《深谷秘诀》上册第7幅（图底5）将六合宫合照、身命前后二宫夹照及三方四正分别表达。以子0至亥11的模12坐标，按现行比较模型三方四正除本宫为p+4、p+6、p+8；依据原页六合举例扩展为1-p；夹照为p±1。穷举十二宫，两种关系均与三方四正外部宫不相交，六合与夹宫仅在子丑午未重叠。全组六合和三方表是比较模型，不冒称原页完整列出；位置重合也不证明语义、解释次序或预测作用相同。古籍段落的吉恶论述仍是历史文献陈述，并非经现代实践证实的效果。[深谷秘诀专题§5](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-SIMGOK-NLK-TWO-FASCICLE-DIRECT-PREVIEW-R1.md)。
+
+**命主、身主及辅煞曜。** 《捷览》受读层命主据生年支，另一路《全书》受读层据命宫支。方书火铃的巳酉丑组见火戌铃卯；既有复演的名义144组输入与《捷览》接受系整对144/144相合、与文墨候选108/144相合，36组互换。这里的组数是算法输入，不是古代命例数；原影火铃诀及版本差别不能以现代默认表作校订依据。后续安命、命主、身主及辅曜术语一律分别记录参照对象、星名、顺逆、起点、适用文本与反例。[方书专题](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-FANGSHU-NATAL-PALACE-AND-BIRTH-TIME-CONTROL-R1.md)。
+
+以上是原有训诂综合稿Z3–Z5的正文回接，按历史材料及可证机制分别说明；没有新增独立师承、历史断代或运行时结论。庙旺陷、格局、限运、杂曜尚须逐族核定，既有16模块规则版本索引继续承担全覆盖导航。
+
+## 四、近现代：印刷传播、流派化与地域接受
+
+王裁珊《斗数宣微》的1928初版与1935增订为现代复刻说明所追述，原版扉页等仍待核；1948《斗数观测录》亦有后出出版说明。民国铅印《飞星紫微斗数原旨》与1972年台北《飞星紫微斗数》应分别登记，不能因“飞星”同名而推成连续的四化流派。台湾1971年竹林书局第五版书目、1982/1999集文再现、2012大元及2017影印路线说明现代的再现与选编；不直接证明任何古法唯一性。王亭之等现代流派须按具体出版物、术式及可证师承单独研究。
+
+地域传播需与藏书流转分开：朝鲜有15世纪制度记录及17世纪实践叙事；越南有未定年喃文抄本与1970年代国语著作的后出序文见证；日本有1980年千种坚、1986年鲍黎明的独立日文出版记录，不等于藏在日本的中国古籍就是当地实践证明。港台、东南亚及其他地域仍须补足人物、机构与方法的实际传播证据。
+
+**现代教学网络的史料层次。** 香港陆斌兆、刘惠苍与王亭之的学习授受，应分别据具体文献叙述。王亭之1986年署序在2004年重印出版页面的转载（`EXT-TIANWEN-15AD-NCC-2004-LU-BINZHAO-WANG-TINGZHI-PREFACE`）回顾陆氏1950年代开班及王氏1970年代初从刘氏学习；阅读陆氏讲义与从刘氏受教是不同的活动。2010年禤百昌访谈展示学生讲义照片（`EXT-TIANWEN-15AD-NEWXUANJI-2010-XUAN-BAICHANG-INTERVIEW-REDBOOK`），2011年行业回顾（`EXT-TIANWEN-15AD-NEWXUANJI-2011-HK-ZIWEI-TRANSMISSION`）提供课程及团体线索，均不能回填1950年代原始档案。图谱TG-E0395只是现代讲义对中州派题名的见证，非授受边。现阶段不能连接为陆、刘、王三人的确定直系师承；中州与中洲异写也须各依当时文献考订。[香港教学史复核](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AD-HONG-KONG-ZIWEI-TAIWAN-ZIPING-MODERN-TEACHING-NETWORKS-R1.md)
+
+**从招生到教材：当代技术传播的可见证层。** 新加坡1990、2000、2007年三则不同期次报纸招生公告（`EXT-TIANWEN-15BE-SG-NEWS-1990-ZIWEI-DAOSOCIETY`、`EXT-TIANWEN-15BE-SG-NEWS-2000-ZIWEI-BAZI-YIJING`、`EXT-TIANWEN-15BE-SG-NEWS-2007-ZIWEI-CHART-COURSE`）记录社团课程与2007年明确的排命盘教学目标，馆方OCR不等同核读原报图像，也不证实实际开课。台湾保安宫2024课纲及18周进度（`EXT-TIANWEN-15BF-TAIWAN-BAOAN-2024-1122-ZIWEI-OUTLINE`、`EXT-TIANWEN-15BF-TAIWAN-BAOAN-2024-1122-ZIWEI-18WEEK-SCHEDULE`）将十四主星、三方四正、生年四化及运限分列为教学单元。可见的是现代拟授技术分类，不是古代规则的最早形成次序。[新加坡报刊](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BE-SINGAPORE-1990-2007-ZIWEI-ZIPING-PUBLIC-COURSE-NOTICES-R1.md)；[台湾课程文件](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BF-TAIWAN-2020-2024-BAOAN-DUAL-CURRICULUM-MECHANICS-R1.md)。
+
+本书历史初稿现阶段可以建立“相关知识前史—早期术名—可比较印本文本—版本分化—近现代传播”的叙事，而不能断定单一创始人、创制年或连续直系师承。
+
+## 后续独立研究任务
+
+先将早期术名、明刊规则家族、清末民国版本及近现代传授证据逐章绑定；陈抟、白玉蟾题署、罗序、飞星语义等保留竞争解释。 作者独立判断原创论证。
+
+## 证据导航
+
+- [本体系独立史纲](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-ZIWEI-HISTORICAL-OUTLINE-R1.md)
+- [总体学术框架（仅项目导航）](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-ACADEMIC-FRAMEWORK-R1.md)
+- [既有来源回接记录](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-R1-READING-EVIDENCE-CROSSWALK-CANDIDATE-R2.md)
+- [近现代传播证据记录](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-R1-MODERN-SCHOOLS-AND-TEACHING-SYNTHESIS.md)
+
+候选发布状态：前次照片复验重跑已成功，连续性专项成功，主CI仍待完成；本稿暂未入库。

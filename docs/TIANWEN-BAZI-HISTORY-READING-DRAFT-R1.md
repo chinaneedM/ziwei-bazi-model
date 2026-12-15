@@ -1,0 +1,76 @@
+# 天问·四柱八字历史源流独立阅读稿 R1（候选，待验收）
+
+2026-12-15｜原阅读稿基线 bc43e64fc74475185a2bb75099459bfc63863d53；本次固定基线 f757df6b8956ded7d43ff22578d3147c74be1d98。
+
+按用户明确要求，独立组织源流、训诂、术式、师承和著书素材。由前一轮正文增订候选提取本体系全部正文，并补充近现代教学史；既有综合稿保留作历史审计与跨体系比较入口，不再作为两门独立著作的正文母稿。共享史料可重复引用同一登记编号，不重复登记，不把相似术式当作直传。证据区分馆目、所见版本、具体原页、受读与后出记述。本稿不是新史料准入、论文定稿或第一阶段终验；不改变69 OPEN、五P0、完整NEXT、六权威绑定和产品CLOSED。
+
+## 一、前史及唐代禄命：概念基础不等于完整体系
+
+干支纪时、阴阳五行、纳音和禄命构成历史背景，但现代四柱、日主十神及格局并非由这些概念的存在自动推出。韩愈《殿中侍御史李君墓志铭》传文的813年李虚中下葬纪年与出生年月日、干支论命叙述，是唐代禄命研究的重要节点；目前不是唐代原石，句读及“年时”作用域仍待查。《四库全书总目》关于《李虚中命书》题署和后世增入的评估是清代文献学意见，不能代替唐宋原件。晚唐诗句中的“八字”还存在佛教语义等竞争解释，不能当作完整四柱术式的证明。
+
+**唐代词义不直接作为术式年代。** 吴融《送策上人》《寄贯休上人》及赵卫邦1946年相关解释分别登记 `EXT-TIANWEN-13ZW-WU-RONG-SONG-CE`、`EXT-TIANWEN-13ZW-WU-RONG-JI-GUANXIU`、`EXT-TIANWEN-13ZW-CHAO-1946`。僧侣题赠语境中的八字可有竞争解释，不能代替明确列举四个干支柱的材料。李虚中墓志专属登记ID本次未核，原叙述仍以旧史纲为入口，不将吴融诗的编号移作墓志引证。
+
+## 二、宋元：四柱输入与子平参照体系的分层
+
+975年敦煌 P.4071 f.1r 可目验三个干支组及申时，证明相关星命传统中出生时辰的术用，但缺时干。南宋《桯史》〈杨艮议命〉的袁韶例载辛巳、丙申、丁亥、壬寅四组干支；两件1622年长水岳氏本已作局部对读。前段1201年不等于该例确年。完整输入的存在、时干生成算法、日干作为十神参照、月令格局体系，必须分别断代。
+
+**四柱输入的实证与界限。** P.4071 f.1r为三干支组与时支（`EXT-TIANWEN-13ZW-GAL-P4071-SUBSTITUTE`），不补造时干。袁韶例见《桯史》卷十五〈杨艮议命〉传文 `EXT-TIANWEN-13ZX-TINGSHI-SBC-KAN-V15`、1622长水岳本08345（`EXT-TIANWEN-13ZX-NCL-TINGSHI-08345`）。另有北大藏宋刻元明递修、公文纸印本及影印的登记 `EXT-TIANWEN-15BM-PKU-TINGSHI-ZHSY000241`；不能单凭馆目断定具体叶为宋刻原叶。参见[四柱原文与起时复算](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BM-TINGSHI-PKU-OLD-WITNESS-AND-HOUR-STEM-REPLAY-R1.md)。由此可区别四组干支见证和十神算法见证，前者不能推出后者。
+
+《五行精纪》《三车一览》等宋元命书提供年命、纳音与日干关系研究的入口。《三车一览》相关乙亥字本保留1261序，卷二年主日本文字与卷一起月起时可作为重点研究对象；序年不等于现存印年。“年为主、日为本”也不能直接翻译成现代的“日干唯一中心”。朱熹1162、1165序文等既有传文只在已登记的范围内说明干支纳音、五行七曜等知识接受，不独立证明子平运算。清代目录记载《子平三命渊源注》1307注解题与1326序，以及《寸金易鉴》1384跋、月令和财官印食等内容：属于后世目录所述的早期题记及规则，尚需核定实物和文本层次。由此应将徐子平的历史身份、作品归属及日主法实际证据分开，不补造师承链。
+
+**年干与日干可以在同一术式中承担不同功能。** 《五行精纪》卷十八两件后出抄本分别见国图2621第四册PDF第12—14页、06857第三册第29—31页（1基），登记为 `EXT-TIANWEN-15CG-NLC2621-WUXING-JINGJI-V18-IMAGE`、`EXT-TIANWEN-15CG-NLC06857-WUXING-JINGJI-V18-IMAGE`。旧报告对韩魏公、秦太师、陈朝议三例复算：按年干取食神分别为庚、壬、癸，换成日干参照则为壬、丁、乙，后组均不见各自四柱明干；三例的时干又可以按日干起时。因此，日干参与时间构造并不等于日干独占论命参照。后出抄本所保存的具体规则与宋代原件年代须分别判断。参见[年干食神原页与反例](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15CG-WUXING-JINGJI-18-FOOD-SPIRIT-REFERENCE-STEM-R1.md)。方谦之十卷乙亥字本的1261序与卷二主本文字分别由 `EXT-TIANWEN-14W-BL-FANG-SANCHE-CNTS-00109637789-SCAN`、`EXT-TIANWEN-14W-KORCIS-FANG-SANCHE-300480229`定位；其序年、现存印年、1430取才短题的书名身份互不代替。[方氏本原页](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-14W-XUANSOU-ORIGINAL-AND-FANG-SANCHE-R1.md)。元明著作的后出目录记录为 `EXT-TIANWEN-13ZX-SIKU-111-NATAL-CATALOGS`、`EXT-TIANWEN-13ZX-TIANYIGE-GUANGXU-ZIPING-CUNJIN`，不能视为早期原本。1555朝鲜法典注释中的徐子平、徐大升与定格局关系是该注释传统的归属陈述，不是宋代师承独立证明。[1555法典注释](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BO-JOSEON-1555-CODE-ANNOTATIONS-ZIWEI-ZIPING-ATTRIBUTION-GATE-R1.md)。
+
+### 年命、日主及五行属性层的训诂（第三次增订）
+
+**财的参照对象。** 《五行精纪》卷十九财库发金格毕例，两个识典受读系统均列己亥、癸酉、庚辰、甲申。文字明确取年干克下，按该段规则己土克水为财，癸在月干、辰为水库；若按现代日干庚金取财则财为木，虽甲透而未库不见。原文所说财库不能直接改写为现代日主财库。四柱干支合法且名义起月、起时可复算，仅证这一条件重放，不核定人物真生辰、古籍预测结果或实际效验。[财库毕例专题](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-JINGJI-WEALTH-STORAGE-BI-CASE-REFERENCE-CONTROL-R1.md)。
+
+**官、财的日干用例与文本归属。** 徐题署《珞琭子》卷下两个受读系统记壬寅日辛未岁，取壬日对未中己官、丁财；若误以流年辛为关系参照，则为偏印、七杀。此处可说明该传文确有日干取用的实例，但徐氏归属、辑本年代、原刻字形和历史创制时间须另考。守山阁影印目标幅的文字提取存在误识且图页未获，不能冒称已逐字校勘。[徐题署注卷下专题](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-LUOLUZI-XU-IMPLICIT-OFFICER-AND-TAIYUAN-R1.md)。
+
+**印、纳音与普通五行。** 《五行精纪》相关主本还家、持印等受读例不可只据字面当作现代十神。既有持印反例中甲子日乙丑时同为海中金，甲戌日甲戌时同为山头火，并符合原段指定墓支及名义起时；但按日干与时干普通五行关系，乙为甲日劫财，甲为甲日比肩。这里只比较显干，不否定全盘其他位置可能另有印；也不据此终裁还家异文或古籍格局。[年日纳音双参照专题](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-JINGJI-LUOLUZI-YEAR-DAY-NAYIN-DUAL-REFERENCE-R1.md)。
+
+这三个独立例证说明八字源流研究应分别记录参照干或柱、普通五行／纳音／真五行／藏干的属性层、关系定义、取库与透出等附加条件。年命和日主并非能按朝代划出一个无交叠的更替点；需要把原文用例与后世理论归纳分开。现有证据支持特定受读术式，不等于完成宋代原叶或所有理论的断代。八字的核心理论框架继续复用既有8模块索引，不用某三个用例代替整个十神、格局、神煞、运限研究。
+
+## 三、明代：旧禄命与子平材料的汇编及共存
+
+1441年《文渊阁书目》传本分列《子平渊源》《通辩（或通变）渊源》《五行精纪》《寸金易鉴》。1578年《三命通会》馆目06589、06590明确记录十二卷刊本，但两件物理副本不是两部独立作品。1600/1606《渊海子平大全》是已登记明刊节点，不等于原书最初成书年。明代命书应视为多层材料汇编与规则并存的研究场所，区别年命、日干、纳音、神煞及格局各自的实际参照，不能把旧法说成已被一次性替代。
+
+### 明代取格中的参照及条件
+
+《渊海子平大全》月令取格不能简化为一个月支直接决定格名。既有受读研究中，甲日丑月辛、癸、己分别为官、印、财候选；葛参政壬申、壬子、戊午、乙卯例还涉及时官制日刃。原页已核的年上起月、日上起时不等于本次所引具体杂气、日刃段已在1600原刻目验。取格条件、多透排序以及受读异文留待专项。[月令取格条件](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-YUANHAI-MONTH-COMMAND-PATTERN-CONSTRAINTS-R1.md)。
+
+## 四、明清及清代：著作、注解和格局取用的分化
+
+《滴天髓》明末长庚馆本馆目 NCL06619 证明特定版本存在，不证明刘基题署为真。《神峰通考》《命理约言》《耕寸集》《子平真诠》等须分作品、刻本、评注和现代排印。清末1895报晖草堂《子平真诠》为目录转录线索，原馆记录、实物与异题关系仍待查。格局、用神、旺衰、调候等现代讨论应按不同原文语义及技术功能分别建立历史证据，避免将后世评注逆写成作者本义。
+
+### 清代文本的篇目与物件身份
+
+**《耕寸集》与《子平真诠》不先验合并。** 台湾国图06599清敬一堂钞本《耕寸集》（`EXT-TIANWEN-14A-NCL06599-GENGCUNJI-QING-MS`）的数字页1、3可见〈论十干十二支〉、〈论阴阳生克〉，页2、4为相关论述。此为同一馆藏的有限页面渲染，未获得原生PDF哈希、全册序跋、确切抄年及作者身份。相似篇题提供校勘入口，不证明两部文献直接相承。[耕寸集馆目](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-14A-NCL06599-GENGCUNJI-QING-MANUSCRIPT-CATALOG-R1.md)；[开篇四页范围](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-14B-NCL06599-GENGCUNJI-OPEN-PAGE-BOUNDED-READING-R1.md)。
+
+**1776署序与三十九篇问题。** 国图NLC416-11jh010455-35296上海世界图书馆发行本（`EXT-TIANWEN-15BD-NLC416-ZIPING-ZHENQUAN-HU-1776-RECEIVED-IMAGE`）PDF第2–4页载胡焜倬序，提及沈孝瞻手录三十九篇，序末署乾隆四十一年丙申初夏；第5–6页目录则见十干十二支、阴阳生克、刑冲会合及用神等题名。后出同源分篇索引称47篇，现阶段尚未逐页数完并确定增删路径。1776是后本保存的署序纪年，不是此上海本印年或清原稿现存证据；三十九与四十七的差异须先建立文本层次，再讨论是否有后人增编。[胡序与篇目辨析](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BD-ZIPING-ZHENQUAN-1776-HU-PREFACE-39-VS-47-SHANGHAI-RECEIVED-R1.md)。
+
+### 训诂与术理：月令、墓库、通根、透干
+
+既有《三命通会》杂气、墓库与《子平真诠》及徐注对照提示：透干、会支、身强及冲合等条件须分别辨析，不能把刑冲视为一律必要或充分。近代印本46443印页20–23、35296印页34–36所见辰月甲日透壬印、丁日透壬官，与现代固定藏干表不列辰中壬的情况不同；至少说明这里的透出表达不能不加限定地与现代固定藏干成员身份互换。沈氏正文与徐注分别引用，原始版本归属、异文及其他解释仍待校。阴干长生是否构成轻根另有历史争论，不因某一个后出解释就统一为当前教学标准。[墓库刑冲分歧](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-MUKU-XINGCHONG-HISTORICAL-DISAGREEMENTS-R1.md)；[通根与透干两印本](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-ZHENQUAN-ROOTING-EXPOSURE-TWO-PRINTS-R1.md)；[阴干长生通根争议](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-YIN-CHANGSHENG-ROOTING-DISPUTE-R1.md)。
+
+## 五、近现代及域外：教学、出版与术式重组
+
+民国袁树珊《命理探源》、韦千里1934/1936《命学讲义》与1935《千里命稿》提供近代教学与命例出版史锚点；1926/1929《神峰通考》扫描著录、1926并列《渊海子平》《子平真诠》文本均是近代接受层。清代著述经选辑、讲授、注解成为近代教材的过程需要逐案辨析。朝鲜1430取才书目及《经国大典》的命课学教材记录与1732观象监购买《渊海子平》《格海子平》官修史料，分别支持制度使用和跨境购书；不能等同具体日主法直传。日本江户及近代推命出版、越南未定年八字抄本和现代子平译本，应据当地版本与具体术式研究。现代时区、历法、软件规则属于兼容与解释层，不是古法来源。
+
+**近代著述与商业函授。** 袁树珊1915年香港潤德《新命理探原》和1938年镇江潤德堂《增订命理探原》分别对应国图馆藏000002203及9910006747（`EXT-TIANWEN-15U-NCL000002203-YUAN-1915-XINMINGLITANYUAN`、`EXT-TIANWEN-15U-NCL9910006747-YUAN-1938-ZENGDINGMINGLITANYUAN`）。两个馆目锚定出版位置，并未完成其正文异文或底本同一性验证。韦千里1934《命学讲义》（`EXT-NLC-QIANLI-MINGXUE-JIANGYI-1934`）零基PDF页10–14序、15–18目次与起例、400刊记、401–402广告，构成同一物件内的教材与函授业务证据；起例明确四柱为年、月、日、时各一干支。刊记的1934年10月出版不等同函授业务始年，广告亦不证明自报学员规模。应把民国命理的编书、授课、印售和实际术理分别研究。[袁氏版本边界](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15U-YUANSHUSHAN-1915-1938-NCL-EDITION-TITLE-SCOPE-R1.md)；[韦氏函授原页](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AP-WEI-QIANLI-1934-CORRESPONDENCE-TEACHING-ORIGINAL-FOLIOS-R1.md)。
+
+**现代子平教学结构及古今术语差异。** 台湾2019/2020课程文件、2021三重社大计划、2024台北大学推广课纲及2026辅大拟定课程分别登记 `EXT-TIANWEN-15BG-TAIWAN-2019-NTIN-CJCU-SYLLABUS-11-UNITS`、`EXT-TIANWEN-15BG-TAIWAN-2021-NTPC-SANCHONG-EIGHTEEN-WEEKS`、`EXT-TIANWEN-15BG-TAIWAN-2024-NTPU-708-ZIPING-OUTLINE`、`EXT-TIANWEN-15BG-TAIWAN-2026-FJU-222-BAZI-FIVE-TIGERS-SYLLABUS`。课程涉及干支、十神、大运、神煞、纳音及日主月令等不同组织方式；这是当代教学接受史，不是古代格局、旺衰等派别的师承证据。2026课表把五虎遁五鼠遁的输出写作日干和时干，与既有1600年《渊海》年上起月、日上起时原页术式不符，须保留文案待核，不能断定教师实际教授有误。[台湾子平课程证据](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BG-TAIWAN-2019-2026-BAZI-FORMAL-COURSE-TECHNICAL-SYLLABI-R1.md)。
+
+本书历史初稿现阶段可建立“知识前史—禄命实践—四柱构造及参照分化—明代汇编—清代著述与评注—近现代教学传播”的叙事。最关键的缺口是能分别落实到原文与操作的四柱时干、日干参照、十神和格局的早期证据，而非继续累加无关馆藏。
+
+## 后续独立研究任务
+
+先将唐宋禄命、四柱输入、年日参照、月令格局、明清版本及近代教学证据逐章绑定；徐子平归属与年干日干实际术式保留竞争解释。 作者独立判断原创论证。
+
+## 证据导航
+
+- [本体系独立史纲](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-BAZI-HISTORICAL-OUTLINE-R1.md)
+- [总体学术框架（仅项目导航）](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-ACADEMIC-FRAMEWORK-R1.md)
+- [既有来源回接记录](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-R1-READING-EVIDENCE-CROSSWALK-CANDIDATE-R2.md)
+- [近现代传播证据记录](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-R1-MODERN-SCHOOLS-AND-TEACHING-SYNTHESIS.md)
+
+候选发布状态：前次照片复验重跑已成功，连续性专项成功，主CI仍待完成；本稿暂未入库。
