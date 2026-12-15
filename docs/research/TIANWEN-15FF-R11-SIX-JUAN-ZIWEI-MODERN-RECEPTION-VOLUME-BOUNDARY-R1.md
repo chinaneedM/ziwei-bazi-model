@@ -139,3 +139,16 @@ NEXT：核新的候选现代资料身份及既有重复，必要时只登记现�
 ```
 
 本轮实际重开[识典DZ1485_4](https://www.shidianguji.com/zh/book/DZ1485/chapter/DZ1485_4) l8–135，再确认九阳/九阴各九、九吉九名、九凶八名，未扩大既有结论。直接打开139580 PDF返回不可访问，没有新的原刻原页。三台八座、龙池凤阁跨家族公式已在紫微史纲及15FF-R11-XUDAOZANG-DAY-NIGHT-POLARITY-KE-LAYERS-R1.md §6–8记载，不重复演算、不报新增。现代网页候选留待以后有限准入，不继续外围扩展。本轮转15AV朝鲜私人阅读记录；权威状态1.1624.0、1630/314、222/222、819/581、60 OPEN五P0、core CLOSED不变。
+
+
+## 2026-12-15｜2012精鈔本同期官方採錄及頁數範圍控制（候選）
+
+基線 18cab993119102b73c92fc471dbe8345f6670517 / tree 9c6bbec5bef0d94a1c0faa91239af69a62584b03；分頁實核252項Actions，251 success、clean-training-system 49462214365仍in_progress；continuity run49462219584/job152261828914 success。五非ledger binding與tree相符，SHARDED storage 8839a19d9e444a3df72a1f0a069f7f152792b32d 指向manifest fd1e6fc21870023a016e874ce4855c6aa5541aed、logical ledger ba3914a379a8c6a806f169f4310147ce74f5408f、5656845 bytes；不宣稱本地重組或全部CI通過。2012來源/400片、69 OPEN五P0、222/222、819/581、core CLOSED。全部權威不變。
+
+專題前置查重：實查8526 entries完整tree（JINGCHAO/PRECISION-COPY/YUEQING/SIX-JUAN/SIXJUAN等），讀本專題前文、[六卷准入](TIANWEN-15FF-R11-SIX-JUAN-ZIWEI-CATALOGUE-BOUNDARY-ADMISSION-R1.md)、其來源分片及紫微史綱2012現代接受段。根registry已登 EXT-DAYUAN-ZWDSQJ-JINGCHAOBEN-2012、EXT-JIWEN-ZWDSQJ-1982-1999-ZHOU-COPY-REPRINT；SNU官方分類與105圖導航亦既有，不重計。只對同一現代出版物補充候選的同期官方記錄與頁數字段限制，未完成全庫查重。
+
+1. [臺灣國家圖書館公開歷史資料PDF](https://nclfile.ncl.edu.tw/nclhistory/public/Data/32410483771.pdf#page=68)，實讀提取l7037–7042：ISBN 9789866171680、十八飛星策天紫微斗數全集(精鈔本)、陳希夷著、大元書局、初版、平裝、數量1、2012-12-03 15:59:43、ACQ11。第68頁（零基67）截圖不可訪問。僅把時間視為表中登錄時刻，不等同出版日或已驗明實物及館藏索書號；未核表頭及字段定義，不將ACQ11擅譯為確切採購方式。相對既有2012商業目錄，這是候選的同期官方書目記錄，不是清代原本。
+2. 頁數受讀對照：既有[星僑](https://www.ncc.com.tw/books/goods.php?act=view_img&id=7346)616頁；[博客來](https://www.books.com.tw/products/0010538169)及[三民](https://www.sanmin.com.tw/product/index/002880951)630頁；[安可](https://ankobook.tw/z02ssj01a0101.html)626頁；[行法堂](https://www.hsing-fa-tang.com.tw/book_detail.php?id=200219103925)518頁；[金石堂](https://www.kingstone.com.tw/basic/2012930346064/)520頁。同ISBN的共用宣傳資料中主文434頁、附錄36/24/24頁合計518，與行法堂標示相符；616、626、630、520分別比518多98、108、112、2，僅算術差，可能涉及前置內容、附頁、目錄或錯錄，實際頁碼系統與版次未核，不據頁數差建立獨立版本。各家出版日期亦有2月1日、3月1日、3月5日、3月13日等差異，不互當獨立書證。
+3. [星僑詳細目錄](https://www.ncc.com.tw/books/goods.php?act=view_desc&id=7346) l100–252既知卷一二十八星、卷三五局及十四主星法分界；l252–254卷四太微賦原闕、形性賦前闕與[星易同商品目錄](https://www.xinyi.hk/goods-5237.html) l609–617可對讀，不把同文商家資料當古本異文。兩站find五凶神無命中，只說公開目錄文字未明列目標詞，不證正文缺失；TW-OPEN-0006原葉與前夜/亥時語義不因此關閉。
+
+已形成同期官方記錄定位及頁數範圍候選，未獲古本原葉或版權頁，不作古代術式、直接傳承、效驗或算法裁決。新全庫request沿現有checkpoint及manifest，待精確回執及命中範圍確認後決定是否補充既有來源，不增加2012出版物本身的獨立見證票。保留全部NEXT，停止同源零售入口擴張，轉獨立早期紫微及宋元日干操作性證據。TRANSMISSION_IMPACT=NONE。
