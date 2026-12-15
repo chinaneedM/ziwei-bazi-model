@@ -89,3 +89,8 @@
 - 八字专属：见[14U](https://github.com/chinaneedM/ziwei-bazi-model/blob/ec9e38401c2de6159b28650ddad7a88a673cf41d/docs/research/TIANWEN-14U-YEAR-DAY-MONTH-COMMAND-AND-JOSEON-ZIWEISHU-R1.md)、[14W](https://github.com/chinaneedM/ziwei-bazi-model/blob/ec9e38401c2de6159b28650ddad7a88a673cf41d/docs/research/TIANWEN-14W-XUANSOU-ORIGINAL-AND-FANG-SANCHE-R1.md)，王氏注、方氏本的主本倒置与给定月时配干同结果形成术语研究的反例材料。可以进一步检验词义和实际运算是否独立变化，而不预设单一时代演进。现有材料不直接证明宋代首次成型或独家原创。
 
 两者使用不同的独立章节和证据叙述，仅共享史料校勘及形式化对照方法；未新增论文核心论证或独创性裁决。
+
+
+## 2026-12-15｜总论前史与跨文明比较的论文候选入口
+
+见[史前至商代候选研究 §四](research/TIANWEN-ORIGIN-O01-O03-O05-PREHISTORY-SHANG-PARALLEL-REVIEW-R1.md)。作者可评估三类问题：史前纹样与后世象数解释证据层、干支纪日到出生时间编码的可断代技术节点、中外占卜技术与社会功能的比较。Li等2003、Flad2008、Koch2012等既有研究已定位但只读摘要，不主张原创性或无人研究。以作者独立判断、前人研究全文检索、原始证据及可检验问题为论文成熟门槛；发现问题即入候选，不挤占广度主线，不由AI代拟核心学术论证。
