@@ -1,0 +1,16 @@
+# 15FF-R11｜天一閣一卷本《紫微斗數》：近現代藏書清查與存續界限（2026-12-15，候選檢查點）
+
+基線 7ef2fe945345e7081e62908ec2e743189068e9a8 / tree d696c18d2e27bbde39d7662d33bb423f74145b2d。精確HEAD三頁共252 runs，251 success，clean-training-system 49510289858仍in_progress，無已知失敗；continuity 49510285331/job152422952599 success，實際SHARDED bootstrap PASS，logical ledger 3c89c03578a3ed38e2b004f0a58f225fed9937a7 / 5707902 bytes。前一陳著/于石post-admission query掃404文件、2023 records、1個命中文件（正是新准入shard），未截斷，request feb2bb6403f9b85f14787ba113f320346bf37c25，manifest dffef72d73b181b142964a8f1ec773e82c332664。69 OPEN含五P0，Matrix222/222，819/581，core CLOSED。沿用同會話已驗證權威綁定，未宣稱所有CI通過。
+
+## A. 清嘉慶歷史藏書條目與OCR異讀
+復用[13ZX原專題](TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md) L19、890、912（嘉慶目、千頃堂目及既有明清目錄控制），不是新發現。重新實讀[NAJDA297-0088第五冊PDF](https://upload.wikimedia.org/wikipedia/commons/1/15/NAJDA-297-0088_%E5%A4%A9%E4%B8%80%E9%96%A3%E6%9B%B8%E7%9B%AE5.pdf#page=26) 文字層L739–784，及[CADAL02091205](https://www.shidianguji.com/zh/book/CADAL02091205/chapter/1mjgbyu0vqip2) L537–560：題名一卷、未著撰人、分類天文，後接五星、歷法、算法，術數類另起。PDF文字層作「列本」，CText chapter53988檢索層有嚴重OCR污染；尚不可裁版刻標記原字。實際PDF screenshot index25失敗；不使用圖像自動描述替代原頁目驗。另識典CADAL同書章1lhh0t2d8l3c6與前者屬同數字書ID，不計兩本。CText579466千頃堂卷13搜尋摘要與既有651896條文相合，直接開啟失敗，不計獨立古本。嘉慶目與千頃堂目即便均一卷，仍不證同一文本或直接傳承。
+
+## B. 1996《新編天一閣書目》具體物件與年代張力
+[CiNii BA30116518](https://ci.nii.ac.jp/ncid/BA30116518) L108–135、327–349：駱兆平編著、中華書局、北京1996.7、ISBN7101015603、6+7+337頁；32館所藏（聯合著錄，不是32種版本）。未讀目標頁、未取得版權頁。既有根EXT-NLC-TIANYIGE-CATALOG-HISTORY與[國家圖書館普查頁](https://www.nlc.cn/pcab/ztzl/gjpcml/page5/201810/t20181026_173280.htm) 說1995，與CiNii出版著錄1996.7有張力。[臺灣國圖展覽PDF](https://nclfile.ncl.edu.tw/files/201611/d8901320-5119-4f27-8076-2913106e314a.pdf#page=22) 文字層L314–322亦作1996，列遺書、訪歸、進呈校錄及明抄本聞見四部分；實際screenshot index21失敗。保留1995/1996差異，不判為兩版或強行改舊源。後續須核版權頁與目標書名索引，再查原藏與訪歸的各子目。
+
+## C. 2017普查登記目錄範圍與數字化入口
+[國家圖書館出版社10247](https://www.nlcpress.com/ProductView.aspx?Id=10247) L73，2017.4前言：2013–2015逐冊普查，18163條古籍數據，舊《新編》僅限范氏原藏，普查涵蓋其後新增藏品。其藏書史前言與上述既有國圖頁同文，復用而不增加獨立見證；新價值在確認普查本入口及與舊目之範圍差。2017登記目錄全文目標行仍未取得。兩種目錄不得相互替代。
+[東華理工大學圖書館2025-06-04公告](https://lib.ecut.edu.cn/00/c8/c2242a131272/page.htm) L46–59轉自天一閣公眾號，說明2025-05-18公開平台增圖及可免註冊檢索；[館方平台](https://gj.tianyige.com.cn/) 本次實際開啟只返回無可讀行的首頁，沒有執行有效書名查詢，不能聲稱零結果或藏本亡佚，不繞過登入或猜測物件ID。現代目錄中某書缺項也不能獨立證明亡佚。光緒見存目、民國內編檢索僅返回非目標書頁或其他館目，未完成全目核讀，不作陰性結論。
+
+## D. 前置查重、研究取捨與續接
+實查基線遞歸tree及兩史綱/atlas/根registry/state，文件名TIANYIGE等命中六既有相關路徑；核讀13ZX目錄相關段、ZIWEI-SHIQIE-TIANYIGE-HISTORICAL-HOLDING-LINEAGE、15FF-R11-GEFENGNIAN-TIANYIGE、TIANYIGE-SHAN2876、ZIPING-YUANYUAN等，已知館方入口受阻及鏡像身份不重計。BA30116518、7101015603、CADAL02091205、1mjgbyu0vqip2、579466、d8901320-5119-4f27-8076-2913106e314a、Id=10247、c2242a131272在上述三史綱/13ZX/根/state未命中；根有新編書目舊記載（已登記來源），待全庫查重，不稱新來源、不送准入。候選為現代館目定位及跨時段存續檢索路線，不是古代紫微術式。未新增獨立原葉、實際安星機械或日干操作證據。日干主線本輪公開查詢回到已知《三命通會》〈論年月日時〉與既有研究，不能作宋原證。避免再重複外圍探針；下一波轉實際可定位的早期安星或宋元日干術式。所有NEXT、五P0及未決保持，權威統計不變。本輪研究候選2項（現代書目具體定位、普查範圍對照），未達高複雜5–10參考下沿；例行CI與重查不計成果。
