@@ -9890,6 +9890,86 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "songlian_wencui_catalogue": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "407298ad8b297b664dad1639e6c10bc785ba80ba",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "ba3914a379a8c6a806f169f4310147ce74f5408f",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "f9de60de8028cd00532ba1d08082a9fc79891760",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-SONGLIAN-WENCUI-CATALOGUE-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "7252f1c00f6d0ac271621506f6edc57afc8c26cf",
+      "doc": "docs/research/TIANWEN-15FF-R11-SONGLIAN-WENCUI-CATALOGUE-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "65ea052af34b93972261dfc8fe529ab1baa43bdb",
+      "query_sha": "30fc57beac02fc551fcf9c07fb64b11aa7bd0610",
+      "receipt": {
+        "query_id": "15ff-r11-wencui-11111-preface-contents-image-20261215",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-VIETNAM-A868-VHB166-ADMISSION-20261215",
+        "request_blob_sha": "30fc57beac02fc551fcf9c07fb64b11aa7bd0610",
+        "registry_manifest_blob_sha": "f9de60de8028cd00532ba1d08082a9fc79891760",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 401,
+        "records": 2012,
+        "matching_files": 3,
+        "per_term_matching_files": {
+          "11112": 1,
+          "2640938": 0,
+          "NCL-11111": 0,
+          "宋學士文粹": 0,
+          "宋学士文粹": 0,
+          "2b37fda8da3eb75f707933c068bda31060e54263": 0,
+          "02725": 1,
+          "洪武八年": 0,
+          "祿命辨": 1,
+          "禄命辨": 2
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "02725",
+              "11112"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15CF-SONGLIAN-LUMINGBIAN-SOURCE-SHARD-R1.json",
+            "blob_sha": "7ef1cbb4039bbc3c75435c5f0b13685657ec988e",
+            "terms": [
+              "祿命辨",
+              "禄命辨"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SANCHEN-YUSI-COMPILATION-SOURCE-SHARD-R1.json",
+            "blob_sha": "3cd7d6d0707676db36e3b2354bcee9cc52fe318b",
+            "terms": [
+              "禄命辨"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1715.0",
+      "old_manifest_version": "1.380.0",
+      "old_sources": 2012,
+      "old_shards": 400,
+      "open_issues": 69,
+      "version": "1.1716.0",
+      "manifest_version": "1.381.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-SONGLIAN-WENCUI-CATALOGUE-ADMISSION-20261215",
+      "date": "2026-12-15",
+      "focus": "13CU CURRENT ACTION 15FF-R11: three bounded Wencui catalogue and imprint-study records (NLC02725, Taiwan11111 and 11112); 2015 sources/401 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve 1375 preface vs 1377 imprint, later-copy and layout dating tensions, unverified target folios, original glyphs, textual independence and lineage. No predictive or runtime change. Preserve all NEXT.",
+      "manifest_key": "additional_research_evidence_15ff_r11_songlian_wencui_catalogue",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
