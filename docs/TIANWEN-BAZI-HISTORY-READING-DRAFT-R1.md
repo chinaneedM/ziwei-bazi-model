@@ -122,6 +122,14 @@
 
 **澳大利亚资格与考核。** VU20815官方索引有效期2012–2016（`EXT-TIANWEN-15EV-AU-VU20815`），11079NAT注册期2021-07-01至2026-06-30（`EXT-TIANWEN-15EV-AU-11079NAT`），两者不能简单视作同一课程、同一师承；NAT11079004 ACES原三页（`EXT-TIANWEN-15EV-AU-NAT11079004-ACES`）旧核四柱、Self Element、五类关系、喜忌、大运、年柱及至少一个排盘案例考核要求。它是当地教育规范文本，不证明实际教学效果、某一十神配表或起运算法，也不凭资格课程评价预测效力。[北美及大洋洲](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EV-GLOBAL-REGIONAL-COVERAGE-NORTH-AMERICA-OCEANIA-CHECKPOINT-R1.md)。
 
+### 民国社团、南洋职业实践与战后教材出版（第九次增订候选）
+
+**个人研究集与社团刊物须分层。** 1924年北京《人鑑》国图MG/293.1/517公开扫描零基p1序署民国十三年八月十日，p3–6列上下卷目次，p7–9有命例，p125–132见理论正文；目录涉及旺弱、十干变化、取用、格局、六亲以及四柱、大小运、胎元、命宫等起例。它是具体印本文献而非准确率实证。1927年上海《新命》社团刊仅经2018年复刻出版社的说明见〈本苑創立宣言〉等名目，命學苑／命學宛原字、机构成员、原刊期次未核。将之与1934韦氏函授原印本并列，可区分案例理论集、社团研究刊物的后出声称、商业教学三个传播载体，不推定相互师承或共享机构。[15AQ](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15AQ-1924-RENJIAN-AND-1927-XINMING-INSTITUTIONAL-TRANSMISSION-SCOPE-R1.md)。
+
+**南洋职业实践的田野层。** Elliott的著作1955年初刊身份有机构与书目支持，目标页未获；1990二版系统的2020再刊序述1950年2月至1951年11月新加坡田野，p37提出生年月日及两小时时段各两字、五行与婚姻出行商业咨询，另述马来亚通书输入。1973年期刊引1964新加坡版，属后出的版本引证，不能当作1964原刊记或第二次独立田野。此处是近现代职业实践的历史叙述，不倒推19世纪首传或验证术数有效性；TW-OPEN-0047继续开放。[15ED](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15ED-SOUTHEAST-ASIA-EARLY-BAZI-PRACTICE-CHECKPOINT-R1.md)。
+
+**港台与日本的战后四柱出版。** 1972台北樂天《子平粹言》馆目与政大论文引用的徐乐吾1972年12月再版相互定位但原版权未核；1978《大流年批導法》论文书目列梁湘润、陈毅青合著及10月，出版社年表列11月1日及发行者钱大仁，日期与责任字段分开，不强定唯一首版。1975日本設楽幸聖《生れ日の人間学》为独立四柱馆目，香港韦氏命苑1975《卜筮星相》2、3期目前仅后出拍卖著录。台湾《中华星相》试刊号与红17封面同属出版背景，未核实际子平文章，不作独立技术原证。出版、期刊、课程及师承不能由同名直接相连。[15EE](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15EE-1970S-BAZI-PUBLICATION-MALAYSIA-ZIWEI-CHECKPOINT-R1.md)、[15EC](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15EC-TAIWAN-HK-1970S-ZIWEI-BAZI-PRINT-CHECKPOINT-R1.md)、[15AG](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15AG-TAIWAN-ZHONGHUA-XINGXIANG-1976-1977-SELLER-COVER-PHOTOS-AND-1979-1982-VERSION-BOUNDARY-R1.md)。
+
 ## 后续独立研究任务
 
 先将唐宋禄命、四柱输入、年日参照、月令格局、明清版本及近代教学证据逐章绑定；徐子平归属与年干日干实际术式保留竞争解释。 作者独立判断原创论证。

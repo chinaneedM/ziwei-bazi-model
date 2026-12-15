@@ -118,6 +118,12 @@
 
 **美国现代教材。** AFSI AS211中级教材2006版权，既有报告核图第0、24、25幅、印页3-20十干四化表及3-21示例，区分生年、大限和流年四化（`EXT-TIANWEN-15EV-AFSI-2006-AS211`）；2007 AS201招生另为不同课程（`EXT-TIANWEN-15EV-AFSI-2007-NOTICE`），不可合并为同一开班或两个师承。教材为现代教学证据，不能证明完整限运公式、古典首创或实际授课；旧报告未封存原PDF字节，本稿不复制原表。[北美及大洋洲](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EV-GLOBAL-REGIONAL-COVERAGE-NORTH-AMERICA-OCEANIA-CHECKPOINT-R1.md)。
 
+### 民国实务至战后出版媒介（第九次增订候选）
+
+**1938年的正文实践层。** 中国国图藏MG/B992.3/32扫描外题《華山陳希夷先生飛星紫微斗數原旨》，内文《斗數觀測錄》。零基p13–14记戊寅七月婚事，p33记又七月十六甲辰及十五白露，p41–42兼有光绪庚子及戊寅生辰。旧报告以1938年普通七月、闰七月及白露对应历日相互限制，另对两例进行八项现行排盘坐标复演，均相合。其价值是确认所见正文有可复核的民国术式实践陈述，不是验证婚事、风况或预测效果。1938是案内观察层而非确定刊印年；序文所述十年前阅书、观云居士、雷迅氏录及1948出版追述均不据此合并为已证作者或版本，TW-OPEN-0026仍待实物与旁证。[15DH](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15DH-REPUBLICAN-ZIWEI-GUANCELU-DATED-PRACTICE-R1.md)。
+
+**1970年代台湾期刊与紫微出版。** 《中华星相》试刊号及红色17封面有公开旧书照片，卖家分别称1976及1977；无版权页、刊号和原图哈希，不将17确定为第17期，亦不把《星相月刊》《中华星相杂志》认作同刊或认定某个法人的连续性。此处只作为术数出版公共媒介背景，非紫微独立术式证据。1975年387页《飛星紫微斗數, 紫微斗數考證合集》与1979年梁湘润《紫微斗數考証》第三版是不同目录对象；1975作者、出版者与前版未经原页确定，不由1979年书目倒填，也不依飞星同名建立流派传承。[15AG](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15AG-TAIWAN-ZHONGHUA-XINGXIANG-1976-1977-SELLER-COVER-PHOTOS-AND-1979-1982-VERSION-BOUNDARY-R1.md)、[15EC](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15EC-TAIWAN-HK-1970S-ZIWEI-BAZI-PRINT-CHECKPOINT-R1.md)。
+
 ## 后续独立研究任务
 
 先将早期术名、明刊规则家族、清末民国版本及近现代传授证据逐章绑定；陈抟、白玉蟾题署、罗序、飞星语义等保留竞争解释。 作者独立判断原创论证。
