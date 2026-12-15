@@ -217,3 +217,8 @@
 ## 2026-12-15｜《术数源流考》第一次整体架构复审与原稿归档
 
 见[十时段×十二主题综合复审](research/TIANWEN-ORIGIN-BREADTH-FIRST-ARCHITECTURE-REVIEW-R1.md)。沿用原十段研究目录（八段仅汇报展示），实做120格导航：R 45、K 55、G 20（不是史料等级或完成率）。六份本地候选原稿按容器实际Git blob SHA核对归档，保留其原有历史写作状态。双独立阅读稿77个显式EXT引用均已定位（根13、24分片64）；下一步逐项核正文历史主张所引页段与支持边界、抽核15FF-R/R11漏索引，先补重要宏观空白。原414格时代×规则×地域导航、六权威、完整NEXT、69事项五P0、核心CLOSED保持。未准入新史料，第一阶段尚未终验。
+
+
+## 2026-12-15｜早期机制、区域历史及南北朝补证回接
+
+见[早期机制候选原稿](research/TIANWEN-R1-EARLY-MECHANISM-READING-ADDENDUM-20261215.md)、[区域历史候选原稿](research/TIANWEN-R1-MEDIEVAL-REGIONAL-BREADTH-ADDENDUM-20261215.md)、[双史稿综合审计](TIANWEN-R1-ACADEMIC-FRAMEWORK-INTEGRATION-AUDIT.md)最新段。两稿原写作时主CI运行的说明保留；父HEAD现14/14通过。紫微独立稿补日序异文及五代辽丽西夏星命背景；八字独立稿补魏宁、四土、年日参照、金刻版本及六事五组六格。仍属第一阶段框架补证，不将五代计时或西夏星历直接归属任一命术。无新源准入，完整NEXT及未决保持。

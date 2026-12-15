@@ -60,3 +60,8 @@
 固定父HEAD `1d168486d8db019ad8dceb5f21fee8d46850b7c1`，tree `f640d417bdc8f983cf20cb85fa45a25baf57e098`，精确14/14 workflows success，连续性run49561649951/job152602693763：SHARDED重建PASS（25片目录与manifest匹配，5707902字节，逻辑blob 3c89c03578a3ed38e2b004f0a58f225fed9937a7），五非ledger绑定及storage/manifest匹配，69事项及父记录完整保留，2023来源/403片及R2 PASS。五P0及完整NEXT保留。
 
 本次在两门独立阅读稿的近现代段落增补7组主张的登记身份与支持范围：台湾期刊照片与后出年表、紫微1975/1979版次目录、马来西亚教学履历、1972《子平粹言》、1978《大流年批導法》、日本1975四柱书目、香港1975期刊后出著录。使用15AG、15AE、15EC、15EE四片现有登记；实际所读四片blob分别为56fa8fad00f852b6cd826d010d2b4f4d5615e952、a4d5354483b1bc66c2402b2e7bba44f63b031ff0、41e5cad9d1cf0075f8a0b38b64fc238c35db6fe0、72e5177c7b89374f8f7cd3d49a4f6b8f2ba98902，与manifest一致。原页、版本、教学和师承分层，明确TW-OPEN-0048不结案。复用旧报告与登记，未重见原书、未引入新来源或新图谱边，不作新史料全库查重、效验判断及算法变更；第一阶段未终验。下一波回到早期机制主张及15FF-R/R11未索引材料；保留既有四门槛、120格总论导航、414格跨轴导航、六权威及CLOSED。新提交另验CI。
+
+
+## 2026-12-15｜候选积压归档与早期区域证据回接
+
+父HEAD `83bf29ee55a3b017a19254bef60eda41eec3ec9d`、tree `e00f97a056364e5674a7043f81440732f2cbdbc1`，精确14/14 Actions成功；连续性run49566491330/job152620037198精确SHARDED PASS，5707902字节、逻辑blob 3c89c03578a3ed38e2b004f0a58f225fed9937a7，69事项及父历史保留，2023/403、R2 PASS。相同不可变权威及storage复用前轮核验。两份候选原稿归档：[早期机制](research/TIANWEN-R1-EARLY-MECHANISM-READING-ADDENDUM-20261215.md)、[区域历史](research/TIANWEN-R1-MEDIEVAL-REGIONAL-BREADTH-ADDENDUM-20261215.md)，保留原写作时CI状态；正文回接不改变候选证据级。另补魏宁年月与赵翼年月日传文对照、隋五行大义卷二四土生死层次；分别复用分片059c3387bb73c585a7a4a7c2456bd3b2d177de91及88dfdcad2eff659aabc05314cc6eb5ecada11b39。既有2023来源、403分片、222矩阵、819/581图谱、69 OPEN五P0、完整NEXT、六权威、CLOSED不变。无新增原叶、独立古本、史料、确定师承或运行时规则。下一轮先复核本次正文整合与120格/414格宏观漏索引，继续魏晋前史及独立早期术式，不作第一阶段终验。新提交另验CI。

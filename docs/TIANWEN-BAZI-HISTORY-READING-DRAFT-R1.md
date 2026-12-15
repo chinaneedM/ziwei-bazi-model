@@ -12,6 +12,12 @@
 
 **清代考订的自我修正。** 韩愈墓志的后出传本对“所直日辰”句读不同。1781《四库全书总目》提要沿李氏不用时的旧说，并因后半多称四柱而疑有宋人增益；纪昀后在《阅微草堂笔记》卷十二重新辨析，认为日辰可能指时辰，自述曾沿旧说，但仍保留宋人伪托疑问。这两层考订不能互相抵消为一个定论：既不能断言李虚中必不用时，也不能据后议证明唐代有完整时柱、日干十神、格局。两次说法须保留作者、作品和年代层次；墓志所见仍非唐原石。[13ZD传文与辨伪](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZD-TANG-LIXUZHONG-SIKU-CRITICAL-RECEIVED-WITNESSES-R1.md)；[13ZE纪昀改议](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZE-SONG-BOOK-CATALOG-JIYUN-SELF-REVISION-R1.md)。13ZD原报告未新增正式来源，不给墓志编造登记编号。
 
+### 南北朝禄命字段与后出引文的区别（本轮补证）
+
+《北齐书》卷49魏宁传与《北史》相关受读记武成帝托他人出生年月问禄命（`EXT-TIANWEN-15FF-R11-WEINING-BEIQISHU-49`、`EXT-TIANWEN-15FF-R11-WEINING-BEISHI-LS0015-837`）。清赵翼《陔余丛考》卷34引作生年月日（`EXT-TIANWEN-15FF-R11-ZHAOYI-GAIYU-34-ZIPING`），并据此讨论李虚中非始创。清人引文不能补写北齐旧传，亦不能由旧传缺日断言魏宁排他性只用年月。北齐书卷49删节与补本关系尚待原叶，不把两史当两件独立早期物件。具体日干、时柱、机械方法仍无证。三条为现有登记，不新增史料。见[魏宁专题](research/TIANWEN-15FF-R11-WU-WEI-BIRTH-FIELD-BOUNDED-ADMISSION-R1.md)。
+
+隋《五行大义》作为前代知识的后出整理，卷二四土各自生死、四季十八日与季夏定位须分层（`EXT-TIANWEN-15FF-R11-KYOTO-WUXING-V2-STRENGTH`，l13–14），既不等同现代十二长生全表，也不等同四柱藏干表。与卷五游年、行年分属同书不同作用域；复用京都同一受读入口，不重复计算物件。不得因作者承接前代知识就将所见具体文字倒定为魏晋原证。
+
 ### 隋唐年命术与禄命文献（第八次增订候选）
 
 隋萧吉《五行大义》卷五第23论的两条受读路线区分八卦游年与六甲行年；一般六甲行年男丙寅顺、女壬申逆。固定起点序列不能直接当作后世四柱小运，更不能据此确定日主、四柱或现代运法的创始年代。所见为后传文本，未核隋本原页。日本757年阴阳生书目列该书，1248年卷五校点本另属传本保存史；这些是知识传播的证据，不是子平师授链。[15CU](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e4e27728df53874c450b5bda80255bf627f9df5/docs/research/TIANWEN-15CU-SUI-WUXING-DAYI-YOUNIAN-XIAOYUN-JAPAN-RECENSION-R1.md)、[15CV](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e4e27728df53874c450b5bda80255bf627f9df5/docs/research/TIANWEN-15CV-JAPAN-757-YINYANG-CURRICULUM-1248-WUXING-DAYI-MANUSCRIPT-R1.md)。
@@ -52,6 +58,46 @@
 
 **历史内部的质疑。** 文天祥题〈又赠朱斗南序〉在《文山集》四库系卷十三及四部丛刊系卷九（`EXT-TIANWEN-15BB-WENSHAN-SIKU-V13-RECEIVED`、`EXT-TIANWEN-15BB-WENSHAN-SIBU-V9-RECEIVED`）有720×720=518400的命式计数及四柱同而祸福不同的论述，现见朝鲜徐居正《笔苑杂记》受读相近。两文本平行不能断定直接借抄，甲巳／甲己异字保留至原叶校勘。欧阳守道同题序数1036800及初中末三分，算术可复核，倍数成因、实际时刻界线及历法可达集合尚未明；不假定男女两套或现代分钟划分。这些是历史作者的问题意识，不是现代统计检验。[文山与朝鲜异文](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15BB-WENSHAN-JOSEON-FOURPILLAR-518400-RECEIVED-TEXT-CROSSREAD-R1.md)；[朱斗南、欧阳守道](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-NATAL-COMBINATIONS-R1.md)。宋元陈著、于石的星学术业见证仅作同时代知识语境，不证明日主法；见[陈著、于石受读](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15FF-R11-CHENZHU-YUSHI-SONG-YUAN-ASTRAL-PRACTICE-AND-TEXTUAL-CONTROLS-R1.md)。
 
+### 年日主本措辞与实际取用的反例
+
+《三命通会》受读 l6 作年本日主；《五行精纪》卷十 l59–75 作年主日本，既有报告归一化还家、持印列表后条件相符。两者分别为 `EXT-TIANWEN-15FF-R11-SANMING-BENZHU-RECEIVED`、`EXT-TIANWEN-15FF-R11-JINGJI-ZHUBEN-RECEIVED`。词序相反不必然指向不同运算；仍保留巳亥、辛癸酉及缺日、主本/主木等传录疑点，不定直抄与阎氏作者年代。
+
+### 天厨禄、真官、正印不可统一成日主十神
+
+《三车一览》卷五 l7–13 两则天厨禄例，在旧报告所列候选中年干参照两合、日干参照两不合（`EXT-TIANWEN-15FF-R11-SANCHE-FOOD-LU-RECEIVED`）；卷二 l9、29–30的正印采用五行纳音墓库语境（`EXT-TIANWEN-15FF-R11-SANCHE-ZHENGYIN-RECEIVED`）。《五行精纪》真官段 l4788明确干支而非纳音（`EXT-TIANWEN-15FF-R11-JINGJI-ZHENGUAN-RECEIVED`）。三段分别描述具体参照，不能推广为全书统一机制；阎东/冬署名与原字继续待核。两例的实际人物生辰及论命效验未证。
+
+来源：[三车、精纪与通会六项受读报告](https://github.com/chinaneedM/ziwei-bazi-model/blob/83bf29ee55a3b017a19254bef60eda41eec3ec9d/docs/research/TIANWEN-15FF-R11-SANCHE-JINGJI-REFERENCE-BOUNDED-ADMISSION-R1.md)，分片 `a358a8d367b806adef5d79c921350d4e241ded2f`。
+
+### 日干起时的可复算范围
+
+《五行精纪》卷32两种受读（`EXT-TIANWEN-15FF-R11-JINGJI-06857-V32-REFERENCE`、`EXT-TIANWEN-15FF-R11-JINGJI-2621-V32-REFERENCE`）支持遁月从年、遁时从日及纳音多层关系的并存，卷32、33不是两件新物件。日时表具体条目仍需校验：卷10 `EXT-TIANWEN-15FF-R11-JINGJI-06857-V10-DAYHOUR-TABLES`、卷11 `EXT-TIANWEN-15FF-R11-JINGJI-06857-V11-DAYHOUR-TABLE`。
+
+本轮实际按天干从甲为0、地支从子为0的现行五鼠遁公式 `(日干序号 % 5 × 2 + 时支序号) % 10`，复算七组旧报告样例，得4合、3不合：
+
+| 原传文样例（前两字日柱，后两字时柱） | 现行公式时柱 | 比较 |
+|---|---|---|
+| 甲戌辛卯 | 丁卯 | 不合 |
+| 丙申戊午 | 甲午 | 不合 |
+| 丙申戊子 | 戊子 | 合 |
+| 丁卯丙午 | 丙午 | 合 |
+| 丙寅辛卯 | 辛卯 | 合 |
+| 丁未壬寅 | 壬寅 | 合 |
+| 丁酉癸酉 | 己酉 | 不合 |
+
+此为既有异文的有限独立复算，不是新发现七例，不是全表正确率；不能由不合判定何层讹误，也不能仅改时干而忽视时支。日干可以决定时干而不成为全部论命规则的唯一参照。
+
+来源：[道藏、精纪五项报告](https://github.com/chinaneedM/ziwei-bazi-model/blob/83bf29ee55a3b017a19254bef60eda41eec3ec9d/docs/research/TIANWEN-15FF-R11-DAOZANG-JINGJI-DAY-STEM-BOUNDED-ADMISSION-R1.md)，分片 `61de7819f8ed87c61037fbab32b0a085313dab50`。
+
+### 宋金元区域分支与共同前史
+
+**金刻及影印断代：** 金代：禄命书的实体断代与影印归属（BAZI，O07/O09）
+
+国家珍贵古籍名录00693著录金刻《新雕注疏珞琭子三命消息赋》三卷附李燕二卷；00695宋刻三历撮要是另件。1923涵芬楼影印本日本NDL 000007566870却著录宋刊本影印、李全注，龙谷BB21432919作李同。李同/李仝/李全暂保留著录异文。不能把金刻、宋本著录、清影金抄、现代影印都计作独立早期见证，也不能由金刻名录认定注疏首次成于金代。李燕119929受读序l8–45及附书段的年月日胎、干支纳音、食禄与既有六例五虎遁6/6是机制线索；嘉祐四年序的己亥/巳亥及具体底本仍待核。此为已记录复算，非本轮新算六例。四柱日主十神的独立形成证据不能由此替代。
+
+依据：`EXT-TIANWEN-15FF-R11-SDU-ZIHAI-JIN-SANLI`、`EXT-TIANWEN-15FF-R11-NLC-00693-00695-CATALOG`、`EXT-TIANWEN-15FF-R11-NDL-000007566870-LUOLUZI`、`EXT-TIANWEN-15FF-R11-RYUKOKU-BB21432919-LUOLUZI`、`EXT-TIANWEN-15FF-R11-ZHSY000626-LUOLUZI`、`EXT-TIANWEN-15FF-R11-LUOLUZI-119929-PREFACE-LIYAN`。分片 560db07b0dc645d142b926ea155fd6d5ae7a97bf。[既有专题](https://github.com/chinaneedM/ziwei-bazi-model/blob/83bf29ee55a3b017a19254bef60eda41eec3ec9d/docs/research/TIANWEN-15FF-R11-SUNXINGYAN-JIN-LUOLUZI-BOUNDED-ADMISSION-R1.md)。加入八字宋金元书籍传播/实物版本章节，不得新建确定师承关系。
+
+五代938年时间制度、西夏历书与高丽星命职业活动另见[区域补证原稿](research/TIANWEN-R1-MEDIEVAL-REGIONAL-BREADTH-ADDENDUM-20261215.md) §§1、3、5；前两者是共同历法背景，后者不直接证明日主法的跨境传授。
+
 ## 三、明代：旧禄命与子平材料的汇编及共存
 
 1441年《文渊阁书目》传本分列《子平渊源》《通辩（或通变）渊源》《五行精纪》《寸金易鉴》。1578年《三命通会》馆目06589、06590明确记录十二卷刊本，但两件物理副本不是两部独立作品。1600/1606《渊海子平大全》是已登记明刊节点，不等于原书最初成书年。明代命书应视为多层材料汇编与规则并存的研究场所，区别年命、日干、纳音、神煞及格局各自的实际参照，不能把旧法说成已被一次性替代。
@@ -83,6 +129,16 @@
 **胎元、命宫、身宫。** 《渊海》月柱派生胎元与《三命通会》推受胎日期属不同函数；八字命身宫虽有历史文本入口，不能直接等同紫微命身宫。跨书安命同形仅作比较，非整体术式直传。[胎元与命身宫](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-02-BAZI-NATAL-DERIVED.md)；[机械比较](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/research/TIANWEN-15AU-YUANHAI1600-XUDAOZANG1607-CROSS-SYSTEM-ANMING-MECHANICAL-BRIDGE-R1.md)。
 
 **神煞的条件。** 《渊海》受读天德允许多柱出现，明《三命通会》另有日位限定；天乙贵人五组表不吞并阴阳昼夜派生法。三奇干序只是基础条件，不等于全部传统资格。按触发表、参照、目标柱位、附加资格与来源记录；名称、计算与经验效验分别研究。[神煞分层](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-03-BAZI-SHENSHA.md)。
+
+### 《渊海子平》六事、五组关系、六格不混同
+
+国图149610、411999032112五卷本馆目与渲染影像p3–4记录崇祯七年重梓字样，未绑定原PDF字节及原图hash（`EXT-TIANWEN-15FF-R11-NLC149610-1634-CATALOG`）；合并引l6–8叙述生日主分作六事及唐锦池合并二书（`EXT-TIANWEN-15FF-R11-NLC149610-PREFACE`）。卷1 l552–577及654–686的日干五组关系与其他柱位参照（`EXT-TIANWEN-15FF-R11-NLC149610-V1-DAY-MASTER`），卷3 l175–180的六格与十/十八格、西山/西川异文（`EXT-TIANWEN-15FF-R11-NLC149610-V3-BAOFA`）属于不同分类维度。不得把序中六事翻译为后段六格，或以明代序引确证宋代作者与术式年代。
+
+### 辅助计算与日主取用的分别存在
+
+六卷受读SDZJ0626卷1 l65–83并存胎元及两类小运（`EXT-TIANWEN-15FF-R11-SDZJ0626-V1-AUXILIARY`）；卷2 l83–107的详解定真论以日干为锚，批评仅用年命，但仍保留年柱等参照，胎元小运纳音句读未决（`EXT-TIANWEN-15FF-R11-SDZJ0626-V2-DINGZHEN`）；卷4 l65–73实/宝法平行及神趣八法的另序（`EXT-TIANWEN-15FF-R11-SDZJ0626-V4-SHIFA`）不能与五卷本强作同源同次序。计算辅助项的存在和实际取用必要性分别研究。无独立新古本计数。
+
+来源：[渊海子平七项报告](https://github.com/chinaneedM/ziwei-bazi-model/blob/83bf29ee55a3b017a19254bef60eda41eec3ec9d/docs/research/TIANWEN-15FF-R11-YUANHAI-DAY-MASTER-BOUNDED-ADMISSION-R1.md)，分片 `ddc2cdfc9b4f7be4ec9ddc10801a2b839834b40d`。
 
 ## 四、明清及清代：著作、注解和格局取用的分化
 

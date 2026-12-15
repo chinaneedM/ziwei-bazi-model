@@ -24,6 +24,10 @@
 
 日本757年《续日本纪》卷二十所载阴阳生选才敕文，列《周易》《新撰阴阳书》《黄帝金匮》《五行大义》，天文、历算另列书目。文中紫微内相属官名，不是斗数术名。三宝院所藏《五行大义》卷五的1248校点题记则是同一古抄物的官方著录，两处馆目不能计作两本，校点年也不等于抄年。两组材料仅支撑阴阳五行知识的制度化学习与保存，未证紫微斗数早期在日传法。[15CV](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e4e27728df53874c450b5bda80255bf627f9df5/docs/research/TIANWEN-15CV-JAPAN-757-YINYANG-CURRICULUM-1248-WUXING-DAYI-MANUSCRIPT-R1.md)。此处作为术语与文化前史，不将八字或其他术数的操作并入紫微传承谱。
 
+### 五代辽金西夏及高丽：相邻知识与传播边界
+
+五代938年漏刻改革是制度史，不是斗数换日首证；辽丽984年《星命总括》序署与两史后出传文的特定年度记录未取得传授闭环；西夏8085历书、X37星历及佛经宿直属于不同用途的资料，现代书目和摘要不是原件；高丽金之岱、朴尚衷星命传记只证后出社会实践叙事。逐项证据ID与限域见[区域补证原稿](research/TIANWEN-R1-MEDIEVAL-REGIONAL-BREADTH-ADDENDUM-20261215.md) §§1–3、5。旧星命名称、九曜、官学及职业实践均不能自动归入十四主星斗数史。
+
 ## 二、明初至明代中期：从术名到可比较的术式
 
 1430年《世宗实录》阴阳学取才书目载《紫微数》；1485定本系统《经国大典》列该书为命课学临文书。1441年《文渊阁书目》的传本又分录《紫微数》《紫微真数》《紫微千金赋》，后见《读画斋》影印的相关条目带“阙”。这些题名说明早期流传与制度接受的调查方向，但并不能确定三书各自的安星规则，亦不能把“阙”回推至明初。较后朝鲜实践叙事见第三节，不与15世纪题名合并断代。
@@ -59,6 +63,16 @@
 ### 规则分化：同名紫微与命身宫的机械证据
 
 **起星所依参照不同。** 现有《捷览》受读层的金四局初三安紫微于丑、初八于卯；国图02608《续道藏》卷一的原页见证（`EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS`）则据生年支从未宫起子，寅年紫微在酉。同年支改变生日，前法可变而后法不变。这是输入变量与函数的反例，不是两个古籍谱系无任何联系的证明；1581原刻该目标叶未获，前法不能冒称明刊逐字证实。[局数生日与年支复算](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AM-JIELAN-FIVE-BUREAU-BIRTHDAY-VS-XUDAOZANG-YEAR-BRANCH-ZIWEI-R1.md)；[道藏原叶](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-ORIGINAL-LEAVES-R1.md)。
+
+### 五行局表的异文应按具体位置、具体物件分别校勘
+
+现有星格电子表的木三寅宫漏初五、重初九，金四亥宫缺三十；南阳堂明刊替身的木三辰宫则出现十二与巳宫十二重复，其寅、亥两处与复算表相符。两类问题并非同一组异文。已有受读记录 `EXT-TIANWEN-15FF-R11-XINGGE-BUREAU-RECEIVED`（l57–304等）注明现代编辑自述校勘，不能据此认定本项目首先发现或底本即南阳堂；`EXT-TIANWEN-15FF-R11-CHENSHU-3244-RECEIVED`（l4–13）仅提供标称南阳堂七卷的五局歌、紫府对位文字，不展示全日序图。现代复算只给候选读法，不代替原刻字形，也不能将南阳堂木三辰、巳重十二的TW-OPEN-0061结案。1581《捷览》目标叶仍未得到直接原页支持。
+
+来源：[15AM 专题末节](https://github.com/chinaneedM/ziwei-bazi-model/blob/83bf29ee55a3b017a19254bef60eda41eec3ec9d/docs/research/TIANWEN-15AM-JIELAN-FIVE-BUREAU-BIRTHDAY-VS-XUDAOZANG-YEAR-BRANCH-ZIWEI-R1.md)。受读分片 `5722099a6b8edd43221b0cb69f325f38e856adff`。
+
+### 历史术式的年代陈述
+
+正文现有《玄藪》生时纳音起局、南阳堂命宫参照、道藏生年支起紫微三种输入结构，应各自明确：输入坐标、取局方式、星曜输出、可复算例、证据载体。规则中的同名星曜不能直接证明三个系统的发生顺序；已知单个反例只反驳机械等同，不排除复杂传承。本项为原正文比较的编辑界限，不作为新来源或独立原始证据。
 
 **安命、安身与限运不可捆绑断代。** 既有原页复演限定在南阳堂卷三影像73–75及道藏卷一p29–32：前者寅起正月、逆时安命、顺时安身；后者由月定天杖，按时至卯安命，按生日二日半一宫逆数安身。正月子时两法命宫分别为寅、卯，正月申时分别为午、未。该两组是相同月时输入的子函数对照，而非完整生辰、历法与命盘均可互代。道藏十干阴阳字形、小限异例、身宫半日界仍有未决，不应借这些局部结果建立统一的历史算法。[命身与限运独立复演](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AT-XUDAOZANG-VS-NANYANGTANG-MINGSHEN-POLARITY-AND-LIMIT-MECHANICAL-AXES-R1.md)。
 
