@@ -12,6 +12,14 @@
 
 **清代考订的自我修正。** 韩愈墓志的后出传本对“所直日辰”句读不同。1781《四库全书总目》提要沿李氏不用时的旧说，并因后半多称四柱而疑有宋人增益；纪昀后在《阅微草堂笔记》卷十二重新辨析，认为日辰可能指时辰，自述曾沿旧说，但仍保留宋人伪托疑问。这两层考订不能互相抵消为一个定论：既不能断言李虚中必不用时，也不能据后议证明唐代有完整时柱、日干十神、格局。两次说法须保留作者、作品和年代层次；墓志所见仍非唐原石。[13ZD传文与辨伪](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZD-TANG-LIXUZHONG-SIKU-CRITICAL-RECEIVED-WITNESSES-R1.md)；[13ZE纪昀改议](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZE-SONG-BOOK-CATALOG-JIYUN-SELF-REVISION-R1.md)。13ZD原报告未新增正式来源，不给墓志编造登记编号。
 
+### 隋唐年命术与禄命文献（第八次增订候选）
+
+隋萧吉《五行大义》卷五第23论的两条受读路线区分八卦游年与六甲行年；一般六甲行年男丙寅顺、女壬申逆。固定起点序列不能直接当作后世四柱小运，更不能据此确定日主、四柱或现代运法的创始年代。所见为后传文本，未核隋本原页。日本757年阴阳生书目列该书，1248年卷五校点本另属传本保存史；这些是知识传播的证据，不是子平师授链。[15CU](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e4e27728df53874c450b5bda80255bf627f9df5/docs/research/TIANWEN-15CU-SUI-WUXING-DAYI-YOUNIAN-XIAOYUN-JAPAN-RECENSION-R1.md)、[15CV](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e4e27728df53874c450b5bda80255bf627f9df5/docs/research/TIANWEN-15CV-JAPAN-757-YINYANG-CURRICULUM-1248-WUXING-DAYI-MANUSCRIPT-R1.md)。
+
+唐贞观十五年（641）吕才等校书的事件见两唐书传文，旧史称五十三卷并旧四十七卷，新史称篇，均须与后世版本及转录年代区别。五则批评禄命的历史例述涉及出生年干支、月份，汉武帝一例另记七月七日和平旦；所涉禄空亡、驿马、三刑、病绝等名称，只证明该叙事语境中存在此类术语，不足以复原完整旬空、十二长生、神煞表或四柱算法。例中人物出生资料亦未经独立确认。北宋沈括《梦溪笔谈》卷八明确回应吕才，说明学术接受与争议持续，非师承或预测有效性的证明。[15CR](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e4e27728df53874c450b5bda80255bf627f9df5/docs/research/TIANWEN-15CR-TANG-LUCAI-SONG-SHENKUO-LUMING-RECEPTION-R1.md)。
+
+敦煌P.3602（法国国图btv1b8303229x）第5、6幅重叠卷面所见题记与「孟遇禄命一部」相合，属于同一处文字。第5至9幅可观察格线、卦状笔画及图像，但未裁定这些图式的篇章归属、原字、写卷年代及具体算法；原馆图片字节与哈希未获，不提升至原字终审等级。中古禄命写卷是重要的实物调查入口，而不是现代四柱或日干法的直接证据。[15CT](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e4e27728df53874c450b5bda80255bf627f9df5/docs/research/TIANWEN-15CT-DUNHUANG-P3602-MENGYU-LUMING-TITLE-AND-METHOD-BOUNDARY-R1.md)。上述三个专题使前史不再从李虚中一人起述，并保留书籍、术语、输入信息和运算规则各自的证据层。
+
 ## 二、宋元：四柱输入与子平参照体系的分层
 
 **宋代三命、五命的名称边界。** 晁公武《郡斋读书志》卷十四著录李虚中命书三卷及林开五命秘诀一卷，后者称年月日支干为三命，加时、胎为五命；郑樵《通志·艺文略》另列李虚中命术一卷、命书补遗一卷。不能将不同书名卷数未经比对即认作同一文本节本与足本，也不能将所有历史语境中的“三命”统一解释。13ZE旧报告所见《万有文库·通志略》印页百〇二（PDF零基103）为近代印页，不是宋刊原字。[宋代书目、后出印页与词义](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZE-SONG-BOOK-CATALOG-JIYUN-SELF-REVISION-R1.md)。

@@ -18,6 +18,12 @@
 
 **术业与文学接受。** 陈著《本堂集》卷26〈张时斋书生也坐穷以星学资身赠其远行〉的后出受读（`EXT-TIANWEN-15FF-R11-CHENZHU-BENTANG-V26-ZHANGSHIZHAI`）记录士人以星学资身；于石《紫岩诗选》卷2赠松坡、姚星士二篇（`EXT-TIANWEN-15FF-R11-YUSHI-ZIYAN-V2-SONGPO`、`EXT-TIANWEN-15FF-R11-YUSHI-ZIYAN-V2-YAOSHI`）保存宿直、星命典故及术者交往的受读线索。三处已正式有界登记，仍非独立古本原叶、真实命盘或十四正曜首证；于石同卷两篇不增加物理本票数。具体算法、原字异文及作者年代另核。宋濂〈禄命辨〉对十一曜和三命的区分也是明初思想史见证，不作为唐代星命起源定论。[陈著、于石受读](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15FF-R11-CHENZHU-YUSHI-SONG-YUAN-ASTRAL-PRACTICE-AND-TEXTUAL-CONTROLS-R1.md)；[宋濂禄命辨](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15CF-SONGLIAN-LUMINGBIAN-MING-EARLY-THREE-MING-ELEVEN-LUMINARY-AND-518400-R1.md)。
 
+### 隋代星名语境及早期知识传播（第八次增订候选）
+
+《五行大义》卷五第20论诸神的京都大学受读文本，将紫微宫、北辰、大帝、天一太一置于天象及神祇语境，又在遁甲九神的配属中见武曲、廉贞、文曲、禄存、巨门、贪狼、破军等词。星名史、宗教语义与排命盘规则应分别考证；此段既未证明萧吉首创诸名，也未见十四主星安置算法。转录前三项重复破军的字形与底本未核，保留异读而不按现代星表改字。[15CU](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e4e27728df53874c450b5bda80255bf627f9df5/docs/research/TIANWEN-15CU-SUI-WUXING-DAYI-YOUNIAN-XIAOYUN-JAPAN-RECENSION-R1.md)。
+
+日本757年《续日本纪》卷二十所载阴阳生选才敕文，列《周易》《新撰阴阳书》《黄帝金匮》《五行大义》，天文、历算另列书目。文中紫微内相属官名，不是斗数术名。三宝院所藏《五行大义》卷五的1248校点题记则是同一古抄物的官方著录，两处馆目不能计作两本，校点年也不等于抄年。两组材料仅支撑阴阳五行知识的制度化学习与保存，未证紫微斗数早期在日传法。[15CV](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e4e27728df53874c450b5bda80255bf627f9df5/docs/research/TIANWEN-15CV-JAPAN-757-YINYANG-CURRICULUM-1248-WUXING-DAYI-MANUSCRIPT-R1.md)。此处作为术语与文化前史，不将八字或其他术数的操作并入紫微传承谱。
+
 ## 二、明初至明代中期：从术名到可比较的术式
 
 1430年《世宗实录》阴阳学取才书目载《紫微数》；1485定本系统《经国大典》列该书为命课学临文书。1441年《文渊阁书目》的传本又分录《紫微数》《紫微真数》《紫微千金赋》，后见《读画斋》影印的相关条目带“阙”。这些题名说明早期流传与制度接受的调查方向，但并不能确定三书各自的安星规则，亦不能把“阙”回推至明初。较后朝鲜实践叙事见第三节，不与15世纪题名合并断代。
