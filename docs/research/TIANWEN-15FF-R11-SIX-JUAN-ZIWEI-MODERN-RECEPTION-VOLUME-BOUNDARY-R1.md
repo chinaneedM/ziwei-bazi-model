@@ -156,3 +156,12 @@ NEXT：核新的候选现代资料身份及既有重复，必要时只登记现�
 ### 續接勘誤（2026-12-15）
 
 精確提交 ed665c334178e441ad4216b2ae903560f5c62161 的 continuity run49463731469/job152266904944 失敗，實際日誌為 `request limit must be 1..20`。前次 request.limit=30 超出合同；本次僅修正為20，14個詞、checkpoint、manifest 綁定不變。該失敗不是查重零命中，也不是權威史料缺陷。待新精確HEAD實際回執；若truncated，按命中範圍分批重新查，不作正式准入。全部權威及NEXT不變。
+
+
+### 2026-12-15｜查重回執與候選撤回（前向勘誤）
+
+基線 dca9b053b534aa44e910e17f268f99730aa68f38 / tree 05dffc3b28a6893c68db56e42ded97c5ed1d8947；14項Actions最近實核13 success、clean-training-system run49465449404尚未完成；continuity [49465449425](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/49465449425)/job152272636194 success。修正limit=20的request blob 43d765d5772da4d0c44754a487c5474fab2fd03c，manifest f9de60de8028cd00532ba1d08082a9fc79891760，checkpoint TW-CHECKPOINT-15FF-R11-VIETNAM-A868-VHB166-ADMISSION-20261215。實際 ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY PASS，401文件、2012記錄、14詞、1命中文件、不截斷。命中根registry ea2ab50479450c39ce3fc7a00ea91cd713bf4a60 的 ISBN、精鈔本題名、EXT-DAYUAN-ZWDSQJ-JINGCHAOBEN-2012、id=7346 四詞，其餘0命中。
+
+**撤回前次將NCL PDF視作可能新增書目來源的判斷。** 深入核原登記的provider、research_artifact及批次12X，根registry已明列 National Central Library acquisition record。原[12X實證JSON](ZIWEI-JIWEN-1982-1999-AND-DAYUAN-2012-COPY-TEXT-ROUTES-R1.json) blob edf0c0636f54314c220feb4672d0264454ce44f6 的 dayuan_2012_route 明載相同PDF URL 32410483771.pdf、歷次所存SHA256 dd14b80878cedf6e3b9e3d2573bdfc88bbbcd269a8d74d7359fe03e8de05c719。原[12X報告](../FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-ZIWEI-JIWEN-1982-1999-AND-DAYUAN-2012-COPY-TEXT-ROUTES-X.md) 也已明述同ISBN、題名、出版社與2012官方採錄。本次重新開啟PDF未成功，既有hash僅作歷史回執而非此次字節驗證；前次提取的時間、頁數差異留作既有來源的候選字段補充，未核表頭、版權頁及原葉，不能提升證據等級。根registry未逐字列URL，因而14詞查重中URL=0並不證新來源。**既有來源ID不變，新增獨立史料=0，候選不送准入。** 
+
+低產出糾偏：實質完成同物件重複識別及既有證據邊界更正；例行CI不計考據單元。本輪宋元日干搜索返回渊海、三命通會、集成後出傳文等既有類型，未得可定年獨立早期新證；不擴大零售入口與同源搜索。後續遇到書目命中，先展開既有source記錄所指research_artifact、direct_public_sample_review_artifact及原批次相關證據，而非僅判根/分片URL是否命中；維持語義前置門與原有全庫查重，無新機制遷移。現行1.1715.0、2012來源/400片、69 OPEN五P0、222/222、819/581、CLOSED，六權威及NEXT不變。TRANSMISSION_IMPACT=NONE。
