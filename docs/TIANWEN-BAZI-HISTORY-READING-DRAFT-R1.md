@@ -10,7 +10,11 @@
 
 **唐代词义不直接作为术式年代。** 吴融《送策上人》《寄贯休上人》及赵卫邦1946年相关解释分别登记 `EXT-TIANWEN-13ZW-WU-RONG-SONG-CE`、`EXT-TIANWEN-13ZW-WU-RONG-JI-GUANXIU`、`EXT-TIANWEN-13ZW-CHAO-1946`。僧侣题赠语境中的八字可有竞争解释，不能代替明确列举四个干支柱的材料。李虚中墓志专属登记ID本次未核，原叙述仍以旧史纲为入口，不将吴融诗的编号移作墓志引证。
 
+**清代考订的自我修正。** 韩愈墓志的后出传本对“所直日辰”句读不同。1781《四库全书总目》提要沿李氏不用时的旧说，并因后半多称四柱而疑有宋人增益；纪昀后在《阅微草堂笔记》卷十二重新辨析，认为日辰可能指时辰，自述曾沿旧说，但仍保留宋人伪托疑问。这两层考订不能互相抵消为一个定论：既不能断言李虚中必不用时，也不能据后议证明唐代有完整时柱、日干十神、格局。两次说法须保留作者、作品和年代层次；墓志所见仍非唐原石。[13ZD传文与辨伪](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZD-TANG-LIXUZHONG-SIKU-CRITICAL-RECEIVED-WITNESSES-R1.md)；[13ZE纪昀改议](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZE-SONG-BOOK-CATALOG-JIYUN-SELF-REVISION-R1.md)。13ZD原报告未新增正式来源，不给墓志编造登记编号。
+
 ## 二、宋元：四柱输入与子平参照体系的分层
+
+**宋代三命、五命的名称边界。** 晁公武《郡斋读书志》卷十四著录李虚中命书三卷及林开五命秘诀一卷，后者称年月日支干为三命，加时、胎为五命；郑樵《通志·艺文略》另列李虚中命术一卷、命书补遗一卷。不能将不同书名卷数未经比对即认作同一文本节本与足本，也不能将所有历史语境中的“三命”统一解释。13ZE旧报告所见《万有文库·通志略》印页百〇二（PDF零基103）为近代印页，不是宋刊原字。[宋代书目、后出印页与词义](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZE-SONG-BOOK-CATALOG-JIYUN-SELF-REVISION-R1.md)。
 
 975年敦煌 P.4071 f.1r 可目验三个干支组及申时，证明相关星命传统中出生时辰的术用，但缺时干。南宋《桯史》〈杨艮议命〉的袁韶例载辛巳、丙申、丁亥、壬寅四组干支；两件1622年长水岳氏本已作局部对读。前段1201年不等于该例确年。完整输入的存在、时干生成算法、日干作为十神参照、月令格局体系，必须分别断代。
 
@@ -33,6 +37,10 @@
 ## 三、明代：旧禄命与子平材料的汇编及共存
 
 1441年《文渊阁书目》传本分列《子平渊源》《通辩（或通变）渊源》《五行精纪》《寸金易鉴》。1578年《三命通会》馆目06589、06590明确记录十二卷刊本，但两件物理副本不是两部独立作品。1600/1606《渊海子平大全》是已登记明刊节点，不等于原书最初成书年。明代命书应视为多层材料汇编与规则并存的研究场所，区别年命、日干、纳音、神煞及格局各自的实际参照，不能把旧法说成已被一次性替代。
+
+**《三命通会》的版本与计时证据。** 06589、06590为1578刊本的两个馆藏对象；`EXT-SANMING-NCL-1578-MAIN` 旧核06589影印PDF p132百刻、p133夜半前子时上半属昨日与夜半后下半归今日。这是限定时间规则证据，不能代替全书岁运、格局、神煞，更不能把其他术数的日期候选合并入此书。出处：[根登记](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json)、[明代史纲](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/TIANWEN-BAZI-HISTORICAL-OUTLINE-R1.md)。
+
+**《渊海子平大全》1600与1606的不同见证。** 1600喬山堂台北国图06593（`EXT-TIANWEN-14T-NCL-YUANHAI-06593`）卷一PDF p3有安身命、年上起月、日上起时相邻段落，卷六p160刊记萬曆庚子歲春月、喬山堂劉龍田梓。北京2642/CBM2206（`EXT-TIANWEN-14T-NLC-YUANHAI-CBM2206`）样本版面相符，不另计独立文本见证。1606宗文堂郑继华本CiNii BB19248228为东京大学藏卷三至六四册，缺卷一二，故不能证明1606卷一目标规则；磯部彰2018提示的版木利用或重刻关系仍待逐页比对。这些是明代版刻传播锚点，而非早期创制年代。[13ZG版次](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZG-MING-YUANHAI-ZIPING-1600-1606-EDITION-CENSUS-R1.md)、[15AU限定页证及跨书比较](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-15AU-YUANHAI1600-XUDAOZANG1607-CROSS-SYSTEM-ANMING-MECHANICAL-BRIDGE-R1.md)。明代命书兼载安命宫术式，只说明编纂内容复杂，不等同子平日主取格；跨体系机械同形另在专项比较，非直接传承。
 
 ### 明代取格中的参照及条件
 
@@ -73,4 +81,6 @@
 - [既有来源回接记录](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-R1-READING-EVIDENCE-CROSSWALK-CANDIDATE-R2.md)
 - [近现代传播证据记录](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-R1-MODERN-SCHOOLS-AND-TEACHING-SYNTHESIS.md)
 
-候选发布状态：前次照片复验重跑已成功，连续性专项成功，主CI仍待完成；本稿暂未入库。
+历史回执（上次写作时）：候选发布状态：前次照片复验重跑已成功，连续性专项成功，主CI仍待完成；本稿暂未入库。
+
+本次增订回执：固定父提交 `6c747f70741d3faa27f4c17cf2706e28035ad077` 的14/14 push工作流成功，独立连续性run49534413159/job152506823720的精确HEAD日志已证实25片逻辑台账重建PASS（5707902字节，逻辑blob `3c89c03578a3ed38e2b004f0a58f225fed9937a7`）、父69事项保留、2023来源/403分片及R2验证PASS。两稿原有46个独立EXT编号（根3、扩展43，17个相关分片SHA均匹配）已核登记身份；原44处链接在引用的固定版本中存在。新增引用均复用既有根或已核分片及专题报告。本次未重新目验古籍图像，未作全库新来源语义查重，非史学终裁。新提交须另验CI，69 OPEN、五P0、完整NEXT、六权威绑定及CLOSED不变。

@@ -14,13 +14,17 @@
 
 ## 二、明初至明代中期：从术名到可比较的术式
 
-1430年《世宗实录》阴阳学取才书目载《紫微数》；1485定本系统《经国大典》列该书为命课学临文书。1441年《文渊阁书目》的传本又分录《紫微数》《紫微真数》《紫微千金赋》，后见《读画斋》影印的相关条目带“阙”。这些题名说明早期流传与制度接受的调查方向，但并不能确定三书各自的安星规则，亦不能把“阙”回推至明初。1644年《仁祖实录》所述学习紫微斗数、问时月画局，则属于另一层的实践叙事，仍未提供完整独立算法。
+1430年《世宗实录》阴阳学取才书目载《紫微数》；1485定本系统《经国大典》列该书为命课学临文书。1441年《文渊阁书目》的传本又分录《紫微数》《紫微真数》《紫微千金赋》，后见《读画斋》影印的相关条目带“阙”。这些题名说明早期流传与制度接受的调查方向，但并不能确定三书各自的安星规则，亦不能把“阙”回推至明初。较后朝鲜实践叙事见第三节，不与15世纪题名合并断代。
 
 **术名首见与文本身份须分开。** 1430年取才条目的实际回查点为1930年太白山本影印《世宗实录》卷47第28a—28b叶（`EXT-TIANWEN-15BN-NTUL-TAEBAEK-1430-EXAM-FOLIOS`）；《经国大典》相关后印本分别登记 `EXT-TIANWEN-15BN-NLK-EULSA-GYEONGGUK-EXAM-FOLIOS`、`EXT-TIANWEN-15BN-SNU-GK01298-GYEONGGUK-EXAM-FOLIOS`，不能把现存本印年等同法典定本年。明内府题名可由后出《读画斋》卷十五46—48页（`EXT-TIANWEN-13ZZ-DUHUAZHAI-WENYUANGE-J15-FOLIOS`）和四库传文（`EXT-TIANWEN-13ZY-WENYUANGE-SIKU-LIE`）核对。两地15世纪记录证明名称的书目或制度存在，不足以鉴定为同一作品，更不能以1870后印本补写15世纪规则。参见[朝鲜取才原页](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BN-JOSEON-1430-1485-ZIWEI-EXAM-FOLIOS-R1.md)及[内府书目与明刊定位](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-FOLIO-COLLATION-R1.md)。
 
 1581年金陵王洛川刻《新刻纂集紫微斗数捷览》（联合目录子4051）是目前底稿的早期明确印本著录锚点。既有 Batch 04–05 对相关传文比较安紫微、天府、四化、火铃、魁钺、命主身主、长生环、博士环及大小限，提示早期可比较规则族已有相当结构，但不能将局部核读与全本原页验证混为一谈。特别是不同文本的命主参照据年支或命宫支可能不同；同名星曜未必共享运算法则。
 
+**1581版刻与规则见证分别定位。** 四卷本刊者与刊年由上图馆目 `EXT-SHANGHAI-LIB-JIELAN-1581` 和《中国古籍善本书目·子部三》条目4051（PDF p40，`EXT-CHINESE-RARE-BOOKS-CATALOG-JIELAN-4051`）支持；相邻4052属别书，拒绝误列和OCR误读。逐章规则传文见 `EXT-ZIWEI-JIELAN-1581`、环系传文 `EXT-ZIWEI-JIELAN-SHIXINGJI-RECEIVED-RINGS`，公开有限影印样张见 `EXT-NCC-XINYITANG-JIELAN-1581-FACSIMILE-SAMPLES`。以上不是全本原刻逐叶校勘，也不能据刊年确定创制时间或陈抟题署。出处：[根登记](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json)、[史纲第43—51行](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/TIANWEN-ZIWEI-HISTORICAL-OUTLINE-R1.md)。
+
 ## 三、明末清代：作品、版本、规则三个层次
+
+**1644朝鲜实践记载。** 《仁祖实录》沈器远供词称家中子侄学习紫微斗数、问时月画局，同案对质亦用紫微数短称。此为较1430取才、1485法典更晚的实践叙事层；不能回推早期短题的具体术式，也未保存完整命盘、安星规则或授受谱系。[13ZU既有证据报告](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZU-JOSEON-ZIWEI-BAZI-EXAM-INSTITUTIONS-R1.md)；本次不另拟专属来源编号。
 
 日本国立公文书馆子060-0001 著录明刊《新鋟希夷陳先生紫微斗数全書》；现有南阳堂相关影像中已核卷五生时讨论的局部字句。此证据不等于现代午夜换日。另有三卷续道藏《紫微斗数》、题为《紫微斗数全集》的版本和抄本线索。不能把《捷览》《全书》《全集》依题名拼为单一谱系。所谓1550年罗洪先序，只能按具体传本的署序纪年及现代学术争论分别处理；未见1550年原刊便不能断首刊。
 
@@ -73,4 +77,6 @@
 - [既有来源回接记录](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-R1-READING-EVIDENCE-CROSSWALK-CANDIDATE-R2.md)
 - [近现代传播证据记录](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/TIANWEN-R1-MODERN-SCHOOLS-AND-TEACHING-SYNTHESIS.md)
 
-候选发布状态：前次照片复验重跑已成功，连续性专项成功，主CI仍待完成；本稿暂未入库。
+历史回执（上次写作时）：候选发布状态：前次照片复验重跑已成功，连续性专项成功，主CI仍待完成；本稿暂未入库。
+
+本次增订回执：固定父提交 `6c747f70741d3faa27f4c17cf2706e28035ad077` 的14/14 push工作流成功，独立连续性run49534413159/job152506823720的精确HEAD日志已证实25片逻辑台账重建PASS（5707902字节，逻辑blob `3c89c03578a3ed38e2b004f0a58f225fed9937a7`）、父69事项保留、2023来源/403分片及R2验证PASS。两稿原有46个独立EXT编号（根3、扩展43，17个相关分片SHA均匹配）已核登记身份；原44处链接在引用的固定版本中存在。新增引用均复用既有根或已核分片及专题报告。本次未重新目验古籍图像，未作全库新来源语义查重，非史学终裁。新提交须另验CI，69 OPEN、五P0、完整NEXT、六权威绑定及CLOSED不变。
