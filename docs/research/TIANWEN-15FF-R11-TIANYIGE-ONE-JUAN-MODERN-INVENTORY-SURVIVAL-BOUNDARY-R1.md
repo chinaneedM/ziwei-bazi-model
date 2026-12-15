@@ -14,3 +14,13 @@
 
 ## D. 前置查重、研究取捨與續接
 實查基線遞歸tree及兩史綱/atlas/根registry/state，文件名TIANYIGE等命中六既有相關路徑；核讀13ZX目錄相關段、ZIWEI-SHIQIE-TIANYIGE-HISTORICAL-HOLDING-LINEAGE、15FF-R11-GEFENGNIAN-TIANYIGE、TIANYIGE-SHAN2876、ZIPING-YUANYUAN等，已知館方入口受阻及鏡像身份不重計。BA30116518、7101015603、CADAL02091205、1mjgbyu0vqip2、579466、d8901320-5119-4f27-8076-2913106e314a、Id=10247、c2242a131272在上述三史綱/13ZX/根/state未命中；根有新編書目舊記載（已登記來源），待全庫查重，不稱新來源、不送准入。候選為現代館目定位及跨時段存續檢索路線，不是古代紫微術式。未新增獨立原葉、實際安星機械或日干操作證據。日干主線本輪公開查詢回到已知《三命通會》〈論年月日時〉與既有研究，不能作宋原證。避免再重複外圍探針；下一波轉實際可定位的早期安星或宋元日干術式。所有NEXT、五P0及未決保持，權威統計不變。本輪研究候選2項（現代書目具體定位、普查範圍對照），未達高複雜5–10參考下沿；例行CI與重查不計成果。
+
+
+## E. 2026-12-15 前向回執：全庫查重完成，未作正式准入
+精確基線 b0588e40113b2f391008b70b2e73a539570939a2 / tree 6bb390e792453f913af66bed25210dd520477c84（8559 entries，未截斷）。該HEAD actions API本次返回14 runs：13 success、clean-training-system 49511716425 in_progress，未宣稱全綠。continuity run 49511716445/job 152427902634 success；SHARDED重建logical ledger 3c89c03578a3ed38e2b004f0a58f225fed9937a7、5707902 bytes，匹配view；其餘五實體blob匹配tree。R2 view記錄2023來源、403分片、69 OPEN含五P0、222/222、819/581、core CLOSED；完整NEXT從state取出，未改動。
+
+同一checkpoint TW-CHECKPOINT-15FF-R11-CHENZHU-YUSHI-ADMISSION-20261215；query 15ff-r11-tianyige-one-juan-survival-boundary-20261215；request blob 68c60731b7bab01fc1100c09929d2db2040710bc、manifest dffef72d73b181b142964a8f1ec773e82c332664。CI結果 PASS，ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，404 files / 2023 records，1 matching file，truncated=false。十二詞中僅「新編天一閣書目」在根registry命中；其餘十一詞（包括BA30116518、7101015603、CADAL02091205、1mjgbyu0vqip2、579466、d8901320-5119-4f27-8076-2913106e314a、Id=10247、c2242a131272及另三繁簡書名）未命中。實查根記錄 EXT-NLC-TIANYIGE-CATALOG-HISTORY（官方近現代書目史），原已載1995說及嘉慶、光緒書目整理史；不另立同一官方藏書史來源。字面零命中非語義零重複，既有D節語義查重保留。
+
+候選處置：BA30116518僅為1996出版物著錄定位；2017出版社10247僅為普查範圍與前言；二者不證一卷本現藏或亡佚。台灣展覽PDF文字層不替代原頁，CADAL兩章同物件不作獨立古本，CText579466仍只見檢索摘要，東華理工公告屬轉載而非新增古代證據。本輪另以「新編/新编天一閣/阁書目＋紫微斗數/数」「天一閣＋見存書目」「普查登記目錄＋紫微斗數」公開檢索，返回舊嘉慶目CADAL兩入口及其他不相關內容，未取得1996或2017目標頁；不是對全目有效查詢，不據此裁亡佚。此前候選保持待准入，沒有重計兩項舊候選。
+
+日干支線公開檢索回到《淵海子平》〈論日為主〉、珞琭子徐注及宋濂〈祿命辨〉等已研究材料；核tree既有15FF-R11-SONG-LIAN-LUMINARY-AND-COMBINATORIAL-BOUNDARIES、15FF-R11-LUOLUZI系列，不以同一文本新網站冒充宋元獨立術式，不新增來源。本輪為既有候選查重回執與邊界確認，實質新研究單元0，未達目標，不以啟動、查重、重試或提交湊數。未完成正式准入及主CI，全部NEXT、五P0及權威統計保留；下一波優先可定年獨立早期斗數安星和宋元日干操作，而非繼續重搜本館目。
