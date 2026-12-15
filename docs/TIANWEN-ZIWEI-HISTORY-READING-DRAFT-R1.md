@@ -54,6 +54,22 @@
 
 以上是原有训诂综合稿Z3–Z5的正文回接，按历史材料及可证机制分别说明；没有新增独立师承、历史断代或运行时结论。庙旺陷、格局、限运、杂曜尚须逐族核定，既有16模块规则版本索引继续承担全覆盖导航。
 
+### 杂曜、庙旺与格局的证据层（第五次增订）
+
+**杂曜的参照与命名。** 《全书》受读天哭天虚以午宫起子，哭逆虚顺至生年支；天刑天姚分别酉、丑起正月顺数生月。前者年支、后者月序，不可同定输入。旧审计中年支所安原称解神，现产品标为年解，以区别月锚解神/月解；现代命名不能倒证古书有两个独立同名星体。同名历法神煞亦不等于斗数杂曜。闰月边界另证；此为受读例非最早原刻裁决。[杂曜分解](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-07-ZIWEI-MINOR-STARS-A.md)。
+
+**庙旺陷及格局。** 《捷览》卷二CH69/70为既有庙陷调查入口。星曜等级词、宫位、组合条件与富贵评价分别辨析，现代七级表和格局总结不能反投为古本完整星表。本次仅补研究框架，不冒称新取得目标叶。[规则版本索引](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/research/TIANWEN-15FF-P-RULE-VERSION-TRACEABILITY-MAP-R1.md)。
+
+### 限运及动态术式的历史层次
+
+**大限、小限与年龄坐标。** 1581《捷览》相关受读、南阳堂本、1607《续道藏》大限段分别为比较入口。起限年龄、顺逆、起宫、步长、年龄计法各自列证；小限是独立年度宫位体系，不借用八字小运。旧南阳堂命图和道藏局部复演只适用于指定图页与输入，完整传承仍待立证。[规则版本索引](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/research/TIANWEN-15FF-P-RULE-VERSION-TRACEABILITY-MAP-R1.md)；[命身限运复演](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/research/TIANWEN-15AT-XUDAOZANG-VS-NANYANGTANG-MINGSHEN-POLARITY-AND-LIMIT-MECHANICAL-AXES-R1.md)。
+
+**斗君及流月日时。** 《捷览》〈安流年斗君法〉受读（`EXT-ZIWEI-JIELAN-1581`）以太岁宫、斗君定正月，逐月顺行，月上起初一、日上起子时，日时顺行。月上、日上指已立月宫、日宫；现代中州固定子垣起子时为另一候选。若流日宫辰，则前者子时辰、丑时巳，后者子时子、丑时丑。此例只比较宫地址，不证明完整动态盘、历法或23时换日。五虎遁月干也不能独立决定流月宫位或换月。[动态层级训诂](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-08-ZIWEI-TEMPORAL-FRAMES-B.md)。
+
+**动态辅助星。** 《全书》受读流禄流羊流陀诀有己丑流年例：午、未、巳。王亭之2013《安星法及推断实例》（`EXT-WANGTINGZHI-ANXING-2013`）属现代中州见证，涉及流昌曲、魁钺、运马流马；原局安星不当然授权所有动态层重排。按触发层、参照干支、表、方向分别核对，不将早期传文与现代教材合为无时代的标准法。[动态辅星审计](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-08-ZIWEI-DYNAMIC-AUXILIARIES-A.md)。
+
+**闰月、时辰、日界及地方时间。** 《全书》受读闰月作次月仅限所引命身宫；1935《斗数宣微》有民国书目节点，具体条文及版次尚待目标原页。中州半月分属的命身与流月范围分别核对。南阳堂上五刻归昨夜亥时的局部旧核仍属TW-OPEN-0006；流时安宫不裁决23时或午夜换日。洛阳平太阳时是特定现代流派坐标，地方视太阳时另含均时差；历史百刻、九十六刻及漏刻制度须按具体版本和时代考证，日期索引、日界、时支、闰月并非由同一时标自动决定。[早期审计](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-01-TIME-DAYUN-XIAOYUN.md)；[时间标准](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-08-ZIWEI-TIME-STANDARDS-C.md)；[日期边界](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-08-ZIWEI-CALENDAR-DATE-BOUNDARY-D.md)；[历史语境与现代适配](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/TIANWEN-R1-HISTORICAL-CONTEXT-AND-MODERN-ADAPTATION.md)。旧08D隔离状态不替代后续原页局部核读。
+
 ## 四、近现代：印刷传播、流派化与地域接受
 
 王裁珊《斗数宣微》的1928初版与1935增订为现代复刻说明所追述，原版扉页等仍待核；1948《斗数观测录》亦有后出出版说明。民国铅印《飞星紫微斗数原旨》与1972年台北《飞星紫微斗数》应分别登记，不能因“飞星”同名而推成连续的四化流派。台湾1971年竹林书局第五版书目、1982/1999集文再现、2012大元及2017影印路线说明现代的再现与选编；不直接证明任何古法唯一性。王亭之等现代流派须按具体出版物、术式及可证师承单独研究。
@@ -65,6 +81,16 @@
 **从招生到教材：当代技术传播的可见证层。** 新加坡1990、2000、2007年三则不同期次报纸招生公告（`EXT-TIANWEN-15BE-SG-NEWS-1990-ZIWEI-DAOSOCIETY`、`EXT-TIANWEN-15BE-SG-NEWS-2000-ZIWEI-BAZI-YIJING`、`EXT-TIANWEN-15BE-SG-NEWS-2007-ZIWEI-CHART-COURSE`）记录社团课程与2007年明确的排命盘教学目标，馆方OCR不等同核读原报图像，也不证实实际开课。台湾保安宫2024课纲及18周进度（`EXT-TIANWEN-15BF-TAIWAN-BAOAN-2024-1122-ZIWEI-OUTLINE`、`EXT-TIANWEN-15BF-TAIWAN-BAOAN-2024-1122-ZIWEI-18WEEK-SCHEDULE`）将十四主星、三方四正、生年四化及运限分列为教学单元。可见的是现代拟授技术分类，不是古代规则的最早形成次序。[新加坡报刊](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BE-SINGAPORE-1990-2007-ZIWEI-ZIPING-PUBLIC-COURSE-NOTICES-R1.md)；[台湾课程文件](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15BF-TAIWAN-2020-2024-BAOAN-DUAL-CURRICULUM-MECHANICS-R1.md)。
 
 本书历史初稿现阶段可以建立“相关知识前史—早期术名—可比较印本文本—版本分化—近现代传播”的叙事，而不能断定单一创始人、创制年或连续直系师承。
+
+### 近现代版刻、题名与地域传播的补证
+
+**王裁珊版次待辨。** 旧Batch01称1935初版，现史纲依据现代复刻说明称1928初版、1935增订；两说并存，未据原版扉页及刊记裁决，1935仅作已有著录传播节点。[旧说](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-01-TIME-DAYUN-XIAOYUN.md)；[13ZH版次覆盖记录](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/TIANWEN-DUAL-HISTORY-COVERAGE-ATLAS-R1.md)。
+
+**飞星书名与实际内容。** 民国铅印《華山陳希夷先生飛星紫微斗數原旨》馆目rarecatx0455448的现藏者是中国国家图书馆，台湾联合目录为入口。同一数字物件NLC416-12jh004539-48693（MG/B992.3/32）零基p1为外题、p2题《斗數觀測錄序》、p3末见雷迅氏錄、p6–9页眉《斗數觀測錄》。14E仅有限图像观察，无文件/页哈希，不认证陈抟作者身份或1948《斗数观测录》同版。1972年10月台北文源书局《飛星紫微斗數》第三版（CiNii BA73216864，214页）为编辑部编著，第三版不证明首版年。古典飞星、十八飞星、现代四化飞星需比较实际术式，不能凭同题建立传承。[题名版本证据](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/research/TIANWEN-14E-REPUBLICAN-FEIXING-TAIWAN-1972-PUBLICATION-SCOPE-R1.md)。
+
+**日本出版与在日收藏。** 顾祥弘1985台北金刚出版中文《飛星紫微斗数：命身十二宫詳解》（CiNii BA57765475）由东京大学东洋文化研究所保存，印年不等于入藏或授课年。鮑黎明1986东京オレンジ出版《紫微斗数入門》（NDL 000001794318）、西村天然1992东京徳間書店《「紫微斗数」星占術入門》（NDL 000002176038）为日文出版见证；与1980千种坚、香草社译解并列，显示媒介多样，但不证明其国籍、师承或实际算法。[出版地与收藏地](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/research/TIANWEN-14Q-JAPAN-1985-1992-ZIWEI-PUBLISHING-VS-HOLDING-R1.md)。
+
+**古今宫义的研究范围。** 官禄、财帛、田宅、夫妻、疾厄、福德等人事领域须先核原书语义，再考时代制度；古代官职、家产和婚育评价不能直接映射现代职业、金融资产和关系质量。此为教学解释问题索引，尚缺逐朝断语及制度史复核，不宣称现代映射或效验已证。[历史语境与现代适配](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/TIANWEN-R1-HISTORICAL-CONTEXT-AND-MODERN-ADAPTATION.md)。
 
 ## 后续独立研究任务
 
@@ -80,3 +106,6 @@
 历史回执（上次写作时）：候选发布状态：前次照片复验重跑已成功，连续性专项成功，主CI仍待完成；本稿暂未入库。
 
 本次增订回执：固定父提交 `6c747f70741d3faa27f4c17cf2706e28035ad077` 的14/14 push工作流成功，独立连续性run49534413159/job152506823720的精确HEAD日志已证实25片逻辑台账重建PASS（5707902字节，逻辑blob `3c89c03578a3ed38e2b004f0a58f225fed9937a7`）、父69事项保留、2023来源/403分片及R2验证PASS。两稿原有46个独立EXT编号（根3、扩展43，17个相关分片SHA均匹配）已核登记身份；原44处链接在引用的固定版本中存在。新增引用均复用既有根或已核分片及专题报告。本次未重新目验古籍图像，未作全库新来源语义查重，非史学终裁。新提交须另验CI，69 OPEN、五P0、完整NEXT、六权威绑定及CLOSED不变。
+
+
+本次增订回执：父HEAD `4c4b4c3575102a2de68914596ebbc9982b1bec73` 14/14 CI成功，连续性run49538540140/job152521236062精确日志证明25片逻辑台账重建PASS（5707902字节，逻辑blob `3c89c03578a3ed38e2b004f0a58f225fed9937a7`）、父69事项保留、2023来源/403分片、63风险测试及R2验证PASS。此次增订复用旧报告，不重验全部古籍原页，不新增来源、传承关系或运行时规则；六绑定、完整NEXT、69 OPEN五P0、CLOSED保持不变。新提交须另验CI。

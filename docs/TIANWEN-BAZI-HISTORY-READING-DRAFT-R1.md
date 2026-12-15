@@ -46,6 +46,24 @@
 
 《渊海子平大全》月令取格不能简化为一个月支直接决定格名。既有受读研究中，甲日丑月辛、癸、己分别为官、印、财候选；葛参政壬申、壬子、戊午、乙卯例还涉及时官制日刃。原页已核的年上起月、日上起时不等于本次所引具体杂气、日刃段已在1600原刻目验。取格条件、多透排序以及受读异文留待专项。[月令取格条件](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-YUANHAI-MONTH-COMMAND-PATTERN-CONSTRAINTS-R1.md)。
 
+### 历法、日界与限运的独立历史证据（第五次增订）
+
+**年界和月界。** 《三命通会》的月令节气结构与《命理探源》卷二起例（`EXT-CTEXT-MINGLI-TANYUAN-YEAR-MONTH`）明确立春推年、交节推月，须按文本层分辨。韦千里推年受读（`EXT-CTEXT-QIANLI-MINGGAO-YEAR`）物理底本未绑定。同日交节前后可有不同年月柱，不能简单按朔日或公历整日。现代视地心太阳黄经节气时刻为天文学实现，不证明古历书同一计算；年界、月界与节气计算分轴。[节气与换柱](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-09-TIME-SOLAR-TERMS-BAZI-YEAR-MONTH-A.md)。
+
+**早晚子时。** 1578《三命通会》06589 p132–133（`EXT-SANMING-NCL-1578-MAIN`）旧核百刻及子时前后半归日，非各代各派统一日界。《命理探源》卷五夜子时受读（`EXT-CTEXT-MINGLI-TANYUAN-NIGHT-ZI`）涉及日旧时新及《星平大成》线索，原始页与传承待核。日柱归属、子时支、时干参照日干、地方时换算分别研究，不借紫微日期规则。[时刻与运限审计](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-01-TIME-DAYUN-XIAOYUN.md)。
+
+**大运。** 《三命通会》受读有阳男阴女、阴男阳女顺逆、前后节取锚、三日一年等；《命理探源》起大运（`EXT-CTEXT-MINGLI-TANYUAN-DAYUN`）及韦氏受读（`EXT-CTEXT-QIANLI-MINGGAO-DAYUN`，物理底本未绑定）以月柱进退，如丙寅顺丁卯、戊寅逆丁丑。顺逆参照、前后节、比例、月柱递推、交运历法化独立；三日一年不自动决定UTC、微秒与十年界线。未交运月柱不能算第一正式大运。连续与历法化候选保留原作用域。[大运干支序](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-09-BAZI-DAYUN-SEQUENCE-B.md)；[规则版本索引](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/research/TIANWEN-15FF-P-RULE-VERSION-TRACEABILITY-MAP-R1.md)。
+
+**小运及动态层。** 《三命通会》卷二受读并存固定男女起干支法及醉醒子从时柱、按年定方向法；起点、顺逆、步长、年龄交界分别比对，不任取正统。原局、大运、小运、流年、流月、流日、流时七层总视图是现代产品组织，不回投某一古籍。古代官禄婚育职业评价不能充当现代运限机械参数或效验依据。[小运方法](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-01-TIME-DAYUN-XIAOYUN.md)；[历史语境与现代适配](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/TIANWEN-R1-HISTORICAL-CONTEXT-AND-MODERN-ADAPTATION.md)。
+
+### 派生概念及神煞的历史参照
+
+**十二长生、旬空与纳音。** 《渊海子平》受读〈论天干生旺死绝〉为长生表来源，旧审计纠正十神章节误指（YHZP-CH-016→CH-015）。旬空、纳音独立追源；纳音指六十甲子纳音表，不以斗数五行局使用端代替。长生位置不等于月令旺衰或格局唯一判据；阴干长生取根争议保留。[派生字段源流](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-02-BAZI-NATAL-DERIVED.md)。
+
+**胎元、命宫、身宫。** 《渊海》月柱派生胎元与《三命通会》推受胎日期属不同函数；八字命身宫虽有历史文本入口，不能直接等同紫微命身宫。跨书安命同形仅作比较，非整体术式直传。[胎元与命身宫](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-02-BAZI-NATAL-DERIVED.md)；[机械比较](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/research/TIANWEN-15AU-YUANHAI1600-XUDAOZANG1607-CROSS-SYSTEM-ANMING-MECHANICAL-BRIDGE-R1.md)。
+
+**神煞的条件。** 《渊海》受读天德允许多柱出现，明《三命通会》另有日位限定；天乙贵人五组表不吞并阴阳昼夜派生法。三奇干序只是基础条件，不等于全部传统资格。按触发表、参照、目标柱位、附加资格与来源记录；名称、计算与经验效验分别研究。[神煞分层](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-03-BAZI-SHENSHA.md)。
+
 ## 四、明清及清代：著作、注解和格局取用的分化
 
 《滴天髓》明末长庚馆本馆目 NCL06619 证明特定版本存在，不证明刘基题署为真。《神峰通考》《命理约言》《耕寸集》《子平真诠》等须分作品、刻本、评注和现代排印。清末1895报晖草堂《子平真诠》为目录转录线索，原馆记录、实物与异题关系仍待查。格局、用神、旺衰、调候等现代讨论应按不同原文语义及技术功能分别建立历史证据，避免将后世评注逆写成作者本义。
@@ -70,6 +88,14 @@
 
 本书历史初稿现阶段可建立“知识前史—禄命实践—四柱构造及参照分化—明代汇编—清代著述与评注—近现代教学传播”的叙事。最关键的缺口是能分别落实到原文与操作的四柱时干、日干参照、十神和格局的早期证据，而非继续累加无关馆藏。
 
+### 近代选编、域外版本与社会语境的补证
+
+**陈素庵、袁树珊与韦千里的文献责任。** 1935《精选命理约言》NLC416-17jh002578-109774（185页）版权页第184页（零基183）列陈素庵原著、韦千里选辑；1933年5月初版及1934年11月再版是1935年10月三版版权页追述，不是两件已获早印原物。袁树珊1933序述借校旧抄及原书十卷凡例，四卷选辑不能等同十卷原稿。2015出版说明另称据1936《韦氏命学三种》辑出，不据同题断为1935版。原作者、藏抄、校者、序者、选编、出版、授课是不同关系；选辑不证明亲授。13ZR仅有限图页核读，无文件哈希，未得清人原稿。[选辑与版次](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/research/TIANWEN-13ZR-JINGXUAN-MINGLI-YUEYAN-1933-1935-EDITION-CROSSWALK-R1.md)。
+
+**日本推命的序年、印年及接受。** 桜田虎门《推命書》九州大学书志1001172671与CiNii BA68289530据1818序赋年，未目验实际印年；1831裳华房档案记三册，是否独立新刻未明。1884京都寺田荣助刊（NDL 000000423419）、1901京都風祥堂《推命書：仮名附》（NDL 000000423420）为后出出版记录；1901仍保留1818序，非江户物件的证明。五条书目/档案记录非五部独立作品或术式，不断术法首传及中国师承。[序年与再版](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/research/TIANWEN-15M-JAPAN-EDO-SAKURADA-SUIMEISHO-PREFACE-IMPRESSION-REISSUE-BOUNDARY-R1.md)。
+
+**古今评价与术理的分立。** 财官印食等先查原文参照及属性层，再解释古代官职、财富、教育、亲属制度。现代职业、文凭和家庭结构只是待检验解释候选；格局名称不能直接推出现代阶层、收入，人生阶段亦不是古代起运参数。按原文、历史制度、机械操作、现代候选、经验验证五层保留，不以新社会语境篡改古文。[历史语境与现代适配](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/TIANWEN-R1-HISTORICAL-CONTEXT-AND-MODERN-ADAPTATION.md)。
+
 ## 后续独立研究任务
 
 先将唐宋禄命、四柱输入、年日参照、月令格局、明清版本及近代教学证据逐章绑定；徐子平归属与年干日干实际术式保留竞争解释。 作者独立判断原创论证。
@@ -84,3 +110,6 @@
 历史回执（上次写作时）：候选发布状态：前次照片复验重跑已成功，连续性专项成功，主CI仍待完成；本稿暂未入库。
 
 本次增订回执：固定父提交 `6c747f70741d3faa27f4c17cf2706e28035ad077` 的14/14 push工作流成功，独立连续性run49534413159/job152506823720的精确HEAD日志已证实25片逻辑台账重建PASS（5707902字节，逻辑blob `3c89c03578a3ed38e2b004f0a58f225fed9937a7`）、父69事项保留、2023来源/403分片及R2验证PASS。两稿原有46个独立EXT编号（根3、扩展43，17个相关分片SHA均匹配）已核登记身份；原44处链接在引用的固定版本中存在。新增引用均复用既有根或已核分片及专题报告。本次未重新目验古籍图像，未作全库新来源语义查重，非史学终裁。新提交须另验CI，69 OPEN、五P0、完整NEXT、六权威绑定及CLOSED不变。
+
+
+本次增订回执：父HEAD `4c4b4c3575102a2de68914596ebbc9982b1bec73` 14/14 CI成功，连续性run49538540140/job152521236062精确日志证明25片逻辑台账重建PASS（5707902字节，逻辑blob `3c89c03578a3ed38e2b004f0a58f225fed9937a7`）、父69事项保留、2023来源/403分片、63风险测试及R2验证PASS。此次增订复用旧报告，不重验全部古籍原页，不新增来源、传承关系或运行时规则；六绑定、完整NEXT、69 OPEN五P0、CLOSED保持不变。新提交须另验CI。
