@@ -9970,6 +9970,72 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "yunlu_manchao": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "361bd5d5c539ad160cf8714e85ecb31302282b3a",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "58b551f8948ff3b8dc631f9853e34375f06272a4",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "2e0f32521580a6f83daf16c15acd090fa2b5b2ce",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-YUNLU-MANCHAO-BOUNDED-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "2f98e4c9f3c704204220dae8134c359c6264a0df",
+      "doc": "docs/research/TIANWEN-15FF-R11-YUNLU-MANCHAO-SHENSHA-REFERENCE-AND-EDITION-CONTROLS-R1.md",
+      "doc_sha": "72c99a7813cb0b5c94751278737ef987f88447d0",
+      "query_sha": "2bdcb25234b76a42f8bad5a77efb3153d961bd4e",
+      "receipt": {
+        "query_id": "15ff-r11-yunlu-bounded-candidate-preflight-20261215",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-WENCUI-CATALOGUE-ADMISSION-20261215",
+        "request_blob_sha": "2bdcb25234b76a42f8bad5a77efb3153d961bd4e",
+        "registry_manifest_blob_sha": "2e0f32521580a6f83daf16c15acd090fa2b5b2ce",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 402,
+        "records": 2015,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "37043": 0,
+          "521242": 0,
+          "雲麓漫抄": 0,
+          "雲麓漫鈔": 0,
+          "云麓漫抄": 0,
+          "云麓漫钞": 0,
+          "雲麓漫钞": 0,
+          "趙彥衛": 0,
+          "趙彦衞": 0,
+          "赵彦卫": 0,
+          "1lqy7dvhlz2gm": 0,
+          "NGJ892412000005271134920": 0,
+          "08226": 0,
+          "411999014922": 0,
+          "15226-0156": 0,
+          "BA6268930X": 0,
+          "BA49251257": 0,
+          "EXT-TIANWEN-15FF-R11-YUNLU": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1716.0",
+      "old_manifest_version": "1.381.0",
+      "old_sources": 2015,
+      "old_shards": 401,
+      "open_issues": 69,
+      "version": "1.1717.0",
+      "manifest_version": "1.382.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-YUNLU-MANCHAO-BOUNDED-ADMISSION-20261215",
+      "date": "2026-12-15",
+      "focus": "13CU CURRENT ACTION 15FF-R11: five bounded Yunlu Manchao received-text and edition metadata records only upon admission; 2020 sources/402 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve original table, year/day anchor, annotation scope, physical edition, Song attribution, reprint dependence and transmission uncertainty. No predictive or runtime change. Preserve all NEXT.",
+      "manifest_key": "additional_research_evidence_15ff_r11_yunlu_manchao",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
