@@ -67,3 +67,13 @@ CTP126362直接開啟不可達，892519僅搜索回顯，未計新已讀正文�
 
 ### 5.4 結算
 一組實質對照候選（包含兩種互斥註義及共同坐標驗證，不拆為多項），前批查重結算不計研究單元。新query 15ff-r11-yunlu-jingji-xianchi-annotation-adjudication-20261215 待精確HEAD回執及命中語義消歧，0正式准入、0原葉、0圖譜新增。常規15目標仍未達；瓶頸為原影不可用及既有同源需去重，本輪最小改進是用平行文與12支反例縮小歧義，不反覆檢索同一書目。下一輪結算後收束本專題，優先將已符合准入門禁的受讀/書目候選分級審查，另回早期獨立紫微安星與宋元日干實際術式。完整NEXT、2015/401、222/222、819/581、69 OPEN五P0、core CLOSED與雙體系獨立不變。TRANSMISSION_IMPACT=NONE。
+
+## 六、2026-12-15｜專題收束及五條限域准入候選準備
+
+父HEAD f22fe2846a414fe4c2a85b1373a47546cb065226 / tree f981da34cbbda156cfb25e75aae7f4c2274092c9，精確continuity 49499973535/job152387650169，query 15ff-r11-yunlu-jingji-xianchi-annotation-adjudication-20261215 PASS，402 files/2015 records/1 matching file/truncated false；實際解析 JINGJI-KINSHIP-CROSS-TEXT-CANDIDATE-SHARD 中 EXT-TIANWEN-15FF-R11-JINGJI-06857-V24-BLADE、EXT-TIANWEN-15FF-R11-JINGJI-06857-V26-PARENT-TABLE：章ID已登，先前範圍為羊刃飛刃與父母表，復用同一物件，咸池比較不另申請新《五行精紀》來源。查重不代表原頁校勘完成。
+
+精確HEAD初見 verify-tianwen-13hb-source-photo-d14 49499973540/job152387649979 failure，失敗步 Verify previously source-declared official photo4 pixels，日誌 urllib.error.URLError: timed out。只重跑該失敗workflow（GitHub返回success），後續精確HEAD 14 runs中13 success，clean-training-system 49499973537仍in_progress。沒有改門禁、停檢或修改舊照片證據；不以重跑成功視為全部CI通過。依R2快路徑限制不宣稱新會話完整恢復，未獨立重建ledger；同會話完整NEXT 2826字元、六權威未改。精確舊門禁未全驗前不改權威或啟正式發佈。
+
+重讀R1完整專題語義查重條、R2啟動段、權威政策及現有118例限域准入合同。實際重新打開本專題兩個卷十三受讀入口、台灣1647館目、Commons 08226元數據、CiNii兩影印館目與06857卷26咸池段，與§§1–5核對（不是新術式成果）。本批形成 docs/research/TIANWEN-15FF-R11-YUNLU-MANCHAO-BOUNDED-CANDIDATE-SHARD-R1.json 五條非權威候選：2 RECEIVED_TEXT_VERIFIED、3 BIBLIOGRAPHIC_METADATA_ONLY。兩受讀文本保留同書不同後出文本身份，不作獨立宋原本；兩現代影印合一條依賴控制；明抄分冊缺卷13不充原葉。舊表的注接假說保留，不追加新的獨立《五行精紀》來源。沒有原影、字形、精確成書年、日干錨點或傳承裁決。尚未完成所有歷史語義排除，不送正式發佈。合併專用query 15ff-r11-yunlu-bounded-candidate-preflight-20261215（18詞）以實際新HEAD CI驗證，需核全部命中再決定正式准入。既有五P0、2015/401、222/222、819/581、69 OPEN、core CLOSED不變。
+
+實質工作為一組候選准入分級與依賴合併；另處理一項外部照片取證CI超時復驗（非新研究成果）。5條候選不是5項新發現或已入庫。先前各輪待定證據不因本批而丟失；下一波先審張書閣 C9A18/23及紫微現代校改來源，已登物件不重計，未讀原影不充古葉。未達常規15目標，正式發佈門禁及精確查重尚未結束；不要為湊數繼續重算本書。TRANSMISSION_IMPACT=NONE。
