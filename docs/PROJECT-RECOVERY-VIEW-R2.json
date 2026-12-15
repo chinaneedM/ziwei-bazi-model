@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "d64146631fb8db2822baf8963a2b6126ccb6c5f4",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "cc6710d0bf7e9d89ad8aa6a1bb70eadb8f9ee831",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "dbe5d8c3c892618de375eba4cf4769ef19411bb8",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "285768c237479136e319dce004b25067407178b1",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "3c89c03578a3ed38e2b004f0a58f225fed9937a7",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "dffef72d73b181b142964a8f1ec773e82c332664",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1717.0",
+  "state_version": "1.1718.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,9 +23,9 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 1373,
-    "total_sources": 2020,
-    "shards": 402,
+    "extension_sources": 1376,
+    "total_sources": 2023,
+    "shards": 403,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 69,
@@ -47,16 +47,16 @@
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R11-YUNLU-MANCHAO-BOUNDED-ADMISSION-20261215",
+    "id": "TW-CHECKPOINT-15FF-R11-CHENZHU-YUSHI-ADMISSION-20261215",
     "evidence_refs": [
-      "docs/research/TIANWEN-15FF-R11-YUNLU-MANCHAO-SHENSHA-REFERENCE-AND-EDITION-CONTROLS-R1.md",
-      "docs/research/TIANWEN-15FF-R11-YUNLU-MANCHAO-BOUNDED-CANDIDATE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-CHENZHU-YUSHI-SONG-YUAN-ASTRAL-PRACTICE-AND-TEXTUAL-CONTROLS-R1.md",
+      "docs/research/TIANWEN-15FF-R11-CHENZHU-YUSHI-BOUNDED-CANDIDATE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3412,
-    "text": "13CU CURRENT ACTION 15FF-R11: five bounded Yunlu Manchao received-text and edition metadata records only upon admission; 2020 sources/402 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve original table, year/day anchor, annotation scope, physical edition, Song attribution, reprint dependence and transmission uncertainty. No predictive or runtime change. Preserve all NEXT.",
+    "index": 3413,
+    "text": "13CU CURRENT ACTION 15FF-R11: three bounded Chen Zhu and Yu Shi received-text loci only upon admission; 2023 sources/403 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve later received text, same-volume dependence, author and composition chronology, original glyph and edition uncertainty. No independent ancient technical witness, day-stem or Ziwei placement, direct lineage, prediction or runtime change. Preserve all NEXT.",
     "truncated": false
   },
   "p0": [

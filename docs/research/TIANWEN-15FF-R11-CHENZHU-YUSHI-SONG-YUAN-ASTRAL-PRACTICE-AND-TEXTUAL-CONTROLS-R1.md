@@ -19,3 +19,7 @@
 
 ## 2026-12-15 原文與書目複核、預檢準備
 固定基線 b60f4e11aeefe2c0ba1a84f08bd6bbb2f21c34aa / tree 49c8b5b492f0afa9820839e7d82e56c9f624113c；CI {"success":13,"in_progress":1}（未完成不當作通過）。run49508000535/job152415095785 精確回執：全庫403文件、2020 records，17詞各零命中、未截斷；query blob 2ec60ea7a357dc207ee374dac05428b27f7bf788，manifest dbe5d8c3c892618de375eba4cf4769ef19411bb8。SHARDED bootstrap PASS，logical ledger cc6710d0bf7e9d89ad8aa6a1bb70eadb8f9ee831 / 5690859 bytes。只據本次實讀，陳著卷26 L134–135、于石卷2 L123–124及152–153，均為受讀文本，三篇不同文本locus、兩部作品，不是三件獨立古本。文淵閣1189冊670幅頁的文字層L103、126–133明示未校對；不升級原頁字形證據。兩則版本控制：[BB04525743](https://ci.nii.ac.jp/ncid/BB04525743) L118–159，1924胡氏夢選廔本，底本著錄冰壺山館本而總目作天福山房鈔本；[BA78043446](https://ci.nii.ac.jp/ncid/BA78043446) L118–179，1972藝文影印夢選廔刊本，兩者為刊印與影印依賴，不證同一物理藏本，未取得目標頁。兩館目暫不進本次三條準入，待館號及異名追加查重；宋/元作者分類保留。原文轉錄、文字異文、目錄、原始字形與術式分層。候選不證日主、紫微安星、預測或傳承。五P0與完整NEXT保持。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: three bounded Chen Zhu and Yu Shi received-text loci only upon admission; 2023 sources/403 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve later received text, same-volume dependence, author and composition chronology, original glyph and edition uncertainty. No independent ancient technical witness, day-stem or Ziwei placement, direct lineage, prediction or runtime change. Preserve all NEXT.
