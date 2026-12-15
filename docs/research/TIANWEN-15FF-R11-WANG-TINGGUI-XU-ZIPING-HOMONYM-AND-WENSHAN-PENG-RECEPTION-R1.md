@@ -36,3 +36,13 @@ continuity run49453434282/job152232363235 success，query 15ff-r11-wang-tinggui-
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: one bounded Wang Tinggui received-text identity control and one NLC04273 bibliographic control; 2010 sources/399 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Xu Ziping homonym uncertainty, 1521/1526 metadata conflict and unverified target leaf. Reuse Wenshan, Zhao Yi, Liu Yu and Shu Di prior work. No ancient glyph, day-stem mechanics, lineage, prediction or runtime change. Preserve all NEXT.
+
+## 后续独立藏本定位检查点（2026-12-15）
+
+CHECKPOINT_ONLY，基线 b4ff4871abc3aa06164b5ded866f021c3bea9819 / tree a74bdfdd49dfe9afc62caee25e735caccb57a373。精确HEAD全部252项Actions分三页核对251 success、1未完成、0已见失败；continuity 49457877551 success。2010来源/399分片、69 OPEN五P0、Matrix222/222、graph819/581、core CLOSED；本节不新增正式来源，不改六权威、NEXT或风险身份。
+
+1. **旧抄本线索。** 黄伟豪〈《国立中央研究院藏善本书目·甲类》抄本全录〉，《中国文哲研究通讯》32卷1期，147–170页，[中研院官网PDF](https://www.litphil.sinica.edu.tw/newsletter/125/125-147-170.pdf)，实际打开24页并目验零基16/印页163，第142条载《盧溪先生文集》五十卷、八册及南昌彭氏藏印。印页148（PDF零基1）说明所录历史书目为傅斯年图书馆A014.15474、群碧楼旧藏；该索书号属于**书目**，不是文集抄本。八册与04273四册著录不同，不据册数即判文本独立；此为历史书目记录，未核现藏物品号、抄写年代、卷25原叶。馆方[善本古籍数据库入口](https://dap.ihp.sinica.edu.tw/database/1/)提供检索，但未命中目标馆目。未访问付费/会员下载站。另见上海图书馆明嘉靖刻本及南京图书馆雍正四年谢浦泰抄本的二手[目录1](https://www.guoxuedashi.com/shumu/gj-1453606di.html)、[目录2](https://www.guoxuedashi.com/shumu/gj-2025053yh.html)，均仅导航，尚无独立原页。
+2. **书志与刊刻链控制。** [识典《善本书室藏书志》](https://www.shidianguji.com/zh/mid-page/7566753199739437106) l16–23为丁丙所述五十卷文集两条相邻记录，第一条追记淳熙刊刻、嘉靖五年张寰序与梁英重刊，第二条起首受读有姓名/职衔/编者异字，不把电子识读差异认作古刻原字。 [CTEXT《铁琴铜剑楼藏书目录》卷21](https://ctext.org/wiki.pl?chapter=364370&if=gb)仅检索回显，直接打开失败；其叶文庄录藏、张寰、梁氏刊刻叙述与既有重刊序同链，不能以书志数量充宋代独立证人。与前段已登记重刻序作对照，未确证独立文本传承。新旧目录候选需全库查重（至少南昌彭氏、A014.15474、黃偉豪、群碧樓、謝浦泰、善本書室、鐵琴銅劍樓、7566753199739437106），未完成不声称新增。
+3. **紫微主线重复控制。** [公开《捷览》受读](https://shixingji.club/public/ziweidoushujielan) l43–68、l277、l313–380、l507–540与既有15FF-R11-JIELAN-MODERN-EDITORIAL-LAYER-AND-RULE-CONTROLS、KOREA-FANGSHU-CHANGSHENG-CROSS-WITNESS及Matrix HPA-ZIWEI-012/017/019/022/023相关研究重合。五局长生、命主以年支、身主子午火铃、小限性别、大限阴阳性别及斗君不再重计。新南阳堂查看器搜索命中但直接打开失败，已有原刊研究复用。不作新原叶或术式裁决。
+
+候选研究1组（异藏本定位及传承书志控制；非正式准入），紫微复查为重复排除不计成果；正式新增0。待验：全库词与语义去重、馆方原始馆目及卷25原叶。下一波仍优先独立早期紫微安星与宋元日干财官实际术式，不再扩大同名人物外围。没有新增传承边、预测或算法变动。TRANSMISSION_IMPACT=NONE。
