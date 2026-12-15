@@ -9826,6 +9826,70 @@
         "RECEIVED_TEXT_VERIFIED",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "vietnam_a868_vhb166": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "0dc31533f127ca98b4418ed10c9bef4f585ae643",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "ccb2956ee330cfff9f480249d213cd92ec8ebca3",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "e60a80e2d3a8f8ef2fd1cc6a332e97ca3ff070f7",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-VIETNAM-A868-VHB166-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "a158b141ed7497d02d5ee97a131f039c971bc075",
+      "doc": "docs/research/TIANWEN-15FF-R11-VIETNAM-A868-VHB166-BOUNDED-CATALOGUE-ADMISSION-R1.md",
+      "doc_sha": "745ff0de467b10c73ec12cbdb499167b7693df83",
+      "query_sha": "b3be3d895a4d093f50a43420933f85c8193b61b3",
+      "receipt": {
+        "query_id": "15ff-r11-vietnam-a868-vhb166-catalogue-control-20261215",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-WANG-TINGGUI-XU-ZIPING-ADMISSION-20261215",
+        "request_blob_sha": "b3be3d895a4d093f50a43420933f85c8193b61b3",
+        "registry_manifest_blob_sha": "e60a80e2d3a8f8ef2fd1cc6a332e97ca3ff070f7",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 400,
+        "records": 2010,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "A.868": 0,
+          "A. 868": 0,
+          "VHb.166": 0,
+          "VHB. 166": 0,
+          "麻衣祕傳": 0,
+          "麻衣秘傳": 0,
+          "麻衣秘传": 0,
+          "安紫微五局捷法": 0,
+          "安紫微五局": 0,
+          "0000002538": 0,
+          "45bcf283f5f3fbab0713dc6822f7cd61": 0,
+          "sachid=4580": 0,
+          "Sách Coi Số": 0,
+          "Sach Coi So": 0,
+          "0000002517": 0,
+          "97c8195e88f5c46eab278aad97bc1224": 0,
+          "sachid=6662": 0,
+          "Ma Y Bí Truyền": 0,
+          "Ma Y Bi Truyen": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1714.0",
+      "old_manifest_version": "1.379.0",
+      "old_sources": 2010,
+      "old_shards": 399,
+      "open_issues": 69,
+      "version": "1.1715.0",
+      "manifest_version": "1.380.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-VIETNAM-A868-VHB166-ADMISSION-20261215",
+      "date": "2026-12-15",
+      "focus": "13CU CURRENT ACTION 15FF-R11: two bounded Vietnam manuscript catalogue records, A.868 and VHb.166; 2012 sources/400 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve unknown dates, source leaves, title and technical transmission uncertainty; no original glyph, lineage, prediction or runtime change. Preserve all NEXT.",
+      "manifest_key": "additional_research_evidence_15ff_r11_vietnam_a868_vhb166",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
