@@ -10,3 +10,13 @@ CHECKPOINT_ONLY；基線 18bbe8cd2f770c48cfc2a2470b3d468ce5bed5d5 / tree 69970c6
 
 ## C. 消歧門禁及續接
 實際tree8522條，按WANGTINGGUI/LUXI/PENGSHUYING/WENSHAN/OUYANG等路徑，核根registry（限定人物詞零命中）及八字史綱、15BC、15CO、OUYANG-SHOUDAO-BAIGUSHU、SONG-NATAL-REFERENCE-ZHOUSHAO-WENSHAN、WANG-YINGLIN-OUYANG等相關段落；仍需讀全庫精確查詢及語義同本，未宣稱新增來源。下一輪定位04273卷25原葉及刊記，核命中分片後決定兩候選是否准入。保持宋元日干取財官實際術式及獨立早期紫微安星優先；不擴大人物外围。候選2組（身份辨析含版本定位、跋文限域），正式新增0，高複雜5–10未達；TRANSMISSION_IMPACT=NONE。
+
+## D. 2026-12-15續核：同館號異數字替身與重刻序
+基線 b7758ed2be03e92ef9124d99ff41efaae803e834；14項Actions 12 success，continuity 49452300694/job152228487265與clean-training-system 49452301042 in_progress。查重未完成，不聲稱零命中；保持原請求與全部NEXT。
+
+1. [Commons舊批次清單](https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/NLC/宋人文集) l1280–1284 列 NLC411-04273-882/889/890/897 四冊，與新批次NLC892-411999009569-112794/112795同善本號04273，暫視同館藏物件的不同數字替身；不得按兩批次計兩個明刻本。舊第三冊890文件頁直接不可達，新第三冊112794的34.74MB原PDF直接不可達，尚無目標挽詩原頁。
+2. [舊第四冊897 PDF](https://upload.wikimedia.org/wikipedia/commons/3/32/NLC411-04273-897_%E7%9B%A7%E6%BA%AA%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC4%E5%86%8A.pdf#page=121) l1228–1272文字層收兩篇重刻廬溪集序，均署嘉靖五年八月；l1280–1295館藏題簽描述明嘉靖五年梁英刻本四冊、書號4273。序文述張氏借錄本、梁英刻、陳公促成，五月入梓，八月序。錄文「彭文莊」「張寧」「鄧載」等與下序、歷代書目人名有疑識；不可直接確定原字。兩篇序支持1526年重刻之編刊史，而非宋代祖本原物。PDF screenshot index119、120均不可達，不能記為古字目驗，未取文件hash。
+3. [文瑞樓書目卷一](https://www.shidianguji.com/zh/book/NGJ892002318562317764/chapter/1lr83tw8n2bz8) 記張寰得劉氏刻本、陳公命常熟令梁英刊，張寰與鄧韍作後序；與重刻序的電子受讀互核。此為晚出書目，可能直接依序，不加獨立宋代見證票。另見[四庫總目卷157](https://zh.wikisource.org/wiki/四庫全書總目提要/卷157)所著錄黃登賢家藏本，不能自動認定與04273同物件。全宋詩接受信息的明刊底本亦不等同新原葉。
+4. [文山題跋 CTEXT 937050](https://ctext.org/wiki.pl?chapter=937050&if=gb)與[同治求是齋乾坤正氣集595934](https://ctext.org/wiki.pl?chapter=595934&if=en)及[南宋文範8513397](https://ctext.org/wiki.pl?chapter=8513397&if=gb)均搜索回顯同跋（含大量OCR疑誤）；[文淵閣四庫1184冊622](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1184冊.djvu/622)定位頁級錄文，非目驗原圖。金火羅計孛與世道治亂之辨仍僅是受讀文本；不擴寫為完整星命算法。這些後出載體未核版本實物與抄錄鏈，不計獨立宋代物件。
+
+本輪新增2組候選成果：同物件雙數字批次消歧、重刻序刊年與傳本鏈受讀核對；彭氏僅補定位、不重計獨立成果。仍待精確查重（必要時追加04273-890/897、文瑞樓書目及新CTEXT ID）與目標原頁。正式入庫0；不改圖譜、核心、69未決五P0及2008/398。高複雜目標5–10未達。TRANSMISSION_IMPACT=NONE。
