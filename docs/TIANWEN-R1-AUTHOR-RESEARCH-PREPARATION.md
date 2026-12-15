@@ -66,3 +66,19 @@
 作者与研究助手的责任分开：助手可提供公开检索、来源定位、资料整理、引文核对、复算和反证提示；作者自行确定研究命题、独立阅读主要文献、提出原创观点、完成论证和署名责任。此稿不承诺论文发表或首创。拟投刊物若限制AI生成主体框架、观点或主要内容，须服从其规范，不以内部导航稿直接投稿，并按要求披露AI用途。
 
 本轮只做公开学术目录与摘要的有界初筛；未查尽中文、日文、韩文及其他语言研究，不做原创性终裁。全仓CI尚未通过，五稿暂为待验收研究材料。
+
+
+## 六、2026-12-15｜独立史稿的素材入口与作者复核清单
+
+历史联合阅读稿仅作旧记录；著书素材母稿改从[紫微独立史稿](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/TIANWEN-ZIWEI-HISTORY-READING-DRAFT-R1.md)和[八字独立史稿](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/TIANWEN-BAZI-HISTORY-READING-DRAFT-R1.md)分别进入。保留原有综合稿为术语、版本、历史制度的证据导航，不另建重复库。以下是作者阅读材料的索引，不是已确定的书稿章节或论文论证。
+
+| 归属 | 可优先自主阅读的材料 | 需作者核定的问题与证据界限 |
+|---|---|---|
+| 紫微前史 | [跨文明源流检查点](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md)；[陈著、于石受读](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15FF-R11-CHENZHU-YUSHI-SONG-YUAN-ASTRAL-PRACTICE-AND-TEXTUAL-CONTROLS-R1.md) | 宫义、实际安星输入、术业活动与文献传递分别判断；TW-OPEN-0059保持 |
+| 紫微明清 | [规则与版本索引](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/TIANWEN-R1-RULE-AND-GENEALOGY-COVERAGE-AUDIT.md) | 1581传文、1607三卷、南阳堂命身与限运的同异；原叶和传承链未完 |
+| 紫微现代 | [印尼期刊及出版](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EO-INDONESIA-ZIWEI-BAZI-PUBLICATION-JOURNAL-CHECKPOINT-R1.md)；[马来西亚传播](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15BJ-MALAYSIA-2013-2026-ZIWEI-BAZI-PRACTICE-COURSE-BREADTH-R1.md)；[北美及大洋洲](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EV-GLOBAL-REGIONAL-COVERAGE-NORTH-AMERICA-OCEANIA-CHECKPOINT-R1.md) | 现代教材/课程/盘图及流派声明不能替代古法及师承 |
+| 八字唐宋明 | [文山与朝鲜异文](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15BB-WENSHAN-JOSEON-FOURPILLAR-518400-RECEIVED-TEXT-CROSSREAD-R1.md)；[朱斗南、欧阳守道](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-NATAL-COMBINATIONS-R1.md)；[宋濂禄命辨](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15CF-SONGLIAN-LUMINGBIAN-MING-EARLY-THREE-MING-ELEVEN-LUMINARY-AND-518400-R1.md) | 四柱构造、日干参照、组合数及同柱异命各有不同证据；受读异文待校 |
+| 八字版本与理论 | [训诂素材](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/TIANWEN-R1-TERMINOLOGY-AND-MECHANISM-SYNTHESIS.md)；[文献素材](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/TIANWEN-R1-CLASSICS-AND-TRANSMISSION-SYNTHESIS.md) | 年命、日主、格局、用神及评注作者各自证据，不凭书名确定直承 |
+| 八字现代 | [印尼期刊及出版](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EO-INDONESIA-ZIWEI-BAZI-PUBLICATION-JOURNAL-CHECKPOINT-R1.md)；[马来西亚传播](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15BJ-MALAYSIA-2013-2026-ZIWEI-BAZI-PRACTICE-COURSE-BREADTH-R1.md)；[北美及大洋洲](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EV-GLOBAL-REGIONAL-COVERAGE-NORTH-AMERICA-OCEANIA-CHECKPOINT-R1.md) | 出版、实务报道、教学规范与原始公式、效验分别记录 |
+
+每项先读原研究与其固定证据，再按原文、页位、版本、作者年代、可证主张、反证、未决逐项形成作者自己的读书记录。论文候选仅供作者选择；现有前人研究只做过有限初筛，尚无原创性或可发表性裁决，不代写论文主体。跨术数互证只在比较层复用材料。旧末段CI说明为写作时历史记录，本次父提交14/14通过；新提交另验。69 OPEN五P0、完整NEXT及CLOSED保持。

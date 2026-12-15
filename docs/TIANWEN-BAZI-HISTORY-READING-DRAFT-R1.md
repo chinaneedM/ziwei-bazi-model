@@ -34,6 +34,12 @@
 
 这三个独立例证说明八字源流研究应分别记录参照干或柱、普通五行／纳音／真五行／藏干的属性层、关系定义、取库与透出等附加条件。年命和日主并非能按朝代划出一个无交叠的更替点；需要把原文用例与后世理论归纳分开。现有证据支持特定受读术式，不等于完成宋代原叶或所有理论的断代。八字的核心理论框架继续复用既有8模块索引，不用某三个用例代替整个十神、格局、神煞、运限研究。
 
+### 南宋命书交流、同柱异命与时间细分（第六次增订）
+
+**具名术者和士人的交往。** 文天祥〈与前人之一〉后出受读称朱元炳字斗南、号月窗，接触多种命书，尤其李吉甫与林开两说，文氏也参与整理（`EXT-TIANWEN-15CO-WENSHAN-YU-QIANREN`）。欧阳守道《巽斋文集》卷九〈赠朱月窓序〉（`EXT-TIANWEN-15CO-OUYANG-XUNZHAI-V9`）记以白顾书谈命，不知该书作者和朱氏得书路径；禄马、财官、生旺、空亡、战克、刑害等须随条件理解。不能把两人名字强配同名历史人物、校书等同师授、称许等同效验验证或受读术语等同现代十神。[朱斗南、欧阳守道](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-NATAL-COMBINATIONS-R1.md)。
+
+**历史内部的质疑。** 文天祥题〈又赠朱斗南序〉在《文山集》四库系卷十三及四部丛刊系卷九（`EXT-TIANWEN-15BB-WENSHAN-SIKU-V13-RECEIVED`、`EXT-TIANWEN-15BB-WENSHAN-SIBU-V9-RECEIVED`）有720×720=518400的命式计数及四柱同而祸福不同的论述，现见朝鲜徐居正《笔苑杂记》受读相近。两文本平行不能断定直接借抄，甲巳／甲己异字保留至原叶校勘。欧阳守道同题序数1036800及初中末三分，算术可复核，倍数成因、实际时刻界线及历法可达集合尚未明；不假定男女两套或现代分钟划分。这些是历史作者的问题意识，不是现代统计检验。[文山与朝鲜异文](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15BB-WENSHAN-JOSEON-FOURPILLAR-518400-RECEIVED-TEXT-CROSSREAD-R1.md)；[朱斗南、欧阳守道](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-NATAL-COMBINATIONS-R1.md)。宋元陈著、于石的星学术业见证仅作同时代知识语境，不证明日主法；见[陈著、于石受读](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15FF-R11-CHENZHU-YUSHI-SONG-YUAN-ASTRAL-PRACTICE-AND-TEXTUAL-CONTROLS-R1.md)。
+
 ## 三、明代：旧禄命与子平材料的汇编及共存
 
 1441年《文渊阁书目》传本分列《子平渊源》《通辩（或通变）渊源》《五行精纪》《寸金易鉴》。1578年《三命通会》馆目06589、06590明确记录十二卷刊本，但两件物理副本不是两部独立作品。1600/1606《渊海子平大全》是已登记明刊节点，不等于原书最初成书年。明代命书应视为多层材料汇编与规则并存的研究场所，区别年命、日干、纳音、神煞及格局各自的实际参照，不能把旧法说成已被一次性替代。
@@ -41,6 +47,8 @@
 **《三命通会》的版本与计时证据。** 06589、06590为1578刊本的两个馆藏对象；`EXT-SANMING-NCL-1578-MAIN` 旧核06589影印PDF p132百刻、p133夜半前子时上半属昨日与夜半后下半归今日。这是限定时间规则证据，不能代替全书岁运、格局、神煞，更不能把其他术数的日期候选合并入此书。出处：[根登记](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json)、[明代史纲](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/TIANWEN-BAZI-HISTORICAL-OUTLINE-R1.md)。
 
 **《渊海子平大全》1600与1606的不同见证。** 1600喬山堂台北国图06593（`EXT-TIANWEN-14T-NCL-YUANHAI-06593`）卷一PDF p3有安身命、年上起月、日上起时相邻段落，卷六p160刊记萬曆庚子歲春月、喬山堂劉龍田梓。北京2642/CBM2206（`EXT-TIANWEN-14T-NLC-YUANHAI-CBM2206`）样本版面相符，不另计独立文本见证。1606宗文堂郑继华本CiNii BB19248228为东京大学藏卷三至六四册，缺卷一二，故不能证明1606卷一目标规则；磯部彰2018提示的版木利用或重刻关系仍待逐页比对。这些是明代版刻传播锚点，而非早期创制年代。[13ZG版次](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-13ZG-MING-YUANHAI-ZIPING-1600-1606-EDITION-CENSUS-R1.md)、[15AU限定页证及跨书比较](https://github.com/chinaneedM/ziwei-bazi-model/blob/6c747f70741d3faa27f4c17cf2706e28035ad077/docs/research/TIANWEN-15AU-YUANHAI1600-XUDAOZANG1607-CROSS-SYSTEM-ANMING-MECHANICAL-BRIDGE-R1.md)。明代命书兼载安命宫术式，只说明编纂内容复杂，不等同子平日主取格；跨体系机械同形另在专项比较，非直接传承。
+
+**明初对前史的自觉辨析。** 宋濂〈禄命辨〉后出受读区分纪时甲子与五行甲子占命，并叙及李虚中、徐子平等，质疑部分远古传说及同生时异命。1514、1551不同编本的作品归属与原叶尚须核对；明初作者所述唐宋源流不能充当唐宋首证，更不证明完整日主十神格局创立年代。[宋濂禄命辨](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15CF-SONGLIAN-LUMINGBIAN-MING-EARLY-THREE-MING-ELEVEN-LUMINARY-AND-518400-R1.md)。
 
 ### 明代取格中的参照及条件
 
@@ -96,6 +104,12 @@
 
 **古今评价与术理的分立。** 财官印食等先查原文参照及属性层，再解释古代官职、财富、教育、亲属制度。现代职业、文凭和家庭结构只是待检验解释候选；格局名称不能直接推出现代阶层、收入，人生阶段亦不是古代起运参数。按原文、历史制度、机械操作、现代候选、经验验证五层保留，不以新社会语境篡改古文。[历史语境与现代适配](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/TIANWEN-R1-HISTORICAL-CONTEXT-AND-MODERN-ADAPTATION.md)。
 
+### 东南亚及大洋洲的四柱教学传播（第六次增订）
+
+**印尼及马来西亚。** 印尼2014《Berkala Arkeologi》印页94图7为引用外部网页的四柱及运程示意（`EXT-TIANWEN-15EO-BERKALA-ARKEOLOGI-2014-34-1-4519`），2012雅加达馆目《Meramal dengan Metode Ba Zi》（`EXT-TIANWEN-15EO-JAKLITERA-BAZI-2012-9789790749009`）为当地出版接受证据，不证完整运算或首传；图6与图7同篇、同数字物件，不据同时出现证明两术直承。马来西亚2014吉隆坡现场讲座报道（`EXT-TIANWEN-15BJ-MALAYSIA-2014-KL-BAZI-ATTENDED-PUBLIC-LECTURE`）及无日期易经学术研究会八字纲目（`EXT-TIANWEN-15BJ-MALAYSIA-YICHING-ASSOCIATION-BAZI-UNDATED-SYLLABUS-PDF`）记录流年、起八字、安六神、取用定神局等栏目；不能从栏目确定十神、立宫或运限公式，也不把无日期文件编为2014教材。[印尼期刊及出版](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EO-INDONESIA-ZIWEI-BAZI-PUBLICATION-JOURNAL-CHECKPOINT-R1.md)；[马来西亚传播](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15BJ-MALAYSIA-2013-2026-ZIWEI-BAZI-PRACTICE-COURSE-BREADTH-R1.md)。
+
+**澳大利亚资格与考核。** VU20815官方索引有效期2012–2016（`EXT-TIANWEN-15EV-AU-VU20815`），11079NAT注册期2021-07-01至2026-06-30（`EXT-TIANWEN-15EV-AU-11079NAT`），两者不能简单视作同一课程、同一师承；NAT11079004 ACES原三页（`EXT-TIANWEN-15EV-AU-NAT11079004-ACES`）旧核四柱、Self Element、五类关系、喜忌、大运、年柱及至少一个排盘案例考核要求。它是当地教育规范文本，不证明实际教学效果、某一十神配表或起运算法，也不凭资格课程评价预测效力。[北美及大洋洲](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EV-GLOBAL-REGIONAL-COVERAGE-NORTH-AMERICA-OCEANIA-CHECKPOINT-R1.md)。
+
 ## 后续独立研究任务
 
 先将唐宋禄命、四柱输入、年日参照、月令格局、明清版本及近代教学证据逐章绑定；徐子平归属与年干日干实际术式保留竞争解释。 作者独立判断原创论证。
@@ -113,3 +127,5 @@
 
 
 本次增订回执：父HEAD `4c4b4c3575102a2de68914596ebbc9982b1bec73` 14/14 CI成功，连续性run49538540140/job152521236062精确日志证明25片逻辑台账重建PASS（5707902字节，逻辑blob `3c89c03578a3ed38e2b004f0a58f225fed9937a7`）、父69事项保留、2023来源/403分片、63风险测试及R2验证PASS。此次增订复用旧报告，不重验全部古籍原页，不新增来源、传承关系或运行时规则；六绑定、完整NEXT、69 OPEN五P0、CLOSED保持不变。新提交须另验CI。
+
+本次增订回执：父HEAD `df73747388c8e0ed1b15316933f16c04889537be` 14/14 CI成功，连续性run49542081856/job152533665582精确日志显示25片逻辑台账重建PASS（5707902字节，blob `3c89c03578a3ed38e2b004f0a58f225fed9937a7`）、父69事项完整保留、63风险测试、2023来源/403片及R2 PASS。既有相关7片登记身份匹配，复用先前原页/受读范围，本次无新原页核读、无新史料登记、无图谱边或运行时变化；69 OPEN、五P0、完整NEXT、六权威绑定、CLOSED不变。新提交须另验CI。

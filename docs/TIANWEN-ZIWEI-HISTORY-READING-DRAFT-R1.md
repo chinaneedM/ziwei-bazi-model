@@ -12,6 +12,12 @@
 
 源头研究须区分天文星占、道教星名、印度及其他域外星命传统与中国历法。词汇、宫名、布局相似可构成比较线索，只有年代与文本传递、可复演操作共同支持时，才能进一步主张技术传承。陈抟、白玉蟾、罗洪先等题署应纳入归属史，不能直接充当创制年代的证明。
 
+### 上游技术的比较边界与宋元星学语境（第六次增订）
+
+**十二宫相似性不能独立证明祖源。** T1308《七曜攘灾决》电子传文p0427c08–p0428a15已在既有报告中比较命、财、兄弟、田宅、男女、僮仆、妻妾、疾病、迁移、官位、福相、困穷等语义，与后世斗数宫义部分重合，但宫序、宫位输入及星曜配置须另作逐项比较。Kotyk 2018印页26–28的图4为现代重绘及研究论证，不是唐代原图。南印度方盘、印度占星、希腊化星学、伊朗中介与中国本土北斗知识分别考察；图式相似不自动证明输入机制相同或传播方向，保留TW-OPEN-0059，不定创制地与年代。[跨文明源流检查点](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md)。
+
+**术业与文学接受。** 陈著《本堂集》卷26〈张时斋书生也坐穷以星学资身赠其远行〉的后出受读（`EXT-TIANWEN-15FF-R11-CHENZHU-BENTANG-V26-ZHANGSHIZHAI`）记录士人以星学资身；于石《紫岩诗选》卷2赠松坡、姚星士二篇（`EXT-TIANWEN-15FF-R11-YUSHI-ZIYAN-V2-SONGPO`、`EXT-TIANWEN-15FF-R11-YUSHI-ZIYAN-V2-YAOSHI`）保存宿直、星命典故及术者交往的受读线索。三处已正式有界登记，仍非独立古本原叶、真实命盘或十四正曜首证；于石同卷两篇不增加物理本票数。具体算法、原字异文及作者年代另核。宋濂〈禄命辨〉对十一曜和三命的区分也是明初思想史见证，不作为唐代星命起源定论。[陈著、于石受读](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15FF-R11-CHENZHU-YUSHI-SONG-YUAN-ASTRAL-PRACTICE-AND-TEXTUAL-CONTROLS-R1.md)；[宋濂禄命辨](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15CF-SONGLIAN-LUMINGBIAN-MING-EARLY-THREE-MING-ELEVEN-LUMINARY-AND-518400-R1.md)。
+
 ## 二、明初至明代中期：从术名到可比较的术式
 
 1430年《世宗实录》阴阳学取才书目载《紫微数》；1485定本系统《经国大典》列该书为命课学临文书。1441年《文渊阁书目》的传本又分录《紫微数》《紫微真数》《紫微千金赋》，后见《读画斋》影印的相关条目带“阙”。这些题名说明早期流传与制度接受的调查方向，但并不能确定三书各自的安星规则，亦不能把“阙”回推至明初。较后朝鲜实践叙事见第三节，不与15世纪题名合并断代。
@@ -92,6 +98,12 @@
 
 **古今宫义的研究范围。** 官禄、财帛、田宅、夫妻、疾厄、福德等人事领域须先核原书语义，再考时代制度；古代官职、家产和婚育评价不能直接映射现代职业、金融资产和关系质量。此为教学解释问题索引，尚缺逐朝断语及制度史复核，不宣称现代映射或效验已证。[历史语境与现代适配](https://github.com/chinaneedM/ziwei-bazi-model/blob/4c4b4c3575102a2de68914596ebbc9982b1bec73/docs/TIANWEN-R1-HISTORICAL-CONTEXT-AND-MODERN-ADAPTATION.md)。
 
+### 东南亚及北美的具体技术接受（第六次增订）
+
+**印尼及马来西亚。** 印尼Djulianto Susantio 2014《Berkala Arkeologi》印页94图6为外部网页引入的紫微十二宫命盘，可见主星与化曜，非本地实占或算法原表（`EXT-TIANWEN-15EO-BERKALA-ARKEOLOGI-2014-34-1-4519`）；2012书评提十四主星、十二宫及四化（`EXT-TIANWEN-15EO-SUSANTIO-ZIWEI-2012-REVIEW`），书评与期刊作者同名，不作为两个独立作者证言。马来西亚2015槟城网络实践者访谈及2026 Cheras学院课纲（`EXT-TIANWEN-15BJ-MALAYSIA-2015-PENANG-ZIWEI-ONLINE-TEACHER-INTERVIEW`、`EXT-TIANWEN-15BJ-MALAYSIA-2026-CHERAS-ZIWEIBAZI-ACADEMY-SYLLABUS`）见传播载体与课程主题，不证明首传、实授或Transformation一词对应具体四化表。[印尼期刊及出版](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EO-INDONESIA-ZIWEI-BAZI-PUBLICATION-JOURNAL-CHECKPOINT-R1.md)；[马来西亚传播](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15BJ-MALAYSIA-2013-2026-ZIWEI-BAZI-PRACTICE-COURSE-BREADTH-R1.md)。
+
+**美国现代教材。** AFSI AS211中级教材2006版权，既有报告核图第0、24、25幅、印页3-20十干四化表及3-21示例，区分生年、大限和流年四化（`EXT-TIANWEN-15EV-AFSI-2006-AS211`）；2007 AS201招生另为不同课程（`EXT-TIANWEN-15EV-AFSI-2007-NOTICE`），不可合并为同一开班或两个师承。教材为现代教学证据，不能证明完整限运公式、古典首创或实际授课；旧报告未封存原PDF字节，本稿不复制原表。[北美及大洋洲](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EV-GLOBAL-REGIONAL-COVERAGE-NORTH-AMERICA-OCEANIA-CHECKPOINT-R1.md)。
+
 ## 后续独立研究任务
 
 先将早期术名、明刊规则家族、清末民国版本及近现代传授证据逐章绑定；陈抟、白玉蟾题署、罗序、飞星语义等保留竞争解释。 作者独立判断原创论证。
@@ -109,3 +121,5 @@
 
 
 本次增订回执：父HEAD `4c4b4c3575102a2de68914596ebbc9982b1bec73` 14/14 CI成功，连续性run49538540140/job152521236062精确日志证明25片逻辑台账重建PASS（5707902字节，逻辑blob `3c89c03578a3ed38e2b004f0a58f225fed9937a7`）、父69事项保留、2023来源/403分片、63风险测试及R2验证PASS。此次增订复用旧报告，不重验全部古籍原页，不新增来源、传承关系或运行时规则；六绑定、完整NEXT、69 OPEN五P0、CLOSED保持不变。新提交须另验CI。
+
+本次增订回执：父HEAD `df73747388c8e0ed1b15316933f16c04889537be` 14/14 CI成功，连续性run49542081856/job152533665582精确日志显示25片逻辑台账重建PASS（5707902字节，blob `3c89c03578a3ed38e2b004f0a58f225fed9937a7`）、父69事项完整保留、63风险测试、2023来源/403片及R2 PASS。既有相关7片登记身份匹配，复用先前原页/受读范围，本次无新原页核读、无新史料登记、无图谱边或运行时变化；69 OPEN、五P0、完整NEXT、六权威绑定、CLOSED不变。新提交须另验CI。
