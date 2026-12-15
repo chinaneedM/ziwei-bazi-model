@@ -23,3 +23,17 @@
 [山大書目](https://zhyhb.sdu.edu.cn/info/1116/2247.htm) l228稱影宋刊本；[趙2020](https://ccj.pku.edu.cn/article/info?id=250431513) 摘要稱清人影宋抄本，復用13ZX；兩者不能僅由措辭確認宋刊或推翻清抄考證。[NDL 000000882866](https://ndlsearch.ndl.go.jp/books/R100000002-I000000882866) l14–40、287–298：1930《靜嘉堂文庫漢籍分類目錄》1495頁，PID1787678、IIIF manifest公開，館目標示網路公開，遠隔複寫不可；實際manifest訪問失敗，NDL閱讀器只返首頁，未取得三辰條目。[CiNii BN01747925](https://ci.nii.ac.jp/ncid/BN01747925) 搜索摘要區分1930正篇與1951續篇；[NIJL靜嘉堂圖像列表](https://kokusho.nijl.ac.jp/page/list-sekd.html) find三辰零命中，不代表漢籍現藏或缺佚。未核索書號，不發送申請、不付費。識典第二ID目錄1li0jioc3iux6本次可實讀但OCR混欄，書根及卷30未取；是原有ID訪問狀態補充，不算獨立來源。
 
 本輪2組候選（具體現代影印目錄書影、末頁定位條件模型），未達高複雜5–10目標；不將館目、重試、頁數或CI拆算。正式來源0，獨立古原葉0，歷史終裁0，全部NEXT/P0保留；2023/403、69 OPEN五P0、Matrix222/222、graph819/581、core CLOSED，transmission_impact=NONE。全庫字面查重及語義核對後方可決定准入。下一波優先合法公開745–747目標正文與独立宋元日干操作，停止同一付費預覽探針。
+
+## D. 2026-12-15｜精確查重回執與1930正編術數類影像導航
+
+基線 b1db46c72cea491d18bae3b31cb48e8f54a6f849 / tree 38c3b3a4dc285196aa9a9bed8f86921ffba8f4c1，8561 entries；精確continuity run49521844197/job152463131263 success，logical ledger 3c89c03578a3ed38e2b004f0a58f225fed9937a7/5707902 bytes。查詢時13 CI success、1 in_progress。query 15ff-r11-sanchen-479-484-yusi-page-locator-20261215，404 files/2023 records，5命中文件，19詞，truncated=false。實際核讀全部命中記錄：
+- 根 EXT-SDU-ZIHAI-NAIKAKU-ZWDSQS-FACSIMILE 已載2247.htm，原登記作用域為紫微全書，山大同頁三辰描述不作第二獨立文物。
+- EXT-TIANWEN-15FF-R11-SANCHEN-ZHAO-2020-ABSTRACT：趙江紅摘要250431513。
+- EXT-TIANWEN-15FF-R11-DONGWEI-SANCHEN-7461522579262537769、EXT-TIANWEN-15FF-R11-DONGWEI-ZIHAI-JINGJIATANG-2016：識典既有目錄卷29與2016 BB22529145/ISBN館目。
+- EXT-TIANWEN-15FF-R11-NDL-SEIKADO-1930-1787678：1930正編館目1787678、000000882866早已登記，撤銷將其視為新來源的可能；本輪僅增具體影像导航。
+- EXT-TIANWEN-15FF-R11-SANCHEN-V2-PALACE-SCOPE、EXT-TIANWEN-15FF-R11-SANCHEN-GUANKU-TABLE：同一識典數字本其他受讀章節。
+第三方預覽purenguji.cn及問靈樞等11個未命中詞（8個命中詞：1787678、250431513、000000882866、2247.htm、BB22529145、9787550624023、7461522579262537769、西天聿斯经為8個命中詞）不得由字面零命中推出獨立底本；本輪不准入、不增計數。
+
+新取得可定位影像：[NDL次世代圖書館目次](https://lab.ndl.go.jp/dl/book/1787678?page=331) 搜索結果所列0239.jp2天文算法、0243.jp2術數、0248.jp2藝術。直接open無正文，故用實際影像互證。[Commons同書分類](https://commons.wikimedia.org/wiki/Category:静嘉堂文庫漢籍分類目録) 列1930正編八分冊，前七各100幅、末69幅；1951續篇另45幅。分冊第三冊100幅（184.38MB），目次直接連到[第43幅](https://commons.wikimedia.org/w/index.php?page=43&title=File:NDL1787678_静嘉堂文庫漢籍分類目録_part3.pdf)。實際打開該幅3840px公開預覽，見印頁462–463，右頁「七 術數類（一）數學」。實際點下一幅第44幅1280及960px預覽成功，見印頁464–465，右頁「（二）占候」，左頁「（三）相宅・相墓」。兩幅證實JP2 243/244與分冊43/44對應，故待查術數類餘幅45–47（印頁466–471）；第48幅對應下一藝術類起點，需作邊界確認，不能預稱其無三辰條目。45–47幅3840/1280/960公開預覽均未成功，NDL text mode 244/245及舊viewer245亦失敗，未讀目標書名、版本、冊數及索書號。已知公開頁面不需付費或登錄，無原圖字節hash，不能宣告現代館目條目已核。此為既有目錄的精確可操作定位候選一組，非新古本或術式證據。
+
+秦2025及識典卷30舊證重見；上一節745–747假設定位未獲目標正文，不提高其確定性。全部NEXT及69 OPEN五P0維持，正式來源2023/403、Matrix222/222、graph819/581、core CLOSED、transmission_impact=NONE。新研究候選1組，舊查重回執不重計，低於目標；停止反覆同一縮圖探針，後續若合法可取第三分冊45–47再核藏號，並轉獨立早期紫微安星與宋元日干實操材料。
