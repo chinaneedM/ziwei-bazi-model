@@ -65,3 +65,7 @@
 ## 2026-12-15｜候选积压归档与早期区域证据回接
 
 父HEAD `83bf29ee55a3b017a19254bef60eda41eec3ec9d`、tree `e00f97a056364e5674a7043f81440732f2cbdbc1`，精确14/14 Actions成功；连续性run49566491330/job152620037198精确SHARDED PASS，5707902字节、逻辑blob 3c89c03578a3ed38e2b004f0a58f225fed9937a7，69事项及父历史保留，2023/403、R2 PASS。相同不可变权威及storage复用前轮核验。两份候选原稿归档：[早期机制](research/TIANWEN-R1-EARLY-MECHANISM-READING-ADDENDUM-20261215.md)、[区域历史](research/TIANWEN-R1-MEDIEVAL-REGIONAL-BREADTH-ADDENDUM-20261215.md)，保留原写作时CI状态；正文回接不改变候选证据级。另补魏宁年月与赵翼年月日传文对照、隋五行大义卷二四土生死层次；分别复用分片059c3387bb73c585a7a4a7c2456bd3b2d177de91及88dfdcad2eff659aabc05314cc6eb5ecada11b39。既有2023来源、403分片、222矩阵、819/581图谱、69 OPEN五P0、完整NEXT、六权威、CLOSED不变。无新增原叶、独立古本、史料、确定师承或运行时规则。下一轮先复核本次正文整合与120格/414格宏观漏索引，继续魏晋前史及独立早期术式，不作第一阶段终验。新提交另验CI。
+
+## 2026-12-15｜414格复审、候选归档及第二门槛范围复核
+
+父HEAD `a4c8382e1f597d27fb4f0d990e28372d49aa6f28` 14/14 Actions success；精确连续性49570099449/job152632989042重建及父历史PASS。三份候选原文按实际Git blob核验归档（[魏晋南北朝](research/TIANWEN-R1-WEI-JIN-NANBEICHAO-BREADTH-ADDENDUM-20261215.md)、[夏商周](research/TIANWEN-R1-XIA-SHANG-ZHOU-REGIONAL-ORIGINS-ADDENDUM-20261215.md)、[120格及引用复审](research/TIANWEN-R1-ORIGIN-COVERAGE-REVIEW-R2-20261215.md)），写作时的CI与未发布说明保留为历史状态。见[15BL最新复审](research/TIANWEN-15BL-DUAL-HISTORY-ERA-REGION-RULE-BREADTH-COVERAGE-CROSSWALK-R1.md)：L/M/N 15/23/31行、414审阅格；统一坐标1092占位（840 U、252非U），分母不同；九个登记分片43条记录复核、九组证据位置回接；双稿115个显式精确ID的此前身份检查全部保留。新外部候选未准入，公共前史不冒充专属术式。第二门槛已完成本轮结构与材料范围复核，第一阶段四门槛综合终验仍未完成。下一轮收束关键主张证据作用域与深研任务交接，不扩大既有框架边界；完整NEXT、六权威、69 OPEN五P0、核心CLOSED不变。新提交独立CI另验。

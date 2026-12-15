@@ -222,3 +222,7 @@
 ## 2026-12-15｜早期机制、区域历史及南北朝补证回接
 
 见[早期机制候选原稿](research/TIANWEN-R1-EARLY-MECHANISM-READING-ADDENDUM-20261215.md)、[区域历史候选原稿](research/TIANWEN-R1-MEDIEVAL-REGIONAL-BREADTH-ADDENDUM-20261215.md)、[双史稿综合审计](TIANWEN-R1-ACADEMIC-FRAMEWORK-INTEGRATION-AUDIT.md)最新段。两稿原写作时主CI运行的说明保留；父HEAD现14/14通过。紫微独立稿补日序异文及五代辽丽西夏星命背景；八字独立稿补魏宁、四土、年日参照、金刻版本及六事五组六格。仍属第一阶段框架补证，不将五代计时或西夏星历直接归属任一命术。无新源准入，完整NEXT及未决保持。
+
+## 2026-12-15｜上游候选归档及414格第二门槛复审
+
+[魏晋南北朝候选](research/TIANWEN-R1-WEI-JIN-NANBEICHAO-BREADTH-ADDENDUM-20261215.md)、[夏商周区域候选](research/TIANWEN-R1-XIA-SHANG-ZHOU-REGIONAL-ORIGINS-ADDENDUM-20261215.md)、[120格与引用复审](research/TIANWEN-R1-ORIGIN-COVERAGE-REVIEW-R2-20261215.md)已按原稿归档；[15BL跨轴索引](research/TIANWEN-15BL-DUAL-HISTORY-ERA-REGION-RULE-BREADTH-COVERAGE-CROSSWALK-R1.md)追加414材料格及1092坐标占位复算、九组近期材料回接。父14/14成功，新的CI独立验收。公共前史与紫微、八字专属术式仍分离；新候选未准入，框架第一阶段尚未终验。后续重点为关键主张与篇段支持、明确缺证及深研移交，不以全部古籍原叶已取为前提。
