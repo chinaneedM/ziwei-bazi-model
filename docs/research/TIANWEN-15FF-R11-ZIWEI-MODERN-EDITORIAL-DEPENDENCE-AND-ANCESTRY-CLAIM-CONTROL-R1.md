@@ -19,3 +19,7 @@
 
 ## 結算
 本輪兩組限域現代證據控制（電子校改依賴及祖源敘事核查），尚待全庫字面查重與語義消歧，0新正式來源、0古籍原葉、0早期獨立實際術式；不把重讀和CI當新成果。query 15ff-r11-ziwei-editorial-dependence-20261215 已提，待精確HEAD實際回執。常規目標未達：廣搜宋元實際日干及早期紫微多返回既有古籍和後出轉述，未獲獨立原葉；將現代入口僅作有限證據控制，停止重複擴張。下一步保留全NEXT，優先原葉可定位的早期獨立材料，而非現代網文擴量。TRANSMISSION_IMPACT=NONE，不改六權威、圖譜、風險、算法及預測邊界。
+
+## 精確查重回執（2026-12-15）
+
+HEAD 3fbbfd5d066ef8431db0c45222ffd65aafae5d6b，continuity run 49496997635/job152377437433；query 15ff-r11-ziwei-editorial-dependence-20261215 PASS，402 files/2015 records/4 matching files/truncated false。實讀四命中文件及來源ID：根 EXT-KOREA-NLK-CNTS-00047996572-ZIWEIDOUSHUFANGSHU；14U EXT-TIANWEN-14U-NLK-XUANSOU-1131324-CATALOG；14W EXT-TIANWEN-14W-NLK-XUANSOU-CNTS-00047968254-SCAN、EXT-TIANWEN-14W-NLK-XUANSOU-KOL000000354-ANNOTATED-CATALOG；15P EXT-TIANWEN-15P-AKS-JANGSEOGAK-C9A23-ZIWEI-BUYI（文本附帶方書/玄藪比較）。均既有館本或關聯，非新電子校改網站；不由字面查重推獨立古本或正式准入。主CI尚在運行時取回執。
