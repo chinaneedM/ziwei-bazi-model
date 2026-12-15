@@ -124,6 +124,8 @@
 
 **1970年代台湾期刊与紫微出版。** 《中华星相》试刊号及红色17封面有公开旧书照片，卖家分别称1976及1977；无版权页、刊号和原图哈希，不将17确定为第17期，亦不把《星相月刊》《中华星相杂志》认作同刊或认定某个法人的连续性。此处只作为术数出版公共媒介背景，非紫微独立术式证据。1975年387页《飛星紫微斗數, 紫微斗數考證合集》与1979年梁湘润《紫微斗數考証》第三版是不同目录对象；1975作者、出版者与前版未经原页确定，不由1979年书目倒填，也不依飞星同名建立流派传承。[15AG](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15AG-TAIWAN-ZHONGHUA-XINGXIANG-1976-1977-SELLER-COVER-PHOTOS-AND-1979-1982-VERSION-BOUNDARY-R1.md)、[15EC](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15EC-TAIWAN-HK-1970S-ZIWEI-BAZI-PRINT-CHECKPOINT-R1.md)。
 
+**近现代出版与授课证据回接（第十次候选增订）。** 试刊号与红17分别绑定 `EXT-TIANWEN-15AG-TAIWAN-ZHONGHUA-XINGXIANG-1976-TRIAL-SELLER-PHOTOS`、`EXT-TIANWEN-15AG-TAIWAN-ZHONGHUA-XINGXIANG-1977-17-SELLER-PHOTOS`；前者照片含〈写在试刊号之前〉，后者内页见〈奇门遁甲概论（三）〉，均非本术规则原页；1976/1977为卖家著录。出版社后出年表 `EXT-TIANWEN-15AE-XINGMAO-2021-PUBLISHER-CHRONOLOGY` 的期刊1–31册不能凭两件照片得到全体确认。1975合集（`EXT-TIANWEN-15EC-GOOGLE-1975-COMBINED`，Google Books 1_1IAAAAMAAJ）及1979第三版（`EXT-TIANWEN-15EC-WORLDCAT-1979-LIANG`，OCLC32761793）均属书目层，早先记录的1979作者与版次尚无本轮原刊记复核；1975馆目无作者、出版者，1979未绑定实物馆藏。另有马来西亚紫微教学的独立后出履历 `EXT-TIANWEN-15EE-MALAYSIA-WU-ACADEMY-BIO`：吴俊宏所属机构称1989从未具名海外教师学习，1999及2002–05任当地机构紫微讲师，2005–06有媒体栏目；这是机构回顾的教学和媒介线索，不是同期课程档案、当地首传年代或直接师承证据。后续与TW-OPEN-0048的同期机构记录、实际授课及师承待证项回接，不关闭风险。
+
 ## 后续独立研究任务
 
 先将早期术名、明刊规则家族、清末民国版本及近现代传授证据逐章绑定；陈抟、白玉蟾题署、罗序、飞星语义等保留竞争解释。 作者独立判断原创论证。

@@ -130,6 +130,8 @@
 
 **港台与日本的战后四柱出版。** 1972台北樂天《子平粹言》馆目与政大论文引用的徐乐吾1972年12月再版相互定位但原版权未核；1978《大流年批導法》论文书目列梁湘润、陈毅青合著及10月，出版社年表列11月1日及发行者钱大仁，日期与责任字段分开，不强定唯一首版。1975日本設楽幸聖《生れ日の人間学》为独立四柱馆目，香港韦氏命苑1975《卜筮星相》2、3期目前仅后出拍卖著录。台湾《中华星相》试刊号与红17封面同属出版背景，未核实际子平文章，不作独立技术原证。出版、期刊、课程及师承不能由同名直接相连。[15EE](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15EE-1970S-BAZI-PUBLICATION-MALAYSIA-ZIWEI-CHECKPOINT-R1.md)、[15EC](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15EC-TAIWAN-HK-1970S-ZIWEI-BAZI-PRINT-CHECKPOINT-R1.md)、[15AG](https://github.com/chinaneedM/ziwei-bazi-model/blob/81c694be91ae35c1ae19504ab2b82724f662c471/docs/research/TIANWEN-15AG-TAIWAN-ZHONGHUA-XINGXIANG-1976-1977-SELLER-COVER-PHOTOS-AND-1979-1982-VERSION-BOUNDARY-R1.md)。
 
+**战后版本与期刊证据回接（第十次候选增订）。** 1972《子平粹言》分别见 `EXT-TIANWEN-15EE-GOOGLEBOOKS-OB340QEACAAJ`（题名、樂天、年份）与 `EXT-TIANWEN-15EE-NCCU-2002-ZHANG-THESIS-BIBLIOGRAPHY`（张新智2002论文参考书目，徐乐吾、台北、1972年12月再版），不能把两记录计成两本实物。后一个编号同时记1978《大流年批導法》合著、10月及自刊；与 `EXT-TIANWEN-15AE-XINGMAO-2021-PUBLISHER-CHRONOLOGY` 后出年表11月1日、发行者字段的差异并存，不增第二条论文记录，不把发行者当作者，也不认定两种不同版本。日本 `EXT-TIANWEN-15EC-NDL-1975-SHITARA`（NDL 000001244131、HR511-56、254页）支持1975东京出版目录身份，多馆收藏不等于多版，未核具体流运规则。香港 `EXT-TIANWEN-15EC-AUCTION-1975-WEI-PERIODICAL` 仅为2011拍卖第785号的两期期刊著录，非1975原刊或子平文章原证；不与袁树生《星相》合并。台湾两份《中华星相》照片（`EXT-TIANWEN-15AG-TAIWAN-ZHONGHUA-XINGXIANG-1976-TRIAL-SELLER-PHOTOS`、`EXT-TIANWEN-15AG-TAIWAN-ZHONGHUA-XINGXIANG-1977-17-SELLER-PHOTOS`）只支持术数出版环境，不将奇门内页视作四柱内容。TW-OPEN-0048继续保留。
+
 ## 后续独立研究任务
 
 先将唐宋禄命、四柱输入、年日参照、月令格局、明清版本及近代教学证据逐章绑定；徐子平归属与年干日干实际术式保留竞争解释。 作者独立判断原创论证。
