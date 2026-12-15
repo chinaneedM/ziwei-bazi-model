@@ -77,3 +77,7 @@ CTP126362直接開啟不可達，892519僅搜索回顯，未計新已讀正文�
 重讀R1完整專題語義查重條、R2啟動段、權威政策及現有118例限域准入合同。實際重新打開本專題兩個卷十三受讀入口、台灣1647館目、Commons 08226元數據、CiNii兩影印館目與06857卷26咸池段，與§§1–5核對（不是新術式成果）。本批形成 docs/research/TIANWEN-15FF-R11-YUNLU-MANCHAO-BOUNDED-CANDIDATE-SHARD-R1.json 五條非權威候選：2 RECEIVED_TEXT_VERIFIED、3 BIBLIOGRAPHIC_METADATA_ONLY。兩受讀文本保留同書不同後出文本身份，不作獨立宋原本；兩現代影印合一條依賴控制；明抄分冊缺卷13不充原葉。舊表的注接假說保留，不追加新的獨立《五行精紀》來源。沒有原影、字形、精確成書年、日干錨點或傳承裁決。尚未完成所有歷史語義排除，不送正式發佈。合併專用query 15ff-r11-yunlu-bounded-candidate-preflight-20261215（18詞）以實際新HEAD CI驗證，需核全部命中再決定正式准入。既有五P0、2015/401、222/222、819/581、69 OPEN、core CLOSED不變。
 
 實質工作為一組候選准入分級與依賴合併；另處理一項外部照片取證CI超時復驗（非新研究成果）。5條候選不是5項新發現或已入庫。先前各輪待定證據不因本批而丟失；下一波先審張書閣 C9A18/23及紫微現代校改來源，已登物件不重計，未讀原影不充古葉。未達常規15目標，正式發佈門禁及精確查重尚未結束；不要為湊數繼續重算本書。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five bounded Yunlu Manchao received-text and edition metadata records only upon admission; 2020 sources/402 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve original table, year/day anchor, annotation scope, physical edition, Song attribution, reprint dependence and transmission uncertainty. No predictive or runtime change. Preserve all NEXT.
