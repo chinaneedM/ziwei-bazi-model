@@ -20,3 +20,11 @@ CHECKPOINT_ONLY；基線 18bbe8cd2f770c48cfc2a2470b3d468ce5bed5d5 / tree 69970c6
 4. [文山題跋 CTEXT 937050](https://ctext.org/wiki.pl?chapter=937050&if=gb)與[同治求是齋乾坤正氣集595934](https://ctext.org/wiki.pl?chapter=595934&if=en)及[南宋文範8513397](https://ctext.org/wiki.pl?chapter=8513397&if=gb)均搜索回顯同跋（含大量OCR疑誤）；[文淵閣四庫1184冊622](https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1184冊.djvu/622)定位頁級錄文，非目驗原圖。金火羅計孛與世道治亂之辨仍僅是受讀文本；不擴寫為完整星命算法。這些後出載體未核版本實物與抄錄鏈，不計獨立宋代物件。
 
 本輪新增2組候選成果：同物件雙數字批次消歧、重刻序刊年與傳本鏈受讀核對；彭氏僅補定位、不重計獨立成果。仍待精確查重（必要時追加04273-890/897、文瑞樓書目及新CTEXT ID）與目標原頁。正式入庫0；不改圖譜、核心、69未決五P0及2008/398。高複雜目標5–10未達。TRANSMISSION_IMPACT=NONE。
+
+## E. 2026-12-15 全庫查重收據、撤回重複候選與人名邊界
+基線 0b65e7a4d0fb615765f757b0b889f4eb95aade38 / tree 76aeac5531cc727ab3a4132047bbbc74e979aaca。精確CI 13/14 success，clean-training-system 49452492338仍in_progress。continuity 49452495762/job152229164876 success；query 15ff-r11-wang-tinggui-xu-ziping-wenshan-peng-20261215，request 728b93ecc5e0a9a79b70ea0f2eb93fa06cd931d4，manifest 8064b14ab0cdbbb75d9ed17d28b6fc0f2608cd19，ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，399 files/2008 records，15 terms、1 matching file、truncated=false。唯一命中 docs/research/TIANWEN-15FF-R11-REPUBLICAN-FU-WENSHAN-SOURCE-SHARD-R1.json blob 2ba8e544439df7338e75454b0434c89be83189a5；實讀 source EXT-TIANWEN-15FF-R11-WEN-TIANXIANG-PENG-SHUYING-TANMINGLU-POSTFACE，access_date 2026-12-08、RECEIVED_TEXT_VERIFIED，與本跋同篇同範圍。撤回B及D.4的新增准入候選，保留舊來源及補充定位；不得重新計源或另加作者票。王庭珪/王庭圭/挽徐子平/輓徐子平/盧溪文集/卢溪文集/盧溪先生文集/112794/112795/04273/157462各零命中；仍僅字面查重。
+
+本輪再次直接讀四庫卷25 https://zh.wikisource.org/wiki/盧溪文集_(四庫全書本)/卷25 l138–141，CTEXT 157462索引同文；「子平」為題名中的稱謂，無名居易或卒年，詩中讀書傳經及場屋訓詁不證命師身份，亦不排除兼習術數。兩個轉錄不可算兩件宋代獨立物件；本輪只形成一個受讀候選，非新原葉。另直接讀 https://commons.wikimedia.org/wiki/File:NLC892-411999009569-112794_盧溪先生文集_第3冊.pdf l130–191 及 https://www.guoxuedashi.com/shumu/gj-674463gf.html 同1526本書目，復用A/D證據；不重計版本定位。其他搜得商業清單07292/07293/07294非正式館藏號（第三批國家珍貴古籍名錄07292另為呂氏家塾讀詩記），台北國圖第一方未定位，明代版刻綜錄的鄭載刊題名仍未核原圖，不准入此等新物件。
+另核集成卷630 https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第630卷 l231–233，引題「己瘧編」含五代居易與宋末彦昇分稱及日干為重說。此為後出傳述；引書原題、作者與早本年代未證，不作宋代操作首證。陔餘叢考卷34 https://zh.wikisource.org/wiki/陔餘叢考/34 引吳青壇讀書質疑，宋徐子平精其法；不可用清代引文證宋代身份。復查現有史綱、來源索引的相關條目及歷史章節前不作新准入。未取得新的宋元日干財官原葉。後續轉具可斷代的原始技術文獻，不繼續擴大同名人外围。
+
+本輪實質成果：排除一組重複來源候選；人物受讀與版本兩項候選保留（非本輪新增正式來源）。新增獨立史料0，未完成高複雜5–10目標。核心CLOSED、69未決五P0、2008/398及六權威保持原狀。TRANSMISSION_IMPACT=NONE。
