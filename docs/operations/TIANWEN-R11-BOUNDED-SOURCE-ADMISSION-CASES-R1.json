@@ -9744,6 +9744,88 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "wang_tinggui_xu_ziping": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "692ecfd63fbd36d4d24b26df2ab14a95758816df",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "387905eac1171bf40b068c2b7690420fd1fe20c6",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "8064b14ab0cdbbb75d9ed17d28b6fc0f2608cd19",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-WANG-TINGGUI-XU-ZIPING-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "7636f9927597073402508106b388071ab8156341",
+      "doc": "docs/research/TIANWEN-15FF-R11-WANG-TINGGUI-XU-ZIPING-HOMONYM-AND-WENSHAN-PENG-RECEPTION-R1.md",
+      "doc_sha": "bda593440a6ba08fd44d9412b7b8687df437dae1",
+      "query_sha": "b3ce1b5c6f1acfc6e7c369612fbfe7af15ad489e",
+      "receipt": {
+        "query_id": "15ff-r11-wang-tinggui-alternate-locus-and-ziping-attribution-20261215",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-ZHU-XI-DUANSHU-YAOJU-RECEIVED-ADMISSION-20261215",
+        "request_blob_sha": "b3ce1b5c6f1acfc6e7c369612fbfe7af15ad489e",
+        "registry_manifest_blob_sha": "8064b14ab0cdbbb75d9ed17d28b6fc0f2608cd19",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 399,
+        "records": 2008,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "157462": 0,
+          "NLC411-04273": 0,
+          "04273-890": 0,
+          "04273-897": 0,
+          "411999009569": 0,
+          "王庭珪": 0,
+          "王庭圭": 0,
+          "挽徐子平": 0,
+          "盧溪先生文集": 0,
+          "卢溪先生文集": 0,
+          "己瘧編": 0,
+          "己疟编": 0,
+          "徐彦昇": 0,
+          "徐彥昇": 0,
+          "讀書質疑": 1,
+          "读书质疑": 0,
+          "吳青壇": 0,
+          "吴青坛": 0,
+          "陔餘叢考": 2,
+          "陔余丛考": 1
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SONG-NATAL-TIME-RECEPTION-SOURCE-SHARD-R1.json",
+            "blob_sha": "02db034737ff69a166c0826fabb38a9bba6c0dea",
+            "terms": [
+              "陔餘叢考",
+              "陔余丛考"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-WU-WEI-BIRTH-FIELD-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "059c3387bb73c585a7a4a7c2456bd3b2d177de91",
+            "terms": [
+              "讀書質疑",
+              "陔餘叢考"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1713.0",
+      "old_manifest_version": "1.378.0",
+      "old_sources": 2008,
+      "old_shards": 398,
+      "open_issues": 69,
+      "version": "1.1714.0",
+      "manifest_version": "1.379.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-WANG-TINGGUI-XU-ZIPING-ADMISSION-20261215",
+      "date": "2026-12-15",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one bounded Wang Tinggui received-text identity control and one NLC04273 bibliographic control; 2010 sources/399 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Xu Ziping homonym uncertainty, 1521/1526 metadata conflict and unverified target leaf. Reuse Wenshan, Zhao Yi, Liu Yu and Shu Di prior work. No ancient glyph, day-stem mechanics, lineage, prediction or runtime change. Preserve all NEXT.",
+      "manifest_key": "additional_research_evidence_15ff_r11_wang_tinggui_xu_ziping",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }
