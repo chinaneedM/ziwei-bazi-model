@@ -82,3 +82,10 @@
 | 八字现代 | [印尼期刊及出版](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EO-INDONESIA-ZIWEI-BAZI-PUBLICATION-JOURNAL-CHECKPOINT-R1.md)；[马来西亚传播](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15BJ-MALAYSIA-2013-2026-ZIWEI-BAZI-PRACTICE-COURSE-BREADTH-R1.md)；[北美及大洋洲](https://github.com/chinaneedM/ziwei-bazi-model/blob/df73747388c8e0ed1b15316933f16c04889537be/docs/research/TIANWEN-15EV-GLOBAL-REGIONAL-COVERAGE-NORTH-AMERICA-OCEANIA-CHECKPOINT-R1.md) | 出版、实务报道、教学规范与原始公式、效验分别记录 |
 
 每项先读原研究与其固定证据，再按原文、页位、版本、作者年代、可证主张、反证、未决逐项形成作者自己的读书记录。论文候选仅供作者选择；现有前人研究只做过有限初筛，尚无原创性或可发表性裁决，不代写论文主体。跨术数互证只在比较层复用材料。旧末段CI说明为写作时历史记录，本次父提交14/14通过；新提交另验。69 OPEN五P0、完整NEXT及CLOSED保持。
+
+## 2026-12-15｜独立母稿第七次增订候选的作者素材定位
+
+- 紫微专属：见[14W](https://github.com/chinaneedM/ziwei-bazi-model/blob/ec9e38401c2de6159b28650ddad7a88a673cf41d/docs/research/TIANWEN-14W-XUANSOU-ORIGINAL-AND-FANG-SANCHE-R1.md)，把名称、输入、局数、星曜位置、运限、具体物件和年代分开。以一个乙亥字盘例与《玄藪》规则局部对应为代表素材，现代紫微固定输入的对照不是历史传承证明。适合历史章节的术式比较；论文创新性须作者另核前人研究。
+- 八字专属：见[14U](https://github.com/chinaneedM/ziwei-bazi-model/blob/ec9e38401c2de6159b28650ddad7a88a673cf41d/docs/research/TIANWEN-14U-YEAR-DAY-MONTH-COMMAND-AND-JOSEON-ZIWEISHU-R1.md)、[14W](https://github.com/chinaneedM/ziwei-bazi-model/blob/ec9e38401c2de6159b28650ddad7a88a673cf41d/docs/research/TIANWEN-14W-XUANSOU-ORIGINAL-AND-FANG-SANCHE-R1.md)，王氏注、方氏本的主本倒置与给定月时配干同结果形成术语研究的反例材料。可以进一步检验词义和实际运算是否独立变化，而不预设单一时代演进。现有材料不直接证明宋代首次成型或独家原创。
+
+两者使用不同的独立章节和证据叙述，仅共享史料校勘及形式化对照方法；未新增论文核心论证或独创性裁决。

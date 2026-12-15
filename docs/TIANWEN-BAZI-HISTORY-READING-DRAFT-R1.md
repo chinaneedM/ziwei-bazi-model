@@ -26,6 +26,10 @@
 
 ### 年命、日主及五行属性层的训诂（第三次增订）
 
+**主、本的词义与运算锚点必须分层。** 国图2621第六册p40–41及06857第四册p96–97《五行精纪》卷三十二〈杂论〉王氏注作「年為本，日為主」，继以月从年遁、时从日遁；甲子年、乙亥月、戊子日、庚申时例又比较甲子纳音金与乙亥纳音火。2621初见庚与时之间有缺字，后文重见庚申；06857初见已作庚申时。该证据支持所见注本中年本、日主与年纳音并用，不证明王注首成于宋代。
+
+英国图书馆方氏十卷《三车一览》乙亥字本15212-e.8（CNTS-00109637789第一份PDF）p47–48〈论四柱〉反作「年為主，日為本」，并有胎月本根、月应年、日应月等语境。p42起月、起时例给定甲年亥月、戊日申时，同样可得乙亥、庚申。因此，两个主本词位虽倒置，至少这一组时间构造运算相同；不可仅凭字面判为相反算法，也不能据同一配干推断整套取用规则相同。另结合上文卷十八年干食神三例，区分时间构造、亲属/自身等解释角色、纳音属性及具体取用参照四层。1261是现存方氏本所保留的序年，非其确定刊年；1430考试简称是否指该十卷本，仍需同题书证。[14U原页及王注](https://github.com/chinaneedM/ziwei-bazi-model/blob/ec9e38401c2de6159b28650ddad7a88a673cf41d/docs/research/TIANWEN-14U-YEAR-DAY-MONTH-COMMAND-AND-JOSEON-ZIWEISHU-R1.md)、[14W方氏本原页](https://github.com/chinaneedM/ziwei-bazi-model/blob/ec9e38401c2de6159b28650ddad7a88a673cf41d/docs/research/TIANWEN-14W-XUANSOU-ORIGINAL-AND-FANG-SANCHE-R1.md)、[15T分层门](https://github.com/chinaneedM/ziwei-bazi-model/blob/ec9e38401c2de6159b28650ddad7a88a673cf41d/docs/research/TIANWEN-15T-DUAL-HISTORY-MECHANICAL-ATTESTATION-BREADTH-GAP-GATE-R1.md)。本次复用旧核读与计算，不重新判定原字或源流。
+
 **财的参照对象。** 《五行精纪》卷十九财库发金格毕例，两个识典受读系统均列己亥、癸酉、庚辰、甲申。文字明确取年干克下，按该段规则己土克水为财，癸在月干、辰为水库；若按现代日干庚金取财则财为木，虽甲透而未库不见。原文所说财库不能直接改写为现代日主财库。四柱干支合法且名义起月、起时可复算，仅证这一条件重放，不核定人物真生辰、古籍预测结果或实际效验。[财库毕例专题](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-JINGJI-WEALTH-STORAGE-BI-CASE-REFERENCE-CONTROL-R1.md)。
 
 **官、财的日干用例与文本归属。** 徐题署《珞琭子》卷下两个受读系统记壬寅日辛未岁，取壬日对未中己官、丁财；若误以流年辛为关系参照，则为偏印、七杀。此处可说明该传文确有日干取用的实例，但徐氏归属、辑本年代、原刻字形和历史创制时间须另考。守山阁影印目标幅的文字提取存在误识且图页未获，不能冒称已逐字校勘。[徐题署注卷下专题](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15FF-R11-LUOLUZI-XU-IMPLICIT-OFFICER-AND-TAIYUAN-R1.md)。

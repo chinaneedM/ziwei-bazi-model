@@ -36,6 +36,14 @@
 
 **分辨三个明刊术式层。** 《捷览》1581书目及传文分别登记 `EXT-SHANGHAI-LIB-JIELAN-1581`、`EXT-ZIWEI-JIELAN-1581`；南阳堂本书衣、扉页、卷一/三镜像与影像清单为 `EXT-TIANWEN-13ZZ-NANYANGTANG-OPENING-J3-VISUAL`、`EXT-TIANWEN-13ZZ-NAJ-NANYANGTANG-IIIF-CANVASES`，不替代卷五目标页。既有术式复算指出，《捷览》的五行局、生日起紫微和1607《续道藏》生年支起紫微并非同一函数；后者卷一从天杖宫安命，须依其本书的月时输入和身宫步骤独立解释。与其他术数的机械比较另见专项，不作为本书源流判断的必要前提。参见[两种起紫微机制](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AM-JIELAN-FIVE-BUREAU-BIRTHDAY-VS-XUDAOZANG-YEAR-BRANCH-ZIWEI-R1.md)、[安命机械对照](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AU-YUANHAI1600-XUDAOZANG1607-CROSS-SYSTEM-ANMING-MECHANICAL-BRIDGE-R1.md)。罗序1550只作自署纪年；2020论文机构摘要（`EXT-TIANWEN-15AI-NTU-DLBS-FGU-LIAO-2020-ATTRIBUTED-LUO-PREFACE-ABSTRACT`）提出编辑假说，2021考辨另有反方依据；均不能替代1550刊本。[署序争议](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-15AI-LUO-1550-PREFACE-CONTENTION-AND-TAIWAN-1981-ERRATUM-R1.md)。
 
+### 朝鲜同题传本的实际安星证据（第七次增订候选）
+
+早期术名记载之外，另有可以从具体输入重放的历史术式。韩国国图《玄藪》貴456（CNTS-00047968254）原影p57–65，馆目归安鼎福手笔而未确断抄年。p57命宫段以巽宫、生时及男女顺逆为参照，身宫另加生日步骤，旁注有对阴阳男女的疑议；p58–59以生时干支纳音定局，并按生日取起点，太极顺数、天库逆数，皆含起点。p65星表另标太极与紫微、天库与天府的名称对应。故同一星名不保证相同的安置函数。
+
+另一实物古7300-10乙亥字《紫微数》官方局部盘图见壬子年七月初八己巳时，木三局、卯起。按《玄藪》既核规则，己巳纳音木，卯辰巳顺数三位为太极巳，卯寅丑逆数三位为天库丑，和图中两星位置一致。旧报告对照现行主星定位（固定日数初八、局数木三）所得紫微卯、天府丑；当前产品的命宫纳音取局与该历史传本的生时纳音取局也不同。上述仅为一例与有限输入比较，不证明全部规则同一或前者直接演变为后者。p61另见天数十年一宫、地数一年一宫及相反顺逆，限运也须依本书解释。
+
+这些证据不能把1430取才或1441内府短题直接等同于古7300-10或《玄藪》，亦不能判定其为现代斗数祖本。残本刊印确年、相关篇叶、传承方向与TW-OPEN-0013保持未决。参见[14W原页及复算](https://github.com/chinaneedM/ziwei-bazi-model/blob/ec9e38401c2de6159b28650ddad7a88a673cf41d/docs/research/TIANWEN-14W-XUANSOU-ORIGINAL-AND-FANG-SANCHE-R1.md)、[15T历史机械证据门](https://github.com/chinaneedM/ziwei-bazi-model/blob/ec9e38401c2de6159b28650ddad7a88a673cf41d/docs/research/TIANWEN-15T-DUAL-HISTORY-MECHANICAL-ATTESTATION-BREADTH-GAP-GATE-R1.md)；本次复用旧研究，未新核影像。
+
 清代藏书目录、文光堂相关书坊、文诚堂、经纶堂等节点提供再刻与流传线索。实际研究重点不应停在馆藏数量，而是书名是否同一、卷目是否对应、文本是否从同一底本派生、具体规则是否增删。命身宫、五行局、正辅煞曜、四化、格局、庙旺、运限和时间法均须逐族建立版本索引；早晚子时问题保留原有风险项，不妨碍此处总体叙述。
 
 ### 作品、版本与具体传本的辨析
