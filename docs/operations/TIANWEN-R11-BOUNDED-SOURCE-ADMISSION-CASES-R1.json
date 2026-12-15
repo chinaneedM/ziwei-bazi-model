@@ -10036,6 +10036,69 @@
         "BIBLIOGRAPHIC_METADATA_ONLY",
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "chenzhu_yushi": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "d64146631fb8db2822baf8963a2b6126ccb6c5f4",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "cc6710d0bf7e9d89ad8aa6a1bb70eadb8f9ee831",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "dbe5d8c3c892618de375eba4cf4769ef19411bb8",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-CHENZHU-YUSHI-BOUNDED-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "cd492dc3ed29f11877d4dc8d7b56e77630d75ee9",
+      "doc": "docs/research/TIANWEN-15FF-R11-CHENZHU-YUSHI-SONG-YUAN-ASTRAL-PRACTICE-AND-TEXTUAL-CONTROLS-R1.md",
+      "doc_sha": "a62801398d5f1da53c8cc7079035c5b03ecc92e5",
+      "query_sha": "2ec60ea7a357dc207ee374dac05428b27f7bf788",
+      "receipt": {
+        "query_id": "15ff-r11-chenzhu-yushi-bounded-candidate-20261215",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-YUNLU-MANCHAO-BOUNDED-ADMISSION-20261215",
+        "request_blob_sha": "2ec60ea7a357dc207ee374dac05428b27f7bf788",
+        "registry_manifest_blob_sha": "dbe5d8c3c892618de375eba4cf4769ef19411bb8",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 403,
+        "records": 2020,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "548408": 0,
+          "8803212": 0,
+          "陳著": 0,
+          "陈著": 0,
+          "本堂集": 0,
+          "本堂文集": 0,
+          "張時齋": 0,
+          "张时斋": 0,
+          "于石": 0,
+          "紫巖詩選": 0,
+          "紫岩诗选": 0,
+          "贈星命松坡": 0,
+          "赠星命松坡": 0,
+          "姚星士": 0,
+          "1jpibdotbkdgb": 0,
+          "CHENZHU": 0,
+          "YUSHI": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1717.0",
+      "old_manifest_version": "1.382.0",
+      "old_sources": 2020,
+      "old_shards": 402,
+      "open_issues": 69,
+      "version": "1.1718.0",
+      "manifest_version": "1.383.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-CHENZHU-YUSHI-ADMISSION-20261215",
+      "date": "2026-12-15",
+      "focus": "13CU CURRENT ACTION 15FF-R11: three bounded Chen Zhu and Yu Shi received-text loci only upon admission; 2023 sources/403 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve later received text, same-volume dependence, author and composition chronology, original glyph and edition uncertainty. No independent ancient technical witness, day-stem or Ziwei placement, direct lineage, prediction or runtime change. Preserve all NEXT.",
+      "manifest_key": "additional_research_evidence_15ff_r11_chenzhu_yushi",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
