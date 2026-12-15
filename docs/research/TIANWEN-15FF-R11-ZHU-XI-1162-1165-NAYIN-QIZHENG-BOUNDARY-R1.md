@@ -15,3 +15,15 @@ run49446151114/job152207731303，query 15ff-r11-feixing-1995-edition-and-dual-vo
 
 ## D. 語義查重與NEXT
 按實際tree搜尋ZHU XI/ZHUXI/ZHU-XI/DUANSHU/YAOJU/NAYIN/SONG等；核兩史綱相關段及根registry；復用已有朱松1127、蘇頌蘇繹、池師惠研究和趙江紅既有摘要，非本兩序的新原頁；無題名專題命中不等於全史無重複。本輪兩篇分別為有限受讀歷史候選（2組，正式准入0）；尚未排除分片內既有引用，待精確查重。1162與1165均非新日干取用操作，不能以這兩序終結宋元日主史問題。下一輪取元刊10495原頁、核可能已有分片，再優先獨立可斷代宋元日干取財官操作與早期紫微安星，原NEXT/五P0全保留。高複雜目標5–10未達；不增加現代外围，TRANSMISSION_IMPACT=NONE。
+
+
+## 2026-12-15｜10495替身來源編號與日本明刊卷75控制（CHECKPOINT_ONLY）
+基線 f4746078e2891ea2c83dbc563674e47b7d555d34 / tree abb5cc4e04fec662231a36235a9a82763f4d9087；精確HEAD Actions 13/14成功，continuity run49446723334/job152209671969。前次query 15ff-r11-zhu-xi-duanshu-yaoju-10495-20261215 request 2f5143e2390a5c010dbee15cd467e1dd2e63369b manifest 1e21166d70856c72b826b3535bc3366d7c57dd6a：398文件、2006記錄，零命中、無截斷。此僅登錄字面查重，不能排除史綱、引用或異名重疊。原文候選不重計，不作正式准入。
+
+### E. 10495館目與替身來源控制
+[國圖10495原目](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=c2e6f39966144cbca69ce4cc3de3ee0ffDQzNDk30.HtgxBz9eNvLOQB4qlaIpZfeAga_QobvF_CAzJ253paM_&page=37&sourceWhereString=&whereString=IChDcmVhdGVyX05hbWUgbGlrZSAnJeacseeGuSUnIG9yIERvY3VtZW50X1dyaXRlciBsaWtlICcl5pyx54a5JScgb3IgSm91cm5hbF9Xcml0ZXIgbGlrZSAnJeacseeGuSUnICkg0.6Hi3Vliqd4sFzD1ZBQTU_jddUKcO4Cp9SybeL6C0g7w_)仍確認元刊一百卷100冊、402.53 10495。[Commons 10495_12文件頁](https://commons.wikimedia.org/wiki/File:NCL-10495_12_晦庵先生朱文公文集.pdf) l107/124–128/168，明列348頁48.06MB，2023-09-25上載說明為04957_12.pdf。館目號與上載文件號不同，可能屬影像編號或重命名，**不得據此認為誤配或兩件實物**；須實際比對館方原圖、卷首、藏印及版式。公開備份列表與Commons分類只是替身列表，不是獨立原葉。[PDF p139文字層](https://upload.wikimedia.org/wikipedia/commons/1/11/NCL-10495_12_%E6%99%A6%E5%BA%B5%E5%85%88%E7%94%9F%E6%9C%B1%E6%96%87%E5%85%AC%E6%96%87%E9%9B%86.pdf#page=139) l1627–1631「所直」對[識典四部叢刊](https://www.shidianguji.com/book/SBCK218/chapter/SBCK218_3055)「所值」，古義可通，未見原字不可裁刻本異文；PDF screenshot 138/139均Internal Error。前篇日期未出現在該文字層，仍不能推定元刊缺署。另[Commons10496_01](https://commons.wikimedia.org/wiki/File:NCL-10496_01_晦庵先生朱文公文集.pdf) l124–129列元刊明代遞修本、一百卷續十一別十、160冊；與10495的館藏號、卷冊與版本標註皆不同，尚未核10496第一方館目及目標頁，僅候選。分包數15/14與紙冊100/160不可相等替換。
+
+### F. 日本內閣文庫315-0136卷75定位
+[國立公文書館file3610348](https://www.digital.archives.go.jp/file/3610348) 搜尋可讀館目：明刊、林羅山舊藏、胡岳校訂、嘉靖11修、一百卷目二卷續十一別十、64冊。第45冊（0045）為卷74–75，明確包含待核卷次。[Commons該冊](https://commons.wikimedia.org/wiki/File:NAJDA-315-0136_晦庵先生朱文公文集_巻74-75.pdf) l106/123–145確認67頁15.14MB、315-0136及原機構鏈 F1000000000000104559，原館文件 https://www.digital.archives.go.jp/DAS/contents/pdf/lossy/03150136000450/0001.pdf 。Commons與原館PDF直接open均不可達，未核兩篇目標葉、署款或藏印；不得稱原圖已得，也不以嘉靖修版日期替代宋序日期。此為獨立館藏候選路徑而非已證獨立文本譜系。
+
+本輪實際比較對象為10495/10496/315-0136；舊篇目、宋序內容及朱松、五行七政不重計。另查宋元日干、財官、李欽夫等，所獲主要是已知明清追述及四庫目錄，尚無新的獨立日干操作，不計成果。既有史綱及15FF宋元相關專題需續行語義查重，故兩組僅待驗證候選，未達5–10目標；核心CLOSED、五P0、六權威及完整NEXT不改。下步停止相同PDF反覆探針，優先有可讀原葉的獨立早期紫微、宋元取財官術式。TRANSMISSION_IMPACT=NONE。
