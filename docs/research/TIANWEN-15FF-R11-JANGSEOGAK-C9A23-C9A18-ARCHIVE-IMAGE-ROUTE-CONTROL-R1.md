@@ -20,3 +20,6 @@ HEAD 3fbbfd5d066ef8431db0c45222ffd65aafae5d6b / tree c0f40816ca7de8d9596607c6677
 
 ## 結算
 本輪實際定位兩組館方檔案整冊/卷冊路徑並核四次公開訪問，候選2組，正式新增0、原葉0、術式新增0。前批CI回執、既有館目重讀及失敗探針不另算實質單元。發起全庫字面query 15ff-r11-jangseogak-c9a-image-route-20261215，待新精確HEAD回執再核命中記錄，不以目錄定位替代古葉。常規目標未達；訪問阻塞且現存對象可能與既有館目重疊。本次最小改進是保存館方實際發出的具體檔案連結，避免反覆從泛搜重起；不重複擴張現代網文。NEXT保留，優先兩條主線能讀到原頁的獨立早期物件。TRANSMISSION_IMPACT=NONE；六權威、風險、傳承圖譜、排盤和預測均不變。
+
+## 精確查重回執（2026-12-15）
+HEAD 58c655f35ec54d1ca20ddbff989d75a2285faecd，continuity 49497621811/job152379597168，15ff-r11-jangseogak-c9a-image-route-20261215 PASS，402 files/2015 records/1 matching file/truncated false。實讀15P命中 EXT-TIANWEN-15P-AKS-JANGSEOGAK-C9A23-ZIWEI-BUYI，原館目C9A23已登，四檔案索引不增加古本數；C9A18具體索引無字面命中不代表全史語義無重複。原影仍未得，不准入。
