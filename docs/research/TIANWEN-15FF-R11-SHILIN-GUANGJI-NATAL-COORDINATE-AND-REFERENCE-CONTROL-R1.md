@@ -216,3 +216,7 @@ L只取8个不同支（巳为丙/戊共享，午为丁/己共享），不可逆�
 ### 12.3 候選結算
 
 提交新具體章ID及相關繁簡詞的全庫字面query `15ff-r11-shilin-ji-juan-shang-locus-20261215`，待新HEAD精確CI回執，再開命中來源作語義消歧。當前僅一組候選文本控制，0正式准入、0原葉、0新圖譜關係，沒有新獨立宋元日干術式。前次重算及此次重讀不算獨立成果。常規15目標未達，瓶頸為原葉不可用、同一題反覆檢索及主CI未結；本輪最小修正是將上一輪未存候選寫入既有專題並以具體章ID查重，避免再從頭檢索。後續查重回執後暫停此同一電子文本的反覆探針，優先獨立早期紫微安星及可斷代宋元日干實際運算證據。既有全部NEXT、69 OPEN五P0、2015/401來源、222/222矩陣、819/581圖譜、CLOSED及紫微八字獨立不變；TRANSMISSION_IMPACT=NONE。
+
+### 12.4 精確查重回執（2026-12-15）
+
+HEAD 1924e2aee93dc20078df9b03c3cf97e20ea090ac，continuity run 49496393053/job152375390114實際日誌：query 15ff-r11-shilin-ji-juan-shang-locus-20261215，ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY PASS，402 files/2015 records/0 matching files/truncated false。保留零字面命中不代表語義新證或古本獨立的邊界，不准入，不重計。停止同一電子本反覆探針。
