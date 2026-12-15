@@ -32,3 +32,7 @@ CHECKPOINT_ONLY；基線 18bbe8cd2f770c48cfc2a2470b3d468ce5bed5d5 / tree 69970c6
 ## F. 2026-12-15 有限准入預檢與重複收束
 continuity run49453434282/job152232363235 success，query 15ff-r11-wang-tinggui-alternate-locus-and-ziping-attribution-20261215，request b3ce1b5c6f1acfc6e7c369612fbfe7af15ad489e，manifest 8064b14ab0cdbbb75d9ed17d28b6fc0f2608cd19，399 files/2008 records，2 matching files、truncated=false。實讀兩命中分片：SONG-NATAL-TIME-RECEPTION既有趙翼卷39；WU-WEI-BIRTH-FIELD已有九州、東京、京都吳震方《讀書質疑》館目及趙翼卷34子平推命。卷34重複，撤回新增候選。另實讀15FF-R10-LIU-YU-YINUEBIAN-DAY-MASTER-ATTRIBUTION，已有識典HY5912、集成630同一段、四庫卷109、1647館目、1939影印與日于/日干異文；15FF-R11-LIU-YU-BAICHENG-HOLDINGS已有1618館目、CBM1244第7冊、SSID12905570。故前E段居易/彦昇及《己瘧編》亦復用舊考據，不能據本輪零字面命中再立來源。舒頔房景星序同樣已見15CM及SHUDI專題，不重計。
 王庭珪卷25兩挽詩為同一受讀位置，明刻04273兩批數字替身為同一館號的書目控制，僅提交一受讀及一書目候選。兩次查重對題名、作者、物件號、替身號及章號均未命中；已查歷史史綱及相關專題，仍不證任何徐氏身份合一、宋代日干機制、原葉、傳承邊或效驗。維基卷25 l138–141及Commons 112794 l125–144重新讀取成功，明刻1526年為嘉靖五年換算及重刻序受讀支持；1521元數據異常保留。無法直接取目標原葉。下一步不再擴大同名人物外围，優先宋元可定年操作與早期紫微安星。候選2條，正式准入取決於原子預檢及發布，既有69未決五P0、222/222、819/581和CLOSED均不變。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one bounded Wang Tinggui received-text identity control and one NLC04273 bibliographic control; 2010 sources/399 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Xu Ziping homonym uncertainty, 1521/1526 metadata conflict and unverified target leaf. Reuse Wenshan, Zhao Yi, Liu Yu and Shu Di prior work. No ancient glyph, day-stem mechanics, lineage, prediction or runtime change. Preserve all NEXT.

@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "692ecfd63fbd36d4d24b26df2ab14a95758816df",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "387905eac1171bf40b068c2b7690420fd1fe20c6",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "8064b14ab0cdbbb75d9ed17d28b6fc0f2608cd19",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "0dc31533f127ca98b4418ed10c9bef4f585ae643",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "ccb2956ee330cfff9f480249d213cd92ec8ebca3",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "e60a80e2d3a8f8ef2fd1cc6a332e97ca3ff070f7",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1713.0",
+  "state_version": "1.1714.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -23,9 +23,9 @@
     "matrix_rows": 222,
     "matrix_audited": 222,
     "root_sources": 647,
-    "extension_sources": 1361,
-    "total_sources": 2008,
-    "shards": 398,
+    "extension_sources": 1363,
+    "total_sources": 2010,
+    "shards": 399,
     "graph_nodes": 819,
     "graph_edges": 581,
     "open_issues": 69,
@@ -47,16 +47,16 @@
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-15FF-R11-ZHU-XI-DUANSHU-YAOJU-RECEIVED-ADMISSION-20261215",
+    "id": "TW-CHECKPOINT-15FF-R11-WANG-TINGGUI-XU-ZIPING-ADMISSION-20261215",
     "evidence_refs": [
-      "docs/research/TIANWEN-15FF-R11-ZHU-XI-1162-1165-NAYIN-QIZHENG-BOUNDARY-R1.md",
-      "docs/research/TIANWEN-15FF-R11-ZHU-XI-DUANSHU-YAOJU-RECEIVED-CANDIDATE-SHARD-R1.json",
+      "docs/research/TIANWEN-15FF-R11-WANG-TINGGUI-XU-ZIPING-HOMONYM-AND-WENSHAN-PENG-RECEPTION-R1.md",
+      "docs/research/TIANWEN-15FF-R11-WANG-TINGGUI-XU-ZIPING-CANDIDATE-SHARD-R1.json",
       "docs/PROJECT-REGISTRY-QUERY-R2.json"
     ]
   },
   "focus": {
-    "index": 3408,
-    "text": "13CU CURRENT ACTION 15FF-R11: two bounded received-text loci in Zhu Xi dated 1162 and 1165 prefaces; 2008 sources/398 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Document year-month-day-hour stem-branch nayin and five phases/seven luminaries as historical reception, not day-master mechanics, independent ancient glyphs, verified lineage or prediction. Preserve all NEXT.",
+    "index": 3409,
+    "text": "13CU CURRENT ACTION 15FF-R11: one bounded Wang Tinggui received-text identity control and one NLC04273 bibliographic control; 2010 sources/399 shards only upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve Xu Ziping homonym uncertainty, 1521/1526 metadata conflict and unverified target leaf. Reuse Wenshan, Zhao Yi, Liu Yu and Shu Di prior work. No ancient glyph, day-stem mechanics, lineage, prediction or runtime change. Preserve all NEXT.",
     "truncated": false
   },
   "p0": [
