@@ -86,3 +86,7 @@
 ## 2026-12-16｜第一阶段有界框架收口候选
 
 [验收回执](research/TIANWEN-R1-BOUNDED-FRAMEWORK-ACCEPTANCE-20261216.md)：四项框架内容门槛在既定范围满足，父14/14通过；本次发布与正式转段待新提交CI，尚不改变权威phase。下一工作按原NEXT及[六专题移交](research/TIANWEN-R1-CLAIM-SCOPE-AND-DEEP-RESEARCH-HANDOFF-20261215.md)推进深研，避免再次重复总体框架审计。新证据或关键反证可以前向补改骨架；全部历史风险、证据等级、双体系独立及CLOSED持续有效。
+
+## 2026-12-16｜第一阶段发布验收通过与深研启动
+
+2026-12-16：第一阶段有界框架验收原提交 `346c0a7c60a19a0339bfb0f9d4900d110cb875c5` 的14/14 Actions全部通过；见[精确发布验收确认](research/TIANWEN-R1-BOUNDED-FRAMEWORK-ACCEPTANCE-20261216.md) §三。正式进入第二阶段的实质研究工作，权威state.phase暂保留原值，待符合state/ledger/view原子更新合同再同步，完整NEXT、69未决、五P0及CLOSED不变。已归档[术式判别](research/TIANWEN-R1-DEEP-RESEARCH-DISCRIMINATING-CASES-20261216.md)、[术语辨析](research/TIANWEN-R1-EARLY-NATAL-TERMINOLOGY-CONTROLS-20261216.md)、[子平说辩异文](research/TIANWEN-R1-ZIPING-SHUOBIAN-TRANSMISSION-VARIANTS-20261216.md)；本轮[集成图像复核](research/TIANWEN-R1-ZIPING-SHUOBIAN-JICHENG-FOLIO-READING-20261216.md)已见两幅替身但未取字节哈希，四库侧仍为受读。候选不等于正式来源。下一轮不重做总体框架，推进独立早期紫微实际安星、宋元日干参照及共通前史可证链。

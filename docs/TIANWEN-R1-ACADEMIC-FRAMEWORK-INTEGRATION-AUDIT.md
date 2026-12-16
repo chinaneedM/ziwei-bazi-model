@@ -73,3 +73,7 @@
 ## 2026-12-16｜第一阶段有界框架验收（待新提交CI）
 
 [有界验收回执](research/TIANWEN-R1-BOUNDED-FRAMEWORK-ACCEPTANCE-20261216.md)及[九组关键论断、六专题移交原稿](research/TIANWEN-R1-CLAIM-SCOPE-AND-DEEP-RESEARCH-HANDOFF-20261215.md)。父HEAD `fa8f55c7145d17afce0020b911f3d76c7821f78d` 14/14通过，13hb远程下载重跑成功。双独立正文补入共同前史的可追溯候选入口，明确不把新候选升级为登记来源。四门槛在宏观框架约定范围满足，历史事实终裁未完成；本提交验收前不称权威phase已经切换。完整NEXT、69 OPEN（含3访问阻塞）、5 P0及六权威均保持。下一轮先验收本次发布后按移交开展实质深研，不再重复宏观框架的同质性审计。
+
+## 2026-12-16｜第一阶段发布验收通过与深研启动
+
+2026-12-16：第一阶段有界框架验收原提交 `346c0a7c60a19a0339bfb0f9d4900d110cb875c5` 的14/14 Actions全部通过；见[精确发布验收确认](research/TIANWEN-R1-BOUNDED-FRAMEWORK-ACCEPTANCE-20261216.md) §三。正式进入第二阶段的实质研究工作，权威state.phase暂保留原值，待符合state/ledger/view原子更新合同再同步，完整NEXT、69未决、五P0及CLOSED不变。已归档[术式判别](research/TIANWEN-R1-DEEP-RESEARCH-DISCRIMINATING-CASES-20261216.md)、[术语辨析](research/TIANWEN-R1-EARLY-NATAL-TERMINOLOGY-CONTROLS-20261216.md)、[子平说辩异文](research/TIANWEN-R1-ZIPING-SHUOBIAN-TRANSMISSION-VARIANTS-20261216.md)；本轮[集成图像复核](research/TIANWEN-R1-ZIPING-SHUOBIAN-JICHENG-FOLIO-READING-20261216.md)已见两幅替身但未取字节哈希，四库侧仍为受读。候选不等于正式来源。下一轮不重做总体框架，推进独立早期紫微实际安星、宋元日干参照及共通前史可证链。

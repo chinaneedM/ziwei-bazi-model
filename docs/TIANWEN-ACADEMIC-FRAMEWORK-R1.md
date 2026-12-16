@@ -230,3 +230,7 @@
 ## 2026-12-16｜第一阶段有界框架验收及第二阶段衔接
 
 见[有界验收回执](research/TIANWEN-R1-BOUNDED-FRAMEWORK-ACCEPTANCE-20261216.md)和[深研移交原稿](research/TIANWEN-R1-CLAIM-SCOPE-AND-DEEP-RESEARCH-HANDOFF-20261215.md)。两独立正文上游入口补齐；四项内容门槛按框架范围满足，本次提交独立CI待验，权威phase尚未改动。新材料准入、原叶、异文与师承仍按现有待证路径处理。优先独立早期紫微实际术式与宋元八字日干参照，并按实际收益推进共同前史/域外、版本与训诂。五P0及完整NEXT原样保留，不作预测或算法重开。
+
+## 2026-12-16｜第一阶段发布验收通过与深研启动
+
+2026-12-16：第一阶段有界框架验收原提交 `346c0a7c60a19a0339bfb0f9d4900d110cb875c5` 的14/14 Actions全部通过；见[精确发布验收确认](research/TIANWEN-R1-BOUNDED-FRAMEWORK-ACCEPTANCE-20261216.md) §三。正式进入第二阶段的实质研究工作，权威state.phase暂保留原值，待符合state/ledger/view原子更新合同再同步，完整NEXT、69未决、五P0及CLOSED不变。已归档[术式判别](research/TIANWEN-R1-DEEP-RESEARCH-DISCRIMINATING-CASES-20261216.md)、[术语辨析](research/TIANWEN-R1-EARLY-NATAL-TERMINOLOGY-CONTROLS-20261216.md)、[子平说辩异文](research/TIANWEN-R1-ZIPING-SHUOBIAN-TRANSMISSION-VARIANTS-20261216.md)；本轮[集成图像复核](research/TIANWEN-R1-ZIPING-SHUOBIAN-JICHENG-FOLIO-READING-20261216.md)已见两幅替身但未取字节哈希，四库侧仍为受读。候选不等于正式来源。下一轮不重做总体框架，推进独立早期紫微实际安星、宋元日干参照及共通前史可证链。
