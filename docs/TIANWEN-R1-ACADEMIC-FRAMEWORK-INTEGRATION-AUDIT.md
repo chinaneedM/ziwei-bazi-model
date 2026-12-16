@@ -69,3 +69,7 @@
 ## 2026-12-15｜414格复审、候选归档及第二门槛范围复核
 
 父HEAD `a4c8382e1f597d27fb4f0d990e28372d49aa6f28` 14/14 Actions success；精确连续性49570099449/job152632989042重建及父历史PASS。三份候选原文按实际Git blob核验归档（[魏晋南北朝](research/TIANWEN-R1-WEI-JIN-NANBEICHAO-BREADTH-ADDENDUM-20261215.md)、[夏商周](research/TIANWEN-R1-XIA-SHANG-ZHOU-REGIONAL-ORIGINS-ADDENDUM-20261215.md)、[120格及引用复审](research/TIANWEN-R1-ORIGIN-COVERAGE-REVIEW-R2-20261215.md)），写作时的CI与未发布说明保留为历史状态。见[15BL最新复审](research/TIANWEN-15BL-DUAL-HISTORY-ERA-REGION-RULE-BREADTH-COVERAGE-CROSSWALK-R1.md)：L/M/N 15/23/31行、414审阅格；统一坐标1092占位（840 U、252非U），分母不同；九个登记分片43条记录复核、九组证据位置回接；双稿115个显式精确ID的此前身份检查全部保留。新外部候选未准入，公共前史不冒充专属术式。第二门槛已完成本轮结构与材料范围复核，第一阶段四门槛综合终验仍未完成。下一轮收束关键主张证据作用域与深研任务交接，不扩大既有框架边界；完整NEXT、六权威、69 OPEN五P0、核心CLOSED不变。新提交独立CI另验。
+
+## 2026-12-16｜第一阶段有界框架验收（待新提交CI）
+
+[有界验收回执](research/TIANWEN-R1-BOUNDED-FRAMEWORK-ACCEPTANCE-20261216.md)及[九组关键论断、六专题移交原稿](research/TIANWEN-R1-CLAIM-SCOPE-AND-DEEP-RESEARCH-HANDOFF-20261215.md)。父HEAD `fa8f55c7145d17afce0020b911f3d76c7821f78d` 14/14通过，13hb远程下载重跑成功。双独立正文补入共同前史的可追溯候选入口，明确不把新候选升级为登记来源。四门槛在宏观框架约定范围满足，历史事实终裁未完成；本提交验收前不称权威phase已经切换。完整NEXT、69 OPEN（含3访问阻塞）、5 P0及六权威均保持。下一轮先验收本次发布后按移交开展实质深研，不再重复宏观框架的同质性审计。

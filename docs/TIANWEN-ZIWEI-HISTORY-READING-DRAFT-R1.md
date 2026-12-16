@@ -6,6 +6,10 @@
 
 ## 一、前史：从宫宿星命到早期斗数问题
 
+### 上游时间线的研究入口（2026-12-16，候选前史与专术分离）
+
+史前龟甲刻符、占卜器物与方位图纹；夏商周区域授时、干支纪日与卜筮；春秋战国星宿、易学；秦汉式盘、天文与星官；魏晋南北朝星官体系、汉译佛经宿占；隋唐星名与星命知识——这些是依时间展开的相邻知识背景，不是逐段已经证成的紫微斗数祖系。具体对象、入口与未证关系见[史前至商代候选](research/TIANWEN-ORIGIN-O01-O03-O05-PREHISTORY-SHANG-PARALLEL-REVIEW-R1.md)、[周秦汉至隋唐接续](research/TIANWEN-ORIGIN-ZHOU-QIN-HAN-SUI-TANG-BREADTH-HANDOFF-R1.md)、[夏商周区域补证](research/TIANWEN-R1-XIA-SHANG-ZHOU-REGIONAL-ORIGINS-ADDENDUM-20261215.md)、[魏晋南北朝补证](research/TIANWEN-R1-WEI-JIN-NANBEICHAO-BREADTH-ADDENDUM-20261215.md)。尤其八向图纹不是十二宫或十四主星的原证，星官数量及宿占差异不直接裁斗数机制，河洛名称和后出数图不可混作同一上古图像。新外部候选尚未全库语义查重、未正式准入；下文以既有登记与明确局部证据展开独立术史。
+
 紫微斗数的历史不能简单从陈抟祖师说开始。唐宋时代已有以出生信息配置星体、星宿和宫位的星命活动。晚唐杜牧《自撰墓铭》传文载病厄第八宫、福德第十一宫。敦煌写卷 P.4071 的题记可定位至975年（馆目换算），现有替代影像 f.1v、f.2r、f.2v 与 f.8r 支持土星、紫气、黄道宫、星宿、命宫及题记的限定范围。这里所见是宫宿星命知识，不是明刊紫微斗数的十四正曜与四化全套。南宋《直斋书录解题》分录两种《百中经》，元末《南村辍耕录》所引日家安命有生日太阳宿度与生时数至卯之法；1474年松江刊本及相关传本已作局部比对。它们构成观察安命术式变化的前史，但所引书究竟对应哪种《百中经》，以及同后世斗数是否直承，均未明。
 
 **从宫名到操作的三个证据层。** 晚唐宫名的传本文字见 `EXT-TIANWEN-13ZW-DU-MU-EPITAPH`（《樊川文集》卷六），未核墓石；P.4071的馆目将康遵灵州题记换算为975-01-25（`EXT-TIANWEN-13ZW-BNF-P4071-CATALOG`），图像入口为替代件R 26112（`EXT-TIANWEN-13ZW-GAL-P4071-SUBSTITUTE`），同物不重复计数。图中紫气与宫宿配置是具体星命操作线索，不是十四正曜斗数首证。宋代目录记两种《百中经》（`EXT-TIANWEN-13ZX-ZHIZHAI-BAIZHONG`），元末《辍耕录》卷二十九所引〈日家安命法〉（`EXT-TIANWEN-13ZX-CHUOGENG-V29-ANMING`）及1474年松江刊本08360（`EXT-TIANWEN-13ZX-NCL-CHUOGENG-08360`）说明可观察的是以生日太阳宿度和生时确定命位的术式。后出斗数亦称安命，但若输入改为生月与生时，便不能由同名证明算法继承。参见[唐宋前史证据](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-13ZW-TANG-SONG-NATAL-EVIDENCE-DUNHUANG-R1.md)及[宋元命书与安命对读](https://github.com/chinaneedM/ziwei-bazi-model/blob/f757df6b8956ded7d43ff22578d3147c74be1d98/docs/research/TIANWEN-13ZX-SONG-YUAN-NATAL-METHODS-AND-CATALOGS-R1.md)。

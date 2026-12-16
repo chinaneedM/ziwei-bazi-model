@@ -226,3 +226,7 @@
 ## 2026-12-15｜上游候选归档及414格第二门槛复审
 
 [魏晋南北朝候选](research/TIANWEN-R1-WEI-JIN-NANBEICHAO-BREADTH-ADDENDUM-20261215.md)、[夏商周区域候选](research/TIANWEN-R1-XIA-SHANG-ZHOU-REGIONAL-ORIGINS-ADDENDUM-20261215.md)、[120格与引用复审](research/TIANWEN-R1-ORIGIN-COVERAGE-REVIEW-R2-20261215.md)已按原稿归档；[15BL跨轴索引](research/TIANWEN-15BL-DUAL-HISTORY-ERA-REGION-RULE-BREADTH-COVERAGE-CROSSWALK-R1.md)追加414材料格及1092坐标占位复算、九组近期材料回接。父14/14成功，新的CI独立验收。公共前史与紫微、八字专属术式仍分离；新候选未准入，框架第一阶段尚未终验。后续重点为关键主张与篇段支持、明确缺证及深研移交，不以全部古籍原叶已取为前提。
+
+## 2026-12-16｜第一阶段有界框架验收及第二阶段衔接
+
+见[有界验收回执](research/TIANWEN-R1-BOUNDED-FRAMEWORK-ACCEPTANCE-20261216.md)和[深研移交原稿](research/TIANWEN-R1-CLAIM-SCOPE-AND-DEEP-RESEARCH-HANDOFF-20261215.md)。两独立正文上游入口补齐；四项内容门槛按框架范围满足，本次提交独立CI待验，权威phase尚未改动。新材料准入、原叶、异文与师承仍按现有待证路径处理。优先独立早期紫微实际术式与宋元八字日干参照，并按实际收益推进共同前史/域外、版本与训诂。五P0及完整NEXT原样保留，不作预测或算法重开。
