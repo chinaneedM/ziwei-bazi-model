@@ -8,6 +8,7 @@ A：精确HEAD、tree、适用CI、有界恢复、完整NEXT及P0；按本仓瓶
 
 首读至本边界，再读R2至其原有 TIANWEN-R2-STARTUP-END 独立标记；按实际需要展开后附原约束，冲突、缺失时扩大读取。现有六权威绑定、派生视图及台账分片继续有效；按需审计 historical_audit.current_focus 消费者与增长，不删除、改写历史或重复建设。共同验收合同见[两项专项](https://github.com/chinaneedM/daliuren-research/blob/a915bec0dfbb060b352ab7389d120bbcb3e80900/docs/CROSS-PROJECT-CONTEXT-GOVERNANCE-R3.md)，不代替本仓权威。
 Read docs/TIANWEN-HISTORY-TRANSMISSION-BREADTH-FIRST-ROADMAP-R1.md before choosing research.
+图式见[规范](G-R1.md)。
 <!-- TW-ACTIVE-GOVERNANCE-END -->
 
 ## 天问固定续接入口
