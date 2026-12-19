@@ -6,3 +6,7 @@
 query 15ff-r11-hu-bingwen-external-witness-boundary-20261219 / request 22f6b2b9b468b1feb9769e315561b82cfbdb86eb，404文件/2023正式记录，1命中，无截断。胡炳文、汪孔昭、两篇名写法、两关键短句、书名及CADAL对象均零命中；唯一命中EXT-TIANWEN-15FF-R11-ZHIDAOLU-J33NB277，实读既有袾宏分片与研究报告，属明末另一作者另一篇，不能代替本篇。前置tree筛BINGWEN/YUNFENG/ZHUJIAN/KONGZHAO、史纲和覆盖及历次同题候选互链。本次将一篇同一受读范围归并为一条，未全面排除所有无题名的历史引用；仅启动只读工程预检，正式发布前仍须复核剩余语义门禁、当前精确CI及候选delta。未以零命中宣称新增古本。
 ## 3. 只读预检计划
 复用现行prepare-tianwen-r11-bounded-source-admission.py和已有read-only current-preflight workflow；新case固定六pins、文档与shard blob及实际CI receipt，只允许一条RECEIVED_TEXT_VERIFIED，不裁历史年代、原字或规则。保留全部权威和NEXT，不新增风险、不增图谱边、不改软件、不给workflow写权限、不伪造候选或发布回执。预检成功也不等于发布。新查到《二十四气论》不同署名另存候选，不混入本case或改变当前query。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one bounded Hu Bingwen Zhujian Shixu external received-text locus only upon admission; 2024 sources/404 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Yuan author attribution, later transmission/recompilation, calendar-qi terminology and literary analogy limits retained. No physical glyph or exact composition-year authority, actual rule replay, direct lineage, prediction or runtime change. Preserve all NEXT.
