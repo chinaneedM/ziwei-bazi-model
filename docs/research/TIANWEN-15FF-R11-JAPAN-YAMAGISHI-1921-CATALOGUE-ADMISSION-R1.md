@@ -15,3 +15,6 @@ query 15ff-r11-zhuluo-japan-1921-ziwei-scope-20261220，request 632ba5cb129e53b4
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: one bounded 1921 Japanese stellar reception catalogue only upon admission; 2027 sources/406 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. NDL922480 and CiNii BA89384267 corroborate bibliography; four/five-volume scope differs with supplemental plates. No original glyph authority, ancient lineage or Ziwei placement. Preserve all NEXT.
+
+## 正式准入后独立验收回执
+正式提交 6243f37f79c48c20da315b802dbb9e2397abb582 / tree 7d0acf31110a11984db61e78ecd8d88de499d2e5 与预检run50519490638/job155881413508所报树一致；精确连续性run50519993154/job155882980576实际SHARDED PASS，逻辑台账6646d96b124943fa2ecfbfb2a467cd2f6c4d6432／5758917 bytes，父69项保留、2027/406、R2 PASS。post-admission query request c49276b3f4eaaedd1e9c32242ec4f54ad5017696 / manifest 97597ddf84f436a61d5c4dbe04ad36c68a27394f，407文件2027记录，2命中文件、未截断：旧root SDZJ0170及新shard 29f92ee4d3934be825b983e67666730528b547b1，符合预期。三页精确push Actions共252项，202成功、40排队、10运行，无已知失败；未全量验收。来源仅书目级，竹罗专题收束，不改变NEXT/P0或CLOSED。
