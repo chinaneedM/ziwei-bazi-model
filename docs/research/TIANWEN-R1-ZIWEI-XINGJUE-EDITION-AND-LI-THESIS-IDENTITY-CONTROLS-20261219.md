@@ -1,0 +1,13 @@
+# 天问 R1｜《紫微星诀》近世影印书目及姓名消歧补证
+2026-12-19。父HEAD 38e5c88a6eed74a16650ddf01e775fafdbbab7e5 / tree 3e56faa9f77c8aa2b3b369a9d0579e8cc6d737c1，14/14 push Actions success，六权威绑定6/6，精确连续性run50474903038/job155744010993日志SHARDED PASS，逻辑ledger 3c89c03578a3ed38e2b004f0a58f225fed9937a7 /5707902 bytes；实际领取24词查重PASS，404文件/2023记录/1命中文件/无截断，已归入宋宏候选。完整权威NEXT字段本轮实际读取长度2826码点，五P0核对0001/0002 BLOCKED_SOURCE_ACCESS及0005/0006/0007 OPEN，全部保持。两份前轮附件经Files完整文字读取归档，无截断/警告，末尾补换行；不宣称与原始附件字节哈希一致。旧候选所引网页并未在本轮全部独立复核，仍按原等级保留，不升格。
+
+## 1. 紫微独立线：《紫微星诀》影印本可定位书目
+实际打开[进源书局书目](https://www.chinyuan.com.tw/all_book/more?id=7176) l226–232，著录《紫微星訣（卷一～卷四）》、八卦齋、2004-09-01、平装，作者栏“清抄本”实为底本描述而非人名。[星易书目](https://www.xinyi.hk/goods.php?id=51) l205–227同记香港八卦斋、2004、四册、484页、影印，货号XYB000051；[2017-04-26书单](https://www.xinyi.hk/article-456.html)同货号与题名，分类却列风水，不能据商家分类定学科。两零售书目不是独立古本；仅现代出版接受与版本线索，未获出版商版权页、原抄本收藏史、抄年或第一方馆藏书目。
+[网上扫描文件入口](https://vr-d.com/pdf-file/%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B0%2F%E7%B4%AB%E5%BE%AE%E6%98%9F%E8%AF%80_%E6%B8%85%E4%BB%A3%E6%B7%B1%E8%B0%B7%E9%81%93%E4%BA%BA%E6%8A%84%E6%9C%AC.pdf)实际打开提取层，图像描述见卷一、卷二题页“原著 清抄本”（l0–2、6273–6275），检索结果卷三、卷四同类题页；零基0、1、69截图全部访问失败。未核卷首实图或原始字节，不能将自动图像描述当目验。网络文件名署深谷道人；[2005年前后论坛](https://forum.shusquare.com/forum.php?mod=viewthread&tid=5720)另署深谷道人，[个人电子书列表](https://cyliu12.pixnet.net/blog/posts/8154346417)署深谷老人。均为后出网络归属，非古本署名；与朝鲜《深谷秘诀》金緻或中州派《紫微星诀六百韵》均不可凭同名强合。[论坛讨论](https://www.shusquare.com/groups/%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/forum/discussion/topic-34709/)提一时八刻立命，属于现代实践者的阅读陈述，未得古籍对应叶，不入历史算法，不证明分刻安星的历史年代或预测效验。暂列后续查原页的具体术式问题；不下载收费或权限受限内容。前置tree/两史纲/根registry查紫微星诀、深谷道人等未见明确同物件条目；王亭之相关出版已有记录，不重计。完整全库字面与语义查重待新回执。
+
+## 2. 八字史学引用：论文作者名的补强，不擅改旧登记
+实际重新检索名古屋大学[主论文题页](https://nagoya.repo.nii.ac.jp/record/31104/files/k13377_thesis.pdf#page=1)、[要旨](https://nagoya.repo.nii.ac.jp/record/31104/files/k13377_abstract.pdf#page=1)、[审查结果](https://nagoya.repo.nii.ac.jp/record/31104/files/k13377_review.pdf#page=1)检索文字作李鋒，[要约](https://nagoya.repo.nii.ac.jp/record/31104/files/k13377_summary.pdf#page=1)作李錚。另实际打开同校[《呂才の生涯と著作》](https://nagoya.repo.nii.ac.jp/record/26585/files/humfnu_1_219.pdf#page=1)提取层l0–3明列李錚、Li Zheng；研究题目与学位论文第一章相关，不能仅凭主题相似认定同一人的确定身份，然构成优先复核李錚读名的新增线索。该PDF零基0截图失败；学校31104网页访问失败，未获作者权威记录，不裁字、不删除旧名、亦不新增重复论文ID。
+前轮何万年材料本轮实际检索[清稗083](https://zh.wikisource.org/zh-hant/%E6%B8%85%E7%A8%97%E9%A1%9E%E9%88%94/083)可见年月日時之干支、流年、反省误判及读书努力，与候选范围相容；其余旧引用未全复核，宋宏原叶未取得，不升格。
+
+## 3. 交接
+新增实质候选两组（紫微星诀现代书目及同名文献分流；李錚拼音旁证），旧稿归档与查重不计为新学术成果。新活动query从固定树/view取得manifest dffef72d73b181b142964a8f1ec773e82c332664、checkpoint TW-CHECKPOINT-15FF-R11-CHENZHU-YUSHI-ADMISSION-20261215，24词、limit20，待精确提交CI回执；不宣称查询已运行。正式准入0、原叶新增0、图谱边0，2023/403、222/222、819/581、69未决五P0、CLOSED不变。高复杂度5–10目标仍未达，原因早期独立术式命中多为已登记或转述、目标原页不可得；下轮优先处理可以复核的独立术式及已有同物件补证，不延伸低等级市场描述。TRANSMISSION_IMPACT=NONE。
