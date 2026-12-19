@@ -15,3 +15,7 @@
 ## 3. 语义前置检查和退出条件
 精确tree文件名筛 THREE-LIMIT/SANXIAN/SANZHU/BENZHU/HUANJIA/JINGJI-MONTH/DAYHOUR 等，实际读竹罗重放、还家纳音控制、主本角色归一、卷22/卷6参照、卷十日时/月表、卷33大运及双史纲、覆盖、root registry。已知主本异常、日时表、玉照岁界、竹罗限期均不重计；八字史纲已有玉照三限，覆盖已有金书命诀卷十八相关引文，非本次新物件。定点文档未找到本段“三主论/定三限”双引书的专题，但尚未完成全历史报告及405片的同义检索。只保留既有文本综合候选，不声称新来源或首发创新。单独记录全库查重请求；获取回执后核命中、必要时前向勘误，不以零命中代替原叶。
 紫微线检索独立明刻安星，本轮命中既有南阳堂与《全书》传文，不新增；耶鲁候选已达到退出条件，不再扩大。实际成果为1项待验的归属/规则分层比较，非三条新古籍见证；0正式来源、0图谱边、0运行时改动，69 OPEN五P0、完整NEXT不改。未达到高复杂度批次目标。下一步核查命中与原版引书，优先独立早期安星、宋元实际日干参照，不长期停留于单个限数。TRANSMISSION_IMPACT=NONE。
+
+
+## 4. 精确查重回执与范围裁决（2026-12-20）
+父HEAD c2b69fb8414fde4f1c830c66c96094b45eaf8ca6 / tree c81f2580591c1ec67c92027ebe5202ef59919f7f；连续性 run50518317074/job155877747820 success，SHARDED PASS、逻辑ledger 4dac43c4d38e6a9fff9bbaf37a5d899aadbeebcc /5741954 bytes。query 15ff-r11-jingji-v10-three-masters-three-limits-20261220，request blob 9458aaa9ac49b0f1971a7180478667124176b84c与真实请求一致，manifest e98de5681c86758295e5871de6f1607f6e5924c8，406文件/2026记录，4命中文件，未截断。实际核3个分片：SANCHE-JINGJI-REFERENCE中EXT-TIANWEN-15FF-R11-SANMING-BENZHU-RECEIVED题名已含三限；LUOLUZI-JINGJI-SIX-LOCI中EXT-TIANWEN-15FF-R11-JINGJI-06857-V10-REFERENCE l10–44已覆盖三主；DAOZANG-JINGJI-DAY-STEM中同06857卷十条目覆盖较后日时表，非独立物件。根registry“94145”命中未在对象投影可靠识别，保留未核具体身份，不因检索片段增加物件。故本批只为既有来源的引书/功能范围比较，不新增正式来源、独立古本、史源边或算法。当前再次核读https://www.shidianguji.com/zh/book/SK1610/chapter/1kf5v6ol1ufqd、https://zh.wikisource.org/zh-hans/三命通会_(四库全书本)/卷02，并对照https://www.dao-mind.com/library/bazi/wuxing-jingji/2、https://book.wiki/full/gj-001703.html 所载三主/三限分题及引书，均为电子传文，不能用再发布数量证明原字。未得独立宋原叶；收束本专题，保留原候选及未决。父13 success、主CI运行，不假报全过。
