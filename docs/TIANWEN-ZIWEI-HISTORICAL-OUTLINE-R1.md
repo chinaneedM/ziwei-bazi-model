@@ -1542,3 +1542,8 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 #### 风险正式登记回执
 
 13CU CURRENT ACTION 15FF-R11: register three P1 historical scope risks, TW-OPEN-0066 childhood limit palace geometry, TW-OPEN-0067 annual three-sha geometries, TW-OPEN-0068 Jingji day-night body/use and official/ghost boundary; 1848 sources/370 shards, 68 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No new source, lineage, glyph adjudication, runtime or prediction; independent early Ziwei and Song-Yuan evidence remain priority.
+
+
+### 2026-12-19｜越南抄本辅曜起例与天贵逆数工作异读
+
+[馆方扫描24、25幅核读与有限方向控制](research/TIANWEN-R1-TNVNPF110-FOLIOS24-25-TIANGUI-DIRECTION-CONTROLS-20261219.md)：复用TNVNPF-110既有物件（匿名、无抄年；2013仅成像日期），本次直接见24、25幅及复核22幅。三台左辅顺、八座右弼逆、台辅封诰及地空地劫定位与现行形式相容；25幅天贵工作读法为文曲起初一逆至生日退一宫，与现行顺数有别；退宫的两种条件方向各60/360同位、300/360不同，未裁原法或传承。道藏同名天贵年支定位既有证据另立，勿合并。非新古本，未取得原始字节哈希、独立断代或完整语义查重，无正式来源、图谱边、规则、风险变化。
