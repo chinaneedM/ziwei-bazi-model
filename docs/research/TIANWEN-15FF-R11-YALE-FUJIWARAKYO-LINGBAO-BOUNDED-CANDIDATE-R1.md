@@ -19,3 +19,6 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: eight bounded catalogue/received-text records only upon admission; 2035 sources/407 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Yale Nom locator, Fujiwarakyo tablet and official archaeology/modern comparison, Ming ritual catalogues and branch-region-season parallels. No original glyph authority, ancient Ziwei placement, day-master procedure or direct lineage. Preserve all NEXT.
+
+## 正式准入后独立验收回执（2026-12-20）
+HEAD 4cac44426e21a448bf94b0db67746ef5337288db / tree 9939bda8b97a6efd6f9e59821bce6bb439a6d5ab，实际连续性run50523212314/job155892959273 success，SHARDED逻辑ledger 5515cee79e800f4f902aa112b58dd27f4cab095d／5775937 bytes，父69事项完整保留，2035来源/407片，R2 PASS（6752 bytes）。post-admission query request 8a285f49c2b2c1471f6df45f861c37ea31834f1b、manifest b52aec96c319292ddc6046c6db03bba07fa3dea9，408文件2035记录、1命中为本批正式分片、未截断，符合预期。精确push三页252项，状态{"queued":41,"in_progress":6,"success":205}，source-photo-d14 run50523213636/job155892962323 外部urlopen timeout，已仅重跑失败任务；截至本次该run状态[{"status":"queued","conclusion":null}]。未全量验收，不改变证据等级、69 OPEN五P0、完整NEXT、222/222、819/581或CLOSED。此回执与下一非权威研究候选同事务保存，不新增正式来源或改动工作流。
