@@ -234,3 +234,10 @@
 ## 2026-12-16｜第一阶段发布验收通过与深研启动
 
 2026-12-16：第一阶段有界框架验收原提交 `346c0a7c60a19a0339bfb0f9d4900d110cb875c5` 的14/14 Actions全部通过；见[精确发布验收确认](research/TIANWEN-R1-BOUNDED-FRAMEWORK-ACCEPTANCE-20261216.md) §三。正式进入第二阶段的实质研究工作，权威state.phase暂保留原值，待符合state/ledger/view原子更新合同再同步，完整NEXT、69未决、五P0及CLOSED不变。已归档[术式判别](research/TIANWEN-R1-DEEP-RESEARCH-DISCRIMINATING-CASES-20261216.md)、[术语辨析](research/TIANWEN-R1-EARLY-NATAL-TERMINOLOGY-CONTROLS-20261216.md)、[子平说辩异文](research/TIANWEN-R1-ZIPING-SHUOBIAN-TRANSMISSION-VARIANTS-20261216.md)；本轮[集成图像复核](research/TIANWEN-R1-ZIPING-SHUOBIAN-JICHENG-FOLIO-READING-20261216.md)已见两幅替身但未取字节哈希，四库侧仍为受读。候选不等于正式来源。下一轮不重做总体框架，推进独立早期紫微实际安星、宋元日干参照及共通前史可证链。
+
+
+## 2026-12-20｜元代制度史证据回接两独立母稿（非权威增订候选）
+
+固定父HEAD `457e3ae82677780871a5b779da33da3c01995a12`、tree `ea9dca1f4d6ea2e39e871cc8c7e3ff38183293fd`。连续性run50515368656/job155868536762 success，实际日志显示该HEAD SHARDED重建PASS、逻辑台账blob 4dac43c4d38e6a9fff9bbaf37a5d899aadbeebcc／5741954 bytes、父69事项全部保存、2026来源/405片以及R2验证PASS。五非ledger绑定匹配，storage/manifest与25片布局核对，完整NEXT原字段已取（2826码点），五P0保留。主CI clean-training-system的Full unittest仍在运行，故不宣称全门禁完成；本次仅非权威正文增订候选，待新HEAD验证，不发布生产版本。非台账路径、六权威、逻辑台账、完整NEXT及CLOSED均不更改。
+
+已核定两条元代制度史正式来源分片实际blob a81c29a4a1f4af619d03742d4698b4a9d1c04523与405片manifest一致，非新增来源。核读[制度史报告](research/TIANWEN-15FF-R11-YUAN-SITIAN-1275-EXAM-AND-1276-TEXTUAL-STANDARDIZATION-R1.md)及[既有复算](research/TIANWEN-R1-YUAN-EXAM-1169-JIN-CALENDAR-AND-REFERENCE-REPLAY-20261220.md)，检查两部现有母稿未含1275/1276、秘书监志及该研究者等标记，补既有材料的正文回接；不将此当作全历史专题新增查重或新的古代见证。独立候选增订2项：[八字史稿](TIANWEN-BAZI-HISTORY-READING-DRAFT-R1.md)中题面、条件历日、年日参照与制度传习；[紫微史稿](TIANWEN-ZIWEI-HISTORY-READING-DRAFT-R1.md)中五星、紫微垣、制度并行的证据限度。学术框架导航记载12-16有界框架已验收、实质深研已启动，权威phase仍为第一阶段旧值，继续遵循原原子同步合同，不能据此条直接改phase。下一步仍优先新的独立早期安星、宋元实际日干参照；不再扩大同一司天台题面外围。实际有效候选综合2项、正式新增来源0、历史裁决0；导航及恢复核验不另计。未达到高复杂度参考区间，原因是本轮完成既有证据回接、主CI待验及未开展足够独立的新史料调查。无运行时修改。
