@@ -17,3 +17,6 @@
  
 ## 4. 消重与退出
 精确tree筛LIU-HUI/DING-FENG/COMBINATOR/518400/CHAYU等，命中既有文山、宋濂、阮葵生相关报告；实际核三专题、八字史纲、独立阅读稿、覆盖、上游报告及root registry，未见刘绘/丁凤/NCL12158A/883122/可推者气也目标；非全部407分片与匿名语义历史核完。提交后续固定查询。新成果为1项明代独立思想史文本候选、1项有界现代反例控制；未取得原刊目标原叶，宋元日干与早期紫微安星仍无新直接证据。此前搜索多命中已登李虚中、朱松、宋濂、罗洪先与捷览文献，全部不计新增。新增正式来源0，无图谱边、算法或权威状态更改；不再无限追索同题微片，转其他主线。TRANSMISSION_IMPACT=NONE。
+
+## 精确查重回执（2026-12-20）
+父HEAD 939f8a37dc4b069ff04b99440594cd94051db12b，continuity run50524519040/job155896996632 success，query 15ff-r11-liu-hui-ding-feng-qi-ming-count-20261220，request daf4a28e290ef5f3857ecf3c234d59bee8b4dcb3 / manifest b52aec96c319292ddc6046c6db03bba07fa3dea9 与实际对象一致；408文件2035记录，20词全部0命中、未截断。原刊目标页未获；只保留受读和书目候选，待后续合批；不重复扩大同书。父CI {"success":13,"in_progress":1}，正式计数、完整NEXT和风险均不变。
