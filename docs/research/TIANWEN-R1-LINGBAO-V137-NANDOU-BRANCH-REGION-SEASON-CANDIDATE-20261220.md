@@ -23,3 +23,7 @@
 ## 4. 语义复核及退出
 上轮HY1612、完整题名、KR5b0150、DZ0466等20词在407文件2027条均零命中；回执另附前批。精确tree LINGBAO/JIDU/NANDOU 检索仅前批及旧南斗职司专题，非全历史语义消重；补当前作品题名、卷137、版本物件号、链接及分野字段的字面查询。尚无原叶，不另增正式来源、历史裁决、传承边或runtime。
 八字线实际查《铁围山丛谈》卷二/三传文：https://ctext.org/wiki.pl?chapter=702808&if=gb、https://www.shidianguji.com/zh/book/SK2059/chapter/1jurtbnq2yz2z，蔡京与郑氏子四柱同而命运不同之叙事，已见八字史纲及TIANWEN-15FF-R11-SONG-NENGGAIZHAI-FOUR-PILLAR-REPLAY-R1.md第八节（先前对朔日及四柱复算），不重复计，亦不把叙事当预测效验。搜《云麓漫抄》与《阅微》相关句命中已知题材，未新获宋元日干实际术式。新实质增量2：卷137完整六组与前批异字对证；配支/分野/政令并置和输入不明的反向限制。目标原叶仍阻塞，依广度策略结束本专题新查，留待合批准入；转其他早期独立术式。TRANSMISSION_IMPACT=NONE。
+
+
+## 2026-12-20｜精确查重回执及专题退出
+父HEAD b63c36db6d14bf30bad5799a2ba64180ddbdd24f / tree b3bd2e984f6505e6500ff866ceda57df9bdfe59c，8737项无截断；continuity run50521700439/job155888304417 success，query 15ff-r11-lingbao-v137-branch-region-season-20261220，request 55ca5139eaa4643d769912e79b878d32eb160dcb、manifest 97597ddf84f436a61d5c4dbe04ad36c68a27394f，与真实文件相合，407 files/2027 records，2命中文件，未截断。两命中已核：KHS-2114-2 shard 1c99ec83c879efe0242a2672bde2f07d94b8c5a0（EXT-TIANWEN-13IY-KHS-2114-2-FIRSTPARTY-XML，其SHA256内部6741），15DH shard 727629df90ab505ff4f3ec33ecae7aefc11ae09d（SHA256 dc8bdb467414fdaf08d1cc335ecba0d5b553e03d4a33bdea540d63348766a5c8 内部6741），均非目标国图物件。其余19词0命中，不代表全历史语义无重。新原图仍未获得，保留书目/电子受读候选，暂不扩大至同一科仪更多篇目；写入独立紫微阅读稿的仅是候选比较及反证限制。父push CI {"success":13,"in_progress":1}，不假报全验收。正式2027/406、69 OPEN五P0、222/222、819/581、完整NEXT、CLOSED均不变。
