@@ -15,3 +15,7 @@ query 15ff-r11-tianguan-year-anchor-and-yishi-origin-20261220 / request f79c37eb
 实际打开Qiao Yang, Becoming An Astronomer in Late Medieval China, Journal of Chinese History 9(2), 251–270，2025-06-09上线，DOI10.1017/jch.2025.11，https://www.cambridge.org/core/journals/journal-of-chinese-history/article/becoming-an-astronomer-in-late-medieval-china/175166F3E9991B23E0C579163B43643A ，l25–75、101–126、153–159、202、225–252。论文使用2023上海古籍出版社《秘书监志》144–152页，讨论招录、升迁、家庭培养与制度规范。其三命等考试分类与已读传文相容；关于宋天文1083官修身份、旧历跨境传播及家庭教学属于作者考证/解释，不作已核古字或独立元代考试证人。论文注30指出郭津嵩2021及相关文献、Isahaya 2013《波斯文中国历》可进一步核；具体注30的作者为Miya Noriko 2016及Isahaya 2013（郭津嵩2021见注19），保留各自范围。跨境历法传递是可验证研究方向，须另查原文，不能由术数外来影响推出紫微/子平任一术式外来起源。
 ## 5. 结算、候选与下一步
 形成三组可区分的历史研究增量：A) 有年月日时的1275三命选试及与五星、六壬的同制度分项；B) 现行历法与招录旧历区分、五科计时与文书统一制度；C) 1276中外机构并行管理及2025学术论文的证据框架。来源候选仅两条（同一古文受读与一现代研究），不把三组问题或电子入口数当古代见证数。尚未获取原叶或答卷、未得宋元日干实际计算及独立早期斗数安星图；目标5–10高复杂度未达。仅候选分片 docs/research/TIANWEN-15FF-R11-YUAN-SITIAN-EXAM-CANDIDATE-SHARD-R1.json，不跑正式发布预检，不增source或传承边；完整NEXT及五P0不变。下一轮领取精确查询，必要时有限准入，或核大定题历史历法与原文范围、独立早期术式；不要反复外围书目。可供六壬/梅花项目复用目录指针，须各仓独立审核。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: two bounded Yuan Sitian examination and modern institutional research sources only upon admission; 2026 sources/405 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. 1275 three-fates test, 1276 textual controls and modern scholarship, later received text; no original glyph, answer sheet, day-master procedure, Ziwei placement, direct lineage or runtime authority. Preserve all NEXT.
