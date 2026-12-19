@@ -11,3 +11,18 @@ p8的Series II馆方说明系汉喃手写笔记、附越南语转写，自巴黎
 
 ## 3. 其他有界调查及结算
 宋元日干检索实际命中后出《三命通会》、徐氏珞琭子注四库提要、宋濂《禄命辨》及黄省曾星命说明（西园闻见录转引）。tree证实后两项已有15CF及15FF-R11-HUANG-SHENGZENG专题；不计新独立证据，未得到宋元日干实际术式。此轮仅形成1项候选馆目定位及证据范围核查，未获取目标古籍图像或新规则，不新增正式来源/图谱边，TRANSMISSION_IMPACT=NONE。下一轮领取全库检索结果、核重后决定目录级准入，不能以候选检索算正式验收。完整NEXT及五P0照旧，早期紫微安星和宋元日干仍优先。主CI及新提交检查待验。
+
+
+## 4. 2026-12-20 追加：精确查重回执、馆目复核与外部定位（仍为候选）
+
+父HEAD d5bd420c5bb4c773f7d99f50a5fda08871dc5130 / tree a7329c0117f6917ca325ede6968054d32430519b，8730项未截断。continuity run50517372103/job155874815134成功；该HEAD实际SHARDED bootstrap PASS，逻辑ledger 4dac43c4d38e6a9fff9bbaf37a5d899aadbeebcc / 5741954 bytes。registry query 15ff-r11-yale-durand-ms1728-ziwei-nom-20261220、request blob 4b594cbbccf060ee7f19f3895457b3cd6bc43a80、manifest e98de5681c86758295e5871de6f1607f6e5924c8均与精确HEAD对象一致，406文件/2026记录，17词全部0命中，truncated=false，scope=ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY。保留结果而不扩大成全历史匿名引文语义零重复。此次不是新正式来源准入。
+
+本轮实际再看耶鲁PDF第8、12页，当前下载入口所返回的封面导出时间为2025-12-06，编目题署2008年8月；前轮记录2025-03-18导出，不将可变导出日期视为同一固定文件字节身份。第12页仍见两篇同档案夹，第二篇缩进无单独超链接。第8页的系列说明仍为自巴黎EFEO复制及具体年代不可确定。尝试容器直接下载PDF提取链接注释遇DNS失败，不能声称取得PDF字节、哈希或链接目标。
+
+新增两处非独立古代见证的外部线索：
+- Huỳnh Quán Chi、Nguyễn Thị Mỹ Hạnh（Tiền Giang大学），[耶鲁汉喃收藏研究网页转载](https://thanhdiavietnamhoc.com/bo-suu-tap-sach-han-nom-o-thu-vien-dai-hoc-yale-mot-dong-gop-quan-trong-cua-maurice-durand-ve-viet-nam-hoc/)，页面2022-05-06/2022-10-07日期，标注来源第四届越南学国际研讨会论文集及ISBN978-604-73-7135-8。实际读网页l15–24、144、223、301–307：列两篇题名；作者亦指出一个册内多篇及部分归属差错导致检索困难。未核论文集原页或独立抄本，不能证明两篇必为历史同册。
+- [越南术数资料页9723](https://huyenhocvietnam.vn/nd/9723/tuong-phap-quoc-ngu-ca-va-tu-vi-dau-so-tong-luan-dien-am.html) l426–433公开列双篇题名及免费PDF入口；实际点击到[第三方Drive替身](https://drive.google.com/file/d/1ljrred2HKsQVtRjVLZq4EcxrRa8zEuLl/view?usp=sharing)，网页标题与双篇相符但仅Loading/Sign in，无正文、页数及出处声明可读。无权限绕行或下载，未知其是否为耶鲁数字替身及转载授权，暂只记线索，不当作原件或独立古本，不将第三方PDF入仓。
+
+八字独立线本轮检索“日干最为重”命中陆深《中和堂随笔》《儼山纂錄》及集成630引文，核仓内已有15FF-R11-LU-SHEN-DAY-STEM-TWO-IMAGE-CONTROLS与ZHONGHETANG-DAY-STEM-WITNESS-CHECKPOINT（并有既登分片）。不重新登记，不冒称宋元日主实证。VNv.91附篇亦有旧候选专题，不重计。
+
+工程阻塞：父HEAD照片复验run50517372081/job155874815062失败日志为外部urlopen timed out，已只重跑失败jobs并实际恢复success；父现13成功1主CI运行，无已知失败。未改工作流、证据、权限、六权威、NEXT、69 OPEN五P0或CLOSED。现只追加非权威候选回执；正式准入须另履行完整语义/预检/原子发布合同。独立实质增量1项（同一馆藏候选的文献传播定位旁证），查询及CI恢复不计研究成果；新正式来源0。未取得早期独立安星原页或宋元日干新术式，已达本件有界调查退出条件；不再循环目录镜像，回到两主线。新提交待验。TRANSMISSION_IMPACT=NONE。
