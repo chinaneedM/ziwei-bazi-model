@@ -10307,6 +10307,81 @@
       "grades": [
         "BIBLIOGRAPHIC_METADATA_ONLY"
       ]
+    },
+    "yale_fujiwarakyo_lingbao": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "4e647a4cec1f699b4e518eaed7652b65caa8884b",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "6646d96b124943fa2ecfbfb2a467cd2f6c4d6432",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "97597ddf84f436a61d5c4dbe04ad36c68a27394f",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-YALE-FUJIWARAKYO-LINGBAO-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "a3eacab45e8409f213d5b08c6fc59152283604d2",
+      "doc": "docs/research/TIANWEN-15FF-R11-YALE-FUJIWARAKYO-LINGBAO-BOUNDED-CANDIDATE-R1.md",
+      "doc_sha": "31879458d5a52fec70fd4ebbf1bf7e7d9f022931",
+      "query_sha": "8b00453763b60a074448d4acf30039e8e93aa7c8",
+      "receipt": {
+        "query_id": "15ff-r11-yale-fujiwarakyo-lingbao-bounded-batch-20261220",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-JAPAN-YAMAGISHI-1921-ADMISSION-20261220",
+        "request_blob_sha": "8b00453763b60a074448d4acf30039e8e93aa7c8",
+        "registry_manifest_blob_sha": "97597ddf84f436a61d5c4dbe04ad36c68a27394f",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 407,
+        "records": 2027,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "53689489": 0,
+          "MS 1728": 0,
+          "mssa.ms.1728": 0,
+          "ead-pdfs-new.library.yale.edu/4897": 0,
+          "Tử Vi Đẩu Số Tổng Luận Diễn Âm": 0,
+          "紫微斗數總論演音": 0,
+          "MK016042000002": 0,
+          "藤原京": 0,
+          "宮崎順子": 0,
+          "literatures/download/2990": 0,
+          "132631_1_": 0,
+          "橿原市文化財調査年報": 0,
+          "八卦占い木簡": 0,
+          "上清靈寶濟度大成金書": 0,
+          "上清灵宝济度大成金书": 0,
+          "09195": 0,
+          "990077577080203941": 0,
+          "HY1612": 0,
+          "1mejva6iv1w6e": 0,
+          "靈寶領教濟度金書": 0,
+          "灵宝领教济度金书": 0,
+          "gj-102526": 0,
+          "建生推巳亥": 0,
+          "NLC892-411999005947-6741": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "old_version": "1.1721.0",
+      "old_manifest_version": "1.386.0",
+      "old_sources": 2027,
+      "old_shards": 406,
+      "open_issues": 69,
+      "version": "1.1722.0",
+      "manifest_version": "1.387.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-YALE-FUJIWARAKYO-LINGBAO-ADMISSION-20261220",
+      "date": "2026-12-20",
+      "focus": "13CU CURRENT ACTION 15FF-R11: eight bounded catalogue/received-text records only upon admission; 2035 sources/407 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Yale Nom locator, Fujiwarakyo tablet and official archaeology/modern comparison, Ming ritual catalogues and branch-region-season parallels. No original glyph authority, ancient Ziwei placement, day-master procedure or direct lineage. Preserve all NEXT.",
+      "manifest_key": "additional_research_evidence_15ff_r11_yale_fujiwarakyo_lingbao",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
