@@ -10162,6 +10162,79 @@
       "grades": [
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "yuan_sitian_exam": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "bb51bb457937bd28062c4f890717b03ef4b7b1b6",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "d855fdd39c973b7fb6b380b73db95734340576dd",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "05c7e846e23c0d29f09d95bb2fc068320ef3ab0f",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-YUAN-SITIAN-EXAM-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "a81c29a4a1f4af619d03742d4698b4a9d1c04523",
+      "doc": "docs/research/TIANWEN-15FF-R11-YUAN-SITIAN-1275-EXAM-AND-1276-TEXTUAL-STANDARDIZATION-R1.md",
+      "doc_sha": "eeff9fc01fde3aa92125e30ba61efed5e5661954",
+      "query_sha": "d62f5cbb79289627c43cd6151101f22b82db5d5d",
+      "receipt": {
+        "query_id": "15ff-r11-yuan-sitian-1275-exam-1276-collation-20261220",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-HU-BINGWEN-EXTERNAL-WITNESS-ADMISSION-20261220",
+        "request_blob_sha": "d62f5cbb79289627c43cd6151101f22b82db5d5d",
+        "registry_manifest_blob_sha": "05c7e846e23c0d29f09d95bb2fc068320ef3ab0f",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 405,
+        "records": 2024,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "秘書監志": 0,
+          "秘书监志": 0,
+          "秘書監誌": 0,
+          "祕書監志": 0,
+          "CADAL02000067": 0,
+          "1llu1e2rkpmvv": 0,
+          "1lxvruw96gg86": 0,
+          "chapter=242353": 0,
+          "10.1017/jch.2025.11": 0,
+          "175166F3E9991B23E0C579163B43643A": 0,
+          "Becoming An Astronomer": 0,
+          "大定己丑": 0,
+          "五月二十二日夘時": 0,
+          "七強五弱": 1,
+          "景祐周天星格圖": 0,
+          "各家私收文字": 0,
+          "程試司天": 0,
+          "至元十二年正月十九日": 0,
+          "YUAN-SITIAN-MISHU": 0,
+          "QIAO-YANG-JCH": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SANCHEN-GUANKU-XINGPING-SOURCE-SHARD-R1.json",
+            "blob_sha": "a60e40585c4016dbd0bf36670efb1f7424a6566f",
+            "terms": [
+              "七強五弱"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1719.0",
+      "old_manifest_version": "1.384.0",
+      "old_sources": 2024,
+      "old_shards": 404,
+      "open_issues": 69,
+      "version": "1.1720.0",
+      "manifest_version": "1.385.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-YUAN-SITIAN-EXAM-ADMISSION-20261220",
+      "date": "2026-12-20",
+      "focus": "13CU CURRENT ACTION 15FF-R11: two bounded Yuan Sitian examination and modern institutional research sources only upon admission; 2026 sources/405 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. 1275 three-fates test, 1276 textual controls and modern scholarship, later received text; no original glyph, answer sheet, day-master procedure, Ziwei placement, direct lineage or runtime authority. Preserve all NEXT.",
+      "manifest_key": "additional_research_evidence_15ff_r11_yuan_sitian_exam",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
