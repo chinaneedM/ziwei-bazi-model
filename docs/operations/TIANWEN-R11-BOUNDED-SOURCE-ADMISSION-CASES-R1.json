@@ -10099,6 +10099,69 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "hu_bingwen_external": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "285768c237479136e319dce004b25067407178b1",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "3c89c03578a3ed38e2b004f0a58f225fed9937a7",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "dffef72d73b181b142964a8f1ec773e82c332664",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-HU-BINGWEN-EXTERNAL-WITNESS-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "f7293420004cb5d5878892b7e7553bfaca2bc741",
+      "doc": "docs/research/TIANWEN-15FF-R11-HU-BINGWEN-EXTERNAL-WITNESS-R1.md",
+      "doc_sha": "dbd9fd456595765ee559e1079bb3b1855cb5fd4c",
+      "query_sha": "22f6b2b9b468b1feb9769e315561b82cfbdb86eb",
+      "receipt": {
+        "query_id": "15ff-r11-hu-bingwen-external-witness-boundary-20261219",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-CHENZHU-YUSHI-ADMISSION-20261215",
+        "request_blob_sha": "22f6b2b9b468b1feb9769e315561b82cfbdb86eb",
+        "registry_manifest_blob_sha": "dffef72d73b181b142964a8f1ec773e82c332664",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 404,
+        "records": 2023,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "HU-BINGWEN-ZHUJIAN-DAY-STEM": 0,
+          "胡炳文": 0,
+          "汪孔昭": 0,
+          "竹間詩序": 0,
+          "竹间诗序": 0,
+          "雲峯集": 0,
+          "雲峰胡先生文集": 0,
+          "子平命以日干": 0,
+          "子平命以通月氣": 0,
+          "CADAL02039147": 0,
+          "EXT-TIANWEN-15FF-R11-ZHIDAOLU-J33NB277": 1
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-ZHIDAOLU-RECEIVED-AND-EDITION-SOURCE-SHARD-R1.json",
+            "blob_sha": "936a4569805bbc797ab8fc8bb395dfe4baa4b3ae",
+            "terms": [
+              "EXT-TIANWEN-15FF-R11-ZHIDAOLU-J33NB277"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1718.0",
+      "old_manifest_version": "1.383.0",
+      "old_sources": 2023,
+      "old_shards": 403,
+      "open_issues": 69,
+      "version": "1.1719.0",
+      "manifest_version": "1.384.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-HU-BINGWEN-EXTERNAL-WITNESS-ADMISSION-20261220",
+      "date": "2026-12-20",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one bounded Hu Bingwen Zhujian Shixu external received-text locus only upon admission; 2024 sources/404 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Yuan author attribution, later transmission/recompilation, calendar-qi terminology and literary analogy limits retained. No physical glyph or exact composition-year authority, actual rule replay, direct lineage, prediction or runtime change. Preserve all NEXT.",
+      "manifest_key": "additional_research_evidence_15ff_r11_hu_bingwen_external",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
