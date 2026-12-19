@@ -15,3 +15,7 @@
 ## 3. 查重与下一步
 原各候选实际全库回执已存前述报告：Yale 17词零命中（当时2026），藤原京20词零命中（2027），大成金书20词零命中（2027），灵宝卷137两处6741命中均为无关SHA256内部串。当前合批重发24词固定请求，将身份号、核心题名及新橿原年报编号纳入同一checkpoint/manifest，先领取精确回执，逐项消歧，继而以现有只读预检/原子提交合同处理；不得仅据字面零命中宣称全历史无语义重复。前轮实际读两史纲、双史覆盖、旧专题及精确tree，已登记同类星神/游年等不重复计。新年报身份尚待此次全库查询。
 宋元日干独立术式搜索仍命中既有《四库总目》《三命通会》《渊海子平》传文，未取得《寸金易鉴》原书或新的独立早期实操。未再分析重复PDF，保持独立史稿前一轮增订。实际新研究1项（考古官方指定档案补证）；8条仅待准入，不等于8项新发现。新正式来源0；本轮未达到常规研究量，优先合批减少多轮准入重复，再回早期术式主线。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: eight bounded catalogue/received-text records only upon admission; 2035 sources/407 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Yale Nom locator, Fujiwarakyo tablet and official archaeology/modern comparison, Ming ritual catalogues and branch-region-season parallels. No original glyph authority, ancient Ziwei placement, day-master procedure or direct lineage. Preserve all NEXT.
