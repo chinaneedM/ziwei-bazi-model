@@ -21,3 +21,6 @@ l97–111另一套保胎灯科，六司依次配甲子、甲寅、甲辰、甲�
 
 ## 3. 前置去重与退出
 精确tree筛JIDU/JINSHU/HY1612/LINGBAO/DENGYI/NANDOU/BEIDOU，既有NANDOU-SIX-OFFICES专题已核六司序号和职司，BEIDOU-NATAL专题已核北斗佛道配支，上游已核命主身主及火铃变体，不重复计这些。定点两史纲、覆盖、root registry、上游报告对HY1612、1mejva6iv1w6e、完整题名均未见命中；仍待406片全库query和语义复核。另《灵宝领教济度金书》卷138受读搜索片段见同一建生子午语句，直开失败；识典DZ0466目录l83实见卷137–138南斗灯仪，仅定位可能更早的共同材料，不新断年代或完整同文。宋代朱松《韦斋集》日辰释义实查既有WEIZHAI-LUOLUZI、ZHUSONG-1127及现代史论专题，不重复；《渊海子平》现代转载、朝鲜实录紫微垣星变和既有南阳堂传文均不填早期直接安星缺口。新成果2项：两馆版刻信息及页序定位；建生配支—身主及六甲仪式差分。正式来源0，早期独立安星/宋元日干尚无新直接见证。限定下一轮消重后优先实际可读目标原叶，若不通则转另一实质主线。TRANSMISSION_IMPACT=NONE。
+
+## 前向回执（2026-12-20）
+父HEAD 89eb373888a05dbe0eab4820d837b53679d3be2e run50521220262/job155886797668 success，query 15ff-r11-jidu-dacheng-nandou-shenzhu-20261220，request 9cb3237cf087d832e8e91dbf5369a19e6dbc1337 / manifest 97597ddf84f436a61d5c4dbe04ad36c68a27394f 均与实际对象一致；407文件2027记录、20词全部0命中、未截断。旧南斗职司及身主仍复用，非全历史同义零重。后续卷137对证及限制见[专题](TIANWEN-R1-LINGBAO-V137-NANDOU-BRANCH-REGION-SEASON-CANDIDATE-20261220.md)。不裁1432原叶，不建立直接传承。父CI状态{"in_progress":1,"success":13}，照片外部超时已重跑，不作全量验收。
