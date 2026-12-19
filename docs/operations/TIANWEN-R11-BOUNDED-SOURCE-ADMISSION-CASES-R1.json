@@ -10235,6 +10235,78 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "japan_yamagishi_1921": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "5618659c6ae325775c230e65aa76d6cc0ee1b7a8",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "4dac43c4d38e6a9fff9bbaf37a5d899aadbeebcc",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "e98de5681c86758295e5871de6f1607f6e5924c8",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-JAPAN-YAMAGISHI-1921-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "29f92ee4d3934be825b983e67666730528b547b1",
+      "doc": "docs/research/TIANWEN-15FF-R11-JAPAN-YAMAGISHI-1921-CATALOGUE-ADMISSION-R1.md",
+      "doc_sha": "b8abd949dc81e5cae3f45544f0b1598e2f147850",
+      "query_sha": "632ba5cb129e53b42c0f95fa66235c87a99c698f",
+      "receipt": {
+        "query_id": "15ff-r11-zhuluo-japan-1921-ziwei-scope-20261220",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-YUAN-SITIAN-EXAM-ADMISSION-20261220",
+        "request_blob_sha": "632ba5cb129e53b42c0f95fa66235c87a99c698f",
+        "registry_manifest_blob_sha": "e98de5681c86758295e5871de6f1607f6e5924c8",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 406,
+        "records": 2026,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "922480": 0,
+          "922482": 0,
+          "42016239": 0,
+          "山岸乾順": 0,
+          "山岸乾顺": 0,
+          "ヤマギシ, ケンジュン": 0,
+          "天命理数造化之枢機": 0,
+          "天命理數造化之樞機": 0,
+          "天命理数造化": 0,
+          "000000543740": 0,
+          "特116-185": 0,
+          "10.11501/922480": 0,
+          "竹羅三限定局圖解": 0,
+          "竹羅三限": 0,
+          "竹蘿三限": 0,
+          "定竹罗三限诀": 0,
+          "定男女竹羅三限": 0,
+          "SDZJ0170": 1,
+          "1jvzooy7dkbhh": 1
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "SDZJ0170",
+              "1jvzooy7dkbhh"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1720.0",
+      "old_manifest_version": "1.385.0",
+      "old_sources": 2026,
+      "old_shards": 405,
+      "open_issues": 69,
+      "version": "1.1721.0",
+      "manifest_version": "1.386.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-JAPAN-YAMAGISHI-1921-ADMISSION-20261220",
+      "date": "2026-12-20",
+      "focus": "13CU CURRENT ACTION 15FF-R11: one bounded 1921 Japanese stellar reception catalogue only upon admission; 2027 sources/406 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. NDL922480 and CiNii BA89384267 corroborate bibliography; four/five-volume scope differs with supplemental plates. No original glyph authority, ancient lineage or Ziwei placement. Preserve all NEXT.",
+      "manifest_key": "additional_research_evidence_15ff_r11_japan_yamagishi_1921",
+      "grades": [
+        "BIBLIOGRAPHIC_METADATA_ONLY"
+      ]
     }
   }
 }

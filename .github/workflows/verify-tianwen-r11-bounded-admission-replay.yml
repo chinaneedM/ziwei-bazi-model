@@ -132,11 +132,11 @@ jobs:
       - name: Verify current R11 sharded candidate without publishing
         run: |
           python -m unittest discover -s tests -p test_tianwen_r11_direct_folio_preflight.py
-          python scripts/prepare-tianwen-r11-bounded-source-admission.py --case yuan_sitian_exam
+          python scripts/prepare-tianwen-r11-bounded-source-admission.py --case japan_yamagishi_1921
       - name: Retain verified candidate delta for independent publication checks
         uses: actions/upload-artifact@v4
         with:
-          name: tianwen-r11-yuan_sitian_exam-prepared
-          path: ${{ runner.temp }}/tianwen-r11-yuan_sitian_exam-prepared
+          name: tianwen-r11-japan_yamagishi_1921-prepared
+          path: ${{ runner.temp }}/tianwen-r11-japan_yamagishi_1921-prepared
           retention-days: 1
           if-no-files-found: error
