@@ -11,3 +11,6 @@
 
 ## 3. 边界、前置消重与下一步
 精确tree筛FEIGUN/MANZHI/SUIYUAN/SHENZHAI/BAOWENG及相关项，四份史纲、覆盖、root、上游报告对费衮、梁溪漫志、大定三年、曹贵、申斋集等目标词定点未中，非全历史语义查重。新研究两项：宋清计数转引区别及金清制度条款对勘。另搜索刘宝翁《通天窍》之申斋集转文，网页未能打开原传文，留以后跨术数择吉核查，不另计成果；多次搜索宋元日干命中旧朱松、李钦夫、沈诚、《珞琭子》及现代既有研究，未取得新直接术式或早期紫微独立安星。新query只检本批候选及袁枚来源身份，需领取全库回执并消歧；正式来源0，原叶0，不改变权威、历史裁决、图谱或算法。收束同柱异命计数外围，后续不再重复同书，保留两主线。TRANSMISSION_IMPACT=NONE。
+
+## 精确查重回执与重复计数纠偏（2026-12-20）
+父HEAD 53c1b50e059b6088283a025a1aee46ede34e4990，continuity run50525461900/job155899992075 success；query 15ff-r11-feigun-jin-natal-restrictions-yuanmei-20261220，request f504292d9a4b168a5557996f08e84cb87d24af8d / manifest b52aec96c319292ddc6046c6db03bba07fa3dea9 与实际对象一致；408文件2035记录，1命中文件、未截断。分片 TIANWEN-15FF-R11-SONG-NATAL-TIME-RECEPTION-SOURCE-SHARD-R1.json blob 02db034737ff69a166c0826fabb38a9bba6c0dea 实读：已有 EXT-TIANWEN-15FF-R11-FEIGUN-LIANGXI-TANMING 及 EXT-TIANWEN-15FF-R11-ZHAOYI-GAIYU-SAME-BIRTH，前者已于12-01登记259200、4320及作者自述，后者为赵翼转引。并实际重读13ZX旧报告：12-01已目验明刻 NLC892-411999019390-38717第4册PDF第17–18页，旧报告含PDF及图像流hash；本轮未重新目验该图，但复用既有原叶核读结果，不能把费氏259200再算新证或说从未获相关古页。新增部分限袁枚518408转引异读和金史/袁枚法制条款差异候选，尚未取得袁枚及金史目标原叶。其余18词零命中不是全语义无重。照片复验首次外网超时已重跑，父CI {"success":14}。正式来源、五P0、NEXT、图谱、CLOSED不变；不扩大同柱异命专题。
