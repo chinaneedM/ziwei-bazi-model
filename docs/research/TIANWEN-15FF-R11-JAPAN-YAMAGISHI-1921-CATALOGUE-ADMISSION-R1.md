@@ -11,3 +11,7 @@ query 15ff-r11-zhuluo-japan-1921-ziwei-scope-20261220，request 632ba5cb129e53b4
 ## 3. 其他主线与退出条件
 本轮外部检索宋元日干、墓志及术业研究，命中后出《三命通会》《渊海子平》、赵江红2023《星平合参》及王令《正命》；实查精确tree已有TIANWEN-15FF-R11-WANG-LING-ZHENGMING-SONG-COUNTERWITNESS-R1.md、TIANWEN-15CP-SONG-CHAO-BUZHI-WUXING-NAYIN-GUANGUI-R1.md、TIANWEN-R1-LIZHENG-13377-AUTHOR-IDENTITY-EXTRACTION-CONTROL-20261218.md，两史纲已见赵江红相关研究。未取得独立新宋元日主实际规则，不重复登记或夸大成新证。
 本次实质成果为日本馆藏书目身份与卷册范围补证1项；查重、预检配置均非新研究单元。新增正式来源0（预检尚未运行）；无新增传承边或未决项、无算法变化。候选预检只读，成功后仍需核对实际delta、父HEAD、相关CI及原子发布门禁。竹罗三限专题达到退出条件，不再延长；回到独立早期安星、宋元日干参照。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: one bounded 1921 Japanese stellar reception catalogue only upon admission; 2027 sources/406 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. NDL922480 and CiNii BA89384267 corroborate bibliography; four/five-volume scope differs with supplemental plates. No original glyph authority, ancient lineage or Ziwei placement. Preserve all NEXT.
