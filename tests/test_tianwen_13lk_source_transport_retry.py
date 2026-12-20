@@ -31,6 +31,21 @@ class SourceTransport(unittest.TestCase):
   with self.assertRaises(AssertionError):self.fetch([b'ab'])
  def test_oversize_is_not_accepted(self):
   with self.assertRaises(AssertionError):self.fetch([b'abcd'])
+ def test_progressive_timeout_and_failure_events(self):
+  timeouts=[];events=[];sleeps=[]
+  def op(*a,**k):
+   timeouts.append(k['timeout']);raise urllib.error.URLError(socket.timeout('connect'))
+  with self.assertRaises(urllib.error.URLError):v.fetch(self.source,opener=op,sleeper=sleeps.append,event_sink=events.append)
+  self.assertEqual(timeouts,[25,40,55]);self.assertEqual(sleeps,[1,2])
+  self.assertEqual([e['attempt'] for e in events],[1,2,3]);self.assertEqual([e['timeout_seconds'] for e in events],timeouts)
+  self.assertTrue(all(e['status']=='TRANSPORT_FAILURE' and e['stage']=='open' and e['reason_type']=='TimeoutError' for e in events))
+ def test_read_timeout_then_exact_bytes(self):
+  class SlowResponse(Response):
+   def read(self,*a):raise TimeoutError('read')
+  seq=[SlowResponse(b''),Response(b'abc')];events=[]
+  data,returned=v.fetch(self.source,opener=lambda *a,**k:seq.pop(0),sleeper=lambda _:None,event_sink=events.append)
+  self.assertEqual(data,b'abc');self.assertEqual(events,returned)
+  self.assertEqual(events[0]['stage'],'read');self.assertEqual(events[1]['status'],'HASH_VERIFIED')
  def test_no_alternate_source(self):
   self.source['source_emitted_download_url']='https://example.org/photo.jpg'
   with self.assertRaises(AssertionError):self.fetch([b'abc'])
