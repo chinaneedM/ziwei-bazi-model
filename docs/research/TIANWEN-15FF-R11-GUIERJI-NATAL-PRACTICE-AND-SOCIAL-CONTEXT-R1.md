@@ -43,3 +43,9 @@
 - 四库总目卷143《养疴漫笔》提要 https://donglishuzhai.net/chapter/3558.html 搜索摘要称该书有捃摭他书之迹，甚至疑为书贾录出；本次实际打开失败，仅保留待核书目线索，不把提要的概括作为已证该段直接抄自张氏的结论。
 
 此为史料相依性控制：同一叙事在不同书题、作者题署及选编载体中重复出现，不能按出现次数累加独立的南宋实践证据。若要判传播方向，须分别定位更早物理本、卷首、目标叶及相邻数段，不以电子转录的先后代替实际刊抄关系。社会判准叙事仍无生日字段、日干取用或可验证的预测结果。不再扩展外围，候选1组（异书同文控制），原叶0，正式来源0，图谱边0，运行时0。保留旧内容、69 OPEN五P0、2035来源/407片、222/222、819/581、core CLOSED。未获独立宋元日干机制新证；后续优先实际术式。TRANSMISSION_IMPACT=NONE。
+
+## 六、2026-12-20｜异书同文候选的精确查重回执
+父HEAD 2f0a68cff2ce026ce5752bf85d11a7edc1a8ed14 / tree fc83df66f1a50a5a90c2a818a696c99c8fc27fb2；continuity run50621240674/job156199162246 success，精确日志 query_id=15ff-r11-guierji-yangke-parallel-reception-20261220，checkpoint=TW-CHECKPOINT-15FF-R11-YALE-FUJIWARAKYO-LINGBAO-ADMISSION-20261220，request=8b87b9e54f5790b02441f5a88f1503e99b9d3eec，manifest=b52aec96c319292ddc6046c6db03bba07fa3dea9。PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY / 408 files / 2035 records / matching_files=1 / truncated=false。18词仅CADAL01040957命中1文件，其余17词为0。
+实际读取命中分片 docs/research/TIANWEN-15FF-R11-SONG-NATAL-TIME-RECEPTION-SOURCE-SHARD-R1.json，blob 02db034737ff69a166c0826fabb38a9bba6c0dea，记录 EXT-TIANWEN-15FF-R11-FEIGUN-LIANGXI-TANMING 指向 CADAL01040957 / chapter 1lk1mcc952l22（费衮《梁溪漫志》卷九〈谭命〉），并非待核《养疴漫笔》chapter 1lk1mcm63y9ly。共同数字载体编号不等于共同作品、共同篇章或独立历史事件。既有费衮记录保留，不重复登记；异书同文候选仍须按具体篇章与传承依赖核对。此回执仅完成字面查重和唯一命中消歧，不是完整语义查重、原叶校勘或正式准入。
+实际父CI 13/14 success，主50621240705 in_progress；五非台账权威树绑定相符，view 9a37d5f659facb6d6c4513f3dc9e2e15d5521a06、storage 0cdb4256a68aa13c903573b439158dd03bea62c8、parts 2922616cfce693ca1cf66ae1fc29630c0e541d64 未变。读取当前state1.1722.0并检查完整NEXT长度2826（工具UTF16计数），不声称已独立重建全部台账或完成所有恢复验收。保留69 OPEN、五P0、2035来源/407片、222/222、819/581、core CLOSED。
+本轮为1次候选查重验收及命中消歧，不计新的历史术式成果；新增原叶0、正式来源0、图谱边0、风险结案0、运行时0。停止重复本专题及同一查重请求；仅在后续实际需要版本依赖证据且可取得时再开启。保留独立早期紫微安星及宋元日干取用证据优先级。TRANSMISSION_IMPACT=NONE。
