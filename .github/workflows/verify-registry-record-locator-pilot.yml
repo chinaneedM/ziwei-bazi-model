@@ -1,0 +1,90 @@
+name: verify-registry-record-locator-pilot
+on:
+  pull_request:
+    branches:
+      - agent/fusion-chart-core-r1-20260822
+    paths:
+      - scripts/project-registry-record-locator-r1.py
+      - tests/test_project_registry_record_locator_r1.py
+      - .github/workflows/verify-registry-record-locator-pilot.yml
+permissions:
+  contents: read
+jobs:
+  record-navigation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify candidate checkout
+        env:
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: test "$(git rev-parse HEAD)" = "$EXPECTED_HEAD"
+      - name: Run isolated regression tests
+        run: python -m unittest discover -s tests -p test_project_registry_record_locator_r1.py -v
+      - name: Real registered-source scan and paged evidence navigation
+        run: |
+          python - <<'PY'
+          import json
+          import runpy
+          from pathlib import Path
+
+          root = Path.cwd()
+          r2 = runpy.run_path("scripts/project-context-r2.py")
+          pilot = runpy.run_path("scripts/project-registry-record-locator-r1.py")
+          terms = ["ziweihengguan", "1lmyjaqgpwvfe", "1lnvywcdounu0", "CADAL02034245", "1l6wsk3q0gdgu"]
+          receipt = r2["scan_registry"](root, terms, limit=100)
+          assert receipt["status"] == "PASS" and not receipt["truncated"]
+          expected = {
+              "EXT-TIANWEN-15FF-R11-HENGGUAN-MATURE-LU",
+              "EXT-TIANWEN-15FF-R11-HENGGUAN-QUAN-FIVE-STEPS",
+              "EXT-TIANWEN-15FF-R11-HENGGUAN-MATURE-KE",
+              "EXT-TIANWEN-15FF-R11-HENGGUAN-MATURE-JI",
+              "EXT-TIANWEN-15FF-R11-JINGJI-06857-V32-REFERENCE",
+              "EXT-TIANWEN-15FF-R11-JINGJI-2621-V32-REFERENCE",
+              "EXT-TIANWEN-15FF-R11-CADAL02034245-XUE-MINGLI",
+          }
+          rows = []
+          offset = 0
+          lengths = []
+          for _ in range(100):
+              page = pilot["project"](root, r2, terms, receipt, offset=offset, limit=3)
+              assert page["files_scanned"] == receipt["files"]
+              assert page["records_scanned"] == receipt["records"]
+              length = len(json.dumps(page, ensure_ascii=False, separators=(",", ":")))
+              assert length <= pilot["MAX_CHARS"]
+              lengths.append(length)
+              rows.extend(page["hits"])
+              if page["next_offset"] is None:
+                  assert len(rows) == page["matching_records"]
+                  break
+              assert page["next_offset"] > offset
+              offset = page["next_offset"]
+          else:
+              raise AssertionError("pagination did not finish within 100 pages")
+          ids = [row["source_id"] for row in rows]
+          assert len(ids) == len(set(ids))
+          assert expected <= set(ids), "missing known duplicate records"
+          for row in rows:
+              if row["source_id"] in expected:
+                  assert row["evidence"] and (root / row["evidence"]).is_file()
+          print(json.dumps({"status":"PASS","scope":"REAL_REGISTRY_LITERAL_NAVIGATION_ONLY","files":receipt["files"],"records":receipt["records"],"matching_records":len(rows),"known_records_found":len(expected),"pages":len(lengths),"max_page_chars":max(lengths)},ensure_ascii=False))
+          PY
+      - name: Exercise CLI against exact checkout
+        run: |
+          python scripts/project-registry-record-locator-r1.py 1lmyjaqgpwvfe --limit 1 > /tmp/registry-page.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          raw = Path("/tmp/registry-page.json").read_text()
+          obj = json.loads(raw)
+          assert len(raw.rstrip("\n")) <= 3000 and obj["status"] == "PASS"
+          assert obj["scope"] == "LITERAL_RECORD_NAVIGATION_ONLY"
+          assert obj["hits"] and len(obj["hits"]) == 1
+          print(json.dumps({"status":"PASS","scope":"CLI_LITERAL_PAGE","files":obj["files_scanned"],"records":obj["records_scanned"],"chars":len(raw.rstrip("\n"))}))
+          PY
