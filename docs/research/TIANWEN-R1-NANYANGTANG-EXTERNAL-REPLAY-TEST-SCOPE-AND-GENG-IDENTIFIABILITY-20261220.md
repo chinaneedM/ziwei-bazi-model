@@ -29,3 +29,6 @@ A/B科位同2/12（巳、亥），忌位同0/12；A/C科、忌均同0/12；B/C�
  
 ## 4. 退出及后续
 精确tree及已有193/194、JIELAN-FOUR-HUA-PT31-PT32、DEEP-RESEARCH-REFERENCE-IDENTIFIABILITY、DIGITAL-QUANSHU-TIANFU-SIHUA等专题定点复读；现代站早已用过，新增范围只限固定源码测试语义、LFS指纹和条件判别全集／汇总下界。宋禧查重另存旧专题回执，不重计原文。新实质研究两项（外部测试作用域核查与可复演判别控制）；0新独立古本、0正式新增来源、0图谱边、0运行时修改。未得早期独立安星原叶或宋元日干新术式。新query仅核外部工程身份并指向既有来源，不据零命中重复准入站点。收束外部数据入口，不反复试同一LFS路径；后续优先可实际目验的独立早期材料。TRANSMISSION_IMPACT=NONE。
+
+## 精确查重回执（2026-12-20）
+父HEAD 887827ddadd8ab19b96ee58f1b66074d0d7edee9，continuity run50589780072/job156100958176 success；query 15ff-r11-nanyangtang-external-test-scope-geng-identifiability-20261220，request 07590d7055a6c921f1d3864b0d96fce3e9e2a91f / manifest b52aec96c319292ddc6046c6db03bba07fa3dea9 与实际对象一致；408文件2035记录，12词全部0命中、未截断。旧193/194专题已经使用lhttjdr站，正式登记零命中不等于历史专题无重；仅复用并保存固定测试作用域，不计独立古本。父CI {"success":13,"in_progress":1}，正式计数及风险保持。
