@@ -10,3 +10,6 @@
 
 ## 3. 消重与退出
 精确tree筛SONG-XI/YONG-AN/CHENG-YINWEI/YE-ZONGSHAN等及读八字史纲、母稿、覆盖、root、上游报告，核心宋禧、程隐微、庸庵集、SK2876章ID未命中；叶宗山已有YE-ZONGSHAN-HOUCUN-FIVE-ELEMENT-FOLIO候选，唐李虚中、舒峏、李钦夫均旧研究，不重复计。上轮现代论文查重确认旧正式登记，另附纠偏。提交本批固定查询，等待全库回执后再讨论合批准入；不能宣称全历史语义唯一。新增实质工作为元末文集术者叙事候选及其墓志缩引和纪年条件的对照，不宣称取得新的实际宋元日干术式、独立早期紫微安星、原叶或正式来源。保留一次有界调查的退出条件，不再追逐相同电子替身。TRANSMISSION_IMPACT=NONE。
+
+## 精确查重回执（2026-12-20）
+父HEAD f382236de8520be41c53e99fa246d86448a9d067，continuity run50588654214/job156097484116 success；query 15ff-r11-song-xi-cheng-yinwei-lixuzhong-reception-20261220，request 141fe289004bb5376e8547022c9c98c796264d89 / manifest b52aec96c319292ddc6046c6db03bba07fa3dea9 与实际对象一致；408文件2035记录，1命中文件、未截断。实读 TIANWEN-15FF-R11-CHANGSHU-NATAL-NUMBER-AND-JIN-SONGYIN-CANDIDATE-SHARD-R1.json blob b93220cb27b0ac6b4c5a3a308de45eb3b2940571，已有 EXT-TIANWEN-15FF-R11-SONGXI-YONGAN-CHENG-YINWEI，2026-12-13登记宋禧《庸菴集》、程隐微五星及墓志转引，序年与绪形疑字未裁。故复用旧登记，不把该文算新增独立材料；前轮仅保留可能1348戊子序注及辑佚依赖的追加定位，未取得原叶，不裁序年。父CI {"success":13,"in_progress":1}，正式来源、全部69事项、五P0、NEXT、图谱及CLOSED不变。
