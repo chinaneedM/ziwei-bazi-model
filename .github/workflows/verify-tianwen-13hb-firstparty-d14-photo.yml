@@ -4,6 +4,14 @@ on:
     branches:
       - agent/fusion-chart-core-r1-20260822
   workflow_dispatch:
+  pull_request:
+    branches:
+      - agent/fusion-chart-core-r1-20260822
+    paths:
+      - scripts/fetch-tianwen-13hb-photo4-source.py
+      - tests/test_tianwen_13lk_source_transport_retry.py
+      - scripts/verify-tianwen-13hb-photo4-day14-direct-glyph.py
+      - .github/workflows/verify-tianwen-13hb-firstparty-d14-photo.yml
 permissions:
   contents: read
 jobs:
@@ -12,6 +20,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

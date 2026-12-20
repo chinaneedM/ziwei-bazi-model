@@ -3,3 +3,6 @@
 现状每次25秒、三次、1/2秒backoff；终止时累计events未输出。候选逐次25/40/55秒socket timeout（非请求总deadline），stderr即时记录open/read、原因、HTTP状态及是否可重试；不改原URL、同源约束、三次上限、5分钟job上限、TLS/403/哈希与长度失败处理、像素/字形校验，不接受替代图或缓存。日志不代表成功。
 本地按git hash-object核准旧脚本ea644096256bafc58310e82b11ca91f7a837cd15及旧测试0a8dc32c8135c157d9ae1c89037c519260e5865a，实际9/9通过；改后python -m unittest discover -s tests -v 11/11通过，新增三次耗尽事件及read超时后哈希正确数据恢复。改后脚本af151bee3a30ea9ba55bc1704b51b0ba3c4313da、测试142f64ad913edc63c84e8b04401501f0f26125ec。仅mock单测，不代表真实馆方下载、全CI通过。
 可观测性改善已单测，实际网络改善及耗时待验证；失败或任何门禁退化则拒绝合入/回退两代码文件。跨项目仅借鉴失败诊断，具体超时独立验证。治理B试点1项、历史新增0、正式来源0。六权威、69 OPEN五P0、完整NEXT、排盘CLOSED不变。王氏例勘误同候选保存。
+
+## 隔离真实验证入口（2026-12-20）
+精确主线3211530298fcf01ffc90f8aab14406d9c2511093仍12/14成功，13HB失败、主CI运行；精确隔离head ceecc67a11683a6b288f5d33665e687230dbaca1 仅触发pull_request clean-training-system 50643557796，未见13HB运行。现有13HB只在主线push或手动dispatch，当前连接器无dispatch动作。web直接访问同一馆方下载URL失败，不是原图哈希验证。为避免把模拟测试当作真实验收，仅在PR389草稿分支追加受限pull_request触发（指定主线base及相关四条路径），checkout固定PR head SHA；非PR checkout保持github.sha。原push/workflow_dispatch、read-only权限、同源、长度/SHA256/像素/字形步骤、5分钟上限均不变。无secrets、无pull_request_target、无替代图片。候选提交之后需核对实际PR专项运行与head，未触发、超时、失败或仅mock均不得合入；此入口为可回退试点，必要时恢复原workflow blob6149939903b0241aae9e635116e168d5512b0a77。此次不修改主分支、权威史料或排盘。真实传输改善仍待证。
