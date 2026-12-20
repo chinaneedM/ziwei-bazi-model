@@ -12,3 +12,7 @@
 
 ## 3. 数量与门禁
 5条候选，4条电子受读、1条书目级；不增加独立古本计数、不新增传承边、不新增原字权威、不关闭风险、不改运行时。仅待预检与后续独立原子发布验收。正式来源仍2035/407片，69 OPEN五P0、Matrix222/222、graph819/581、core CLOSED。此次是消化前三专题积压，不计五项新实质研究，亦无新独立宋元日干术式或早期紫微安星原叶。下一步按真实预检回执及精确门禁判断是否可正式有限准入。TRANSMISSION_IMPACT=NONE。
+
+## 正式有限准入
+
+13CU CURRENT ACTION 15FF-R11: five bounded Song Lian numeral variants, Yanqin catalogue/dating counterargument and Qing Baifan attribution records only upon admission; 2040 sources/408 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No ancient glyph authority, independent lineage or new historical algorithm. Preserve all NEXT.
