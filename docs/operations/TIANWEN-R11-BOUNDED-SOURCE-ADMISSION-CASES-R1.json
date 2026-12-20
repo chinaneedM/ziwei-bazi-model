@@ -10382,6 +10382,87 @@
         "RECEIVED_TEXT_VERIFIED",
         "RECEIVED_TEXT_VERIFIED"
       ]
+    },
+    "songlian_yanqin_baifan": {
+      "pins": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "ecb625c6eef8a4e46da351b143f3b4efe60c788c",
+        "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "5515cee79e800f4f902aa112b58dd27f4cab095d",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "b52aec96c319292ddc6046c6db03bba07fa3dea9",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+        "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+      },
+      "shard": "docs/research/TIANWEN-15FF-R11-SONGLIAN-YANQIN-BAIFAN-CANDIDATE-SHARD-R1.json",
+      "shard_sha": "5a9473f904b9ae0e2c6d4ef4638d2b3bab206f27",
+      "doc": "docs/research/TIANWEN-15FF-R11-SONGLIAN-YANQIN-BAIFAN-BOUNDED-ADMISSION-R1.md",
+      "doc_sha": "cfbbb27e86ff90ce9dc2dfeda1823d545a630486",
+      "query_sha": "3da1166b64c853862f14a052700efe20741503cb",
+      "receipt": {
+        "query_id": "15ff-r11-three-candidate-recheck-20261220",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-YALE-FUJIWARAKYO-LINGBAO-ADMISSION-20261220",
+        "request_blob_sha": "3da1166b64c853862f14a052700efe20741503cb",
+        "registry_manifest_blob_sha": "b52aec96c319292ddc6046c6db03bba07fa3dea9",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 408,
+        "records": 2035,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "79710": 0,
+          "47693176": 0,
+          "51288523": 0,
+          "HY0670": 0,
+          "CADAL01028521": 0,
+          "十三時": 0,
+          "十三子": 0,
+          "BD0707728X": 0,
+          "ro14_00965": 0,
+          "0203380001": 0,
+          "史晓雷": 0,
+          "史曉雷": 0,
+          "演禽斗數三世相": 1,
+          "演禽斗数三世相": 1,
+          "CADAL02031940": 0,
+          "稗販": 0,
+          "稗贩": 0,
+          "華陰令": 0,
+          "华阴令": 0,
+          "沙郎洞": 0,
+          "錦字箋": 0,
+          "锦字笺": 0,
+          "事物原會": 0,
+          "牛毛錄": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15BH-KOREA-DANGSAJU-BOOKS-ACADEMIC-COMPARATORS-SOURCE-SHARD-R1.json",
+            "blob_sha": "b134ac86b1bfc16dd813b3cdd2910d581b58c21b",
+            "terms": [
+              "演禽斗數三世相",
+              "演禽斗数三世相"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "old_version": "1.1722.0",
+      "old_manifest_version": "1.387.0",
+      "old_sources": 2035,
+      "old_shards": 407,
+      "open_issues": 69,
+      "version": "1.1723.0",
+      "manifest_version": "1.388.0",
+      "checkpoint": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "date": "2026-12-20",
+      "focus": "13CU CURRENT ACTION 15FF-R11: five bounded Song Lian numeral variants, Yanqin catalogue/dating counterargument and Qing Baifan attribution records only upon admission; 2040 sources/408 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No ancient glyph authority, independent lineage or new historical algorithm. Preserve all NEXT.",
+      "manifest_key": "additional_research_evidence_15ff_r11_songlian_yanqin_baifan",
+      "grades": [
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED",
+        "BIBLIOGRAPHIC_METADATA_ONLY",
+        "RECEIVED_TEXT_VERIFIED",
+        "RECEIVED_TEXT_VERIFIED"
+      ]
     }
   }
 }
