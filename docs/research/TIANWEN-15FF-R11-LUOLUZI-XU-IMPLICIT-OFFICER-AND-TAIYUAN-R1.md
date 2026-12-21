@@ -192,3 +192,25 @@ NEXT：五组限定研究保存；仍未获得独立可定年早期物理原叶�
 ### 风险正式登记回执
 
 13CU CURRENT ACTION 15FF-R11: register two P1 arched-case textual/structural risks, TW-OPEN-0064 Ren-Xu day Ren-Zi hour and TW-OPEN-0065 Ren-Zi/Ren-Chen arched-noble readings; 1848 sources/370 shards, 65 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No new source, lineage, historical glyph ruling, algorithm, or prediction; continue independent early Ziwei and Song-Yuan operational evidence.
+
+
+## 2026-12-21｜徐题署卷上青赤父子：五合生成与六亲取象的不同机制（候选）
+
+父HEAD 53573cf9b9a99f29df9e2a444772b4a36c1ee4d8 / tree 83e5a0c18ccf4b569411f6f15f5b1b13a309db1b。实际查树8785项，筛PARENT/FATHER/MOTHER/QINGCHI/HEHUA及LUOLUZI/XU，检读本报告及八字史纲、既有六亲与禄马相关报告；未见本段同一复算，尚未查全408来源分片或全语义专题，不宣称首次发现。复用EXT-TIANWEN-13ZO-LUOLUZI-XU-RECEIVED，不新增独立宋代原证。实际读[CADAL08000350卷上](https://www.shidianguji.com/zh/book/CADAL08000350/chapter/1l1z8uzode2a3) L50–53、[CADAL01036329卷上](https://www.shidianguji.com/book/CADAL01036329/chapter/1lb9wyvzjw84r) L46–49、[四库系电子受读](https://zh.wikisource.org/zh-hans/珞琭子三命消息赋注) L162–165，三路同见丁壬合生甲己及丁壬对子母父的分派，非三个独立原刻；已己、句读等未裁原叶。
+
+本段用丁壬→甲己→丙辛→戊癸→乙庚→丁壬的五组合循环，将每对中的阳干依五行相生配下一对阳干，阴干依相生配下一对阴干。甲明确以壬为母、丁为父，己明确以丁为母、壬为父；其余八干父母位按该段同阴阳相生并类推母、相合另一干类推父的**条件模型**推得，非原文明列十干全表。尤其末句阳产阴为父、阴产阳为母与前文具体己例的术语关系须再训诂，不能强判句读。原文在此论五行生生、阴阳匹配，并未要求在某一真实出生四柱中搜得该父母星；不作统一六亲定位法。
+
+本轮独立JS实际复算：五组合相继的10个同性相生关系均成立。按现代日干十神作为比较坐标（非古文原标签），条件模型十行：
+| 子干 | 母干 | 父干 | 母十神 | 父十神 |
+|---|---|---|---|---|
+|甲|壬|丁|偏印|伤官|
+|乙|癸|戊|偏印|正财|
+|丙|甲|己|偏印|伤官|
+|丁|乙|庚|偏印|正财|
+|戊|丙|辛|偏印|伤官|
+|己|丁|壬|偏印|正财|
+|庚|戊|癸|偏印|伤官|
+|辛|己|甲|偏印|正财|
+|壬|庚|乙|偏印|伤官|
+|癸|辛|丙|偏印|正财|
+合计母10偏印，父5伤官、5正财。明确的甲、己两例已经足以区分此生成语境与后世常用正印母、偏财父之规则；但不证明作者全书排斥其他六亲法，也不证明该循环首次出现年代或现实效验。下一步若有独立宋元证据则另行分级。此次新量仅一组训诂及条件复算，未核新原叶，未全库查重，不送正式准入，不改产品十神、五合、六亲、NEXT、权威状态、图谱或P0。TRANSMISSION_IMPACT=NONE。
