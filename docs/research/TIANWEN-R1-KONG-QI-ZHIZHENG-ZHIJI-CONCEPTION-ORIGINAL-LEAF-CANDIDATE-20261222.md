@@ -1,0 +1,11 @@
+# 天问 R1｜孔齐《至正直记》卷四推人五行：粤雅堂本目标页、胎息参照与断代候选
+2026-12-22。主HEAD 7054090c18e583e709c09847010e60db85910a71 / tree d4927cb5c32d1eb7c3f8118932cfa0ac09850738；连续性50878341850通过，完整主50878341866及上一候选50880734421仍运行。本轮并入同一候选批次，未改前稿。
+## 1. 实物身份与目验
+[广州大典数字替身GZDD050351008](https://commons.wikimedia.org/wiki/File:GZDD050351008_靜齊至正直記四卷.pdf)，83页，广东省立中山图书馆藏清道光光绪间南海伍氏粤雅堂刻本影印，第三辑十三册总51册自300页起。实际打开[原PDF](https://upload.wikimedia.org/wikipedia/commons/a/ac/GZDD050351008_%E9%9D%9C%E9%BD%8A%E8%87%B3%E6%AD%A3%E7%9B%B4%E8%A8%98%E5%9B%9B%E5%8D%B7.pdf#page=78)并目验零基76、77、78。目标为零基77、广州大典印页377上半幅（原版卷四）；邻接标题石莲、金陵李恒、推人五行、无土不成人，下半字谶。实际见“受胎日時”“十月數”，甲子推己丑、乙丑推庚子，前例双行小注甲与己合/子与丑合，后例乙与庚合/子与丑合；末“唐宮中如此未詳”。此为清刻本数字替身的直接图像受读，不称元刻或唐代证据；未下载字节及生成图像hash，未作正式来源准入。
+[识典卷四](https://www.shidianguji.com/zh/book/NGJ89241199902549873137/chapter/1lp0bthqgi7ub) L334–336仅“受胎時”“十數”，己提取为已，漏双行小注。[CTP卷四](https://ctext.org/wiki.pl?chapter=867624&if=en&remap=gb) 搜索可见第130段较全，直接打开和find失败，不能算第二个已核原页。现代研究转引可见 [公开PDF片段](https://book.chineseculture.co.uk/download/3/pdf/3.pdf#page=44)，未核作者、全书及页图，不冒称首次发现古文。识典底本尚未对照，不能判断电子省字实际来自不同古本。
+[台北国图08359馆目](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=39c645696e4c488f947045c57cc835e8fDc0NDU50.UJkfy_llukghzl8cvf0sq9cUUyAHkh6grfvf9wwvzRs_&page=162&sourceWhereString=&whereString=IChEYXRlX0NyZWF0ZWQgbGlrZSAnJTE2NDQlJyBvciBEb2N1bWVudF9ZZWFyIGxpa2UgJyUxNjQ0JScgKSA1.X_iY_Haa1xYqmmPlIWufewi4l6dC7QlyaBAHwtdeIc0_) L35–59：清荻溪章氏钞本四卷四册，著录嘉靖三十八年归有光引、至正庚子撰者识语（1360年题记）；章、费题跋明确该钞本讹误多、另有粤雅堂刊本待校。此条馆目不等于已经目验该钞本目标叶或1360元代原稿；尚不能断定段落确切写作年。唐宫传说作者自言未详，不升级为唐代胎息首证。
+## 2. 术式参照及实际计算
+旧[五行精纪胎元胎息报告](TIANWEN-15FF-R11-WUXING-TAIYUAN-TAIXI-AND-CONCEPTION-COORDINATE-R1.md) 已完成五合六合映射60/60及4例、具体日时参照区别，不重计旧公式发现；旧人鉴胎月专题亦已覆盖月坐标。
+令干序s、支序b零基，H(s,b)=((s+5)%10,(13-b)%12)。本轮JS重放甲子→己丑、乙丑→庚子2/2，60合法输出且H(H(x))=x全60/60，与已知公式相容。若仅在同一干支日标签循环中向前回溯，(i−H(i)) mod60分布5/15/25/35/45/55各10个输入。这里只说明同余约束，不等于实际天数；原文以生时为输入又以受胎日时为准，并述十月数，不能未经校释把时柱直接当日柱；仅凭一个六十甲子输出不能唯一锁定绝对日期，仍须明确日/时字段、起止月、闰月与计数法。与旧《五行精纪》胎息、受气分层建立独立作者文献的候选对照，不认两者直接抄传、不推算真实受孕日期或效验。
+## 3. 新颖性、边界及验收
+实际查主树KONGQI/KONG-QI/ZHIZHENG/CONCEPTION/TAIXI/FETAL及八字史纲孔齐、至正直记、受胎日時，读两旧胎元专题，未见此独立文献目标叶；未全408分片及语义查重，不称全库首次。实质新增为独立元人题署笔记的清刻目标页定位、两个关键漏字及双行小注、两例与既有公式对照、独立钞本馆目校勘线索。无新正式史料、谱系边或核心修改，六权威、NEXT、P0及CLOSED不变。TRANSMISSION_IMPACT=NONE。
