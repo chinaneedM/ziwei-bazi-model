@@ -14,3 +14,9 @@
 
 ## 四、去重与保存
 实际精确tree及根registry定点筛BINTUI/ZHAOYUSHI/HUITIAN/BAOYOU/1256/39014与上述中英文、编号，未发现专名命中；旧晚子、时基、洪迈及历法专题复用，不代表全408片或全历史语义零命中。前一精确全库查询15ff-r11-jingji-v32-wang-nayin-ghost-20261220，job156505966753返回PASS、409文件2040条、2命中文件未截断；已实际读DAOZANG-JINGJI-DAY-STEM分片61de7819f8ed87c61037fbab32b0a085313dab50中已登06857/2621卷32参照，及JINGJI-HORSE分片524f821a8c366332d769cdfb49f0265920e15b7c三卷16马记录，旧卷32主本对象非新来源。故保留旧query可回溯历史提交日志并按R2发起同manifest同checkpoint的新24词查询 15ff-r11-bintuilu-huitian-sejong-time-20261221，待精确新HEAD CI实际回执及语义消歧，不预报零命中。候选成果范围3组：宾退录的宋人日界分歧与年号版本控制、钱氏印409实际图像、1256历书提取层双重一致性。另见同批[1437日星定时仪与刻制](TIANWEN-R1-SEJONG-1437-SUN-STAR-TIME-KE-UNIT-CONTROL-20261221.md)。所有材料仅候选，不关闭TW-OPEN-0006/0007，不改变历史时间适配器、日界候选或确定性排盘。TRANSMISSION_IMPACT=NONE。
+
+
+## 五、2026-12-21 前向补记：精确查询回执与日期候选控制
+基线 HEAD `3250cae29a8339f3311dcfbac44096247075c7bb`、tree `3398f268aa5dcd0a0c905a0563b575c178dc92e1`，push Actions 14/14 success；continuity run 50720671543/job 156511916976 实际 SHARDED bootstrap PASS，logical ledger a53d6d3c3a82767255a93e513534fd7e9e3732bf / 5792865 bytes。查询 `15ff-r11-bintuilu-huitian-sejong-time-20261221` PASS，request blob 664ebe928d950710c5f27fe2ca1911fa4015ba31，registry manifest cd019f1247841ab7867f98e9eba302dd13787bfe，409文件/2040记录、24词、1命中文件、未截断。实际解析根registry唯一39014命中 `EXT-TIME-YONGLE-DADIAN-18764-QIANDINGSHU-SIZIJING` 的PDF SHA256 `69a2f0e63685d674fd5e0ddcd7a5ccd687a725f19cc601f8e77d6d446beb9f87` 中的数字子串，与钱大昕印409载体无关。其余23词零命中。仅字面查重及该命中消歧完成，非全历史语义查重或正式准入；本轮未完成R2全绑定及完整历史专题审阅，不修改权威。
+
+复用第三节24条提取行及月长表，在JS中独立枚举：若保留原提取干支且只允许日期±1日，处暑七月23→22（辛亥，前后间距15/15日），大雪十一月10→11（戊戌，16/15日），小寒十二月12→11（戊辰，15/15日），分别是唯一的±1日日期候选。反向保留日期则分别得壬子、丁酉、己巳。两类修复都不能直接判定是日期还是干支提取错误。惊蛰二月二日至立夏四月三日相隔60日；限定四段各14–16日仍有19组长度组合，故不得以节气约15日推断唯一原录。仅在强制四段均15日的额外假设下，春分二月十七己卯、清明三月三日甲午、谷雨三月十八己酉；此工作假设可说明重复与错行的可能性，不是校字结果，14–16日约束亦非古历硬法。原叶复核优先序：春分至谷雨三条、处暑/大雪/小寒日期和干支栏、立夏条及四月日历栏。候选机械控制一组；不增加正式来源、传承边或裁定P0，不以此改历法、日界或排盘。TRANSMISSION_IMPACT=NONE。
