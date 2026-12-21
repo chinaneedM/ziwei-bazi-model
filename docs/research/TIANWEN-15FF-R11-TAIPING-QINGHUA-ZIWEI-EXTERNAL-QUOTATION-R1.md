@@ -44,3 +44,14 @@ NEXT：先将旧24词回执覆盖的1936印页及馆目候选依现有受限准�
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: three scoped Taiping Qinghua records (1936 printed quotation, NCL 15309-0073 Ming holding metadata and CADAL02060106 preface received text); 1656 sources/322 shards, 60 OPEN five P0, Matrix222/222, graph819/581, core CLOSED; no Ming target glyph, independent ancient witness increment, exact quotation date, named Ziwei system, direct lineage or predictive validity.
+
+
+## 2026-12-21｜已有候选的受读定位与跋文作者复核（非新专题）
+
+父HEAD 24f9b5b7ca4a42ac6a8eb4ff4b70ed7e97df8679 / tree a87051e8ff5af1e065b6853f35d2c8c3bbfd027b；实际完整tree 8784项，筛 TAIGONG/TAI-GONG/SISHU/CHENGDAZHONG/NANCUN/ZAOLIN/XINGSU/LONGEVITY 等及双史纲，紫微史纲明确命中本报告；完整核读已有相同太公望160与四书逸笺、湖楼、涉闻梓旧待查段，因此不另建专题、不重计旧来源。宋元日干及独立早期安星的公开检索本轮未获超出既有材料的新证，不能以外围引文冒充。
+
+- [四书逸笺四库系卷6](https://zh.wikisource.org/zh-hant/四書逸箋_(四庫全書本)/卷6) 实际find“一百六十”L300见“太公望壽一百六十〈紫㣲斗數〉”；直搜“紫微”因异体㣲未命中，是检索漏检实例。与[SSID12905986 PDF](https://upload.wikimedia.org/wikipedia/commons/9/99/SSID-12905986_%E5%9B%9B%E6%9B%B8%E9%80%B8%E7%AE%8B.pdf) L1998机器提取“嘗”“紫微數”不同；零基81截图失败，不裁其原字或简称异文。[四库总目卷36](https://zh.wikisource.org/zh-hant/欽定四庫全書總目_(浙本)/卷036) 著录湖南巡抚采进本、清程大中乾隆丁丑进士。[早稻田イ04 01475 0005](https://www.wul.waseda.ac.jp/kotenseki/html/i04/i04_01475_0005/index.html) 与[东京大学CiNii BD02035486](https://ci.nii.ac.jp/ncid/BD02035486) 均著录1846海山仙馆系刊本；后者封面丙午鐫、倉石文庫50029:1，早稻田图像入口访问失败。两个馆目不等于两独立作品，更未核相应目标叶。
+- [南村随笔卷一](https://www.shidianguji.com/zh/book/CADAL02056932/chapter/1lmlbxwq1p8he) 和[湖楼笔谈卷七](https://www.shidianguji.com/zh/book/CADAL02096610/chapter/1lb3vrol34ftf) 本轮直接取得既有候选文段，前者两寿数并列，后者明确不足据；不重复计数。
+- [涉闻梓旧卷73](https://www.shidianguji.com/zh/book/NGJ892412000005271134920/chapter/1lqy7crmmisr7) 受读与[行素草堂金石丛书所收金石录补续跋卷五](https://www.shidianguji.com/zh/book/NGJ892312001033841311914/chapter/1lojipwaqghta) L79基本同文； latter L6–10 明署崑山葉奕苞九來著、吳縣朱記榮校訂；L78题晋太公碑、L79称160岁说尤诞妄。这是叶氏对碑的考证跋文，不是晋代碑文，也非宋赵明诚原金石录。另[CADAL02090760后跋卷五](https://www.shidianguji.com/zh/book/CADAL02090760/chapter/1laz46lbqlh5u) 书名定位可用，仍须版本/原页核对，不另计独立作者或引文。既有涉闻梓旧候选获得作者与篇名定位，不等于新古代见证。
+
+实际增量仅两项相关补证（一组）：异体字检索漏检控制、叶氏跋文层归属控制；其他受读与馆目为辅助。未完成全408分片、同义专题及权威绑定核验，未得原页，不报首次发现、不送正式准入、不新增来源、图谱或改NEXT/CLOSED。保持原报告与未决，不继续太公外围检索；本轮低于高复杂度目标。候选隔离保存，待验收；TRANSMISSION_IMPACT=NONE。
