@@ -34,3 +34,8 @@
 `transmission_impact`：本批新增的是**1555传文中分书的作者归属及格局术语证据**；`nodes_added_or_strengthened=[]`；`edges_supported=[]`；`edges_revised=[]`；`edges_rejected_or_unproved` 包括陈抟→紫微直接起源、徐大升→现行子平规则直传、1430/1485/1555同题同版；`unresolved_lineage_questions` 包括原始后集印叶、早期书端、时干/安星机械规则。无原页字形和已证直传，图谱暂不新增边。
 
 机器来源分片：[15BO三个独立官方收文条目](./TIANWEN-15BO-JOSEON-1555-CODE-ANNOTATIONS-SOURCE-SHARD-R1.json)。
+
+
+## 2026-12-21｜候选补注：1555原文与现代国译注释分层
+
+同一父基线及查重范围见13ZU新增候选补注。[汉文收文](https://db.history.go.kr/joseon/item/level.do?levelId=jlawb_030_0020_0030_0160_0530) L274仅述宋人、东斋徐大升传授与格局；[国译页面](https://db.history.go.kr/joseon/item/level.do?allViewYn=Y&levelId=jlawb_030r_0020_0030_0160_0530) L286–290另列现代註001、002。前者将格局解释为定格与合局，后者把徐子平的号解释为珞琭子并称其注三命消息赋。该号与释义位于现代译注，不在所见1555汉文条目中，不能借注释年代前移到宋代或1555，亦不能由此把赋作者与徐题署注者认定为同一人。所见网页汉文与国译不计两件原本；该说的编辑来源、古本旁注及其他传本关系仍待证。作为反向年代控制候选，保留本篇既有格局术语证据，不新增师承边、不改变四柱术式或正式来源。未完成全历史语义及全分片查重，尚非新增正式史料；主分支不改，候选分支隔离保存，待核验后方可整合。
