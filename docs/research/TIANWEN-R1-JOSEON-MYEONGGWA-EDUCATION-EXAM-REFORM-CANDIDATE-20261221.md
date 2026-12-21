@@ -20,3 +20,15 @@
 - 1874 高宗实录 wza_11102028_001：[15BQ](TIANWEN-15BQ-JOSEON-1865-1874-MYEONGGWA-EXAM-REVISION-AND-RESTORATION-BOUNDARY-R1.md) 已详细区分复旧请求与未见明示准令，并有1865、1867对照及实际1867现代印页；原候选对1874的解释不构成新反例。
 - 2026 KCI ART003325382、2012 ART001708343、选择纪要 ART001923152：[既有考试分层研究](TIANWEN-15FF-R11-JOSEON-EXAM-LAYERS-AND-2026-SCHOLARSHIP-R1.md) 已覆盖，且后者正确记李洙銅2014而非候选2013。候选年份误记撤回；以原文献记录为准。1555注解另有13ZU及既有朝鲜课程专题。
 因此本候选前三组“新增”计数全部撤回，正式来源增量0、学术新成果0。仅本次重复审计为质量纠偏一组，不冒充史料发现。状态 REJECTED_AS_NEW_RESEARCH / DO_NOT_MERGE_AS_NEW_SOURCE；保留候选历史与纠错，不覆盖旧记录或主权威。根因：只按窄文件名和数字、ID筛根registry或阅读稿，未先读取已知朝鲜制度语义相邻专题、扩展分片及历史专题正文；路径以15A/13ZU等编号命名导致文件名检索漏检。后续同类候选在保存前先按主题聚类路径（JOSEON/EXAM/INSTITUTION/CURRICULUM等）→检索关联专题正文中ID及段落→对应完整登记分片→全库查询和语义查重；未完成不得报新增，已覆盖对象直接复用，除非出现独立原叶或实质不同的证据范围。禁止用新的报告替代既有学术成果。不修改全权威、P0、NEXT、CLOSED或传承关系。TRANSMISSION_IMPACT=NONE。
+
+## 七、2026-12-21｜专项B 旧案回归：登记层与专题正文层双检索
+固定主HEAD 8af3eae5380e4fb3dbb5679574b636eac97501f5 / tree 139cc8fc91ace0838508dcdd6df26747843373dc；manifest blob cd019f1247841ab7867f98e9eba302dd13787bfe。以四条实录ID和ART003325382为已知阳性对照，不预先假设新文献。
+实际按主题聚类取manifest的五个相关分片，逐一读取、核对真实blob SHA及sources长度：13ZU 9条，15A 3条，15BQ 3条，R11-JOSEON-CURRICULUM 4条，R11-DIANLU-TONGKAO-KOREAN-SCHOLARSHIP 7条；合计26条，5/5对象身份吻合。精确文本查找前四个ID得到四个原有source_id：
+| 实录 | 已登记ID | manifest中的blob SHA |
+|---|---|---|
+| kda_12703005_001 | EXT-TIANWEN-13ZU-SILLOK-SEJONG-1445-TRAINING | 2e2f1d364b2d3239f9fb2ebf98385ed14f0faea4 |
+| kia_10511027_002 | EXT-TIANWEN-15A-SEONGJONG-1474 | e7494f28484725172f63c1a62d810df604d19410 |
+| kva_12111012_003 | EXT-TIANWEN-13ZU-SILLOK-JEONGJO-1797-EXAMS | 2e2f1d364b2d3239f9fb2ebf98385ed14f0faea4 |
+| wza_11102028_001 | EXT-TIANWEN-15BQ-GOJONG-SILLOK-1874-FEB28-EXAM-RESTORE-DEBATE | c216740a67710ffec4c57ec33662d132035b6550 |
+第五个ART003325382在这五片中无字面命中，但旧专题 TIANWEN-15FF-R11-JOSEON-EXAM-LAYERS-AND-2026-SCHOLARSHIP-R1.md 第4节实际包含该ID及同一摘要的用途边界。因此此次五个已知重复对象5/5识别（登记层4/5，专题正文层补足1/5）；不能从局部分片无命中断定论文未正式登记，更不能把未登记候选自动算作新研究。原先只查根/窄路径实际未识别上述重复。应在发新查询前保留“已登记、已研究未登记、同物件新范围、未决”四个区分，正文与正式来源层都须查。此为有界回归，不是全408分片或全历史覆盖率验证，不能据5/5推断今后零重复。
+准入拒绝保持；无新史料、风险变化、图谱边或软件规则。专项B实测纠偏一组，与上一轮撤回计数不同（本轮验证修复路径，不重新计撤回）。不新建权威数据库。下一次新对象在开新专题之前应用此步骤，并保留相关路径及可核查ID，验证跨项目适用性；未有真实新样本前不宣称长期治理验收。TRANSMISSION_IMPACT=NONE。
