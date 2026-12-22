@@ -27,3 +27,57 @@
 3. 1430/1441题名和1550罗序问题均保留未决；无登录、无付费、无越权取图。找不到原页便转至其他时代空缺，避免多轮原地循环。
 
 本批不新增独立源登记：联合**1051**（根647+扩展404／165分片），Matrix**222/222**、图谱**451节点/364关系**、遗漏**14项含5P0**、G893**0/6**和确定性排盘**CLOSED**不变。TRANSMISSION_IMPACT=NONE。
+
+## 2026-12-22｜《捷览》引用矩阵的证据层复核（治理候选，非权威修改）
+基线 5e4354c6bbe1082bb5c5b3a4544d52a6e3de8f43 / tree be00f1f399b5a1486de94aba157a1a8fcd6aa963。前主d5a1ed01完整50990143916及连续性50990143904均成功，野获编50987988665、尧元年50988908839、过度天盘50990342676三候选成功，核原blob与CAS后归档。新主完整CI未领取，生岁掌及五行精纪补证仍各自待验。不改变既有在途tip。本轮读完整NEXT；未完成全六权威、全部历史全文语义查重，不作正式准入。
+### 实际查证和差异
+复读本篇15AK、2009目录照片候选、Batch04及根registry EXT-ZIWEI-JIELAN-1581。后者明确chapter-level verbatim transcriptions、独立书目佐证版次，目标字形以影印页为优先；Batch12AR明确PT49公开入口返回占位图，不是实见。2009实际照片仅目录；2016影印/现代点校分册、后者合校和补入层已在旧篇区分，本轮不重复计。新检索 https://ziweix.com/library/quanji 、https://ziweix.com/library/xu-daozang-ziwei 、https://tool.shixingji.club/library/ziweidoushujielan 与 https://zh.wikisource.org/zh-hant/紫微斗數全書/卷二 均为已知类型现代入口，不是新1581原叶。早期独立安星原叶与独立宋元日干本轮未取得；云麓漫钞、造命宗镜、天伤天使均定点排除既有专题的重复计算。
+新增的是实际遍历固定Matrix blob bb703a0fb3b1db7f92b90782eba7ae741f3cd108 的222条记录，以整条JSON字面含EXT-ZIWEI-JIELAN-1581筛得44行，其中primary_source字段含捷览/捷覽/Jielan/JIELAN的42行（字面筛选非唯一主证据判定）。44行状态为HISTORICALLY_SUPPORTED 36、DISPUTED_MULTIPLE_CANDIDATES 3、SOURCE_INSUFFICIENT 4、MODERN_COMPATIBILITY_ONLY 1；confidence精确等于HIGH者32，其余12为复合或其他值。42行中精确HIGH 31。仅HPA-ZMINOR-008命中预设原页提示词 physical target page/original leaf/原葉/原页/原刻/facsimile.page；不能以其他43行无此字面词推定其无原叶、缺证或存在错误。矩阵标签是既有审计状态，非本轮重新裁定。引用关系不是44个独立古本或44项新术式。
+|rule_id|既有audit_status|confidence字面分类|primary_source含捷览名|
+|---|---|---|---|
+|HPA-ZIWEI-006|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZIWEI-007|DISPUTED_MULTIPLE_CANDIDATES|其他／复合标签|是|
+|HPA-ZIWEI-008|SOURCE_INSUFFICIENT|其他／复合标签|是|
+|HPA-ZIWEI-009|MODERN_COMPATIBILITY_ONLY|HIGH（精确标签）|否|
+|HPA-ZIWEI-010|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZIWEI-011|SOURCE_INSUFFICIENT|其他／复合标签|否|
+|HPA-ZIWEI-012|DISPUTED_MULTIPLE_CANDIDATES|HIGH（精确标签）|是|
+|HPA-ZT-001|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZT-002|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZT-003|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZT-004|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZT-005|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZT-006|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZT-008|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZT-013|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZT-014|DISPUTED_MULTIPLE_CANDIDATES|其他／复合标签|是|
+|HPA-ZIWEI-014|HISTORICALLY_SUPPORTED|其他／复合标签|是|
+|HPA-ZIWEI-015|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZIWEI-016|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZIWEI-017|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZIWEI-018|HISTORICALLY_SUPPORTED|其他／复合标签|是|
+|HPA-ZIWEI-019|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZIWEI-020|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZIWEI-021|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZIWEI-022|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZIWEI-023|SOURCE_INSUFFICIENT|其他／复合标签|是|
+|HPA-ZIWEI-024|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZMINOR-008|HISTORICALLY_SUPPORTED|其他／复合标签|是|
+|HPA-ZMINOR-009|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZMINOR-010|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZMINOR-011|HISTORICALLY_SUPPORTED|其他／复合标签|是|
+|HPA-ZMINOR-012|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZMINOR-013|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZMINOR-014|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZMINOR-015|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZMINOR-016|HISTORICALLY_SUPPORTED|其他／复合标签|是|
+|HPA-ZMINOR-017|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZMINOR-018|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZMINOR-019|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZMINOR-021|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZTEMP-001|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZTEMP-003|HISTORICALLY_SUPPORTED|HIGH（精确标签）|是|
+|HPA-ZTEMP-004|HISTORICALLY_SUPPORTED|其他／复合标签|是|
+|HPA-ZIWEI-026|SOURCE_INSUFFICIENT|其他／复合标签|是|
+### 证据等级建议
+按具体规则逐条分离：A. 1581物件身份/书目证据；B. 受读文本规则几何与可复算性；C. 目标版片实际字形与页码；D. 同期独立原件及传承关系。不得从A+B自动推出C+D。当前历史研究候选不修改已闭合的排盘程序、产品配置、官方矩阵confidence或状态；亦不把36行历史支持直接撤销。此为后续逐项目标页核查清单，不将44行当本轮44个学术成果。现有原图、转录、竞争方法需在每行具体证据链中进一步复核。新增正式来源0、风险关闭0、图谱边0，core CLOSED；未达研究批次目标。
