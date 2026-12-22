@@ -262,3 +262,12 @@
 共同上游索引补入[敦煌残卷物件与篇章身份](research/TIANWEN-R1-DUNHUANG-LUMING-FRAGMENT-IDENTITY-CANDIDATE-20261222.md)、[七曜历日同文异序、影印定位及日坐标](research/TIANWEN-R1-DUNHUANG-P2693-P3081-WEEKDAY-REFERENCE-CANDIDATE-20261222.md)：S6164/S11400现代拟合列、P2675/P2675bis纸叶关联、P2693/P3081同文异序目前主要依目录或研究说明，未核目标写卷；七曜与干支的420日共同周期仅条件模型，不能直接接到紫微十二宫或子平日主。该索引服务两独立史稿前史，不建立直接谱系边。
 
 治理A/B：12月22日百刻专题曾重复11月29日旧内嵌章节的基础分数演算，前向纠偏已归档[差分及重复范围](research/TIANWEN-R1-HUNDRED-KE-LABEL-ORDER-AND-YEZI-SEMANTIC-CORRECTION-20261222.md)。实际旧查询回执：run50977634846/job157377852628，query 15ff-r11-bintuilu-huitian-sejong-time-20261221，checkpoint TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220，request 664ebe928d950710c5f27fe2ca1911fa4015ba31，manifest cd019f1247841ab7867f98e9eba302dd13787bfe，PASS，409文件/2040记录，唯一匹配root中的39014，未截断。该回执仅旧词组有效，不能代替本次相关语义查重。复用既有R2请求机制，将最近三类紫微候选及八字、计时关联词合并24词；本检查点位于隔离候选分支，continuity工作流仅主分支触发，故请求尚未执行。只有将本批原样归档且领取精确主提交成功日志后才报告新查询结果；若截断分批，不把PASS当语义去重，逐项读命中源及旧内嵌专题。旧请求仍可由基线及上述精确回执恢复，无新数据库、工作流或跨项目写入。完整六权威及P0/NEXT恢复未完成，本轮无正式准入。已形成紫微阅读层、八字阅读层、共同前史三项综合候选；旧研究及例行归档不重复计为新增史料或术式。未达到高复杂度批次目标。
+
+
+## 2026-12-22｜已归档专题的双史稿与共同前史回接（候选增订）
+
+以固定主 1947c4b6a411901b71f4bd3be4feb74a3b92e7c1 / tree 7003373d01ed077562b5c55e20bb0a453049baff 为本轮底稿。主14项Actions成功，精确连续性51026878328/job157540665575实际日志：逻辑台账SHARDED bootstrap PASS，a53d6d3c3a82767255a93e513534fd7e9e3732bf / 5792865 bytes；2040来源、408片PASS；旧24词请求409文件2040记录3匹配未截断的回执仍只适用于原词组，不当作本轮新语义查重。五非ledger绑定已核同树；完整六权威恢复及全部历史语义查重未完成，不作正式准入。仅用已经归档的专题增订阅读层，冻结卷20、吕溱、星命总括、青赤诸在途候选，待同批验收再归档；不把它们写成已验学术结论。
+
+本次[八字阅读稿](TIANWEN-BAZI-HISTORY-READING-DRAFT-R1.md)回接古禄命参照、三元、透印、用神相神与断代限制；[紫微阅读稿](TIANWEN-ZIWEI-HISTORY-READING-DRAFT-R1.md)回接越南图幅索引、实际命主与童限、五行局疑格、捷览引用证据层。共同前史不合并两套术式：1430朝鲜考书《范围数》早于赵迎1532自序，韩国图式与三元象数术可作独立比较，见[范围数书影与断代](research/TIANWEN-R1-FANWEISHU-KOREAN-FOLIO-ZHAOYING-CHRONOLOGY-CANDIDATE-20261222.md)；《文武星案》图像证明星命体系中四柱与七政四余并置，构造实验显示同四柱编码而五曜位置不同，不能推出命运差异或直接传承，见[样页与历日](research/TIANWEN-R1-WENWU-XINGAN-FACSIMILE-SAMPLES-1534-NATAL-COORDINATE-CANDIDATE-20261222.md)及[独立星历反例](research/TIANWEN-R1-WENWU-SAME-FOUR-PILLARS-EPHEMERIS-COUNTEREXAMPLE-20261222.md)。
+
+阶段研究成果组织分三项：八字叙述层综合、紫微叙述层综合、共同前史技术边界回接；不重报旧史料、数值或规则为新发现。近三个考据批次分别为卷20两组异文、吕溱身份及参照、星命总括书目及28宿对照；后一青赤补证仍在途。实际自报各约2项有限成果，均未达参考批次，主要受独立原页和去重约束，且存在专题细化后迟迟未回接母稿的问题。此次纠偏为停止继续拆分相同文本、将已验专题成组编入母稿；不另设权威数据库，不降低数量目标，不以CI通过等同历史终验。真实耗时及上下文触限样本未知。此轮未取得新古籍原叶或新独立术式；69未决五P0、2040正式来源、六权威、NEXT、图谱和核心程序不改，core CLOSED。后续优先独立早期原证及精确验收归档。
