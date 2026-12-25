@@ -1,0 +1,638 @@
+{
+  "schema": "TIANWEN-NANYANG-KUIYUE-LUCUN-JI-SI-FOLIO-COLLATION-R1",
+  "date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "base_head": "0826cbc46a79a82a49daccfcfb3df42793b100de",
+  "base_tree": "5d9f4b961a8658dc5ca50d71810b13bb345c2c07",
+  "branch": "agent/fusion-chart-core-r1-20260822",
+  "base_authority_bindings": {
+    "docs/PROJECT-CURRENT-STATE-R1.json": "a4057db8c3051594a060ead78a5a1834388d7ea1",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "f79bed69bdce08fffbc2728072ace85d60bb3377",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
+    "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
+  },
+  "source_id": "EXT-TIANWEN-13ZZ-NANYANGTANG-OPENING-J3-VISUAL",
+  "report": "docs/research/TIANWEN-R1-NANYANG-KUIYUE-LUCUN-JI-SI-FOLIO-COLLATION-20261226.md",
+  "scope": {
+    "actually_read_full_images": [
+      75,
+      76
+    ],
+    "target_passages": [
+      "scan75 left 安天魁天鉞訣",
+      "scan76 right 安祿存星訣"
+    ],
+    "whole_page_transcription_claimed": false,
+    "navigation_downloads_not_collated": [
+      74,
+      77
+    ],
+    "ancient_folio_numbers_adjudicated": false,
+    "new_independent_witness_count": 0,
+    "new_source_count": 0,
+    "new_rule_count": 0,
+    "risk_issues_closed": 0
+  },
+  "source_chain": {
+    "mirror_navigation": "https://changxianyi.com/guji/ziwei/nanyang-ming-seven-volumes-20261112/juan-03/",
+    "navigation_html_sha256": "1dd58def6e1e1667c7810beecda26bbbe8109c283fe65feba063d121aaec2433",
+    "target_figcaption_source": "https://www.digital.archives.go.jp/file/1078787",
+    "manifest": {
+      "url": "https://www.digital.archives.go.jp/api/iiif/4468520/manifest.json",
+      "sha256": "732991ca47aefc323ea2095a93202fd301421ad8b92994c63caae2a94acf75af",
+      "count": 129,
+      "rows": [
+        {
+          "ordinal": 75,
+          "canvas": "https://www.digital.archives.go.jp/api/iiif/4468520/canvas/C102812185800",
+          "label": "C102812185800",
+          "resource": {
+            "@id": "https://www.digital.archives.go.jp/api/content/item/da12/C102812185800/iiif/M2019050811103249305_0075.jp2/full/max/0/native.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "width": 6300,
+            "height": 4750,
+            "service": {
+              "@id": "https://www.digital.archives.go.jp/api/content/item/da12/C102812185800/iiif/M2019050811103249305_0075.jp2",
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "profile": "http://iiif.io/api/image/2/level1.json"
+            }
+          }
+        },
+        {
+          "ordinal": 76,
+          "canvas": "https://www.digital.archives.go.jp/api/iiif/4468520/canvas/C102812185900",
+          "label": "C102812185900",
+          "resource": {
+            "@id": "https://www.digital.archives.go.jp/api/content/item/da12/C102812185900/iiif/M2019050811103249305_0076.jp2/full/max/0/native.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "width": 6300,
+            "height": 4750,
+            "service": {
+              "@id": "https://www.digital.archives.go.jp/api/content/item/da12/C102812185900/iiif/M2019050811103249305_0076.jp2",
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "profile": "http://iiif.io/api/image/2/level1.json"
+            }
+          }
+        }
+      ]
+    },
+    "mirror_to_native_pixel_equivalence": false,
+    "current_to_old_mirror_byte_equivalence": false,
+    "catalogue_or_website_dating_not_newly_adjudicated": true
+  },
+  "official_native_attempts": [
+    {
+      "ordinal": 75,
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C102812185800/iiif/M2019050811103249305_0075.jp2/full/max/0/native.jpg",
+      "manifest": "official-4468520-manifest.json",
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4468520/canvas/C102812185800",
+      "utc": "2026-12-25T17:10:32.668848+00:00",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "ordinal": 76,
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C102812185900/iiif/M2019050811103249305_0076.jp2/full/max/0/native.jpg",
+      "manifest": "official-4468520-manifest.json",
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4468520/canvas/C102812185900",
+      "utc": "2026-12-25T17:10:32.669632+00:00",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "official_native_access_policy": "Each manifest-emitted target resource requested once without parameter changes or alternate endpoints; 403 ends these paths for this work package.",
+  "old_sndmp_attempt": {
+    "url": "https://sndmp.com/classics/facsimile/quanshu/book-1/0075.jpg",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "images": [
+    {
+      "scan_ordinal": 75,
+      "target_half": "left",
+      "repo_path": "docs/research/evidence/nanyang-kuiyue-lucun-20261226/nanyang-075.jpg",
+      "source_url": "https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-075.jpg",
+      "http_status": 200,
+      "bytes": 318626,
+      "sha256": "c5857ca19b4670859b84fee8ac4589bb3058c6054e4b50f524c714d04fd46bb0",
+      "pixel_dimensions": [
+        1600,
+        1432
+      ],
+      "format": "JPEG",
+      "stored_original_download_bytes": true,
+      "official_canvas_locator": "https://www.digital.archives.go.jp/api/iiif/4468520/canvas/C102812185800",
+      "official_native_pixels_acquired": false,
+      "official_pixel_identity_verified": false
+    },
+    {
+      "scan_ordinal": 76,
+      "target_half": "right",
+      "repo_path": "docs/research/evidence/nanyang-kuiyue-lucun-20261226/nanyang-076.jpg",
+      "source_url": "https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-076.jpg",
+      "http_status": 200,
+      "bytes": 312166,
+      "sha256": "bf8f80cb3175c31f470297aafcb15d53a0c4320ee9edd629ed67ae3cc25818c9",
+      "pixel_dimensions": [
+        1600,
+        1430
+      ],
+      "format": "JPEG",
+      "stored_original_download_bytes": true,
+      "official_canvas_locator": "https://www.digital.archives.go.jp/api/iiif/4468520/canvas/C102812185900",
+      "official_native_pixels_acquired": false,
+      "official_pixel_identity_verified": false
+    }
+  ],
+  "inspection_regions": [
+    {
+      "name": "p75-target",
+      "source": "nanyang-075.jpg",
+      "box": [
+        225,
+        525,
+        295,
+        790
+      ],
+      "scale": 3,
+      "resampling": "NEAREST",
+      "enhancement": "NONE",
+      "source_repo_path": "docs/research/evidence/nanyang-kuiyue-lucun-20261226/nanyang-075.jpg",
+      "evidence_role": "INSPECTION_RECIPE_ONLY_NOT_ANOTHER_WITNESS"
+    },
+    {
+      "name": "p75-branch-control",
+      "source": "nanyang-075.jpg",
+      "box": [
+        425,
+        310,
+        495,
+        480
+      ],
+      "scale": 3,
+      "resampling": "NEAREST",
+      "enhancement": "NONE",
+      "source_repo_path": "docs/research/evidence/nanyang-kuiyue-lucun-20261226/nanyang-075.jpg",
+      "evidence_role": "INSPECTION_RECIPE_ONLY_NOT_ANOTHER_WITNESS"
+    },
+    {
+      "name": "p76-target",
+      "source": "nanyang-076.jpg",
+      "box": [
+        1120,
+        995,
+        1215,
+        1360
+      ],
+      "scale": 3,
+      "resampling": "NEAREST",
+      "enhancement": "NONE",
+      "source_repo_path": "docs/research/evidence/nanyang-kuiyue-lucun-20261226/nanyang-076.jpg",
+      "evidence_role": "INSPECTION_RECIPE_ONLY_NOT_ANOTHER_WITNESS"
+    },
+    {
+      "name": "p76-branch-control",
+      "source": "nanyang-076.jpg",
+      "box": [
+        1120,
+        610,
+        1215,
+        1000
+      ],
+      "scale": 3,
+      "resampling": "NEAREST",
+      "enhancement": "NONE",
+      "source_repo_path": "docs/research/evidence/nanyang-kuiyue-lucun-20261226/nanyang-076.jpg",
+      "evidence_role": "INSPECTION_RECIPE_ONLY_NOT_ANOTHER_WITNESS"
+    },
+    {
+      "name": "p76-stem-control",
+      "source": "nanyang-076.jpg",
+      "box": [
+        100,
+        930,
+        175,
+        1360
+      ],
+      "scale": 3,
+      "resampling": "NEAREST",
+      "enhancement": "NONE",
+      "source_repo_path": "docs/research/evidence/nanyang-kuiyue-lucun-20261226/nanyang-076.jpg",
+      "evidence_role": "INSPECTION_RECIPE_ONLY_NOT_ANOTHER_WITNESS"
+    },
+    {
+      "name": "p76-horse-control",
+      "source": "nanyang-076.jpg",
+      "box": [
+        1410,
+        265,
+        1500,
+        645
+      ],
+      "scale": 3,
+      "resampling": "NEAREST",
+      "enhancement": "NONE",
+      "source_repo_path": "docs/research/evidence/nanyang-kuiyue-lucun-20261226/nanyang-076.jpg",
+      "evidence_role": "INSPECTION_RECIPE_ONLY_NOT_ANOTHER_WITNESS"
+    }
+  ],
+  "observations": [
+    {
+      "id": "NANYANG75-KUIYUE",
+      "scan": 75,
+      "half": "left",
+      "heading": "安天魁天鉞訣",
+      "heading_annotation": "論本生年干",
+      "annotation_status": "DIRECTLY_VISIBLE_ON_CAPTURED_SURROGATE",
+      "diplomatic_working_form": "乙〔己／巳〕鼠猴鄉",
+      "preferred_contextual_reading": "乙己鼠猴鄉",
+      "glyph_alternatives": [
+        "己",
+        "巳"
+      ],
+      "unique_glyph_adjudication": false,
+      "column_sequence": [
+        "first column: 甲戊庚 group, 乙 disputed group, 六辛 group, 壬癸 group",
+        "next column: 丙丁 group and following comments",
+        "last column: 金榜題名客"
+      ],
+      "next_heading": "安天馬星訣",
+      "other_non_target_variant": "此定／此是 not adjudicated"
+    },
+    {
+      "id": "NANYANG76-LUCUN",
+      "scan": 76,
+      "half": "right",
+      "heading": "安祿存星訣",
+      "heading_annotation": "論本生年干",
+      "annotation_status": "DIRECTLY_VISIBLE_ON_CAPTURED_SURROGATE",
+      "diplomatic_working_form": "丁〔己／巳〕祿存停午方",
+      "preferred_contextual_reading": "丁己祿存停午方",
+      "glyph_alternatives": [
+        "己",
+        "巳"
+      ],
+      "unique_glyph_adjudication": false,
+      "column_sequence": [
+        "right column: 甲 group; 乙 with 丙戊 group; 丁 disputed group",
+        "left column: 庚辛 group; 壬癸 group"
+      ],
+      "preceding_passage": "continuation of 安天馬星訣",
+      "next_heading": "安擎羊陀羅二星訣"
+    }
+  ],
+  "same_page_controls": [
+    {
+      "scan": 75,
+      "context": "左輔說明 在巳宮",
+      "syntactic_role": "palace branch",
+      "observation": "Open or nonjoining upper-left form also occurs in a branch position."
+    },
+    {
+      "scan": 76,
+      "context": "天馬 亥卯未人馬在巳",
+      "syntactic_role": "palace branch",
+      "observation": "Similar open form; opening alone is not a sufficient discriminator."
+    },
+    {
+      "scan": 76,
+      "context": "祿存 乙生在卯丙戊巳",
+      "syntactic_role": "丙戊 reference stems; final character palace branch",
+      "observation": "A branch-role control immediately above the disputed 丁 group."
+    },
+    {
+      "scan": 76,
+      "context": "四化 己武…",
+      "syntactic_role": "year-stem item",
+      "observation": "Visually similar to target forms; supports a contextual preference, not unique glyph adjudication."
+    }
+  ],
+  "reading_review": {
+    "method": "Principal assistant full-image reading plus locator reading and a separate delegated rereading. The recorded principal-assistant inspection_regions use nearest-neighbor enlargement without enhancement. A separate reader also used inspection-only Pillow-default interpolation; those auxiliary images are not stored or claimed as primary evidence. These readings are not independent physical witnesses.",
+    "initial_preference": "己 at both targets",
+    "final_result": "CONTEXTUAL_PREFERENCE_JI_WITH_JI_SI_GLYPH_AMBIGUITY_RETAINED",
+    "reason": "The same surrogate contains branch-role 巳 with open or nonjoining strokes. Pixel limitations and unproven electronic-text dependency prevent assignment of a unique character or error stage.",
+    "causes_not_adjudicated": [
+      "original engraving",
+      "printing",
+      "paper condition",
+      "photography",
+      "resizing",
+      "manual transcription",
+      "OCR",
+      "character conversion",
+      "later editing"
+    ]
+  },
+  "received_text_comparison": {
+    "url": "https://www.chenshupaipan.com/books/1/3206.html",
+    "read_date": "2026-12-26",
+    "page_self_identification": "南陽堂刊本（七卷）",
+    "original_section_targets": [
+      "乙巳鼠猴鄉",
+      "丁巳禄存停午方"
+    ],
+    "explanation_section_targets": [
+      "乙己",
+      "丁己"
+    ],
+    "explicit_original_annotations_restored_from_explanation": false,
+    "direct_dependency_on_captured_scan_proven": false,
+    "error_layer_adjudicated": false,
+    "existing_domain_arithmetic_recounted_as_new": false
+  },
+  "deduplication": {
+    "registered_corpus_preflight": {
+      "status": "PASS",
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 4,
+      "per_term_matching_files": {
+        "南阳堂": 3,
+        "南陽堂": 1,
+        "NANYANGTANG": 2,
+        "nanyang-075": 0,
+        "nanyang-076": 0,
+        "0075.jpg": 0,
+        "0076.jpg": 0,
+        "乙巳鼠猴": 0,
+        "乙己鼠猴": 0,
+        "丁巳祿存": 0,
+        "丁己祿存": 0,
+        "安天魁天鉞訣": 0,
+        "安祿存星訣": 0,
+        "C102812185800": 0,
+        "C102812185900": 0,
+        "4468520": 2,
+        "1078787": 1,
+        "CHENSHU": 1,
+        "3206.html": 0,
+        "13ZZ": 1
+      },
+      "hits": [
+        {
+          "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+          "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+          "terms": [
+            "南陽堂",
+            "NANYANGTANG",
+            "4468520",
+            "1078787"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-SOURCE-SHARD-R1.json",
+          "blob_sha": "f41f2db1c44bdfc70d68da0a0f62f300051f8fa7",
+          "terms": [
+            "南阳堂",
+            "NANYANGTANG",
+            "4468520",
+            "13ZZ"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15AI-LUO-PREFACE-ACADEMIC-CONTENTION-SHARD-R1.json",
+          "blob_sha": "ba4f48505fbdbeffdb7fcb39e2aefb7aeca8ff86",
+          "terms": [
+            "南阳堂"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-FIVE-BUREAU-RECEIVED-SOURCE-SHARD-R1.json",
+          "blob_sha": "5722099a6b8edd43221b0cb69f325f38e856adff",
+          "terms": [
+            "南阳堂",
+            "CHENSHU"
+          ]
+        }
+      ],
+      "truncated": false
+    },
+    "semantic_search_scope": "All current docs/research filenames and targeted full-text queries, plus actual related sections and source records. Not a claim to re-read every historical ledger event.",
+    "old75_record": {
+      "image": 75,
+      "sha256": "eb711a4260ce9e9c074082563726a7bd1ad661df575a7b1300a56eb2b66c3a65",
+      "bytes": 457497,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4468520/canvas/C102812185800",
+      "official_image_locator": "https://www.digital.archives.go.jp/api/content/item/da12/C102812185800/iiif/M2019050811103249305_0075.jp2/full/max/0/native.jpg",
+      "mirror_url": "https://sndmp.com/classics/facsimile/quanshu/book-1/0075.jpg",
+      "reading": "Verses on north and south star sequences, followed by 安文昌文曲星訣."
+    },
+    "old75_target_passage_previously_claimed_fully_collated": false,
+    "old76_known_navigation": "docs/research/TIANWEN-15FF-R11-FUBI-CHANGQU-SEMANTIC-AND-REFLECTION-CONTROL-R1.md",
+    "old76_prior_target_pixels_claimed": false,
+    "related_old_works": [
+      "docs/research/TIANWEN-R1-ZIWEI-DIGITAL-STEM-DOMAIN-CONTROL-20261225.md",
+      "docs/research/TIANWEN-R1-KUI-YUE-MINIMAL-DISCRIMINATING-SAMPLE-AND-FIRE-BELL-JOINT-CONTROL-20261220.md",
+      "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-FOLIO-COLLATION-R1.md",
+      "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-FOLIO-EVIDENCE-R1.json",
+      "docs/research/TIANWEN-15FF-R11-FUBI-CHANGQU-SEMANTIC-AND-REFLECTION-CONTROL-R1.md",
+      "docs/research/TIANWEN-R1-NANYANG-ZHENGYAO-COUNT-FOLIO-IMAGE-COLLATION-20261225.md",
+      "docs/research/TIANWEN-15FF-R11-NANYANG-ORTHODOX-STAR-COUNT-AND-PAIR-GEOMETRY-CHECKPOINT-R1.md",
+      "docs/research/TIANWEN-R1-QUANSHU-SIXTY-NAYIN-SHARED-ERROR-AND-COUNTING-CONTROL-20261225.md",
+      "docs/research/TIANWEN-R1-ZENG-ZHENGXING-2020-QUANSHU-RECHARTED-EXAMPLE-BOUNDARY-20261220.md",
+      "docs/research/TIANWEN-15CY-VIETNAM-TN208-TN213-BOUNDED-RULE-CHART-REPLAY-R1.md"
+    ],
+    "not_new": [
+      "9/10 stem-domain test",
+      "four Kui-Yue models",
+      "minimal stem discriminant",
+      "165-cell Fire-Bell comparison",
+      "193/194 chart 12/12 replay",
+      "HPA-ZIWEI-015 庚 variants",
+      "82/83 zhengyao count"
+    ]
+  },
+  "retained_boundaries": {
+    "physical_glyph_authority": false,
+    "whole_source_verification_status": "RECEIVED_TEXT_VERIFIED",
+    "source_count": 2040,
+    "source_shards": 408,
+    "matrix_rows": 222,
+    "matrix_audited": 222,
+    "graph_nodes": 819,
+    "graph_edges": 581,
+    "open_issues": 69,
+    "p0": 5,
+    "core": "CLOSED",
+    "full_next_sha256": "32364fb10d47fa13b95f8052127514f11b34a278b484e0af7aab5a4ea48eca3d"
+  },
+  "transmission_impact": {
+    "status": "NONE",
+    "nodes_added_or_strengthened": [],
+    "edges_supported": [],
+    "edges_revised": [],
+    "edges_rejected_or_unproved": [],
+    "unresolved_lineage_questions": [
+      "Direct dependency between the received webpage and the captured mirror remains unproved."
+    ]
+  },
+  "local_validation": {
+    "status": "PASS",
+    "verifiers": {
+      "state": {
+        "audited_row_count": 222,
+        "branch": "agent/fusion-chart-core-r1-20260822",
+        "chart_algorithm_defect_count": 0,
+        "completed_batch_count": 487,
+        "latest_batch": "BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD",
+        "provenance_defect_count": 45,
+        "row_count": 222,
+        "s00_s19_status": "PROJECT_RESEARCH_CORPUS_NOT_INERRANT_AUTHORITY",
+        "schema": "ZIWEI-BAZI-PROJECT-CONTINUITY-STATE-R1-GATE",
+        "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
+        "status": "PASS"
+      },
+      "registry": {
+        "combined_source_count": 2040,
+        "extension_source_count": 1393,
+        "root_registry_blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "root_source_count": 647,
+        "shard_count": 408,
+        "status": "PASS"
+      },
+      "ledger": {
+        "result": "PASS",
+        "tracked_issues": 69,
+        "open_issues": 69,
+        "coverage": "NON_EXHAUSTIVE",
+        "state_version": "1.1723.0",
+        "parent_check": {
+          "status": "PASS",
+          "old_issues_preserved": 69
+        }
+      },
+      "view": {
+        "status": "PASS",
+        "bytes": 6660,
+        "state_version": "1.1723.0",
+        "counts": {
+          "matrix_rows": 222,
+          "matrix_audited": 222,
+          "root_sources": 647,
+          "extension_sources": 1393,
+          "total_sources": 2040,
+          "shards": 408,
+          "graph_nodes": 819,
+          "graph_edges": 581,
+          "open_issues": 69,
+          "p0": 5
+        }
+      }
+    },
+    "targeted_unit_tests": {
+      "modules": [
+        "test_continuity_entry_r3",
+        "test_research_omission_risk_ledger_r1",
+        "test_project_context_r2"
+      ],
+      "ran": 93,
+      "passed": 92,
+      "skipped": 1,
+      "result": "OK (skipped=1)",
+      "dependency_note": "Reused isolated installation of declared astronomy-engine; no project dependency files changed."
+    },
+    "new_report_relative_links_checked": 13,
+    "relative_links_exist": true,
+    "git_diff_check": "PASS",
+    "unchanged_state_ledger_storage_matrix_graph_root_registry": true,
+    "independent_reviews": {
+      "evidence_and_forward_history": "PASS",
+      "philological_scope": "PASS after locating the older section by title and limiting nearest-neighbor wording to principal-assistant inspection recipes"
+    },
+    "remote_ci_not_preasserted": true
+  },
+  "publication_acceptance": {
+    "status": "EXACT_CONTAINING_COMMIT_ACTIONS_REQUIRED",
+    "remote_success_preasserted": false
+  },
+  "same_page_control_label_scope": "己／巳 labels identify local syntactic roles; they are not independent high-resolution glyph certifications.",
+  "next_work_package": {
+    "title": "方氏三车一览卷三官星印绶原页与年／日参照",
+    "source_id": "EXT-TIANWEN-14W-BL-FANG-SANCHE-CNTS-00109637789-SCAN",
+    "object": "British Library 15212-e.8 / CNTS-00109637789",
+    "prior_report": "docs/research/TIANWEN-15FF-R11-FANG-SANCHE-OFFICER-SEAL-YEAR-STEM-CONTROL-R1.md",
+    "prior_evidence": "docs/research/TIANWEN-14W-XUANSOU-FANG-SANCHE-FOLIO-EVIDENCE-R1.json",
+    "status": "PLANNED_NOT_EXECUTED",
+    "acceptance": "Locate and collate actual volume3 target pages, distinguish year/day reference and attribution boundaries, reuse old calculations unless changed inputs require limited replay, update reader and scoped evidence, verify exact new commit."
+  },
+  "final_registry_query": {
+    "query_id": "tianwen-nanyang-kuiyue-lucun-ji-si-20261226",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "request_blob_sha": "e5b5d84db61b3dba925b5e23ce5cde9a50d18405",
+    "registry_manifest_blob_sha": "4f98dfaa44584467366f67aa5deaf98d32f554ba",
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 4,
+    "per_term_matching_files": {
+      "南阳堂": 3,
+      "南陽堂": 1,
+      "NANYANGTANG": 2,
+      "nanyang-075": 0,
+      "nanyang-076": 0,
+      "0075.jpg": 0,
+      "0076.jpg": 0,
+      "乙巳鼠猴": 0,
+      "乙己鼠猴": 0,
+      "丁巳祿存": 0,
+      "丁己祿存": 0,
+      "安天魁天鉞訣": 0,
+      "安祿存星訣": 0,
+      "C102812185800": 0,
+      "C102812185900": 0,
+      "4468520": 2,
+      "1078787": 1,
+      "CHENSHU": 1,
+      "3206.html": 0,
+      "13ZZ": 1,
+      "丁巳禄存": 0,
+      "丁己禄存": 0,
+      "本生年干": 1
+    },
+    "hits": [
+      {
+        "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+        "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "terms": [
+          "南陽堂",
+          "NANYANGTANG",
+          "4468520",
+          "1078787"
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-SOURCE-SHARD-R1.json",
+        "blob_sha": "7f3bc0f8425792d4869b6cdbcc73e84c140ffdc9",
+        "terms": [
+          "南阳堂",
+          "NANYANGTANG",
+          "4468520",
+          "13ZZ",
+          "本生年干"
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15AI-LUO-PREFACE-ACADEMIC-CONTENTION-SHARD-R1.json",
+        "blob_sha": "ba4f48505fbdbeffdb7fcb39e2aefb7aeca8ff86",
+        "terms": [
+          "南阳堂"
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-FIVE-BUREAU-RECEIVED-SOURCE-SHARD-R1.json",
+        "blob_sha": "5722099a6b8edd43221b0cb69f325f38e856adff",
+        "terms": [
+          "南阳堂",
+          "CHENSHU"
+        ]
+      }
+    ],
+    "truncated": false
+  }
+}
