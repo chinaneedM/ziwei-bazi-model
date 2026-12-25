@@ -1,0 +1,466 @@
+{
+  "schema": "TIANWEN-R1-XUDAOZANG-YINYANG-JIXIONG-ORIGINAL-FOLIO-EVIDENCE-R1",
+  "date": "2026-12-25",
+  "report": "docs/research/TIANWEN-R1-XUDAOZANG-YINYANG-JIXIONG-ORIGINAL-FOLIO-COLLATION-20261225.md",
+  "baseline": {
+    "head_sha": "514158876ee04b665a710902de60473e6b10de06",
+    "tree_sha": "c026aea9c9f9f5414ab520acef4de269abf06ac1"
+  },
+  "source_id": "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS",
+  "source_shard": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+  "old_evidence_preserved": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-FOLIO-EVIDENCE-R1.json",
+  "scope_status": "EXISTING_OBJECT_NEW_LOCAL_FOLIO_IMAGE_ATTESTATION",
+  "source_pdf": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/NLC892-411999007380-139580_%E7%BA%8C%E9%81%93%E8%97%8F_%E7%AC%AC167%E5%86%8A.pdf",
+    "bytes": 22720525,
+    "sha256": "ae39779b9da3403d10b4548c80d819af9d0b12d1d69bba89b0a120b82fc50760",
+    "pages": 112,
+    "actual_https_download": true,
+    "http_status": 200,
+    "matches_existing_14i_registered_pdf": true,
+    "pdf_committed_again": false
+  },
+  "renderer": {
+    "tool": "Poppler pdftoppm",
+    "version": "26.05.0",
+    "command_template": [
+      "pdftoppm",
+      "-f",
+      "N",
+      "-l",
+      "N",
+      "-scale-to",
+      "3000",
+      "-png",
+      "-singlefile",
+      "SOURCE_PDF",
+      "OUTPUT_PREFIX"
+    ],
+    "pages": [
+      36,
+      37,
+      42,
+      43
+    ],
+    "total_png_bytes": 8556901
+  },
+  "native_hash_recipe": {
+    "same_as_old_14i": true,
+    "method": "One-based PDF page; PyMuPDF get_images() sole image; SHA-256 of xref_stream_raw(xref).",
+    "pymupdf_version": "1.26.6",
+    "format": "raw JPEG2000 codestream, JPXDecode, not a JP2 container and not PNG bytes",
+    "rendered_png_hashes_are_separate": true
+  },
+  "images": [
+    {
+      "pdf_page_1_based": 36,
+      "path": "docs/research/evidence/xudaozang-classifications-20261225/NLC02608-167-p036.png",
+      "bytes": 2255170,
+      "sha256": "8962258cca22fd3719a47e1dd78e3e1f4ecdc47bacd9cf61d40c174a092675bf",
+      "pixel_dimensions": [
+        2126,
+        3000
+      ],
+      "scope": "末栏九陽星分禍福輕重题；前段只作分类起界。",
+      "visual_inspection": {
+        "primary_reader": true,
+        "independent_reader": true
+      },
+      "full_pdf_page_render": true,
+      "crop_or_retouch": false,
+      "original_visible_watermark_preserved": true,
+      "native_pdf_image": {
+        "pdf_page_1_based": 36,
+        "image_count": 1,
+        "xref": 180,
+        "native_get_images_tuple": [
+          180,
+          0,
+          2679,
+          3775,
+          8,
+          "DeviceGray",
+          "",
+          "XOBJ7DF1FA8",
+          "JPXDecode"
+        ],
+        "filter_key": [
+          "array",
+          "[/JPXDecode]"
+        ],
+        "raw_stream_format": "raw JPEG2000 codestream (SOC/SIZ markers)",
+        "raw_prefix_hex": "ff4fff510029000000000a7700000ebf",
+        "native_stream_bytes": 202255,
+        "native_stream_sha256": "a92b30de5128eb7ddfb518272dd7a1f191927b1b9385a6d7d1d354a92f92bcc3",
+        "png_hash_is_different_encoding": true
+      }
+    },
+    {
+      "pdf_page_1_based": 37,
+      "path": "docs/research/evidence/xudaozang-classifications-20261225/NLC02608-167-p037.png",
+      "bytes": 1931913,
+      "sha256": "c98ef67a92ed1140450497c6905c89bdc0e87d77ae64bf5bc46dbb8e0da7e678",
+      "pixel_dimensions": [
+        2126,
+        3000
+      ],
+      "scope": "九陽／九陰两份简称表及解释；庫土、刃金的跨栏接读，末至不必拘陰陽也。",
+      "visual_inspection": {
+        "primary_reader": true,
+        "independent_reader": true
+      },
+      "full_pdf_page_render": true,
+      "crop_or_retouch": false,
+      "original_visible_watermark_preserved": true,
+      "native_pdf_image": {
+        "pdf_page_1_based": 37,
+        "image_count": 1,
+        "xref": 185,
+        "native_get_images_tuple": [
+          185,
+          0,
+          2679,
+          3775,
+          8,
+          "DeviceGray",
+          "",
+          "XOBJ7DF1FA8",
+          "JPXDecode"
+        ],
+        "filter_key": [
+          "array",
+          "[/JPXDecode]"
+        ],
+        "raw_stream_format": "raw JPEG2000 codestream (SOC/SIZ markers)",
+        "raw_prefix_hex": "ff4fff510029000000000a7700000ebf",
+        "native_stream_bytes": 202258,
+        "native_stream_sha256": "8e31367448f639ea6fac4bac92e7bf64b1393f6a2c1f5054b85679b5c53fd865",
+        "png_hash_is_different_encoding": true
+      }
+    },
+    {
+      "pdf_page_1_based": 42,
+      "path": "docs/research/evidence/xudaozang-classifications-20261225/NLC02608-167-p042.png",
+      "bytes": 2080058,
+      "sha256": "4d7d0a1320eb67e270a7287a201a0ae1a3b1f4cf54e81bc4e83f11665a96f9ed",
+      "pixel_dimensions": [
+        2126,
+        3000
+      ],
+      "scope": "九吉星入廟例九简称；九凶星入廟例八简称，末栏余白。",
+      "visual_inspection": {
+        "primary_reader": true,
+        "independent_reader": true
+      },
+      "full_pdf_page_render": true,
+      "crop_or_retouch": false,
+      "original_visible_watermark_preserved": true,
+      "native_pdf_image": {
+        "pdf_page_1_based": 42,
+        "image_count": 1,
+        "xref": 210,
+        "native_get_images_tuple": [
+          210,
+          0,
+          2679,
+          3775,
+          8,
+          "DeviceGray",
+          "",
+          "XOBJ7DF1FA8",
+          "JPXDecode"
+        ],
+        "filter_key": [
+          "array",
+          "[/JPXDecode]"
+        ],
+        "raw_stream_format": "raw JPEG2000 codestream (SOC/SIZ markers)",
+        "raw_prefix_hex": "ff4fff510029000000000a7700000ebf",
+        "native_stream_bytes": 202260,
+        "native_stream_sha256": "d308a78866879792d49f6d9d03dc1b250ea8fd6601e2f230b3356f1e4d76fbcb",
+        "png_hash_is_different_encoding": true
+      }
+    },
+    {
+      "pdf_page_1_based": 43,
+      "path": "docs/research/evidence/xudaozang-classifications-20261225/NLC02608-167-p043.png",
+      "bytes": 2289760,
+      "sha256": "3c2aae222584302077d08cd50d63e19308d0b4fd3a8c3d876885bf8eaca416e7",
+      "pixel_dimensions": [
+        2126,
+        3000
+      ],
+      "scope": "九凶解释续段直接起首，未续出第九列表名；至精粹限歌斷另题的范围控制。",
+      "visual_inspection": {
+        "primary_reader": true,
+        "independent_reader": true
+      },
+      "full_pdf_page_render": true,
+      "crop_or_retouch": false,
+      "original_visible_watermark_preserved": true,
+      "native_pdf_image": {
+        "pdf_page_1_based": 43,
+        "image_count": 1,
+        "xref": 215,
+        "native_get_images_tuple": [
+          215,
+          0,
+          2679,
+          3775,
+          8,
+          "DeviceGray",
+          "",
+          "XOBJ7DF1FA8",
+          "JPXDecode"
+        ],
+        "filter_key": [
+          "array",
+          "[/JPXDecode]"
+        ],
+        "raw_stream_format": "raw JPEG2000 codestream (SOC/SIZ markers)",
+        "raw_prefix_hex": "ff4fff510029000000000a7700000ebf",
+        "native_stream_bytes": 202261,
+        "native_stream_sha256": "d3e5e38f03acfbeb617ce46d24c3c8bede0092b3320757067bf274f6016419d1",
+        "png_hash_is_different_encoding": true
+      }
+    }
+  ],
+  "diplomatic_abbreviated_lists": {
+    "p37_yang": [
+      "紫",
+      "文",
+      "福",
+      "祿",
+      "印",
+      "壽",
+      "杖",
+      "庫",
+      "姚"
+    ],
+    "p37_yin": [
+      "貴",
+      "紅",
+      "異",
+      "毛",
+      "虛",
+      "貫",
+      "刑",
+      "刃",
+      "哭"
+    ],
+    "p42_ji": [
+      "紫",
+      "文",
+      "紅",
+      "貴",
+      "福",
+      "祿",
+      "印",
+      "壽",
+      "庫"
+    ],
+    "p42_xiong": [
+      "刑",
+      "異",
+      "刃",
+      "杖",
+      "虛",
+      "哭",
+      "毛",
+      "姚"
+    ]
+  },
+  "raw_glyph_controls": {
+    "p36_heading": "九陽星分禍福輕重",
+    "p37_yin_heading": "九陰星分災福輕重",
+    "p42_ji_heading": "九吉星入廟例",
+    "p42_xiong_heading": "九凶星入廟例",
+    "yang_reading": "原页本次读為陽；与p37在陽宮互校，不以电子腸反改原字。",
+    "yao_reading": "p37阳表及p42凶表末项均读姚，保留女旁，不写桃。",
+    "lu_reading": "p37及p42读祿，不据电子綠改字。",
+    "hong_reading": "两份实际表印紅；红鸾等全称展开须另引旧起例，不能冒充本栏完整字面。",
+    "small_element_annotations": "p37庫在前栏底、土在次栏首；刃在前栏底、金在次栏首，元素小注不计独立星名。"
+  },
+  "boundary_observations": {
+    "p36_to_p37": "p36末栏分类题接p37右起名单；阳表跨栏至姚，随后进入在陽宮说明。",
+    "p37_end": "两表及说明至若在廟堂樂旺者不必拘陰陽也，本包不扩到相邻其他安星术式。",
+    "p42_xiong_end": "刑異刃杖虛哭毛姚八个简称后余白。",
+    "p43_start": "直接凶星居廟樂旺照身命主為福不居廟旺為禍等解释，无续列第九名。",
+    "p43_new_heading": "解释后另起精粹限歌斷，不并入九凶名单。"
+  },
+  "dedup_before_edit": {
+    "canonical_registry_result": {
+      "status": "PASS",
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 8,
+      "per_term_matching_files": {
+        "NLC02608": 0,
+        "02608": 1,
+        "XUDAOZANG": 4,
+        "續道藏": 2,
+        "续道藏": 3,
+        "照膽經": 2,
+        "照胆经": 2,
+        "九陽": 0,
+        "九阳": 0,
+        "九陰": 0,
+        "九阴": 0,
+        "九吉": 0,
+        "九凶": 0,
+        "SIX-JUAN": 1,
+        "DAY-NIGHT": 0,
+        "STATIC-DYNAMIC": 0
+      },
+      "hits": [
+        {
+          "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+          "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+          "terms": [
+            "XUDAOZANG",
+            "續道藏"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+          "blob_sha": "f8c877975061c4c1519a2e13426931a842e65daf",
+          "terms": [
+            "02608",
+            "XUDAOZANG",
+            "续道藏",
+            "照膽經"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-SIX-JUAN-ZIWEI-CATALOGUE-SOURCE-SHARD-R1.json",
+          "blob_sha": "5aa64ce11da472f4fbf876ce77e5c72f5174696c",
+          "terms": [
+            "SIX-JUAN"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-MINGSHU-ZHAODAN-CUSTODY-SOURCE-SHARD-R1.json",
+          "blob_sha": "1d36d95350ce39f8f02b52f42f039c25702edce2",
+          "terms": [
+            "续道藏",
+            "照膽經",
+            "照胆经"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-FIVE-BUREAU-RECEIVED-SOURCE-SHARD-R1.json",
+          "blob_sha": "5722099a6b8edd43221b0cb69f325f38e856adff",
+          "terms": [
+            "XUDAOZANG"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-SOURCE-SHARD-R1.json",
+          "blob_sha": "4b0a6d105957646a8bebae51f72db4c78dfb58f8",
+          "terms": [
+            "XUDAOZANG"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-XINGMING-HAJAE-ZHAODAN-COMBINED-CANDIDATE-SHARD-R1.json",
+          "blob_sha": "5b8dc9eb6b121bb87367ec43cf12b3ee82d7afc6",
+          "terms": [
+            "照胆经"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-DAOZANG-JINGJI-DAY-STEM-CANDIDATE-SHARD-R1.json",
+          "blob_sha": "61de7819f8ed87c61037fbab32b0a085313dab50",
+          "terms": [
+            "續道藏",
+            "续道藏"
+          ]
+        }
+      ],
+      "truncated": false
+    },
+    "command": [
+      "-B",
+      "scripts/project-context-r2.py",
+      "search",
+      "--limit",
+      "100",
+      "NLC02608",
+      "02608",
+      "XUDAOZANG",
+      "續道藏",
+      "续道藏",
+      "照膽經",
+      "照胆经",
+      "九陽",
+      "九阳",
+      "九陰",
+      "九阴",
+      "九吉",
+      "九凶",
+      "SIX-JUAN",
+      "DAY-NIGHT",
+      "STATIC-DYNAMIC"
+    ],
+    "executed_at_utc": "2026-12-25T13:53:50.041365+00:00",
+    "source_shard_blob_sha": "f8c877975061c4c1519a2e13426931a842e65daf",
+    "manifest_blob_sha": "1403d4a4b178d2d8ae9dbe47a566f5f8194d663f",
+    "all_registered_files_included": true,
+    "literal_query_not_semantic_novelty": true,
+    "semantic_prior_reports": [
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-SIX-JUAN-ZIWEI-MODERN-RECEPTION-VOLUME-BOUNDARY-R1.md",
+        "scope": "2026-12-02星曜阴阳与吉凶分类分轴、九凶八名及现代编辑控制；分类查重回执与停止点。",
+        "already_present": "9+9、9+8与分类交叉；明确139580 PDF不可访问、无新原图。"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-DAY-NIGHT-POLARITY-KE-LAYERS-R1.md",
+        "scope": "2026-12-03 §10–11，尤其§11.1。",
+        "already_present": "完整规范星名及天空、天贯的不同列表范围；电子九腸／九肠与缺字符标记尚未裁原字。"
+      },
+      {
+        "path": "docs/research/TIANWEN-R1-XUDAOZANG-ZHAODAN-STATIC-DYNAMIC-POLARITY-CLASS-CONTROLS-20261222.md",
+        "scope": "2026-12-22 §3。",
+        "already_present": "再次受读和交叉比较，同样没有原页；不作为本研究史上首次提出分类交叉的日期。"
+      },
+      {
+        "path": "docs/TIANWEN-ZIWEI-HISTORY-READING-DRAFT-R1.md",
+        "scope": "2026-12-25南阳堂正曜原页追加的道藏边界句。",
+        "already_present": "完整九阳九阴名单仍标受读层；仅本次四页具体字形与段界前向升级。"
+      }
+    ],
+    "new_evidence": "四页实际原字、跨栏、列表与解释的连续范围；此前名单和数量交叉全部复用。"
+  },
+  "limits": [
+    "Same NLC02608 object; no new physical copy, source count, independent witness or transmission edge.",
+    "The count mismatch is visible in these images; the reason and identity of any missing item remain unproved.",
+    "Do not insert 天貫 or 天空 or delete 天哭 or 天空 from other sections.",
+    "Old 9+9, 9+8, nineteen named placement objects and intersections are not new discoveries or new algorithms.",
+    "Only these four page scopes are upgraded; no claim of reading or authenticating all 112 pages or all three juan.",
+    "Old first-party catalogue/copy binding and edition/impression/composition date limits remain.",
+    "The text classification and its 庙旺 conditions do not establish predictive validity.",
+    "No runtime rule, Matrix item, transmission graph edge or risk closure."
+  ],
+  "invariants": {
+    "state_version": "1.1723.0",
+    "sources": 2040,
+    "shards": 408,
+    "matrix": [
+      222,
+      222
+    ],
+    "graph": [
+      819,
+      581
+    ],
+    "open_issues": 69,
+    "p0_issues": 5,
+    "core": "CLOSED",
+    "full_next_preserved": true,
+    "full_next_sha256": "32364fb10d47fa13b95f8052127514f11b34a278b484e0af7aab5a4ea48eca3d",
+    "logical_ledger_sha256": "75a7820b065e04548f706f15135b1ee723ae60d87bfe8fac1127e08f132a52f9",
+    "source_verification_status_preserved": "DIRECT_SOURCE_IMAGE_GLYPH_COLLATED_EDITION_UNBOUND",
+    "source_physical_glyph_authority_preserved": true
+  }
+}
