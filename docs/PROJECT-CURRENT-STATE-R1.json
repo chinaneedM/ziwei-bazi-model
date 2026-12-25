@@ -3975,6 +3975,7 @@
     "read recent commit history from live branch",
     "read current GitHub Actions for exact live HEAD",
     "read docs/PROJECT-CONTINUITY-PROTOCOL-R1.md",
+    "read docs/PROJECT-WORK-PACKAGE-EXECUTION-R1.md and execute one bounded package to its acceptance or real stopping condition",
     "read docs/PROJECT-CURRENT-STATE-R1.json",
     "read docs/FUSION-CHART-RESEARCH-AUTHORITY-POLICY-R1.md",
     "read docs/TIANWEN-SYSTEM-CHARTER-R1.md",
@@ -4004,7 +4005,13 @@
     "verifier": "scripts/verify-project-continuity-state-r1.py",
     "ci_gate_required": true,
     "handoff_text_should_be_generated_from_repository_state_not_chat_memory": true,
-    "new_chat_minimal_user_prompt": "继续项目。按仓库 docs/PROJECT-CONTINUITY-PROTOCOL-R1.md 启动，以 GitHub 远端最新状态为唯一事实源。"
+    "new_chat_minimal_user_prompt": "继续项目。按仓库 docs/PROJECT-CONTINUITY-PROTOCOL-R1.md 启动，以 GitHub 远端最新状态为唯一事实源。",
+    "work_package_execution_doc": "docs/PROJECT-WORK-PACKAGE-EXECUTION-R1.md",
+    "work_package_execution_effective_date": "2026-12-25",
+    "continue_semantics": "CONTINUE_CURRENT_BOUNDED_WORK_PACKAGE_UNTIL_ACCEPTED_OR_REAL_BLOCKER",
+    "checkpoints_end_turn": false,
+    "fixed_time_or_unit_quota_required": false,
+    "work_package_rollout_status": "PROTOCOL_INTEGRATED_FUTURE_EXECUTION_OBSERVATION_REQUIRED"
   },
   "updated_at": "2026-12-20",
   "tianwen_identity": {
