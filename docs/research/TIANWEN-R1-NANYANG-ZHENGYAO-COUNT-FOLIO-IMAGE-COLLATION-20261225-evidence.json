@@ -1,0 +1,559 @@
+{
+  "schema": "TIANWEN_SCOPED_FOLIO_IMAGE_COLLATION_R1",
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "authority": "Research evidence supplement to an existing registered mirrored witness; not an independent edition, new mechanism, native museum image retrieval, or runtime rule change",
+  "restored_head": "789a40cfacf4154d7df5a17c39d591b84c0d9240",
+  "restored_tree": "88b0315ef1f72f0ab60c54eadc70bdaa080d3b38",
+  "source_id": "EXT-TIANWEN-13ZZ-NANYANGTANG-OPENING-J3-VISUAL",
+  "source_record": "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-SOURCE-SHARD-R1.json",
+  "report": "docs/research/TIANWEN-R1-NANYANG-ZHENGYAO-COUNT-FOLIO-IMAGE-COLLATION-20261225.md",
+  "object_identity": {
+    "work": "新鋟希夷陳先生紫微斗數全書",
+    "witness_label": "南陽堂較梓本",
+    "existing_call_number": "子060-0001",
+    "existing_catalogue_or_manifest_identifier": "4468520",
+    "mirror_declared_source_url": "https://www.digital.archives.go.jp/file/1078787",
+    "identity_scope": "Reuse existing 13ZZ catalogue/canvas and sampled derivative association. This round observes mirror-emitted source links and target-page content; no official target-image bytes or cross-provider byte equality was obtained.",
+    "print_date_scope": "Reuse existing MING_PRINT catalogue layer; no new date, earliest-edition priority, author attribution, or copy genealogy is established.",
+    "different_registered_scan_control": "EXT-ZIWEI-QUANSHU-NANYANGTANG-SCAN records a 527-page PDF and a p320 late-Zi passage; its PDF page numbers are not equated with these mirror sequence numbers."
+  },
+  "retrieval": {
+    "landing_page": "https://changxianyi.com/guji/ziwei/nanyang-ming-seven-volumes-20261112/juan-03/",
+    "provider": "常先·易古籍书库公开JPEG替身",
+    "http_status": 200,
+    "html_bytes": 201978,
+    "html_sha256": "1dd58def6e1e1667c7810beecda26bbbe8109c283fe65feba063d121aaec2433",
+    "emitted_image_url_count": 57,
+    "selection": "Exact URLs emitted by the page, not guessed filename templates. Section ids p-082 and p-083 each expose the same image URL as anchor and img src, with a source backlink to file/1078787.",
+    "navigation_images_observed_only": [
+      90,
+      100,
+      88,
+      89
+    ],
+    "navigation_scope": "Used to locate the target in the chapter. These four navigation images are not claimed as new registered folio evidence or included as deliverable images.",
+    "official_image_bytes_obtained_this_round": false,
+    "mirror_to_native_pixel_equality_verified": false,
+    "ocr_used_as_glyph_authority": false
+  },
+  "images": [
+    {
+      "image_sequence": 82,
+      "path": "docs/research/evidence/nanyang-zhengyao-20261225/nanyang-082.jpg",
+      "source_url": "https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-082.jpg",
+      "http_status": 200,
+      "bytes": 307030,
+      "sha256": "ce9ffdf5b1b5a010d61172fbd8af7fae67ac061530b72029db95b3a559be2a57",
+      "dimensions": [
+        1600,
+        1442
+      ],
+      "format": "JPEG",
+      "preservation": "Downloaded mirror bytes copied unchanged; no crop, recompression, restoration, or OCR substitution",
+      "direct_visual_inspection": true
+    },
+    {
+      "image_sequence": 83,
+      "path": "docs/research/evidence/nanyang-zhengyao-20261225/nanyang-083.jpg",
+      "source_url": "https://changxianyi.com/wp-content/uploads/cxy-guji-images/ziwei-nanyang-ming-20261112/nanyang-083.jpg",
+      "http_status": 200,
+      "bytes": 285122,
+      "sha256": "f4fadba14f6096261e528c89e29dbadf28bcc96d0a50a79a91bec78d91a3b8af",
+      "dimensions": [
+        1600,
+        1456
+      ],
+      "format": "JPEG",
+      "preservation": "Downloaded mirror bytes copied unchanged; no crop, recompression, restoration, or OCR substitution",
+      "direct_visual_inspection": true
+    }
+  ],
+  "target_scope": {
+    "image_sequences": [
+      82,
+      83
+    ],
+    "heading": "論諸星分屬南北斗化吉凶并分屬五行",
+    "beginning": "New circled heading on image 82 left after the preceding 生剋制化 discussion; 紫微 starts the target list.",
+    "counted_range": "Only the 正曜 enumeration explicitly delimited by 自紫微至輔弼, not the entire classification chapter.",
+    "range_endpoint": "Image 83 left: 文曲, 輔弼二星, then the 一十八星俱南北斗正曜 summary.",
+    "exclusion_subject": [
+      "魁",
+      "鉞",
+      "天馬"
+    ],
+    "exclusion_join": "魁鉞天馬 at the end of one column joins 亦是吉星但不入正曜 in the next column.",
+    "following_context": "No new circled heading at this endpoint; classification continues with 魁鉞/天馬, 羊陀, 火鈴, 空劫, 傷使 and the visible 化祿/化權 entries. Do not describe the whole chapter as eighteen entries.",
+    "folio_recto_verso": "Not adjudicated; use published image sequence and visual left/right halves."
+  },
+  "observations": [
+    {
+      "locus": "82 left, target item 3",
+      "reading": "祿存 is a full same-level text item between 天機 and 太陽; no marginal, interlinear, or exclusion mark is visible.",
+      "scope": "Visible layout and local wording only; no conclusion about earlier redaction layers."
+    },
+    {
+      "locus": "83 left, target item 18",
+      "reading": "輔弼二星",
+      "scope": "A combined description explicitly referring to two stars. This page does not separately print the full labels 左輔 and 右弼; the count uses 輔 and 弼 without adding those prefixes."
+    },
+    {
+      "locus": "83 left, summary",
+      "reading": "自紫微至輔弼一十八星俱南北斗正曜",
+      "scope": "The printed count is 一十八. 十九 is a derived object count, not a replacement transcription."
+    },
+    {
+      "locus": "83 left, following cross-column sentence",
+      "reading": "魁鉞天馬／亦是吉星但不入正曜",
+      "scope": "The explicit exclusion applies to the three named stars. Do not silently expand the grammatical subject to all later entries."
+    },
+    {
+      "locus": "83 right, 七殺 item",
+      "reading": "七殺屬火金南斗將星遇帝為權",
+      "scope": "Punctuation and the elemental interpretation remain outside this adjudication. There is one star-name-led item; 火/金 and 將星 do not create additional named star objects."
+    }
+  ],
+  "ordered_items": [
+    {
+      "order": 1,
+      "item_label": "紫微",
+      "image_sequence": 82,
+      "image_half": "left",
+      "item_position_in_target_range_on_half": 1,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "紫微"
+      ]
+    },
+    {
+      "order": 2,
+      "item_label": "天機",
+      "image_sequence": 82,
+      "image_half": "left",
+      "item_position_in_target_range_on_half": 2,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "天機"
+      ]
+    },
+    {
+      "order": 3,
+      "item_label": "祿存",
+      "image_sequence": 82,
+      "image_half": "left",
+      "item_position_in_target_range_on_half": 3,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "祿存"
+      ]
+    },
+    {
+      "order": 4,
+      "item_label": "太陽",
+      "image_sequence": 82,
+      "image_half": "left",
+      "item_position_in_target_range_on_half": 4,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "太陽"
+      ]
+    },
+    {
+      "order": 5,
+      "item_label": "天同",
+      "image_sequence": 82,
+      "image_half": "left",
+      "item_position_in_target_range_on_half": 5,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "天同"
+      ]
+    },
+    {
+      "order": 6,
+      "item_label": "廉貞",
+      "image_sequence": 82,
+      "image_half": "left",
+      "item_position_in_target_range_on_half": 6,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "廉貞"
+      ]
+    },
+    {
+      "order": 7,
+      "item_label": "武曲",
+      "image_sequence": 83,
+      "image_half": "right",
+      "item_position_in_target_range_on_half": 1,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "武曲"
+      ]
+    },
+    {
+      "order": 8,
+      "item_label": "天府",
+      "image_sequence": 83,
+      "image_half": "right",
+      "item_position_in_target_range_on_half": 2,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "天府"
+      ]
+    },
+    {
+      "order": 9,
+      "item_label": "太陰",
+      "image_sequence": 83,
+      "image_half": "right",
+      "item_position_in_target_range_on_half": 3,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "太陰"
+      ]
+    },
+    {
+      "order": 10,
+      "item_label": "貪狼",
+      "image_sequence": 83,
+      "image_half": "right",
+      "item_position_in_target_range_on_half": 4,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "貪狼"
+      ]
+    },
+    {
+      "order": 11,
+      "item_label": "巨門",
+      "image_sequence": 83,
+      "image_half": "right",
+      "item_position_in_target_range_on_half": 5,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "巨門"
+      ]
+    },
+    {
+      "order": 12,
+      "item_label": "天相",
+      "image_sequence": 83,
+      "image_half": "right",
+      "item_position_in_target_range_on_half": 6,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "天相"
+      ]
+    },
+    {
+      "order": 13,
+      "item_label": "天梁",
+      "image_sequence": 83,
+      "image_half": "right",
+      "item_position_in_target_range_on_half": 7,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "天梁"
+      ]
+    },
+    {
+      "order": 14,
+      "item_label": "七殺",
+      "image_sequence": 83,
+      "image_half": "right",
+      "item_position_in_target_range_on_half": 8,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "七殺"
+      ]
+    },
+    {
+      "order": 15,
+      "item_label": "破軍",
+      "image_sequence": 83,
+      "image_half": "right",
+      "item_position_in_target_range_on_half": 9,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "破軍"
+      ]
+    },
+    {
+      "order": 16,
+      "item_label": "文昌",
+      "image_sequence": 83,
+      "image_half": "right",
+      "item_position_in_target_range_on_half": 10,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "文昌"
+      ]
+    },
+    {
+      "order": 17,
+      "item_label": "文曲",
+      "image_sequence": 83,
+      "image_half": "left",
+      "item_position_in_target_range_on_half": 1,
+      "object_count": 1,
+      "object_labels_for_counting": [
+        "文曲"
+      ]
+    },
+    {
+      "order": 18,
+      "item_label": "輔弼二星",
+      "image_sequence": 83,
+      "image_half": "left",
+      "item_position_in_target_range_on_half": 2,
+      "object_count": 2,
+      "object_labels_for_counting": [
+        "輔",
+        "弼"
+      ]
+    }
+  ],
+  "count_replay": {
+    "method": "Count star-name-led description items from 紫微 through 輔弼; expand only the explicit 二星 designation for 輔弼. Do not count element words or functional epithets as new stars.",
+    "description_items": 18,
+    "expanded_star_objects": 19,
+    "printed_summary_number": 18,
+    "by_image_half": [
+      {
+        "image_sequence": 82,
+        "image_half": "left",
+        "description_items": 6,
+        "star_objects": 6
+      },
+      {
+        "image_sequence": 83,
+        "image_half": "right",
+        "description_items": 10,
+        "star_objects": 10
+      },
+      {
+        "image_sequence": 83,
+        "image_half": "left",
+        "description_items": 2,
+        "star_objects": 3
+      }
+    ],
+    "novelty_scope": "The 18-item/19-object arithmetic and explanatory hypotheses already appeared in the 2026-12-06 report. This round adds actual visible folio support and boundary control; no new mechanism is claimed."
+  },
+  "received_text_comparator": {
+    "url": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzooy7dkbhh",
+    "target_lines": "192–234 in the retrieved web representation",
+    "scope": "Locator and previously counted received text; electronic paragraph segmentation is not silently treated as original typesetting.",
+    "other_wording": "No complete word-for-word collation or decision on every adjacent character/element phrase is claimed."
+  },
+  "daoist_eighteen_flying_stars_control": {
+    "source_id": "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS",
+    "prior_original_coverage": "NLC02608 fascicle 167 PDF p27 title 照膽經四言十八飛星直指序, plus partial starting rules on p29–32.",
+    "reuse_scope": "Previously verified title and limited rule evidence only; this round does not newly retrieve those images.",
+    "full_roster_scope": "The complete 九陽九陰18-name roster and a separate 分布19-name list belong to received-text evidence in the existing project; do not upgrade them to a complete 14I original-image roster.",
+    "historical_inference": "A shared number eighteen is not sufficient to identify the same star class, calculation procedure, or transmission lineage."
+  },
+  "pre_update_registry_query": {
+    "head_sha": "789a40cfacf4154d7df5a17c39d591b84c0d9240",
+    "observed_at_utc": "2026-12-25T12:31:51.985046+00:00",
+    "request_scope": "LOCAL_READ_ONLY_PRE_UPDATE_SNAPSHOT; active tracked request unchanged",
+    "query_id": "nanyang-shibazhengyao-folio-pre-update-20261225",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "request_blob_sha": "03b2ee9380b42b56f0c83327506a91a55b4787d1",
+    "registry_manifest_blob_sha": "d0c88d91d4b0a6f4c2389f61b54a78777aff8afe",
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 2,
+    "per_term_matching_files": {
+      "子060-0001": 1,
+      "4468520": 2,
+      "1078787": 1,
+      "nanyang-082": 0,
+      "nanyang-083": 0,
+      "SDZJ0170": 1,
+      "一十八星": 0,
+      "十八正曜": 0,
+      "輔弼二星": 0,
+      "辅弼二星": 0,
+      "十八星": 0,
+      "十九星": 0,
+      "18段": 0,
+      "ORTHODOX-STAR-COUNT": 0
+    },
+    "hits": [
+      {
+        "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+        "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "terms": [
+          "子060-0001",
+          "4468520",
+          "1078787",
+          "SDZJ0170"
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-SOURCE-SHARD-R1.json",
+        "blob_sha": "ce01df5c3bc6d71b630ae9e85c6ac572e8d4eb82",
+        "terms": [
+          "4468520"
+        ]
+      }
+    ],
+    "truncated": false
+  },
+  "pre_update_request": {
+    "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+    "query_id": "nanyang-shibazhengyao-folio-pre-update-20261225",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "manifest_blob_sha": "d0c88d91d4b0a6f4c2389f61b54a78777aff8afe",
+    "terms": [
+      "子060-0001",
+      "4468520",
+      "1078787",
+      "nanyang-082",
+      "nanyang-083",
+      "SDZJ0170",
+      "一十八星",
+      "十八正曜",
+      "輔弼二星",
+      "辅弼二星",
+      "十八星",
+      "十九星",
+      "18段",
+      "ORTHODOX-STAR-COUNT"
+    ],
+    "limit": 100
+  },
+  "semantic_dedup": {
+    "reviewed_existing_files": [
+      "docs/research/TIANWEN-15FF-R11-NANYANG-ORTHODOX-STAR-COUNT-AND-PAIR-GEOMETRY-CHECKPOINT-R1.md",
+      "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-FOLIO-EVIDENCE-R1.json",
+      "docs/research/TIANWEN-R1-NANYANG-85-87-STAR-DIAGRAM-IMAGE-CANDIDATE-20261217.md",
+      "docs/research/TIANWEN-R1-NANYANGTANG-GUANFU-DOCTOR-FOUR-FLYING-REFERENCE-CONTROL-20261222.md",
+      "docs/research/TIANWEN-R1-ZIWEI-NANYANG-MIRROR-PAGE-IDENTITY-DONGTAI-CATALOGUE-20261224.md"
+    ],
+    "existing_target_coverage": "13ZZ sampled images 1–5 and 73–75; later mirror candidates 85–87; no existing 82/83 target-block visual attestation found in the full reviewed registry/history scope.",
+    "known_prior_ideas": [
+      "18 description units vs 19 expanded stars",
+      "possible combined 輔弼 counting",
+      "14 positional stars plus four auxiliary stars as a separate counting layer",
+      "need to keep 十八正曜 separate from 十八飛星"
+    ],
+    "new_scope": "Two actual readable target image files, exact byte/hash/dimension records, direct layout and cross-column scope corroboration.",
+    "new_source_records": 0,
+    "new_independent_copies": 0,
+    "new_mechanisms": 0,
+    "new_transmission_edges": 0
+  },
+  "selection_boundaries": {
+    "lu_wengui": "The 309761 p94 reading 此專主日論財官 was already formally admitted as EXT-TIANWEN-15FF-R11-LU-WENGUI-NLC309761-V20-FOLIO. Do not rediscover it from the preserved older NEXT wording. Bounded 1896 collation-note searches yielded no new target image.",
+    "tongshu_wucheng": "Existing targets concern star-bird and mansion texts; no new original target pages or day-stem wealth/officer mechanism were obtained. No source admission or expanded peripheral search."
+  },
+  "unresolved": [
+    "Why the printed summary says eighteen while the explicit two-star expansion yields nineteen objects.",
+    "Whether any discrepancy is due to intended item counting, a different category boundary, print/transmission error, or historical redaction; the current page cannot adjudicate these causes.",
+    "Independent editions and their exact target wording; no textual priority or ancestral rule is inferred.",
+    "Official target-image bytes, original-size comparison and exact native-image identity.",
+    "Exact printing date, author/redactor, and dating of this classification layer."
+  ],
+  "preserved_invariants": {
+    "state_version": "1.1723.0",
+    "sources": 2040,
+    "source_shards": 408,
+    "matrix": [
+      222,
+      222
+    ],
+    "graph": {
+      "nodes": 819,
+      "edges": 581
+    },
+    "open_risks": 69,
+    "p0": 5,
+    "deterministic_core": "CLOSED",
+    "full_next_preserved": true,
+    "runtime_changes": false
+  },
+  "research_acceptance": {
+    "images_obtained_and_visually_checked": true,
+    "independent_visual_reader": true,
+    "old_arithmetic_replayed_not_recounted_as_discovery": true,
+    "prior_evidence_preserved": "PASS: three existing Markdown byte prefixes, all existing target-source fields, the other two source records, and the parent ledger issues were preserved.",
+    "independent_content_review": "PASS: report, complete evidence JSON and mother-draft addition reviewed against the two actual images; no blocking factual or scope findings."
+  },
+  "publication_acceptance": {
+    "scope": "LOCAL_CANDIDATE_AT_CREATION",
+    "base_head": "789a40cfacf4154d7df5a17c39d591b84c0d9240",
+    "future_ci_claimed": false,
+    "requirement": "Publish only reviewed files; verify actual new HEAD, branch, complete applicable push workflow set, and real continuity execution after publication."
+  },
+  "candidate_worktree_request_result": {
+    "query_id": "tianwen-nanyang-zhengyao-folio-20261225",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "request_blob_sha": "89fdb0586889f9b25723a5c2be106ec28d43d203",
+    "registry_manifest_blob_sha": "e6757c130d1ab241209c9af147dc214bc01dd608",
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 2,
+    "per_term_matching_files": {
+      "子060-0001": 2,
+      "4468520": 2,
+      "1078787": 1,
+      "nanyang-082": 0,
+      "nanyang-083": 0,
+      "SDZJ0170": 1,
+      "一十八星": 1,
+      "十八正曜": 0,
+      "輔弼二星": 0,
+      "辅弼二星": 1,
+      "十八星": 1,
+      "十九星": 0,
+      "18段": 0,
+      "ORTHODOX-STAR-COUNT": 0
+    },
+    "hits": [
+      {
+        "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+        "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "terms": [
+          "子060-0001",
+          "4468520",
+          "1078787",
+          "SDZJ0170"
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-13ZZ-WENYUANGE-NANYANGTANG-SOURCE-SHARD-R1.json",
+        "blob_sha": "f41f2db1c44bdfc70d68da0a0f62f300051f8fa7",
+        "terms": [
+          "子060-0001",
+          "4468520",
+          "一十八星",
+          "辅弼二星",
+          "十八星"
+        ]
+      }
+    ],
+    "truncated": false
+  },
+  "candidate_validation_scope": {
+    "label": "LOCAL_UNCOMMITTED_CANDIDATE",
+    "base_head": "789a40cfacf4154d7df5a17c39d591b84c0d9240",
+    "registry": "PASS",
+    "view": "PASS",
+    "ledger_parent_preservation": "PASS",
+    "query": "PASS",
+    "query_self_matches": "New target-word hits caused by this source supplement are not treated as pre-existing evidence or new independent witnesses.",
+    "postpublication_ci_claimed": false,
+    "original_source_fields_preserved": true,
+    "other_source_records_preserved": true,
+    "authorized_changed_files": 11,
+    "release_contract_applicable_push_workflows": 34
+  }
+}
