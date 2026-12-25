@@ -1,0 +1,737 @@
+{
+  "schema": "TIANWEN-R1-XUDAOZANG-YUNXIAN-ORIGINAL-FOLIO-EVIDENCE-R1",
+  "date": "2026-12-25",
+  "report": "docs/research/TIANWEN-R1-XUDAOZANG-YUNXIAN-ORIGINAL-FOLIO-COLLATION-20261225.md",
+  "baseline": {
+    "head_sha": "e9e2359b4d79d5027c11fb1e271c856ee9c7f2a9",
+    "tree_sha": "f9bebb80a2de6c83d33c11cdfa9c2dddc58cc5bd"
+  },
+  "source_id": "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS",
+  "source_shard": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+  "old_evidence_preserved": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-FOLIO-EVIDENCE-R1.json",
+  "prior_scoped_evidence_preserved": "docs/research/TIANWEN-R1-XUDAOZANG-YINYANG-JIXIONG-ORIGINAL-FOLIO-COLLATION-20261225-evidence.json",
+  "scope_status": "EXISTING_OBJECT_TWO_NEW_LOCAL_FOLIO_SCOPES_WITH_EXPLICIT_UNCERTAINTIES",
+  "source_pdf": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/NLC892-411999007380-139580_%E7%BA%8C%E9%81%93%E8%97%8F_%E7%AC%AC167%E5%86%8A.pdf",
+    "bytes": 22720525,
+    "sha256": "ae39779b9da3403d10b4548c80d819af9d0b12d1d69bba89b0a120b82fc50760",
+    "pages": 112,
+    "reused_already_downloaded_object": true,
+    "downloaded_again_this_package": false,
+    "matches_existing_14i_registered_pdf": true,
+    "pdf_committed_again": false
+  },
+  "renderer": {
+    "tool": "Poppler pdftoppm",
+    "version": "26.05.0",
+    "command_template": [
+      "pdftoppm",
+      "-f",
+      "N",
+      "-l",
+      "N",
+      "-scale-to",
+      "3000",
+      "-png",
+      "-singlefile",
+      "SOURCE_PDF",
+      "OUTPUT_PREFIX"
+    ],
+    "pages": [
+      110,
+      111
+    ],
+    "full_page_png_bytes": 4788871
+  },
+  "native_hash_recipe": {
+    "same_as_old_14i": true,
+    "pymupdf_version": "1.26.6",
+    "method": "One-based PDF page; get_images() sole image; SHA-256 of xref_stream_raw(xref).",
+    "native_and_rendered_hashes_separate": true
+  },
+  "images": [
+    {
+      "pdf_page_1_based": 110,
+      "path": "docs/research/evidence/xudaozang-yunxian-20261225/NLC02608-167-p110.png",
+      "bytes": 2318232,
+      "sha256": "8aeaefeb4764999b316e69e44fa9598fc9120c7ca16a93df2d0eb7e0b01f3c8f",
+      "pixel_dimensions": [
+        2126,
+        3000
+      ],
+      "scope": "C1–2仅前文题界；C3運限定論题；C4–10目标正文，末亦接下页逆順。",
+      "full_pdf_page_render": true,
+      "crop_or_retouch": false,
+      "original_visible_watermark_preserved": true,
+      "actual_visual_inspection": {
+        "primary_reader": true,
+        "independent_reader": true
+      },
+      "native_pdf_image": {
+        "xref": 550,
+        "image_count": 1,
+        "get_images_tuple": [
+          550,
+          0,
+          2679,
+          3775,
+          8,
+          "DeviceGray",
+          "",
+          "XOBJ7DF1FA8",
+          "JPXDecode"
+        ],
+        "filter": [
+          "array",
+          "[/JPXDecode]"
+        ],
+        "format": "raw JPEG2000 codestream, not JP2 container or PNG",
+        "bytes": 202201,
+        "sha256": "d8244b6ea8e250edf2e02b7ca4c8ce22ec5ec035af2987252739bd5a1c530d12",
+        "prefix_hex": "ff4fff510029000000000a7700000ebf"
+      }
+    },
+    {
+      "pdf_page_1_based": 111,
+      "path": "docs/research/evidence/xudaozang-yunxian-20261225/NLC02608-167-p111.png",
+      "bytes": 2470639,
+      "sha256": "d49055af617bcba8b5e1cd993b0ae4790ccfb73a0fa825fc9ae2896b5ab14900",
+      "pixel_dimensions": [
+        2126,
+        3000
+      ],
+      "scope": "C1–7续正文；C8紫微斗數卷之一終，给出目标篇末与卷一末边界。",
+      "full_pdf_page_render": true,
+      "crop_or_retouch": false,
+      "original_visible_watermark_preserved": true,
+      "actual_visual_inspection": {
+        "primary_reader": true,
+        "independent_reader": true
+      },
+      "native_pdf_image": {
+        "xref": 555,
+        "image_count": 1,
+        "get_images_tuple": [
+          555,
+          0,
+          2679,
+          3775,
+          8,
+          "DeviceGray",
+          "",
+          "XOBJ7DF1FA8",
+          "JPXDecode"
+        ],
+        "filter": [
+          "array",
+          "[/JPXDecode]"
+        ],
+        "format": "raw JPEG2000 codestream, not JP2 container or PNG",
+        "bytes": 202236,
+        "sha256": "585040d493125f6086bd3a6e025a0420ad6ecf0bc999e6d6a86a3bc58f418b18",
+        "prefix_hex": "ff4fff510029000000000a7700000ebf"
+      }
+    }
+  ],
+  "supplementary_glyph_inspection": {
+    "path": "docs/research/evidence/xudaozang-yunxian-20261225/NLC02608-167-native-glyph-details.png",
+    "bytes": 1292117,
+    "sha256": "6930e229ef2f6f6647d39b39c9e625e425a9ba98dbd1673c3a4f8fdda509c114",
+    "pixel_dimensions": [
+      1640,
+      2560
+    ],
+    "role": "SUPPLEMENTARY_NATIVE_PIXEL_GLYPH_INSPECTION_NOT_AN_ADDITIONAL_FOLIO_OR_WITNESS",
+    "method": "Decode sole native JPX with Pillow; crop at native pixel coordinates; no resizing, sharpening, inpainting or character changes",
+    "regions": [
+      {
+        "label": "110 final column",
+        "page": 110,
+        "native_box": [
+          110,
+          2600,
+          470,
+          3490
+        ]
+      },
+      {
+        "label": "110 wai chan",
+        "page": 110,
+        "native_box": [
+          575,
+          1190,
+          915,
+          2350
+        ]
+      },
+      {
+        "label": "110 star names",
+        "page": 110,
+        "native_box": [
+          820,
+          1450,
+          1160,
+          2480
+        ]
+      },
+      {
+        "label": "111 shen qian",
+        "page": 111,
+        "native_box": [
+          2250,
+          1950,
+          2600,
+          3190
+        ]
+      },
+      {
+        "label": "111 second head",
+        "page": 111,
+        "native_box": [
+          2030,
+          1030,
+          2350,
+          1640
+        ]
+      },
+      {
+        "label": "111 three ri",
+        "page": 111,
+        "native_box": [
+          2010,
+          1780,
+          2360,
+          2770
+        ]
+      },
+      {
+        "label": "111 end clause",
+        "page": 111,
+        "native_box": [
+          1000,
+          910,
+          1390,
+          1870
+        ]
+      },
+      {
+        "label": "111 third head",
+        "page": 111,
+        "native_box": [
+          1790,
+          1040,
+          2130,
+          1940
+        ]
+      }
+    ],
+    "native_dimensions": {
+      "110": [
+        2679,
+        3775
+      ],
+      "111": [
+        2679,
+        3775
+      ]
+    },
+    "actual_visual_inspection": {
+      "primary_reader": true,
+      "independent_reader": true
+    },
+    "no_new_source_or_page_count": true,
+    "full_page_images_remain_primary_visual_evidence": true
+  },
+  "column_convention": "每頁所有可見正文物理列自右至左連號，排除版心、印章與空白。p110 C1–2僅前文題界，C3題，C4–10正文；p111 C1–7正文，最左卷終題作C8。□為本讀者未唯一判定的一字，不是原刻缺字。",
+  "editorial_conventions": {
+    "square": "□是编者未唯一裁定的一字，不是原刻空缺；候选另列，不自动填入。",
+    "line_breaks": "逐物理列存字；跨列/跨页不按电子排版重排。",
+    "variants": "没、鷄、兎、猪等按所见录存；并按并形释读，不做整段自动繁化。",
+    "punctuation": "录文不补标点；参照表是现代限域解释，不冒充古书原标点。"
+  },
+  "diplomatic_columns": [
+    {
+      "page": 110,
+      "column": 1,
+      "role": "preceding_boundary_only",
+      "text": "不可執一依身會斷",
+      "note": "同一物理列上下兩短段；不作本篇術式正文"
+    },
+    {
+      "page": 110,
+      "column": 2,
+      "role": "preceding_boundary_only",
+      "text": "運限同推流年並看",
+      "note": "同一物理列上下兩短段；不作本篇術式正文"
+    },
+    {
+      "page": 110,
+      "column": 3,
+      "role": "heading",
+      "text": "○運限定論"
+    },
+    {
+      "page": 110,
+      "column": 4,
+      "role": "target",
+      "text": "自小限對沖起之一宮安一曜陽男陰"
+    },
+    {
+      "page": 110,
+      "column": 5,
+      "role": "target",
+      "text": "女順行陰男陽女逆行本生本命宮起"
+    },
+    {
+      "page": 110,
+      "column": 6,
+      "role": "target",
+      "text": "小限"
+    },
+    {
+      "page": 110,
+      "column": 7,
+      "role": "target",
+      "text": "用布紫微鸞文貴虛印壽福祿庫貫起"
+    },
+    {
+      "page": 110,
+      "column": 8,
+      "role": "target",
+      "text": "外躔諸星并月大小哭星倒"
+    },
+    {
+      "page": 110,
+      "column": 9,
+      "role": "target",
+      "text": "流年太歲前一宮逆紫虛前同杖異寅"
+    },
+    {
+      "page": 110,
+      "column": 10,
+      "role": "target",
+      "text": "申毛□刃亥俱從午逆逢刑酉姚丑亦"
+    },
+    {
+      "page": 111,
+      "column": 1,
+      "role": "target",
+      "text": "逆順太歲合者小哭位申前一宮為輔"
+    },
+    {
+      "page": 111,
+      "column": 2,
+      "role": "target",
+      "text": "甫身後一宮三日住身命俱有兩没宮"
+    },
+    {
+      "page": 111,
+      "column": 3,
+      "role": "target",
+      "text": "三命兩没□宮逢正鷄二蛇三馬四羊"
+    },
+    {
+      "page": 111,
+      "column": 4,
+      "role": "target",
+      "text": "五虎六兎七龍八猪九犬十羊十一猴"
+    },
+    {
+      "page": 111,
+      "column": 5,
+      "role": "target",
+      "text": "十二鼠禍福詳推仔細求"
+    },
+    {
+      "page": 111,
+      "column": 6,
+      "role": "target",
+      "text": "□人三日有吉星主出入遇貴人引進獲"
+    },
+    {
+      "page": 111,
+      "column": 7,
+      "role": "target",
+      "text": "財須在遷移宮方最妙"
+    },
+    {
+      "page": 111,
+      "column": 8,
+      "role": "closing_title",
+      "text": "紫微斗數卷之一終"
+    }
+  ],
+  "uncertain_glyphs": [
+    {
+      "id": "U110-C10-03",
+      "page": 110,
+      "column": 10,
+      "character_1_based": 3,
+      "context": "申毛□刃亥",
+      "candidates": [
+        "巳",
+        "己"
+      ],
+      "decision": "保留候選，不按地支語義裁字；未另開第二次局部裁圖"
+    },
+    {
+      "id": "U111-C03-05",
+      "page": 111,
+      "column": 3,
+      "character_1_based": 5,
+      "context": "三命兩没□宮逢",
+      "candidates": [
+        "未",
+        "末"
+      ],
+      "decision": "保留候選，不按宮名或文義裁字"
+    },
+    {
+      "id": "U111-C06-01",
+      "page": 111,
+      "column": 6,
+      "character_1_based": 1,
+      "context": "□人三日有吉星",
+      "candidates": [
+        "凡形",
+        "九形"
+      ],
+      "decision": "首字點畫不足以穩裁；第二字人及三日可辨，不改作大或其他時間單位"
+    }
+  ],
+  "confirmed_readings_and_limits": [
+    {
+      "location": "110 C4–C6",
+      "reading": "自小限對沖起之一宮安一曜陽男陰女順行陰男陽女逆行本生本命宮起小限",
+      "scope": "保留起之的之；對沖起曜與本生本命宮起小限為兩個分開記錄的參照句，不先併作同一起點"
+    },
+    {
+      "location": "110 C7",
+      "reading": "用布紫微鸞文貴虛印壽福祿庫貫起",
+      "scope": "文後貴、庫後貫；原序照錄，不按本命常例對調、不補天空、不作程序重算"
+    },
+    {
+      "location": "110 C8",
+      "reading": "外躔諸星并月大小哭星倒",
+      "scope": "并按可見并形釋讀；同一正文列連寫，不把并月等移成旁注；躔不由電子踱反改"
+    },
+    {
+      "location": "110 C9",
+      "reading": "流年太歲前一宮逆紫虛前同杖異寅",
+      "scope": "同字未見亻旁，不以電子伺替換；各分句與逆的作用域仍待解釋"
+    },
+    {
+      "location": "110 C10 → 111 C1",
+      "reading": "刑酉姚丑亦逆順",
+      "scope": "姚可辨女旁；亦→逆順跨頁連讀可核，不以桃替換"
+    },
+    {
+      "location": "111 C1–C2",
+      "reading": "小哭位申前一宮為輔甫身後一宮三日住身命俱有兩没宮",
+      "scope": "申、甫、住按圖；甫是下一物理列首字，不能順義補為弼；本段的申不反推卷一其他申/身疑處"
+    },
+    {
+      "location": "111 C3",
+      "reading": "三命兩没",
+      "scope": "首字三可辨；不順義改身；没保留所見右旁刻形，不強行繁化字形"
+    },
+    {
+      "location": "111 C6–C7",
+      "reading": "□人三日有吉星主出入遇貴人引進獲財須在遷移宮方最妙",
+      "scope": "只存原文末段與篇界，不驗證或擴展斷語"
+    },
+    {
+      "location": "111 C8",
+      "reading": "紫微斗數卷之一終",
+      "scope": "直接題署為卷之一終；支持既有12/21卷次前向糾正，不稱此刻首創卷次定位"
+    }
+  ],
+  "reference_scope": [
+    {
+      "id": "R1",
+      "columns": [
+        "110-C4",
+        "110-C5",
+        "110-C6"
+      ],
+      "visible_text": "自小限對沖起之一宮安一曜／本生本命宮起小限",
+      "confirmed": "小限对冲、一宫一曜与本生本命宫起小限两处参照均有可见字面。",
+      "open": "起曜与起限不自动合一；起限年龄、之的具体所指及完整操作顺序未唯一确定。"
+    },
+    {
+      "id": "R2",
+      "columns": [
+        "110-C4",
+        "110-C5"
+      ],
+      "visible_text": "陽男陰女順行陰男陽女逆行",
+      "confirmed": "男女阴阳两组顺逆语可读。",
+      "open": "方向作用于布曜或小限的具体范围仍须辨别；不以现代十干阴阳反写卷内旧疑。"
+    },
+    {
+      "id": "R3",
+      "columns": [
+        "110-C7"
+      ],
+      "visible_text": "用布紫微鸞文貴虛印壽福祿庫貫起",
+      "confirmed": "文后貴、庫后貫及该列原序保留。",
+      "open": "不依本命星序对调或补天空；末起与下列的句接不据列表长度擅定。"
+    },
+    {
+      "id": "R4",
+      "columns": [
+        "110-C8",
+        "111-C1"
+      ],
+      "visible_text": "外躔諸星并月大小哭星倒／小哭",
+      "confirmed": "连续字面与另一明确小哭词形可见；目标段没有独立连续大哭词形。",
+      "open": "大小修饰月或哭星类别、倒的对象均未定；不据相邻大小二字确认大哭／小哭成对星名。"
+    },
+    {
+      "id": "R5",
+      "columns": [
+        "110-C9",
+        "110-C10",
+        "111-C1"
+      ],
+      "visible_text": "流年太歲前一宮逆紫虛前同杖異寅／申毛□刃亥俱從午逆逢刑酉姚丑亦／逆順太歲合者",
+      "confirmed": "流年太岁、前一宫、寅申、从午、刑酉姚丑及亦→逆順跨页接续可核。",
+      "open": "逆／前同／合者的句法范围和诸星锚点不唯一；不将前直接转换成固定宫位加减公式。"
+    },
+    {
+      "id": "R6",
+      "columns": [
+        "111-C1",
+        "111-C2"
+      ],
+      "visible_text": "小哭位申前一宮為輔／甫身後一宮三日住",
+      "confirmed": "申、甫、身、住按图保留；輔与甫处于相邻两物理列。",
+      "open": "甫不顺义改弼；申不自动改身；三日住及前后参照不能据此组成完整排布法。"
+    },
+    {
+      "id": "R7",
+      "columns": [
+        "111-C2",
+        "111-C3",
+        "111-C4",
+        "111-C5"
+      ],
+      "visible_text": "身命俱有兩没宮／三命兩没□宮逢正鷄二蛇三馬四羊／五虎六兎七龍八猪九犬十羊十一猴／十二鼠禍福詳推仔細求",
+      "confirmed": "兩没宮及正至十二的动物列字可按原文保存；四羊与十羊均照录。",
+      "open": "兩没宫机制、未／末及完整输入参照未定；不为补齐现代生肖表而改十羊。"
+    },
+    {
+      "id": "R8",
+      "columns": [
+        "111-C6",
+        "111-C7"
+      ],
+      "visible_text": "□人三日有吉星主出入遇貴人引進獲／財須在遷移宮方最妙",
+      "confirmed": "末段人三日、出入、迁移宫等字面及卷终前范围可记录。",
+      "open": "首字凡形／九形保留；三日不充当已核起运单位，传统断语不作实际效验判断。"
+    }
+  ],
+  "boundary_observations": {
+    "start": "PDF110 C3 ○運限定論；C1–2前文不并入本篇。",
+    "cross_column": "PDF110 C5末起接C6小限；C7另列用布。",
+    "cross_page": "PDF110 C10末亦接PDF111 C1首逆順。",
+    "end": "PDF111 C8 紫微斗數卷之一終；直接支持旧卷一次序纠偏。",
+    "p112": "仅复用上一包选题导航中的后封面范围，不新增本包正式页证。"
+  },
+  "dedup_before_edit": {
+    "canonical_registry_result": {
+      "status": "PASS",
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 8,
+      "per_term_matching_files": {
+        "NLC02608": 1,
+        "02608": 1,
+        "運限定論": 0,
+        "运限定论": 0,
+        "運限": 0,
+        "运限": 3,
+        "小限": 4,
+        "本命宮": 0,
+        "本命宫": 0,
+        "對沖": 0,
+        "对冲": 0,
+        "大哭": 0,
+        "小哭": 0,
+        "逆布": 2,
+        "HFL053": 0,
+        "ZTDZ360507": 0,
+        "15AT": 0,
+        "YUNXIAN": 1
+      },
+      "hits": [
+        {
+          "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+          "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+          "terms": [
+            "逆布",
+            "YUNXIAN"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+          "blob_sha": "b86a6a31fbb692a93431188ac4994ac3b0a28408",
+          "terms": [
+            "NLC02608",
+            "02608"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15L-QING-DIXING-HUIYUAN-2011-PUBLISHER-LIBRARY-SOURCE-SHARD-R1.json",
+          "blob_sha": "48194e034acba3b109f7b0b03a0c27aec28d274d",
+          "terms": [
+            "逆布"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15BJ-MALAYSIA-2013-2026-ZIWEI-BAZI-MEDIA-COURSES-SOURCE-SHARD-R1.json",
+          "blob_sha": "b15b36ff9b424a7f857d372364d25750a7a3216b",
+          "terms": [
+            "小限"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-WANGDOU-GEZHI-SOURCE-SHARD-R1.json",
+          "blob_sha": "95e9a01881091c27ae3555eb207c3c514d3f7ff6",
+          "terms": [
+            "小限"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-CAOMUZI-YINGTIANGE-SOURCE-SHARD-R1.json",
+          "blob_sha": "724cf4e2ebea73ec0680070db57c08e05b98f2a0",
+          "terms": [
+            "运限"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-DONGWEI-SANCHEN-RECEIVED-SOURCE-SHARD-R1.json",
+          "blob_sha": "76df4ba65eb939ed23a452825442e456bcaf2efe",
+          "terms": [
+            "运限",
+            "小限"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-XUE-XINGMING-ANCHOR-CANDIDATE-SHARD-R1.json",
+          "blob_sha": "b32d532f69befd2b4f5f23c05c8e99dec80b664c",
+          "terms": [
+            "运限",
+            "小限"
+          ]
+        }
+      ],
+      "truncated": false
+    },
+    "command": [
+      "-B",
+      "scripts/project-context-r2.py",
+      "search",
+      "--limit",
+      "100",
+      "NLC02608",
+      "02608",
+      "運限定論",
+      "运限定论",
+      "運限",
+      "运限",
+      "小限",
+      "本命宮",
+      "本命宫",
+      "對沖",
+      "对冲",
+      "大哭",
+      "小哭",
+      "逆布",
+      "HFL053",
+      "ZTDZ360507",
+      "15AT",
+      "YUNXIAN"
+    ],
+    "executed_at_utc": "2026-12-25T14:27:16.239503+00:00",
+    "source_shard_blob_sha": "b86a6a31fbb692a93431188ac4994ac3b0a28408",
+    "manifest_blob_sha": "8b2e94b43fa479724ddbf84d8d86014e272a8ae6",
+    "literal_query_is_not_semantic_novelty": true,
+    "semantic_prior_reports": [
+      {
+        "path": "docs/research/TIANWEN-15AT-XUDAOZANG-VS-NANYANGTANG-MINGSHEN-POLARITY-AND-LIMIT-MECHANICAL-AXES-R1.md",
+        "read_scope": "全文；尤其§六2026-12-08与§七2026-12-21。",
+        "already_present": "HFL053a–b/ZTDZ360507b首120归一化码点对读、对冲起曜与本命起小限分层、卷一末/第167册纠偏。",
+        "previous_limit": "目标110/111原页访问失败，未完成对应页图认证。"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-THREE-PATTERN-OPPOSITE-HOUR-TABLE-R1.md",
+        "read_scope": "§3、§5.1、§5.3及相关证据段；其余时支表不重做。",
+        "already_present": "起曜对宫不能直接当小限起点；顺逆作用对象、小运与小限异层及旧条件模型。",
+        "previous_limit": "完整卷末原叶、具体年龄起点和完整布曜仍未证。"
+      },
+      {
+        "path": "docs/research/TIANWEN-R1-XUDAOZANG-ZHAODAN-STATIC-DYNAMIC-POLARITY-CLASS-CONTROLS-20261222.md",
+        "read_scope": "全文，含上一包分类四页的追加。",
+        "already_present": "诸曜重布、月大小哭星及小哭已属受读；原局模型和分类交叉不重算。",
+        "previous_limit": "本包前仅分类36/37/42/43获图证，不能覆盖§1–2；大小哭具体参照未明。"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-DAY-NIGHT-POLARITY-KE-LAYERS-R1.md",
+        "read_scope": "独立复核读§11–12相关前向范围。",
+        "already_present": "旧原局坐标和运限假说及四表追加的范围边界。",
+        "previous_limit": "没有本次110/111原页认证。"
+      }
+    ],
+    "additional_scope_checks": {
+      "root_exact_phrase_report_inventory": 5,
+      "additional_literals": [
+        "鸞文貫",
+        "鸞文貴",
+        "正雞二蛇",
+        "兩沒",
+        "两没",
+        "十二鼠",
+        "月之大小",
+        "大哭",
+        "小哭"
+      ],
+      "additional_matching_report": "docs/research/TIANWEN-R1-XUDAOZANG-ZHAODAN-STATIC-DYNAMIC-POLARITY-CLASS-CONTROLS-20261222.md",
+      "result": "语义查重与原页补证分开；不声称无既有研究或取得新独立古本。"
+    },
+    "new_evidence": "两页题至卷终的完整录文、三处未定字、具体原字与两层参照范围；月大小哭星倒的原页语义限定。"
+  },
+  "limits": [
+    "Same NLC02608 object; no new physical copy, source count, independent witness or transmission edge.",
+    "Three glyphs remain unresolved; □ denotes editorial uncertainty rather than a lacuna in the printed witness.",
+    "The adjacent 大小 does not establish a separately named 大哭／小哭 pair in this passage.",
+    "星曜重布 and the separate 小限/起曜 references are prior received-text findings, now supplied with local images.",
+    "No unique executable 运限 system, starting age, modern zodiac repair or complete star-placement reconstruction.",
+    "The present 申 does not decide old 申/身 readings elsewhere, or the earlier ten-stem polarity question.",
+    "No resolution of the old 本命哭虚同位 conflict merely from the existence of 运限 language.",
+    "Existing catalogue/copy binding and edition/impression/composition dating limits remain.",
+    "No runtime rule, Matrix item, transmission graph edge or risk closure."
+  ],
+  "invariants": {
+    "state_version": "1.1723.0",
+    "sources": 2040,
+    "shards": 408,
+    "matrix": [
+      222,
+      222
+    ],
+    "graph": [
+      819,
+      581
+    ],
+    "open_issues": 69,
+    "p0_issues": 5,
+    "core": "CLOSED",
+    "full_next_preserved": true,
+    "full_next_sha256": "32364fb10d47fa13b95f8052127514f11b34a278b484e0af7aab5a4ea48eca3d",
+    "logical_ledger_sha256": "75a7820b065e04548f706f15135b1ee723ae60d87bfe8fac1127e08f132a52f9",
+    "source_verification_status_preserved": "DIRECT_SOURCE_IMAGE_GLYPH_COLLATED_EDITION_UNBOUND",
+    "source_physical_glyph_authority_preserved": true
+  }
+}
