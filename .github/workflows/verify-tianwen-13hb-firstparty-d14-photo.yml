@@ -4,6 +4,14 @@ on:
     branches:
       - agent/fusion-chart-core-r1-20260822
   workflow_dispatch:
+  pull_request:
+    branches:
+      - agent/fusion-chart-core-r1-20260822
+    paths:
+      - scripts/fetch-tianwen-13hb-photo4-source.py
+      - tests/test_tianwen_13lk_source_transport_retry.py
+      - scripts/verify-tianwen-13hb-photo4-day14-direct-glyph.py
+      - .github/workflows/verify-tianwen-13hb-firstparty-d14-photo.yml
 permissions:
   contents: read
 jobs:
@@ -12,6 +20,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -23,3 +33,15 @@ jobs:
         run: |
           python scripts/fetch-tianwen-13hb-photo4-source.py --output /tmp/13hb-original.jpg --report /tmp/13hb-fetch.json
           python scripts/verify-tianwen-13hb-photo4-day14-direct-glyph.py --image /tmp/13hb-original.jpg
+      - name: Preserve strictly verified source bytes and receipt
+        if: ${{ success() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: 13hb-source-photo4-${{ github.run_id }}-attempt-${{ github.run_attempt }}
+          path: |
+            /tmp/13hb-original.jpg
+            /tmp/13hb-fetch.json
+            docs/research/TIANWEN-13HB-NIKH-JUAN52-GALLERY04-D14-DIRECT-PHOTO-GLYPHS-R1.json
+          if-no-files-found: error
+          retention-days: 90
+          compression-level: 0
