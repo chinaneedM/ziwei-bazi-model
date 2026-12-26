@@ -1,0 +1,995 @@
+{
+  "schema": "TIANWEN-R1-HISTORICAL-RESEARCH-CANDIDATE",
+  "date": "2026-12-27",
+  "active_head": "db2d3573d6626507411cd56420feb9813065205b",
+  "candidate_parent": "8aad8454b1fcbe00e543657ca0075c8031352b86",
+  "candidate_tree": "ea0363ae6287ca32704f2c8d22cbc78b95d6bbe3",
+  "active_ci": {
+    "total": 15,
+    "success": 15,
+    "nonpass": []
+  },
+  "preflight": {
+    "tree_name_filters": [
+      "YIYUAN",
+      "YI.YUAN",
+      "BAOBA",
+      "BAO.BA",
+      "HENGGUAN",
+      "SIHUA",
+      "FOUR.TRANS",
+      "TEN.YAO",
+      "XUANSOU"
+    ],
+    "reviewed_existing": [
+      "TIANWEN-15BZ-XINGXUE-TEN-TRANSFORMATIONS-VS-ZIWEI-FOUR-R1.md",
+      "TIANWEN-15FF-R11-LIAO-TEN-YAO-YIN-STEM-ALTERNATE-REFERENCE-R1.md",
+      "TIANWEN-15FF-R11-XUANSOU-SIX-LABELS-TEN-STEM-YAO-CROSSWALK-R1.md",
+      "TIANWEN-ZIWEI-HISTORICAL-OUTLINE-R1.md",
+      "TIANWEN-ACADEMIC-FRAMEWORK-R1.md"
+    ],
+    "root_screen": "易源奧義/易源奥义/ziweihengguan no literal root hits in targeted scan; not complete semantic search",
+    "existing_modern_formula_report": "15BZ §7 already reads same modern research site and enumerates canonical stem shift scores; reused not counted again",
+    "all_history_semantic_dedup": false
+  },
+  "sources": [
+    {
+      "page": 707,
+      "printed": "22-702",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0022冊.djvu/707",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0022%E5%86%8A.djvu/page707-1280px-%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0022%E5%86%8A.djvu.jpg",
+      "observed": true,
+      "scope": "上半中天干数十项与下半奇阳耦阴说明；3840入口失败，1280实际见图"
+    },
+    {
+      "page": 708,
+      "printed": "22-703",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0022冊.djvu/708",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0022%E5%86%8A.djvu/page708-3840px-%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0022%E5%86%8A.djvu.jpg",
+      "observed": true,
+      "scope": "上半后天图、下半十二地支配数全部可读"
+    }
+  ],
+  "raw_image_sha256": null,
+  "original_yuan_edition_seen": false,
+  "catalogue": {
+    "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=de2f093b7d5248148d1218f5179e8d97fDM5OTUw0.CCIc2cUFgCTi3UNRRvXZ0BGyNQynS9cuUJqhlFV8bhA_&page=",
+    "mirror": "https://catalog.digitalarchives.tw/item/00/08/74/b4.html",
+    "id": "00058",
+    "title": "周易原旨",
+    "other_title": "易原奧義",
+    "edition": "舊鈔本",
+    "physical_date": null,
+    "scope": "六卷另易原奧義一卷，10冊，序跋牟巘；馆目与联合目录同一物件，目标叶未读，不绕过验证"
+  },
+  "received": {
+    "url": "https://zh.wikisource.org/zh-hant/易源奧義_(四庫全書本)/易源奧義",
+    "preface": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0022冊.djvu/703",
+    "scope": "四库提要区别易体用旧书和疑伪周易尚占；是清代判断，不是本轮独立裁伪。作者元人题署不等于现存抄刻年代。"
+  },
+  "modern_external": {
+    "url": "https://ziweihengguan-coder.github.io/ziweihengguan-research/",
+    "scope": "already reviewed modern research; names separate stem index and numeric coordinate; our naïve shift/affine controls do not refute its complete multi-stage models"
+  },
+  "comparison": {
+    "runtime_file": "src/fortune_training/ziwei_chart/transformations.py",
+    "blob": "1dabe34e980abb93020e5b81e48668614b48e8af",
+    "rows": [
+      {
+        "stem": "甲",
+        "stars": [
+          "廉贞",
+          "破军",
+          "武曲",
+          "太阳"
+        ]
+      },
+      {
+        "stem": "乙",
+        "stars": [
+          "天机",
+          "天梁",
+          "紫微",
+          "太阴"
+        ]
+      },
+      {
+        "stem": "丙",
+        "stars": [
+          "天同",
+          "天机",
+          "文昌",
+          "廉贞"
+        ]
+      },
+      {
+        "stem": "丁",
+        "stars": [
+          "太阴",
+          "天同",
+          "天机",
+          "巨门"
+        ]
+      },
+      {
+        "stem": "戊",
+        "stars": [
+          "贪狼",
+          "太阴",
+          "右弼",
+          "天机"
+        ]
+      },
+      {
+        "stem": "己",
+        "stars": [
+          "武曲",
+          "贪狼",
+          "天梁",
+          "文曲"
+        ]
+      },
+      {
+        "stem": "庚",
+        "stars": [
+          "太阳",
+          "武曲",
+          "太阴",
+          "天同"
+        ]
+      },
+      {
+        "stem": "辛",
+        "stars": [
+          "巨门",
+          "太阳",
+          "文曲",
+          "文昌"
+        ]
+      },
+      {
+        "stem": "壬",
+        "stars": [
+          "天梁",
+          "紫微",
+          "左辅",
+          "武曲"
+        ]
+      },
+      {
+        "stem": "癸",
+        "stars": [
+          "破军",
+          "巨门",
+          "太阴",
+          "贪狼"
+        ]
+      }
+    ],
+    "stem_mapping": [
+      {
+        "stem": "甲",
+        "n": 3
+      },
+      {
+        "stem": "乙",
+        "n": 8
+      },
+      {
+        "stem": "丙",
+        "n": 7
+      },
+      {
+        "stem": "丁",
+        "n": 2
+      },
+      {
+        "stem": "戊",
+        "n": 5
+      },
+      {
+        "stem": "己",
+        "n": 10
+      },
+      {
+        "stem": "庚",
+        "n": 9
+      },
+      {
+        "stem": "辛",
+        "n": 4
+      },
+      {
+        "stem": "壬",
+        "n": 1
+      },
+      {
+        "stem": "癸",
+        "n": 6
+      }
+    ],
+    "branch_mapping": [
+      {
+        "branch": "子",
+        "n": 1
+      },
+      {
+        "branch": "丑",
+        "n": 10
+      },
+      {
+        "branch": "寅",
+        "n": 3
+      },
+      {
+        "branch": "卯",
+        "n": 8
+      },
+      {
+        "branch": "辰",
+        "n": 5
+      },
+      {
+        "branch": "巳",
+        "n": 2
+      },
+      {
+        "branch": "午",
+        "n": 7
+      },
+      {
+        "branch": "未",
+        "n": 10
+      },
+      {
+        "branch": "申",
+        "n": 9
+      },
+      {
+        "branch": "酉",
+        "n": 4
+      },
+      {
+        "branch": "戌",
+        "n": 5
+      },
+      {
+        "branch": "亥",
+        "n": 6
+      }
+    ],
+    "crt": [
+      {
+        "stem": "甲",
+        "residue": 3,
+        "parity": 1,
+        "choices": [
+          3
+        ],
+        "observed": 3
+      },
+      {
+        "stem": "乙",
+        "residue": 3,
+        "parity": 0,
+        "choices": [
+          8
+        ],
+        "observed": 8
+      },
+      {
+        "stem": "丙",
+        "residue": 2,
+        "parity": 1,
+        "choices": [
+          7
+        ],
+        "observed": 7
+      },
+      {
+        "stem": "丁",
+        "residue": 2,
+        "parity": 0,
+        "choices": [
+          2
+        ],
+        "observed": 2
+      },
+      {
+        "stem": "戊",
+        "residue": 0,
+        "parity": 1,
+        "choices": [
+          5
+        ],
+        "observed": 5
+      },
+      {
+        "stem": "己",
+        "residue": 0,
+        "parity": 0,
+        "choices": [
+          10
+        ],
+        "observed": 10
+      },
+      {
+        "stem": "庚",
+        "residue": 4,
+        "parity": 1,
+        "choices": [
+          9
+        ],
+        "observed": 9
+      },
+      {
+        "stem": "辛",
+        "residue": 4,
+        "parity": 0,
+        "choices": [
+          4
+        ],
+        "observed": 4
+      },
+      {
+        "stem": "壬",
+        "residue": 1,
+        "parity": 1,
+        "choices": [
+          1
+        ],
+        "observed": 1
+      },
+      {
+        "stem": "癸",
+        "residue": 1,
+        "parity": 0,
+        "choices": [
+          6
+        ],
+        "observed": 6
+      }
+    ],
+    "ordinary_shifts": [
+      {
+        "k": 0,
+        "score": 0,
+        "pred": [
+          "廉贞",
+          "天机",
+          "天同",
+          "太阴",
+          "贪狼",
+          "武曲",
+          "太阳",
+          "巨门",
+          "天梁",
+          "破军"
+        ]
+      },
+      {
+        "k": 1,
+        "score": 0,
+        "pred": [
+          "天机",
+          "天同",
+          "太阴",
+          "贪狼",
+          "武曲",
+          "太阳",
+          "巨门",
+          "天梁",
+          "破军",
+          "廉贞"
+        ]
+      },
+      {
+        "k": 2,
+        "score": 0,
+        "pred": [
+          "天同",
+          "太阴",
+          "贪狼",
+          "武曲",
+          "太阳",
+          "巨门",
+          "天梁",
+          "破军",
+          "廉贞",
+          "天机"
+        ]
+      },
+      {
+        "k": 3,
+        "score": 0,
+        "pred": [
+          "太阴",
+          "贪狼",
+          "武曲",
+          "太阳",
+          "巨门",
+          "天梁",
+          "破军",
+          "廉贞",
+          "天机",
+          "天同"
+        ]
+      },
+      {
+        "k": 4,
+        "score": 0,
+        "pred": [
+          "贪狼",
+          "武曲",
+          "太阳",
+          "巨门",
+          "天梁",
+          "破军",
+          "廉贞",
+          "天机",
+          "天同",
+          "太阴"
+        ]
+      },
+      {
+        "k": 5,
+        "score": 0,
+        "pred": [
+          "武曲",
+          "太阳",
+          "巨门",
+          "天梁",
+          "破军",
+          "廉贞",
+          "天机",
+          "天同",
+          "太阴",
+          "贪狼"
+        ]
+      },
+      {
+        "k": 6,
+        "score": 0,
+        "pred": [
+          "太阳",
+          "巨门",
+          "天梁",
+          "破军",
+          "廉贞",
+          "天机",
+          "天同",
+          "太阴",
+          "贪狼",
+          "武曲"
+        ]
+      },
+      {
+        "k": 7,
+        "score": 1,
+        "pred": [
+          "巨门",
+          "天梁",
+          "破军",
+          "廉贞",
+          "天机",
+          "天同",
+          "太阴",
+          "贪狼",
+          "武曲",
+          "太阳"
+        ]
+      },
+      {
+        "k": 8,
+        "score": 1,
+        "pred": [
+          "天梁",
+          "破军",
+          "廉贞",
+          "天机",
+          "天同",
+          "太阴",
+          "贪狼",
+          "武曲",
+          "太阳",
+          "巨门"
+        ]
+      },
+      {
+        "k": 9,
+        "score": 7,
+        "pred": [
+          "破军",
+          "廉贞",
+          "天机",
+          "天同",
+          "太阴",
+          "贪狼",
+          "武曲",
+          "太阳",
+          "巨门",
+          "天梁"
+        ]
+      }
+    ],
+    "hetu_shifts": [
+      {
+        "k": 0,
+        "score": 0,
+        "pred": [
+          "廉贞",
+          "天机",
+          "天同",
+          "太阴",
+          "贪狼",
+          "武曲",
+          "太阳",
+          "巨门",
+          "天梁",
+          "破军"
+        ]
+      },
+      {
+        "k": 1,
+        "score": 2,
+        "pred": [
+          "巨门",
+          "太阳",
+          "天机",
+          "廉贞",
+          "破军",
+          "天梁",
+          "武曲",
+          "贪狼",
+          "太阴",
+          "天同"
+        ]
+      },
+      {
+        "k": 2,
+        "score": 0,
+        "pred": [
+          "贪狼",
+          "武曲",
+          "太阳",
+          "巨门",
+          "天同",
+          "太阴",
+          "天梁",
+          "破军",
+          "廉贞",
+          "天机"
+        ]
+      },
+      {
+        "k": 3,
+        "score": 2,
+        "pred": [
+          "破军",
+          "天梁",
+          "武曲",
+          "贪狼",
+          "天机",
+          "廉贞",
+          "太阴",
+          "天同",
+          "巨门",
+          "太阳"
+        ]
+      },
+      {
+        "k": 4,
+        "score": 0,
+        "pred": [
+          "天同",
+          "太阴",
+          "天梁",
+          "破军",
+          "太阳",
+          "巨门",
+          "廉贞",
+          "天机",
+          "贪狼",
+          "武曲"
+        ]
+      },
+      {
+        "k": 5,
+        "score": 3,
+        "pred": [
+          "天机",
+          "廉贞",
+          "太阴",
+          "天同",
+          "武曲",
+          "贪狼",
+          "巨门",
+          "太阳",
+          "破军",
+          "天梁"
+        ]
+      },
+      {
+        "k": 6,
+        "score": 0,
+        "pred": [
+          "太阳",
+          "巨门",
+          "廉贞",
+          "天机",
+          "天梁",
+          "破军",
+          "贪狼",
+          "武曲",
+          "天同",
+          "太阴"
+        ]
+      },
+      {
+        "k": 7,
+        "score": 1,
+        "pred": [
+          "武曲",
+          "贪狼",
+          "巨门",
+          "太阳",
+          "太阴",
+          "天同",
+          "破军",
+          "天梁",
+          "天机",
+          "廉贞"
+        ]
+      },
+      {
+        "k": 8,
+        "score": 1,
+        "pred": [
+          "天梁",
+          "破军",
+          "贪狼",
+          "武曲",
+          "廉贞",
+          "天机",
+          "天同",
+          "太阴",
+          "太阳",
+          "巨门"
+        ]
+      },
+      {
+        "k": 9,
+        "score": 0,
+        "pred": [
+          "太阴",
+          "天同",
+          "破军",
+          "天梁",
+          "巨门",
+          "太阳",
+          "天机",
+          "廉贞",
+          "武曲",
+          "贪狼"
+        ]
+      }
+    ],
+    "hetu_affine": [
+      {
+        "a": 1,
+        "b": 0,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 1,
+        "b": 1,
+        "score": 2,
+        "prevMatches": 2
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "score": 2,
+        "prevMatches": 2
+      },
+      {
+        "a": 1,
+        "b": 4,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "score": 3,
+        "prevMatches": 5
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "score": 1,
+        "prevMatches": 1
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "score": 1,
+        "prevMatches": 0
+      },
+      {
+        "a": 1,
+        "b": 9,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 3,
+        "b": 0,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 3,
+        "b": 1,
+        "score": 1,
+        "prevMatches": 2
+      },
+      {
+        "a": 3,
+        "b": 2,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "score": 1,
+        "prevMatches": 2
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 3,
+        "b": 5,
+        "score": 1,
+        "prevMatches": 1
+      },
+      {
+        "a": 3,
+        "b": 6,
+        "score": 1,
+        "prevMatches": 0
+      },
+      {
+        "a": 3,
+        "b": 7,
+        "score": 5,
+        "prevMatches": 4
+      },
+      {
+        "a": 3,
+        "b": 8,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "score": 0,
+        "prevMatches": 1
+      },
+      {
+        "a": 7,
+        "b": 0,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 7,
+        "b": 1,
+        "score": 1,
+        "prevMatches": 1
+      },
+      {
+        "a": 7,
+        "b": 2,
+        "score": 1,
+        "prevMatches": 0
+      },
+      {
+        "a": 7,
+        "b": 3,
+        "score": 1,
+        "prevMatches": 1
+      },
+      {
+        "a": 7,
+        "b": 4,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 7,
+        "b": 5,
+        "score": 3,
+        "prevMatches": 2
+      },
+      {
+        "a": 7,
+        "b": 6,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 7,
+        "b": 7,
+        "score": 2,
+        "prevMatches": 4
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 7,
+        "b": 9,
+        "score": 1,
+        "prevMatches": 2
+      },
+      {
+        "a": 9,
+        "b": 0,
+        "score": 1,
+        "prevMatches": 0
+      },
+      {
+        "a": 9,
+        "b": 1,
+        "score": 0,
+        "prevMatches": 1
+      },
+      {
+        "a": 9,
+        "b": 2,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 9,
+        "b": 3,
+        "score": 1,
+        "prevMatches": 1
+      },
+      {
+        "a": 9,
+        "b": 4,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 9,
+        "b": 5,
+        "score": 2,
+        "prevMatches": 3
+      },
+      {
+        "a": 9,
+        "b": 6,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 9,
+        "b": 7,
+        "score": 1,
+        "prevMatches": 2
+      },
+      {
+        "a": 9,
+        "b": 8,
+        "score": 0,
+        "prevMatches": 0
+      },
+      {
+        "a": 9,
+        "b": 9,
+        "score": 4,
+        "prevMatches": 3
+      }
+    ],
+    "hetu_affine_best": [
+      {
+        "a": 3,
+        "b": 7,
+        "score": 5,
+        "prevMatches": 4
+      }
+    ],
+    "ordinary_predecessor_in_hetu_delta": [
+      3,
+      5,
+      1,
+      5,
+      7,
+      5,
+      1,
+      5,
+      3,
+      5
+    ],
+    "branch_collisions": [
+      {
+        "pair": "丑未",
+        "value": 10,
+        "next": [
+          "寅",
+          "申"
+        ],
+        "nextValues": [
+          3,
+          9
+        ]
+      },
+      {
+        "pair": "辰戌",
+        "value": 5,
+        "next": [
+          "巳",
+          "亥"
+        ],
+        "nextValues": [
+          2,
+          6
+        ]
+      }
+    ],
+    "scope": "conditional structural comparison with current S08 table, not ancient table reconstruction or predictive accuracy; prior canonical score reused; affine fit searched known output, not independent validation"
+  },
+  "query": {
+    "preserved_pending_query_id": "tianwen-jingji-stem-ordinal-and-time-supplement-20261227",
+    "preserved_pending_query_blob": "78b1811b30682710e4f8fb5d652391a1ca606909",
+    "new_terms_pending": [
+      "易源奧義",
+      "易源奥义",
+      "易原奧義",
+      "保巴",
+      "保八",
+      "寶巴",
+      "周易原旨",
+      "甲三",
+      "庚九",
+      "壬一",
+      "0022冊.djvu/707",
+      "0022冊.djvu/708",
+      "101.2 00058",
+      "554164",
+      "SK0072"
+    ],
+    "scope": "no overwrite before previous exact active HEAD receipt; no formal admission"
+  },
+  "source_count_delta": 0,
+  "physical_witness_count_delta": 0,
+  "risk_changes": [],
+  "runtime_changes": [],
+  "transmission_impact": "NONE",
+  "next": "Complete existing active CI, release staged chain without force if exact ancestry and gates pass, retrieve existing combined Jingji/time receipt, then run new literal terms and inspect matches. Reuse 707/708, avoid repeated same-work expansion; return early independent placement and Song-Yuan natal anchor evidence."
+}
