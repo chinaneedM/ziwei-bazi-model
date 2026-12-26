@@ -1,0 +1,379 @@
+{
+  "schema": "TIANWEN-PENDING-REGISTRY-READONLY-AUDIT-RECEIPT-R1",
+  "date": "2026-12-26",
+  "run_id": 51951817256,
+  "job_id": 160625192823,
+  "workflow_head": "c042b4b5435cfa8e01cbca9efb67f484b1f015fc",
+  "pinned_snapshot": "8ea1c86b7aeeed634a4318694c10f8118af57d5e",
+  "pinned_tree": "87815278e4a78e91ef064beb5b2029f9736a6ba5",
+  "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+  "registry_files": 409,
+  "records": 2040,
+  "artifact": {
+    "id": 17913596561,
+    "name": "tianwen-pending-registry-audit-51951817256",
+    "digest": "sha256:7509ef31ae042db7c88fc81e1c9aafcd523eeafd1eae76739cd3053adb957af6",
+    "expires_at": "2027-03-26T13:05:17Z",
+    "metadata_verified": true,
+    "zip_bytes_downloaded": false
+  },
+  "tracked_files_restored": true,
+  "actual_result": "PASS",
+  "does_not_replace_active_ci": true,
+  "completion": {
+    "requests": 3,
+    "terms": 72,
+    "snapshot": "8ea1c86b7aeeed634a4318694c10f8118af57d5e",
+    "tracked_files_restored": true
+  },
+  "receipts": [
+    {
+      "pinned_head": "8ea1c86b7aeeed634a4318694c10f8118af57d5e",
+      "pinned_tree": "87815278e4a78e91ef064beb5b2029f9736a6ba5",
+      "request_source_path": "docs/PROJECT-REGISTRY-QUERY-R2.json",
+      "request_source_blob": "f9227b2566c0d6bfd85f90600553eba7a349cead",
+      "original": {
+        "query_id": "tianwen-su-boheng-sanmingbian-1442-catalogue-received-witness-20261226",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+        "request_blob_sha": "f9227b2566c0d6bfd85f90600553eba7a349cead",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 3,
+        "per_term_matching_files": {
+          "1775": 2,
+          "52431": 1,
+          "180953": 0,
+          "596796": 1,
+          "1214626": 0,
+          "EXT-TIANWEN-15FF-R11-SU-BOHENG-XU-JINSHAN-SANMINGBIAN": 1,
+          "書徐進善三命辯後": 0,
+          "书徐进善三命辩后": 1,
+          "蘇平仲文集": 0,
+          "蘇平仲集": 1,
+          "苏平仲集": 1,
+          "平圖013475": 0,
+          "平圖013478": 0,
+          "NGJ892411999018367139309": 0,
+          "1lvfap9s3nor3": 0,
+          "CADAL01028571": 0,
+          "1l1uceioieasm": 0,
+          "06jh007178": 0,
+          "0111656-0004": 0,
+          "一時離爲八刻": 0,
+          "一刻離爲初中末": 0,
+          "世運地域氣候": 0,
+          "世運地域": 0,
+          "BB19887045": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "1775",
+              "52431"
+            ]
+          },
+          {
+            "path": "docs/research/MING-DATONG-YEHUOBIAN-12WZ-TOKYO-SEVEN-DIRECT-FIRSTPARTY-DETAIL-SOURCE-SHARD-R1.json",
+            "blob_sha": "a17d79207f9cb35060e3050af77a0e75c287ae02",
+            "terms": [
+              "1775"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SU-BOHENG-SOURCE-SHARD-R1.json",
+            "blob_sha": "034b83d3aefe43a05317738b32c0c428bea4f872",
+            "terms": [
+              "EXT-TIANWEN-15FF-R11-SU-BOHENG-XU-JINSHAN-SANMINGBIAN",
+              "书徐进善三命辩后",
+              "蘇平仲集",
+              "苏平仲集",
+              "596796"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "extended": null,
+      "complete_hit_records": [
+        {
+          "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+          "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+          "terms": [
+            "1775",
+            "52431"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-COMMONS-CADAL-GORYEOSA-V52-FACSIMILE",
+              "terms": [
+                "1775"
+              ]
+            },
+            {
+              "id": "EXT-KYUJANGGAK-CHILJEONGSAN-NAEPYEON-G894-1444",
+              "terms": [
+                "1775"
+              ]
+            },
+            {
+              "id": "EXT-NIKH-SEJONG-SILLOK-V156-CHILJEONGSAN-TABLES",
+              "terms": [
+                "1775"
+              ]
+            },
+            {
+              "id": "EXT-KYUDB-DATONGLIZHU-GK02538-GWANSANGGAM-TYPE-POSTFACE-FINGERPRINT",
+              "terms": [
+                "52431"
+              ]
+            },
+            {
+              "id": "EXT-NLC-OPAC-ZHUNZHAI-MICROFILM-002597934-SOURCE001775083",
+              "terms": [
+                "1775"
+              ]
+            },
+            {
+              "id": "EXT-NLC-META-ZHUNZHAI-CURRENT-SYS001775083-ITEM-HOLDINGS",
+              "terms": [
+                "1775"
+              ]
+            },
+            {
+              "id": "EXT-NLC-META-TONGHU-CURRENT-SYS001775082-ITEM-HOLDINGS",
+              "terms": [
+                "1775"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "docs/research/MING-DATONG-YEHUOBIAN-12WZ-TOKYO-SEVEN-DIRECT-FIRSTPARTY-DETAIL-SOURCE-SHARD-R1.json",
+          "blob_sha": "a17d79207f9cb35060e3050af77a0e75c287ae02",
+          "terms": [
+            "1775"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TOKYO-IOC-KANSEKI-YEHUOBIAN-SEVEN-EXACT-ITEM-DETAILS-12WZ",
+              "terms": [
+                "1775"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-SU-BOHENG-SOURCE-SHARD-R1.json",
+          "blob_sha": "034b83d3aefe43a05317738b32c0c428bea4f872",
+          "terms": [
+            "EXT-TIANWEN-15FF-R11-SU-BOHENG-XU-JINSHAN-SANMINGBIAN",
+            "书徐进善三命辩后",
+            "蘇平仲集",
+            "苏平仲集",
+            "596796"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15FF-R11-SU-BOHENG-XU-JINSHAN-SANMINGBIAN",
+              "terms": [
+                "EXT-TIANWEN-15FF-R11-SU-BOHENG-XU-JINSHAN-SANMINGBIAN",
+                "书徐进善三命辩后",
+                "蘇平仲集",
+                "苏平仲集",
+                "596796"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pinned_head": "8ea1c86b7aeeed634a4318694c10f8118af57d5e",
+      "pinned_tree": "87815278e4a78e91ef064beb5b2029f9736a6ba5",
+      "request_source_path": "docs/research/TIANWEN-R1-FENG-YAOFU-WYG1121-530-FOUR-TIME-PRACTICE-EVIDENCE-20261226.json",
+      "request_source_blob": "74ddbc35a301666a97a7322336a7258a64599031",
+      "original": {
+        "query_id": "tianwen-feng-yaofu-wyg1121-530-actual-four-time-use-20261226",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+        "request_blob_sha": "433357c9945a7bec6772b243f80ddf0413e06c4b",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "111754": 0,
+          "372369": 0,
+          "13800718": 0,
+          "13800719": 0,
+          "馮貫道": 0,
+          "冯贯道": 0,
+          "馮堯夫": 0,
+          "冯尧夫": 0,
+          "鄒浩": 0,
+          "邹浩": 0,
+          "道鄉集": 0,
+          "道乡集": 0,
+          "道鄉先生鄒忠公文集": 0,
+          "以人生年月日時": 0,
+          "十干十二支": 0,
+          "1121冊.djvu/535": 0,
+          "1121冊.djvu/536": 0,
+          "1121-530": 0,
+          "SK2409": 0,
+          "1k07smijszy92": 0,
+          "CBM1503": 0,
+          "洪盤洲": 0,
+          "藏一話腴": 0,
+          "FENG-YAOFU": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "extended": null,
+      "complete_hit_records": []
+    },
+    {
+      "pinned_head": "8ea1c86b7aeeed634a4318694c10f8118af57d5e",
+      "pinned_tree": "87815278e4a78e91ef064beb5b2029f9736a6ba5",
+      "request_source_path": "docs/research/TIANWEN-R1-HONGSHI-SIBU1173-110-112-LIXUZHONG-RECEPTION-20261226-evidence.json",
+      "request_source_blob": "6857f7b788a4863cb4f8b086da02ecd85bca1324",
+      "original": {
+        "query_id": "tianwen-hongshi-sibu1173-110-112-lixuzhong-reception-20261226",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+        "request_blob_sha": "f419d80d2d2c0f5f5cab11edf9153a854ee77336",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 0,
+        "per_term_matching_files": {
+          "634447": 0,
+          "984224": 0,
+          "984225": 0,
+          "984226": 0,
+          "洪適": 0,
+          "洪适": 0,
+          "盤洲文集": 0,
+          "盘洲文集": 0,
+          "送王秀才序": 0,
+          "Sibu Congkan1173": 0,
+          "Sibu_Congkan1173": 0,
+          "十母十二子": 0,
+          "同郡王生": 0,
+          "玩心虚中": 0,
+          "李虚中始以": 0,
+          "李虛中始以": 0,
+          "陳郁": 0,
+          "陈郁": 0,
+          "藏一話腴": 0,
+          "藏一话腴": 0,
+          "蔵一話腴": 0,
+          "洪盤洲": 0,
+          "鄒道鄉": 0,
+          "0865冊": 0
+        },
+        "hits": [],
+        "truncated": false
+      },
+      "extended": null,
+      "complete_hit_records": []
+    }
+  ],
+  "matched_files_review": [
+    {
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+      "terms": [
+        "1775",
+        "52431"
+      ],
+      "records": [
+        {
+          "id": "EXT-COMMONS-CADAL-GORYEOSA-V52-FACSIMILE",
+          "title": "CADAL02050311《高麗史（四十九）》影像容器；內頁實為《高麗史》卷五十二·志第六·曆三",
+          "grade": null
+        },
+        {
+          "id": "EXT-KYUJANGGAK-CHILJEONGSAN-NAEPYEON-G894-1444",
+          "title": "《七政算內篇》奎貴894-v.1-3",
+          "grade": null
+        },
+        {
+          "id": "EXT-NIKH-SEJONG-SILLOK-V156-CHILJEONGSAN-TABLES",
+          "title": "《世宗實錄》卷156 內篇上卷 第一曆日—太陽/太陰數表",
+          "grade": null
+        },
+        {
+          "id": "EXT-KYUDB-DATONGLIZHU-GK02538-GWANSANGGAM-TYPE-POSTFACE-FINGERPRINT",
+          "title": "奎章閣 GK02538_00《大統曆註》觀象監活字本：1434 金鑌鑄字跋、1442終端日期與雨水/大寒異本指紋",
+          "grade": null
+        },
+        {
+          "id": "EXT-NLC-OPAC-ZHUNZHAI-MICROFILM-002597934-SOURCE001775083",
+          "title": "國家圖書館 OPAC《準齋心製几漏圖式》縮微品記錄與原善本複製來源鏈",
+          "grade": null
+        },
+        {
+          "id": "EXT-NLC-META-ZHUNZHAI-CURRENT-SYS001775083-ITEM-HOLDINGS",
+          "title": "国家图书馆 current meta《准斋心制几漏图式》原善本 SYS 001775083 / UID UCS01003828993 / 905 馆藏定位",
+          "grade": null
+        },
+        {
+          "id": "EXT-NLC-META-TONGHU-CURRENT-SYS001775082-ITEM-HOLDINGS",
+          "title": "国家图书馆 current meta《銅壺漏箭制度》原善本 SYS 001775082 / UID UCS01003828992 / 905 馆藏定位",
+          "grade": null
+        }
+      ],
+      "interpretation": "1775/52431等数字同词，与本专题物件身份无关"
+    },
+    {
+      "path": "docs/research/MING-DATONG-YEHUOBIAN-12WZ-TOKYO-SEVEN-DIRECT-FIRSTPARTY-DETAIL-SOURCE-SHARD-R1.json",
+      "blob_sha": "a17d79207f9cb35060e3050af77a0e75c287ae02",
+      "terms": [
+        "1775"
+      ],
+      "records": [
+        {
+          "id": "EXT-TOKYO-IOC-KANSEKI-YEHUOBIAN-SEVEN-EXACT-ITEM-DETAILS-12WZ",
+          "title": "东京大学东洋文化研究所汉籍目录《野獲編》七条原生书目详目及大木／仓石／今堀文库馆藏书号",
+          "grade": "BIBLIOGRAPHIC_METADATA_ONLY"
+        }
+      ],
+      "interpretation": "1775/52431等数字同词，与本专题物件身份无关"
+    },
+    {
+      "path": "docs/research/TIANWEN-15FF-R11-SU-BOHENG-SOURCE-SHARD-R1.json",
+      "blob_sha": "034b83d3aefe43a05317738b32c0c428bea4f872",
+      "terms": [
+        "EXT-TIANWEN-15FF-R11-SU-BOHENG-XU-JINSHAN-SANMINGBIAN",
+        "书徐进善三命辩后",
+        "蘇平仲集",
+        "苏平仲集",
+        "596796"
+      ],
+      "records": [
+        {
+          "id": "EXT-TIANWEN-15FF-R11-SU-BOHENG-XU-JINSHAN-SANMINGBIAN",
+          "title": "苏伯衡《苏平仲集》卷十〈书徐进善三命辩后〉四库系受读",
+          "grade": "RECEIVED_TEXT_VERIFIED"
+        }
+      ],
+      "interpretation": "既有苏氏受读登记；新馆目候选不另立原本票"
+    }
+  ],
+  "source_count_delta": 0,
+  "risk_changes": 0,
+  "formal_admission": false,
+  "whole_history_semantic_dedup_complete": false,
+  "transmission_impact": "NONE",
+  "runtime_changes": 0,
+  "active_source_gate_relaxed": false
+}

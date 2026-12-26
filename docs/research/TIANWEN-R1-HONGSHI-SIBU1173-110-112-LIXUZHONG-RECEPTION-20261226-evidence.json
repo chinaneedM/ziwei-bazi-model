@@ -153,5 +153,36 @@
   "independent_physical_witness_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_isolated_registry_receipt": {
+    "run_id": 51951817256,
+    "job_id": 160625192823,
+    "workflow_head": "c042b4b5435cfa8e01cbca9efb67f484b1f015fc",
+    "pinned_snapshot": "8ea1c86b7aeeed634a4318694c10f8118af57d5e",
+    "pinned_tree": "87815278e4a78e91ef064beb5b2029f9736a6ba5",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "registry_files": 409,
+    "records": 2040,
+    "artifact": {
+      "id": 17913596561,
+      "name": "tianwen-pending-registry-audit-51951817256",
+      "digest": "sha256:7509ef31ae042db7c88fc81e1c9aafcd523eeafd1eae76739cd3053adb957af6",
+      "expires_at": "2027-03-26T13:05:17Z",
+      "metadata_verified": true,
+      "zip_bytes_downloaded": false
+    },
+    "tracked_files_restored": true,
+    "actual_result": "PASS",
+    "does_not_replace_active_ci": true,
+    "report": "docs/research/TIANWEN-R1-PENDING-REGISTRY-READONLY-AUDIT-RECEIPT-20261226.md",
+    "request_blob_sha": "f419d80d2d2c0f5f5cab11edf9153a854ee77336",
+    "request_source_blob": "6857f7b788a4863cb4f8b086da02ecd85bca1324",
+    "query_id": "tianwen-hongshi-sibu1173-110-112-lixuzhong-reception-20261226",
+    "matching_files": 0,
+    "truncated": false,
+    "all_hits_reviewed": true,
+    "matched_scope": "固定全登记库零字面命中",
+    "full_historical_semantic_dedup_complete": false,
+    "formal_admission": false
+  }
 }
