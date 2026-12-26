@@ -235,5 +235,37 @@
   "source_count_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_query_receipt": {
+    "head": "27fb7cde1c18848a71366302b33a00e49491bc7d",
+    "tree": "56d95da1701a267918aac091b253563c0e7323d7",
+    "run_id": 51938336514,
+    "job_id": 160582913977,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 2,
+    "truncated": false,
+    "request_blob_sha": "956477b4a264671fbc19ccab1cdf53356dc6d5b6",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "matched_files": [
+      {
+        "path": "docs/research/TIANWEN-15CB-XINGXUE-RUSSIA-MINGQING-VARIANTS-SOURCE-SHARD-R1.json",
+        "blob": "83fc135b83b50efe51e265826216e05e9e8f0a35",
+        "source": "EXT-TIANWEN-15CB-SHAO-SIKU-JIANMING-DANSHENG-18",
+        "scope": "unrelated Xingxue Dacheng catalogue entry; literal 簡明目錄 match"
+      },
+      {
+        "path": "docs/research/TIANWEN-15CH-XINGMING-ZONGKUO-PALACE-DEGREE-AND-ATTRIBUTION-SOURCE-SHARD-R1.json",
+        "blob": "a14ec0c934d29c0edd8b2993feb24ea870ce14da",
+        "source": "EXT-TIANWEN-15CH-SIKU-SINGLE-RECEIVED",
+        "scope": "registered Zongkuo Siku received text"
+      }
+    ],
+    "all_hits_read": true,
+    "ledger_blob": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+    "ledger_bytes": 5792865,
+    "source_count_delta": 0
+  }
 }
