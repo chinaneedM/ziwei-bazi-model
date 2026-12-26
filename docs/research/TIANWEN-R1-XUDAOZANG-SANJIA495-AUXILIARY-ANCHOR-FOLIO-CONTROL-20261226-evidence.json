@@ -1,0 +1,159 @@
+{
+  "schema": "TIANWEN-XUDAOZANG-SANJIA495-AUXILIARY-ANCHOR-FOLIO-CONTROL-R1",
+  "date": "2026-12-26",
+  "active_base": "8d4c47116a29094a6613beaae4d89dd090fca626",
+  "staged_parent": "2dcbcaef3ab6b24b99effb0cb27ae25e88127f68",
+  "staged_tree": "d2f018968f7d9f1e04f62c709c1b5b313e683807",
+  "old_reports": [
+    "docs/research/TIANWEN-R1-XUDAOZANG-SANTAI-BAZUO-DAY-DIRECTION-IDENTIFIABILITY-20261220.md",
+    "docs/research/TIANWEN-15FF-R11-XUDAOZANG-DAY-NIGHT-POLARITY-KE-LAYERS-R1.md"
+  ],
+  "preflight": {
+    "research_tree": "0a3c1af091fa8259884e2184b6ddd766c73c19bb",
+    "entries": 3290,
+    "previous_missing_target_image": true,
+    "whole_history_semantic_dedup_complete": false,
+    "old_model_counts_reused_not_recounted": true
+  },
+  "source": {
+    "provider": "道枢道藏",
+    "index": "https://daoshuzang.com/zh-hant/dz/1485/yingxiang/",
+    "edition_description": "1988 三家本影印",
+    "volume": 36,
+    "pages": [
+      {
+        "printed_page": 494,
+        "pdf_ordinal": 498,
+        "url": "https://daoshuzang.com/figs/yx/sj/C36-p00498.jpg",
+        "actual_display_seen": true,
+        "scope": "adjacent context only",
+        "native_bytes_acquired": false,
+        "sha256": null
+      },
+      {
+        "printed_page": 495,
+        "pdf_ordinal": 499,
+        "url": "https://daoshuzang.com/figs/yx/sj/C36-p00499.jpg",
+        "actual_display_seen": true,
+        "scope": "target four auxiliary rules",
+        "native_bytes_acquired": false,
+        "sha256": null
+      },
+      {
+        "printed_page": 496,
+        "pdf_ordinal": 500,
+        "url": "https://daoshuzang.com/figs/yx/sj/C36-p00500.jpg",
+        "actual_display_seen": true,
+        "scope": "adjacent context only",
+        "native_bytes_acquired": false,
+        "sha256": null
+      }
+    ],
+    "independent_early_print_identified": false
+  },
+  "working_readings": [
+    {
+      "star": "三台",
+      "month_anchor": "戌",
+      "month_direction": "顺",
+      "day_anchor": "生月所得宫",
+      "day_direction_explicit": false
+    },
+    {
+      "star": "八座",
+      "month_anchor": "辰",
+      "month_direction": "顺",
+      "day_anchor": "生月所得宫",
+      "day_direction_explicit": false
+    },
+    {
+      "star": "龙池",
+      "hour_anchor": "辰",
+      "hour_direction": "顺",
+      "time_input": "出生时支"
+    },
+    {
+      "star": "凤阁",
+      "hour_anchor": "戌",
+      "hour_direction": "逆",
+      "time_input": "出生时支"
+    }
+  ],
+  "glyph_uncertainty": "三台八座两处生月后上/止不裁；印494申/身不裁",
+  "fixed_texts": [
+    {
+      "head": "adffd19e552c397cdb5484f91e61c4c0141d5ea2",
+      "blob": "e2163ff8dd9d6b722c46fe8b8e63dc3df122590b",
+      "lines": [
+        352,
+        377
+      ],
+      "folios": [
+        "017a",
+        "017b",
+        "018a"
+      ]
+    },
+    {
+      "head": "32e49d4c1cad591f963749d4ea089167e6270f90",
+      "blob": "9f8b1250860d626e609a33b3b151f38ef255f6e4",
+      "lines": [
+        350,
+        375
+      ],
+      "folios": [
+        "360495b",
+        "360495c"
+      ]
+    }
+  ],
+  "old_controls": {
+    "hour_vs_year_same": 12,
+    "domain": 144,
+    "not_recomputed": true,
+    "day_direction_models_not_recomputed": true
+  },
+  "prior_query_preserved": {
+    "id": "tianwen-su-boheng-sanmingbian-1442-catalogue-received-witness-20261226",
+    "blob": "f9227b2566c0d6bfd85f90600553eba7a349cead"
+  },
+  "pending_registry_request": {
+    "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+    "query_id": "tianwen-xudaozang-sanjia495-auxiliary-anchor-folio-20261226",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "terms": [
+      "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS",
+      "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ",
+      "KR5h0055",
+      "C36-p00499",
+      "360495b",
+      "360495c",
+      "三台八座",
+      "三臺八座",
+      "三台星",
+      "八座星",
+      "龍池鳳閣",
+      "龙池凤阁",
+      "自戌上起正月",
+      "自辰上起正月",
+      "起初一數至本人生日",
+      "起初一数至本人生日",
+      "辰上起子時",
+      "戌上起子時",
+      "辰上起子时",
+      "戌上起子时",
+      "紫神之炁",
+      "DZ1485_4",
+      "DZ1485_5",
+      "daoshuzang.com"
+    ],
+    "limit": 20
+  },
+  "pending_registry_request_status": "NOT_ACTIVATED_OR_RUN",
+  "source_count_delta": 0,
+  "independent_physical_witness_count_delta": 0,
+  "risk_changes": 0,
+  "runtime_changes": 0,
+  "transmission_impact": "NONE"
+}
