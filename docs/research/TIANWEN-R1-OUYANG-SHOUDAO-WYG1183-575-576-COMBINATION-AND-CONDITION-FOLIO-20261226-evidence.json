@@ -124,5 +124,136 @@
   "independent_physical_witness_count_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_isolated_registry_receipt": {
+    "workflow_head": "80d5b8cd75571b20c9001d9651a712a24a168765",
+    "run_id": 51962237118,
+    "job_id": 160657889810,
+    "pinned_snapshot": "7851067a16907fed0e340b8007b42a08717edb00",
+    "pinned_tree": "cbf3dd4614122ba1b1edb904db261c9b3c9fe454",
+    "request_source_blob": "ec7854201105a99f5d09a93dfa7d41b7ee59ea5b",
+    "original_receipt": {
+      "pinned_head": "7851067a16907fed0e340b8007b42a08717edb00",
+      "pinned_tree": "cbf3dd4614122ba1b1edb904db261c9b3c9fe454",
+      "request_source_path": "docs/research/TIANWEN-R1-OUYANG-SHOUDAO-WYG1183-575-576-COMBINATION-AND-CONDITION-FOLIO-20261226-evidence.json",
+      "request_source_blob": "ec7854201105a99f5d09a93dfa7d41b7ee59ea5b",
+      "original": {
+        "query_id": "tianwen-ouyang-shoudao-wyg1183-575-576-combination-condition-folio-20261226",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+        "request_blob_sha": "be7eb323f8d01416b74e2be513408f39e2160f3b",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "4481922": 0,
+          "EXT-TIANWEN-15CO-OUYANG-XUNZHAI-V9": 1,
+          "巽齋文集": 1,
+          "巽斋文集": 0,
+          "歐陽守道": 1,
+          "欧阳守道": 0,
+          "贈朱月窓序": 1,
+          "贈朱月窗序": 0,
+          "赠朱月窗序": 0,
+          "白顧書": 0,
+          "白顾书": 0,
+          "文淵閣四庫全書_1183冊": 0,
+          "1183冊.djvu/580": 0,
+          "1183冊.djvu/581": 0,
+          "1183-575": 0,
+          "1183-576": 0,
+          "一百三萬六千八百": 0,
+          "一百三万六千八百": 0,
+          "一百三十期": 0,
+          "一百二十六年": 0,
+          "時之初中末": 1,
+          "时之初中末": 0,
+          "06041370": 0,
+          "BA48210312": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-SOURCE-SHARD-R1.json",
+            "blob_sha": "cfbe1147def38b2bd340d59611c34902b4a6f8c9",
+            "terms": [
+              "EXT-TIANWEN-15CO-OUYANG-XUNZHAI-V9",
+              "巽齋文集",
+              "歐陽守道",
+              "贈朱月窓序",
+              "時之初中末"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "extended": null,
+      "complete_hit_records": [
+        {
+          "path": "docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-SOURCE-SHARD-R1.json",
+          "blob_sha": "cfbe1147def38b2bd340d59611c34902b4a6f8c9",
+          "terms": [
+            "EXT-TIANWEN-15CO-OUYANG-XUNZHAI-V9",
+            "巽齋文集",
+            "歐陽守道",
+            "贈朱月窓序",
+            "時之初中末"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15CO-OUYANG-XUNZHAI-V9",
+              "terms": [
+                "EXT-TIANWEN-15CO-OUYANG-XUNZHAI-V9",
+                "巽齋文集",
+                "歐陽守道",
+                "贈朱月窓序",
+                "時之初中末"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "completion": {
+      "requests": 1,
+      "terms": 24,
+      "snapshot": "7851067a16907fed0e340b8007b42a08717edb00",
+      "tracked_files_restored": true
+    },
+    "all_hits_read": true,
+    "matched_files_review": [
+      {
+        "path": "docs/research/TIANWEN-15CO-SONG-ZHU-DOUNAN-OUYANG-SHOUDAO-SOURCE-SHARD-R1.json",
+        "blob_sha": "cfbe1147def38b2bd340d59611c34902b4a6f8c9",
+        "terms": [
+          "EXT-TIANWEN-15CO-OUYANG-XUNZHAI-V9",
+          "巽齋文集",
+          "歐陽守道",
+          "贈朱月窓序",
+          "時之初中末"
+        ],
+        "records": [
+          {
+            "id": "EXT-TIANWEN-15CO-OUYANG-XUNZHAI-V9",
+            "title": "歐陽守道《巽齋文集》卷九〈贈朱月窓序〉",
+            "verification_status": "RECEIVED_TEXT_VERIFIED",
+            "physical_glyph_authority": false,
+            "quality_notes": "Received text explicitly gives 1036800, 130期/126年 wording and triple count for 時之初中末; lists conditional reversal of auspicious/inauspicious terms and Zhu's use of Bai Gu text. No original page, no proof of gender factor, no specified durations or exact algorithm; mirror and full-view are not independent textual witnesses."
+          }
+        ]
+      }
+    ],
+    "interpretation": "Only the previously registered Ouyang received-text witness matched; newly observed later facsimile pages supplement its scoped evidence but do not create an independent early print or formal admission.",
+    "artifact": {
+      "id": 17917845855,
+      "digest": "sha256:6b4c7da91e1f70192485c47bda2bb5e86d64c5e340924c6c6cc22a5b78d5d3c2",
+      "expires_at": "2027-03-26T14:37:03Z",
+      "metadata_verified": true,
+      "zip_bytes_downloaded": false
+    },
+    "formal_admission": false,
+    "full_historical_semantic_dedup_complete": false,
+    "active_ci_replaced": false
+  }
 }
