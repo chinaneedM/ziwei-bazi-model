@@ -1,0 +1,353 @@
+{
+  "schema": "TIANWEN-THREE-CANDIDATE-CONSOLIDATION-REVIEW-R1",
+  "date": "2026-12-26",
+  "active_base": "078eb1c91670d0093729141ad0a8754498329e7c",
+  "staged_parent": "e688b5d5c1d7197a349c49fbe35b05ecce15696b",
+  "source_sanche_commit": "1ab0de76cfa8e00666286ea58bfbb6cbe565de46",
+  "staged_parent_tree": "fe9cf688d51174c7d7e1a2be9ad722cf6aaa834d",
+  "ci_at_preparation": {
+    "active": {
+      "total": 15,
+      "counts": {
+        "success": 15
+      },
+      "unfinished": []
+    },
+    "staged": {
+      "total": 1,
+      "counts": {
+        "in_progress": 1
+      },
+      "unfinished": [
+        {
+          "id": 51922516340,
+          "name": "clean-training-system",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  },
+  "candidate_files": {
+    "sanche": {
+      "source_commit": "1ab0de76cfa8e00666286ea58bfbb6cbe565de46",
+      "report_path": "docs/research/TIANWEN-R1-SANCHE-2017-STEM-LIFE-STAGE-DIAGRAM-CANDIDATE-20261226.md",
+      "report_blob": "70b784e69357574db87f44d139bbd29bfa1ea334",
+      "evidence_path": "docs/research/TIANWEN-R1-SANCHE-2017-STEM-LIFE-STAGE-DIAGRAM-CANDIDATE-20261226-evidence.json",
+      "evidence_blob": "d4f2d3111d0cab2570ac5443a5ff7933848db627",
+      "formal_admission": false
+    },
+    "houcun": {
+      "source_commit": "e688b5d5c1d7197a349c49fbe35b05ecce15696b",
+      "report_path": "docs/research/TIANWEN-R1-HOUCUN-RIZHE-SHI-YUANLONG-OCCUPATION-SEMANTIC-CONTROL-20261226.md",
+      "report_blob": "db4747063379b2dbb73b5d740e2f2ddf6c7fa2ac",
+      "evidence_path": "docs/research/TIANWEN-R1-HOUCUN-RIZHE-SHI-YUANLONG-OCCUPATION-SEMANTIC-CONTROL-20261226-evidence.json",
+      "evidence_blob": "b8adc4c1bf4f8e6ab888cd15c9efeb412a46de58",
+      "formal_admission": false
+    },
+    "xuansou": {
+      "source_commit": "e688b5d5c1d7197a349c49fbe35b05ecce15696b",
+      "report_path": "docs/research/TIANWEN-R1-XUANSOU-CHANGSHENG-REFERENCE-DISCRIMINANT-20261226.md",
+      "report_blob": "b9163bca14c2f7b4db70a93e5db252afc9205d00",
+      "evidence_path": "docs/research/TIANWEN-R1-XUANSOU-CHANGSHENG-REFERENCE-DISCRIMINANT-20261226-evidence.json",
+      "evidence_blob": "acd238a5389d73c6ab80b281c2374934bc2ae8d5",
+      "formal_admission": false
+    }
+  },
+  "verification": {
+    "sanche": {
+      "catalog_url": "https://dcollection.korea.ac.kr/srch/srchDetail/000000134095",
+      "catalog_lines": [
+        25,
+        51
+      ],
+      "publisher_url": "https://www.xinyi.hk/goods-7931.html?from=rss",
+      "publisher_lines": [
+        205,
+        236,
+        273
+      ],
+      "image_direct_failed": true,
+      "image_via_page_link_displayed": true,
+      "raw_bytes_verified": false,
+      "new_ancient_page": false,
+      "model_replayed": {
+        "rows": 12,
+        "fields": 48,
+        "mismatches": 0,
+        "wu_same": 0,
+        "ji_same": 0
+      }
+    },
+    "houcun": {
+      "received_locations": [
+        {
+          "vol": 24,
+          "lines": [
+            267,
+            277
+          ]
+        },
+        {
+          "vol": 26,
+          "lines": [
+            127,
+            133
+          ]
+        },
+        {
+          "vol": 40,
+          "lines": [
+            674,
+            690
+          ]
+        },
+        {
+          "vol": 109,
+          "lines": [
+            122,
+            149
+          ]
+        }
+      ],
+      "received_base": "https://zh.wikisource.org/zh/後村先生大全集_(四部叢刊本)",
+      "yuan_heading": "贈日者𡊮天勲",
+      "pdf_opened": true,
+      "pdf_pages": 91,
+      "repeat_screenshot_index": 61,
+      "repeat_screenshot_failed": true,
+      "new_original_page_views": 0
+    },
+    "xuansou": {
+      "url": "https://ekachai.pixnet.net/blog/posts/11365237316",
+      "lines": [
+        120,
+        145
+      ],
+      "bracketed_note_ancient_identity_confirmed": false,
+      "new_original_page_views": 0,
+      "replay": {
+        "counts": {
+          "all_equal": 288,
+          "all_distinct": 1200,
+          "only_year_stem_year_nayin": 672,
+          "only_year_stem_hour_stem": 720,
+          "only_year_nayin_hour_stem": 720
+        },
+        "pair_matches": [
+          960,
+          1008,
+          1008
+        ],
+        "four_distinct": 256,
+        "differing_stage_offsets": 4
+      },
+      "date_claim_accepted": false
+    }
+  },
+  "original_requests_preserved": {
+    "sanche": {
+      "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+      "query_id": "tianwen-sanche-2017-stem-life-stage-diagram-20261226",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "terms": [
+        "EXT-TIANWEN-14U-XINYI-SANCHE-2017-SPECIMENS",
+        "EXT-TIANWEN-14X-KU-SANCHE-TIAN-134095-CATALOG",
+        "9789887736172",
+        "7931_P_1503278537489",
+        "goods-7931",
+        "000000134095",
+        "000000724230",
+        "461225367",
+        "三車一覽子平淵源",
+        "三车一览子平渊源",
+        "論陽順陰逆生旺死絕圖",
+        "论阳顺阴逆生旺死绝图",
+        "丙戊旺",
+        "丁己臨",
+        "丁己临",
+        "生旺死絕圖",
+        "生旺死绝图",
+        "戊寅己酉",
+        "戊申己卯",
+        "SANCHE-2017-STEM-LIFE-STAGE"
+      ],
+      "limit": 20
+    },
+    "houcun": {
+      "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+      "query_id": "tianwen-houcun-rizhe-shi-yuanlong-20261226",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "terms": [
+        "袁天勳",
+        "袁天勲",
+        "袁天勋",
+        "𡊮天勲",
+        "程士熈",
+        "程士熙",
+        "朱俊甫",
+        "朱㑓甫",
+        "施元龍",
+        "施元龙",
+        "施君伯山",
+        "術者施元龍行卷",
+        "天綱家有種",
+        "天纲家有种",
+        "其學兼日者",
+        "其學兼術者",
+        "03940-934",
+        "NLC411-03940-934",
+        "12387119",
+        "312349",
+        "849756",
+        "703630",
+        "310173",
+        "1luwj633nrzn2"
+      ],
+      "limit": 20
+    },
+    "xuansou": {
+      "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+      "query_id": "tianwen-xuansou-changsheng-reference-discriminant-20261226",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "terms": [
+        "起長生例",
+        "起长生例",
+        "生年干所屬五行",
+        "生年干所属五行",
+        "生年納音五行",
+        "生年纳音五行",
+        "時干所屬五行",
+        "时干所属五行",
+        "右掌訣",
+        "右掌诀",
+        "胞﹝絕﹞",
+        "CNTS-00047968254",
+        "CNTS-00109610231",
+        "KOL000000354",
+        "KOL200200680",
+        "古7300-10",
+        "11365237316",
+        "6b1afbc7fd89780001c02895",
+        "閏月表",
+        "闰月表",
+        "CHANGSHENG-REFERENCE-DISCRIMINANT"
+      ],
+      "limit": 20
+    }
+  },
+  "original_sanche_request_blob": "6166150d3ff30f64f42273f4c4ccb1472ff5420f",
+  "previous_active_request": {
+    "blob": "cc026e3dfa3b2b2b9a04941ea03cb83e225e2f7d",
+    "request": {
+      "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+      "query_id": "tianwen-jingji-v7-nonself-stages-20261226",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "terms": [
+        "五行不生",
+        "五行不生旺",
+        "不臨官",
+        "不临官",
+        "水戊申",
+        "火申寅",
+        "火甲寅",
+        "火辛酉",
+        "火丁酉",
+        "生地之相逢",
+        "本命長生中逢旺鬼",
+        "本命长生中逢旺鬼",
+        "生者不生",
+        "他生而我休",
+        "777975",
+        "1lnvyv74hvc3z",
+        "1lnvyv8vw2tyg",
+        "NLC892-2621-209380",
+        "209380",
+        "K3-437_002",
+        "EXT-TIANWEN-15CG-NLC2621-WUXING-JINGJI-V18-IMAGE",
+        "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-JANGSEOGAK-K3-437",
+        "NONSELF-STAGES",
+        "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-NLK-CNTS-00047981911"
+      ],
+      "limit": 20
+    },
+    "actual_status": "PASS at 078eb1c9; receipt on staged chain"
+  },
+  "combined_triage_request": {
+    "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+    "query_id": "tianwen-20261226-three-candidate-consolidation-triage",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "terms": [
+      "EXT-TIANWEN-14U-XINYI-SANCHE-2017-SPECIMENS",
+      "EXT-TIANWEN-14X-KU-SANCHE-TIAN-134095-CATALOG",
+      "9789887736172",
+      "7931_P_1503278537489",
+      "000000134095",
+      "生旺死絕圖",
+      "丙戊旺",
+      "丁己臨",
+      "袁天勳",
+      "袁天勋",
+      "𡊮天勲",
+      "程士熈",
+      "朱㑓甫",
+      "施元龍",
+      "施元龙",
+      "03940-934",
+      "CNTS-00047968254",
+      "CNTS-00109610231",
+      "11365237316",
+      "起長生例",
+      "生年干所屬五行",
+      "生年納音五行",
+      "時干所屬五行",
+      "6b1afbc7fd89780001c02895"
+    ],
+    "limit": 20
+  },
+  "combined_term_groups": {
+    "sanche": [
+      "EXT-TIANWEN-14U-XINYI-SANCHE-2017-SPECIMENS",
+      "EXT-TIANWEN-14X-KU-SANCHE-TIAN-134095-CATALOG",
+      "9789887736172",
+      "7931_P_1503278537489",
+      "000000134095",
+      "生旺死絕圖",
+      "丙戊旺",
+      "丁己臨"
+    ],
+    "houcun": [
+      "袁天勳",
+      "袁天勋",
+      "𡊮天勲",
+      "程士熈",
+      "朱㑓甫",
+      "施元龍",
+      "施元龙",
+      "03940-934"
+    ],
+    "xuansou": [
+      "CNTS-00047968254",
+      "CNTS-00109610231",
+      "11365237316",
+      "起長生例",
+      "生年干所屬五行",
+      "生年納音五行",
+      "時干所屬五行",
+      "6b1afbc7fd89780001c02895"
+    ]
+  },
+  "combined_request_status": "NOT_RUN_AT_PREPARATION",
+  "combined_is_not_complete_original_queries": true,
+  "source_count_change": 0,
+  "physical_witness_count_change": 0,
+  "new_historical_research_units": 0,
+  "authority_changes": 0,
+  "transmission_impact": "NONE",
+  "runtime_changes": 0
+}
