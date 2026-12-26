@@ -384,5 +384,38 @@
   "independent_physical_witness_count_delta": 0,
   "risk_changes": 0,
   "transmission_impact": "NONE",
-  "runtime_changes": 0
+  "runtime_changes": 0,
+  "forward_only_query_receipt": {
+    "head": "effafa9be80ee3ebe3e0002fda7b5cebfa916e4f",
+    "tree": "67ae974394d112d50662b3c5fc710db06d91b662",
+    "run_id": 51935950997,
+    "job_id": 160575408953,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 3,
+    "truncated": false,
+    "request_blob_sha": "d2c3682d375259c47ea472d214d35c950f8dab99",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "matched_files": [
+      {
+        "path": "docs/research/TIANWEN-15CH-XINGMING-ZONGKUO-PALACE-DEGREE-AND-ATTRIBUTION-SOURCE-SHARD-R1.json",
+        "blob": "a14ec0c934d29c0edd8b2993feb24ea870ce14da",
+        "scope": "existing 15CH received-text and modern catalogue records"
+      },
+      {
+        "path": "docs/research/TIANWEN-15CI-XINGMING-ZONGKUO-LIAO-GORYEO-AND-CATALOG-ORDER-SOURCE-SHARD-R1.json",
+        "blob": "db1ef58ca039f4375a640396ef8dcc8bd604617e",
+        "scope": "existing Luzhutang five-fascicle catalogue record"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-CHA-BIAN-CHUNSHU-YUANCHONG-CANDIDATE-SHARD-R1.json",
+        "blob": "68dec740e2d0ebb305b2d23e951a97a61ae01e3a",
+        "scope": "unrelated Cheng Yitian text matches literal 十一宮; no Zongkuo independent witness"
+      }
+    ],
+    "all_hits_read": true,
+    "source_count_delta": 0
+  }
 }

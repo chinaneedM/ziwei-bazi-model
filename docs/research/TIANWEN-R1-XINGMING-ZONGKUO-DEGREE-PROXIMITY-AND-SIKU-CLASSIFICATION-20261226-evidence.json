@@ -1,0 +1,239 @@
+{
+  "schema": "TIANWEN-ZONGKUO-DEGREE-PROXIMITY-SIKU-CLASSIFICATION-R1",
+  "date": "2026-12-26",
+  "base_head": "effafa9be80ee3ebe3e0002fda7b5cebfa916e4f",
+  "base_tree": "67ae974394d112d50662b3c5fc710db06d91b662",
+  "prior_query_receipt": {
+    "head": "effafa9be80ee3ebe3e0002fda7b5cebfa916e4f",
+    "tree": "67ae974394d112d50662b3c5fc710db06d91b662",
+    "run_id": 51935950997,
+    "job_id": 160575408953,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 3,
+    "truncated": false,
+    "request_blob_sha": "d2c3682d375259c47ea472d214d35c950f8dab99",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "matched_files": [
+      {
+        "path": "docs/research/TIANWEN-15CH-XINGMING-ZONGKUO-PALACE-DEGREE-AND-ATTRIBUTION-SOURCE-SHARD-R1.json",
+        "blob": "a14ec0c934d29c0edd8b2993feb24ea870ce14da",
+        "scope": "existing 15CH received-text and modern catalogue records"
+      },
+      {
+        "path": "docs/research/TIANWEN-15CI-XINGMING-ZONGKUO-LIAO-GORYEO-AND-CATALOG-ORDER-SOURCE-SHARD-R1.json",
+        "blob": "db1ef58ca039f4375a640396ef8dcc8bd604617e",
+        "scope": "existing Luzhutang five-fascicle catalogue record"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-CHA-BIAN-CHUNSHU-YUANCHONG-CANDIDATE-SHARD-R1.json",
+        "blob": "68dec740e2d0ebb305b2d23e951a97a61ae01e3a",
+        "scope": "unrelated Cheng Yitian text matches literal 十一宮; no Zongkuo independent witness"
+      }
+    ],
+    "all_hits_read": true,
+    "source_count_delta": 0
+  },
+  "budget_validation": {
+    "head": "96d76f6928b42b39cba42f8fe7494eb96a666dc8",
+    "tree": "df49cb52a20e776515580c4836e39287100fb7ef",
+    "total_ci": 22,
+    "successful_ci": 22,
+    "run_id": 51933727612,
+    "job_id": 160568387598,
+    "unittest_count": 6325,
+    "unittest_seconds": 840.317,
+    "skipped": 4,
+    "unittest_result": "OK (skipped=4)",
+    "workbench_smoke": "success",
+    "workbench_http_smoke": "success",
+    "timeout_minutes": 30,
+    "scope": "first observed full acceptance of revised job budget; not a guarantee of future stability or confirmed original cancellation cause"
+  },
+  "preflight": {
+    "research_tree": "b47f64a428a32da18d60d57957bb9c21a001b9ea",
+    "entries": 3274,
+    "prior_angular_reach_already_registered": true,
+    "whole_history_semantic_dedup": false
+  },
+  "same_facsimile": {
+    "page": 199,
+    "printed": 194,
+    "revision": 13559868,
+    "reopened_image": true,
+    "raw_bytes_acquired": false,
+    "previously_counted": true
+  },
+  "kanripo": {
+    "repo": "kanripo/KR3g0039",
+    "head": "7ffa6e27090bb0faae2c9540ca201cf0a378d49b",
+    "tree": "d0be1825960a69deef6de6e72aaf4af0ad1b7df1",
+    "files": [
+      {
+        "path": "KR3g0039_000.txt",
+        "blob": "65e546f990bbbaba3e11309cbfbbfa36731b5502"
+      },
+      {
+        "path": "KR3g0039_001.txt",
+        "blob": "43fb3bea49bb27b6f5f60b99611f56e663142297"
+      },
+      {
+        "path": "KR3g0039_002.txt",
+        "blob": "b327ed34428070fa1fe48ed6e0db69e2cc5c4cca"
+      },
+      {
+        "path": "KR3g0039_003.txt",
+        "blob": "ab859f5d49c0912b95df836d55ab771bbdf81ac6"
+      }
+    ],
+    "normalization": "remove lines beginning # or <pb:, join lines, remove whitespace and ¶, replace 宮 with 宫 only",
+    "counts": {
+      "子平": 0,
+      "日干": 0,
+      "日幹": 0,
+      "日主": 3,
+      "天干": 3,
+      "年干": 0,
+      "年幹": 0,
+      "月令": 5,
+      "命主": 21,
+      "宫主": 15,
+      "度主": 7,
+      "十五度": 5,
+      "同宫千里": 3,
+      "異宫寸尺": 1,
+      "危十一危十二": 1,
+      "危十三十四": 1,
+      "危宿十六度": 1
+    },
+    "day_master_string_contexts": [
+      {
+        "file": "000",
+        "line": 72,
+        "scope": "日主晝月主夜"
+      },
+      {
+        "file": "002",
+        "line": 391,
+        "scope": "獨日主用為三限主; ambiguous in this reading"
+      },
+      {
+        "file": "003",
+        "line": 72,
+        "scope": "暗日主夭貧; substring may cross punctuation"
+      }
+    ],
+    "upper_lines": [
+      13,
+      23
+    ],
+    "lower_lines": [
+      193,
+      211
+    ]
+  },
+  "degree_control": {
+    "pairs": [
+      {
+        "a": 11,
+        "b": 13,
+        "delta": 2,
+        "within15": true
+      },
+      {
+        "a": 11,
+        "b": 14,
+        "delta": 3,
+        "within15": true
+      },
+      {
+        "a": 12,
+        "b": 13,
+        "delta": 1,
+        "within15": true
+      },
+      {
+        "a": 12,
+        "b": 14,
+        "delta": 2,
+        "within15": true
+      }
+    ],
+    "threshold_in_text": 15,
+    "intervening_lodge_degrees_claimed": 16,
+    "actual_historical_angle_or_calendar_reconstructed": false,
+    "global_rule_adjudicated": false
+  },
+  "other_received_scan": {
+    "url": "https://ourartnet.com/King_James/Hushulei/038.pdf#page=16",
+    "text_lines": [
+      1026,
+      1030
+    ],
+    "screenshot_failed": [
+      3,
+      40
+    ],
+    "physical_glyph_authority": false
+  },
+  "catalogue_classification": {
+    "simplified_catalogue": "https://zh.wikisource.org/wiki/欽定四庫全書簡明目錄_(四庫全書本)/卷十一",
+    "lines": [
+      416,
+      445
+    ],
+    "ctext_chapter": 714361,
+    "shidian": "https://www.shidianguji.com/zh/book/NGJ892001945436316938/chapter/1lraq3dndwcgj",
+    "pdf_extracts": [
+      {
+        "id": "316946",
+        "page": 100,
+        "line": 2000,
+        "screenshot_failed": 99
+      },
+      {
+        "id": "315203",
+        "page": 31,
+        "line": 525,
+        "screenshot_failed": 30
+      }
+    ],
+    "classification_not_algorithm_evidence": true
+  },
+  "qing_other_version": {
+    "nlc": "316156",
+    "pages": 77,
+    "site_bytes": 35722979,
+    "site_sha1": "934200dc7940a6e6b436f192d5bb7e924d5f7018",
+    "original_access_failed": true,
+    "page_attempts_failed": [
+      65,
+      70
+    ],
+    "catalogue_locators": [
+      [
+        "BB04036940",
+        "200590849"
+      ],
+      [
+        "BB05474579",
+        "200023036531"
+      ],
+      [
+        "BD0138421X",
+        "6403950360"
+      ]
+    ],
+    "target_page_seen": false
+  },
+  "registry_query": {
+    "id": "tianwen-zongkuo-degree-proximity-siku-classification-20261226",
+    "status": "PENDING_EXACT_HEAD"
+  },
+  "source_count_delta": 0,
+  "risk_changes": 0,
+  "runtime_changes": 0,
+  "transmission_impact": "NONE"
+}

@@ -43,3 +43,8 @@
 ## 五、查询、成果及未决
 
 沿15CH既有EXT-TIANWEN-15CH-SIKU-COMBINED-RECEIVED，另检同源及新定位词24项；精确新HEAD查询尚待。只增补本次四幅影印页定位、两处四库侧字读、八宿段落比较和证据边界；不提升来源表原字权、不新立独立古本、来源ID、传承边、风险关闭或规则裁决。完整NEXT、五P0、2040来源/408扩展分片、222/222、819/581、69未决及core CLOSED保持。史学成果不算预测效验。TRANSMISSION_IMPACT=NONE。
+
+
+## 2026-12-26｜精确查重回执
+
+`effafa9be80ee3ebe3e0002fda7b5cebfa916e4f` 连续性run51935950997/job160575408953实际PASS：409文件、2040记录、3命中、未截断。15CH/15CI为旧登记，春树斋程易田安命说仅同词十一宮，无总括独立物件。三分片实读消歧，见证据JSON。新专题[近度与四库目录分类](./TIANWEN-R1-XINGMING-ZONGKUO-DEGREE-PROXIMITY-AND-SIKU-CLASSIFICATION-20261226.md)复看同一印194，卷下目标仍为固定电子传文及提取层，未重计28宿。既有来源与未决保持。
