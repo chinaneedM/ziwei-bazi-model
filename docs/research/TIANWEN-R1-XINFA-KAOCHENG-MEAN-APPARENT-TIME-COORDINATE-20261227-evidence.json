@@ -1,0 +1,280 @@
+{
+  "schema": "TIANWEN-R1-HISTORICAL-RESEARCH-CANDIDATE",
+  "date": "2026-12-27",
+  "base_head": "0ab45b284b87cd85dd533fdd4ab00ed9e7e99498",
+  "base_tree": "b32575aec466151573ce98152323ea169e9ef12f",
+  "scope": "MD-G03 time coordinate evidence; not Ziwei/Bazi day-boundary adjudication",
+  "base_ci": {
+    "runs": 14,
+    "success": 13,
+    "nonpass": [
+      {
+        "id": 51974549532,
+        "name": "clean-training-system",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "preflight": {
+    "tree_filename_search": [
+      "XINFA",
+      "XIN.FA",
+      "LIXIANG",
+      "LI.XIANG",
+      "KAOCHENG",
+      "KAO.CHENG",
+      "CHONGZHEN",
+      "G03",
+      "KE.TIME",
+      "TIMEKEEPING",
+      "TIME.COORDINATE",
+      "SOLAR.TIME",
+      "SUNDIAL",
+      "MEAN.SOLAR",
+      "EQUATION.OF.TIME",
+      "DST",
+      "LONGITUDE"
+    ],
+    "root_647_reviewed_for": [
+      "新法算書",
+      "新法算书",
+      "曆象考成",
+      "历象考成",
+      "崇禎曆書",
+      "崇祯历书",
+      "均時",
+      "均时",
+      "日差表"
+    ],
+    "related_root_ids": [
+      "EXT-SHIDIAN-XINFA-SUANSHU-V1-DINGSHI-LUOJING",
+      "EXT-CINII-CHONGZHEN-LISHU-GUJIN-JIAOSHIKAO-HOMONYM",
+      "EXT-CTEXT-XINFA-SUANSHU-CHONGZHEN5-ECLIPSE-TIME-MEASUREMENT"
+    ],
+    "related_report": "docs/research/TIANWEN-15FF-R11-CHONGZHEN1641-ECLIPSE-LOCAL-CLOCK-CONTROL-R1.md",
+    "whole_history_semantic_dedup": false
+  },
+  "sources": [
+    {
+      "work": "新法算書",
+      "juan": "32",
+      "volume": "0788",
+      "digital": 565,
+      "printed": "788-560",
+      "page_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0788冊.djvu/565",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0788%E5%86%8A.djvu/page565-1280px-%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0788%E5%86%8A.djvu.jpg",
+      "image_observed": true,
+      "scope": "卷首月離表用法；用時變平時；太陽日差表反號；小字仍非逐字終校"
+    },
+    {
+      "work": "新法算書",
+      "juan": "33",
+      "volume": "0788",
+      "digital": 594,
+      "printed": "788-589",
+      "page_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0788冊.djvu/594",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0788%E5%86%8A.djvu/page594-1280px-%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0788%E5%86%8A.djvu.jpg",
+      "image_observed": true,
+      "scope": "月離日差表説及數表同幅；按宮度查分秒，按本號加減；未逐格校數表"
+    },
+    {
+      "work": "御製厯象考成",
+      "juan": "上編4",
+      "volume": "0790",
+      "digital": 160,
+      "printed": "790-155",
+      "page_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0790冊.djvu/160",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0790%E5%86%8A.djvu/page160-1280px-%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0790%E5%86%8A.djvu.jpg",
+      "image_observed": true,
+      "scope": "時差定義、用時即視時、兩成因及兩表；影印替身頁呈側轉，未取檔案字節"
+    },
+    {
+      "work": "御製厯象考成",
+      "juan": "上編4",
+      "volume": "0790",
+      "digital": 161,
+      "printed": null,
+      "page_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0790冊.djvu/161",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0790%E5%86%8A.djvu/page161-1280px-%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0790%E5%86%8A.djvu.jpg",
+      "image_observed": false,
+      "scope": "未校對電子錄文載申正減五分例；點擊原圖失敗，僅受讀"
+    }
+  ],
+  "original_byte_hash": null,
+  "registered_grade_change": false,
+  "comparison": {
+    "ming": "solar day-difference table uses inverse sign when converting given use time to mean time; lunar table sign is its own defined direction",
+    "qing": "defines observational versus computed time and distinguishes two roots; splits earlier combined table",
+    "limits": "No numerical reconstruction of historical ephemeris or original source table; same Qing compilation family not independent Ming printing; no identification of natal clock conventions"
+  },
+  "synthetic_controls": {
+    "units": "minutes relative to a notional civil date; east longitude degrees; E = apparent minus local mean, arbitrary illustrative value, not a dated ephemeris",
+    "formula": [
+      "UTC=civil-standard_offset-DST",
+      "LMT=UTC+4*longitude",
+      "LAT=LMT+E",
+      "LMT=civil-DST+4*(longitude-standard_offset/4)"
+    ],
+    "samples": [
+      {
+        "id": "A_same_location_positive_E",
+        "civil": 1375,
+        "standard_offset_min": 480,
+        "dst_min": 0,
+        "lon": 120,
+        "E": 10,
+        "expected": [
+          1375,
+          1385
+        ],
+        "utc": 895,
+        "mean": 1375,
+        "apparent": 1385,
+        "mean_label": "+0日 22:55",
+        "apparent_label": "+0日 23:05",
+        "mean_hour_branch": "亥",
+        "apparent_hour_branch": "子",
+        "mean_day_midnight": 0,
+        "apparent_day_midnight": 0,
+        "mean_day_zi_start": 0,
+        "apparent_day_zi_start": 1,
+        "inverse_pass": true
+      },
+      {
+        "id": "B_same_location_negative_E",
+        "civil": 1375,
+        "standard_offset_min": 480,
+        "dst_min": 0,
+        "lon": 120,
+        "E": -10,
+        "expected": [
+          1375,
+          1365
+        ],
+        "utc": 895,
+        "mean": 1375,
+        "apparent": 1365,
+        "mean_label": "+0日 22:55",
+        "apparent_label": "+0日 22:45",
+        "mean_hour_branch": "亥",
+        "apparent_hour_branch": "亥",
+        "mean_day_midnight": 0,
+        "apparent_day_midnight": 0,
+        "mean_day_zi_start": 0,
+        "apparent_day_zi_start": 0,
+        "inverse_pass": true
+      },
+      {
+        "id": "C_longitude_cross_then_E_reverse",
+        "civil": 1430,
+        "standard_offset_min": 480,
+        "dst_min": 0,
+        "lon": 123,
+        "E": -15,
+        "expected": [
+          1442,
+          1427
+        ],
+        "utc": 950,
+        "mean": 1442,
+        "apparent": 1427,
+        "mean_label": "+1日 00:02",
+        "apparent_label": "+0日 23:47",
+        "mean_hour_branch": "子",
+        "apparent_hour_branch": "子",
+        "mean_day_midnight": 1,
+        "apparent_day_midnight": 0,
+        "mean_day_zi_start": 1,
+        "apparent_day_zi_start": 1,
+        "inverse_pass": true
+      },
+      {
+        "id": "D_E_crosses_midnight_back",
+        "civil": 5,
+        "standard_offset_min": 480,
+        "dst_min": 0,
+        "lon": 120,
+        "E": -10,
+        "expected": [
+          5,
+          -5
+        ],
+        "utc": -475,
+        "mean": 5,
+        "apparent": -5,
+        "mean_label": "+0日 00:05",
+        "apparent_label": "-1日 23:55",
+        "mean_hour_branch": "子",
+        "apparent_hour_branch": "子",
+        "mean_day_midnight": 0,
+        "apparent_day_midnight": -1,
+        "mean_day_zi_start": 0,
+        "apparent_day_zi_start": 0,
+        "inverse_pass": true
+      },
+      {
+        "id": "E_DST_and_west_longitude",
+        "civil": 70,
+        "standard_offset_min": 480,
+        "dst_min": 60,
+        "lon": 105,
+        "E": 5,
+        "expected": [
+          -50,
+          -45
+        ],
+        "utc": -470,
+        "mean": -50,
+        "apparent": -45,
+        "mean_label": "-1日 23:10",
+        "apparent_label": "-1日 23:15",
+        "mean_hour_branch": "子",
+        "apparent_hour_branch": "子",
+        "mean_day_midnight": -1,
+        "apparent_day_midnight": -1,
+        "mean_day_zi_start": 0,
+        "apparent_day_zi_start": 0,
+        "inverse_pass": true
+      },
+      {
+        "id": "F_reference_meridian_zero_E",
+        "civil": 720,
+        "standard_offset_min": 540,
+        "dst_min": 0,
+        "lon": 135,
+        "E": 0,
+        "expected": [
+          720,
+          720
+        ],
+        "utc": 180,
+        "mean": 720,
+        "apparent": 720,
+        "mean_label": "+0日 12:00",
+        "apparent_label": "+0日 12:00",
+        "mean_hour_branch": "午",
+        "apparent_hour_branch": "午",
+        "mean_day_midnight": 0,
+        "apparent_day_midnight": 0,
+        "mean_day_zi_start": 0,
+        "apparent_day_zi_start": 0,
+        "inverse_pass": true
+      }
+    ],
+    "all_six_forward_inverse_and_equivalence_pass": true,
+    "modern_runtime_changed": false
+  },
+  "registry_query": {
+    "id": "tianwen-xinfa-kaocheng-mean-apparent-time-20261227",
+    "status": "PENDING_EXACT_ACTIVE_HEAD",
+    "previous_request_id": "tianwen-xudaozang-sanjia-509-510-hundred-ke-20261226",
+    "previous_request_blob": "335277e2807465dc4c56b6d9b11404ebefcd8e61"
+  },
+  "source_count_delta": 0,
+  "physical_witness_count_delta": 0,
+  "risk_changes": [],
+  "runtime_changes": [],
+  "transmission_impact": "NONE",
+  "next": "If parent required CI completes, recheck HEAD and pending candidate branch, fast-forward without force only if exact parent unchanged; otherwise reconcile. Run exact active HEAD continuity, review all hits, do not promote without full semantic and source gate. Return to independent early Ziwei placements / Song-Yuan day-stem evidence; no repeated scan of these folios absent new source."
+}
