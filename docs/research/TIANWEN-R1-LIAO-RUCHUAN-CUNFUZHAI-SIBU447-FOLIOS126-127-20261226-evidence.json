@@ -150,5 +150,167 @@
   "independent_physical_witness_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_isolated_registry_receipt": {
+    "workflow_head": "a154040b69a345b2bd089851d599114986a088e2",
+    "run_id": 51955291517,
+    "job_id": 160636121326,
+    "pinned_snapshot": "9b5c097d0210df9568f165438d3da633616411b1",
+    "pinned_tree": "9eb04248c2f8d46773ecc5edbc595454edbb3f43",
+    "request_source_blob": "7244fedfc2658fd956d88b4a0d874e14cbdb1533",
+    "original_receipt": {
+      "pinned_head": "9b5c097d0210df9568f165438d3da633616411b1",
+      "pinned_tree": "9eb04248c2f8d46773ecc5edbc595454edbb3f43",
+      "request_source_path": "docs/research/TIANWEN-R1-LIAO-RUCHUAN-CUNFUZHAI-SIBU447-FOLIOS126-127-20261226-evidence.json",
+      "request_source_blob": "7244fedfc2658fd956d88b4a0d874e14cbdb1533",
+      "original": {
+        "query_id": "tianwen-liao-ruchuan-cunfuzhai-sibu447-folios126-127-20261226",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+        "request_blob_sha": "ddbdb249eff23bbf547843b355e52fb364a89841",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 1,
+        "per_term_matching_files": {
+          "1197353": 0,
+          "1197354": 0,
+          "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-V4": 1,
+          "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-CADAL": 1,
+          "EXT-TIANWEN-15CM-XU-ZHIZHENG-V33": 1,
+          "湘中廖如川談三命序": 1,
+          "湘中廖如川谈三命序": 0,
+          "廖如川": 1,
+          "存復齋文集": 1,
+          "存复斋文集": 0,
+          "成性齋文集": 0,
+          "成性斋文集": 0,
+          "NCL-11044": 0,
+          "Sibu_Congkan_Xubian447": 0,
+          "Sibu Congkan Xubian447": 0,
+          "page126-1280px": 0,
+          "page127-1280px": 0,
+          "CADAL02099917": 1,
+          "GJ2310416": 0,
+          "BA72520484": 0,
+          "BN11178815": 0,
+          "送廖如川序": 0,
+          "至正集": 1,
+          "五行生克制化": 1
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-SOURCE-SHARD-R1.json",
+            "blob_sha": "5300290c2edb2fb8bfa2855e12c58179d475a813",
+            "terms": [
+              "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-V4",
+              "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-CADAL",
+              "EXT-TIANWEN-15CM-XU-ZHIZHENG-V33",
+              "湘中廖如川談三命序",
+              "廖如川",
+              "存復齋文集",
+              "CADAL02099917",
+              "至正集",
+              "五行生克制化"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "extended": null,
+      "complete_hit_records": [
+        {
+          "path": "docs/research/TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-SOURCE-SHARD-R1.json",
+          "blob_sha": "5300290c2edb2fb8bfa2855e12c58179d475a813",
+          "terms": [
+            "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-V4",
+            "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-CADAL",
+            "EXT-TIANWEN-15CM-XU-ZHIZHENG-V33",
+            "湘中廖如川談三命序",
+            "廖如川",
+            "存復齋文集",
+            "CADAL02099917",
+            "至正集",
+            "五行生克制化"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-V4",
+              "terms": [
+                "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-V4",
+                "湘中廖如川談三命序",
+                "廖如川",
+                "存復齋文集"
+              ]
+            },
+            {
+              "id": "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-CADAL",
+              "terms": [
+                "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-CADAL",
+                "存復齋文集",
+                "CADAL02099917",
+                "五行生克制化"
+              ]
+            },
+            {
+              "id": "EXT-TIANWEN-15CM-XU-ZHIZHENG-V33",
+              "terms": [
+                "EXT-TIANWEN-15CM-XU-ZHIZHENG-V33",
+                "廖如川",
+                "至正集"
+              ]
+            },
+            {
+              "id": "EXT-TIANWEN-15CM-XU-ZHIZHENG-V3",
+              "terms": [
+                "廖如川",
+                "至正集"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "completion": {
+      "requests": 1,
+      "terms": 24,
+      "snapshot": "9b5c097d0210df9568f165438d3da633616411b1",
+      "tracked_files_restored": true
+    },
+    "all_hits_read": true,
+    "matched_records_review": [
+      {
+        "id": "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-V4",
+        "title": "朱德潤《存復齋文集》卷四〈湘中廖如川談三命序〉",
+        "grade": "RECEIVED_TEXT_VERIFIED"
+      },
+      {
+        "id": "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-CADAL",
+        "title": "《存復齋文集》CADAL02099917同篇",
+        "grade": "RECEIVED_TEXT_VERIFIED"
+      },
+      {
+        "id": "EXT-TIANWEN-15CM-XU-ZHIZHENG-V33",
+        "title": "許有壬《至正集》卷三十三廖如川贈文",
+        "grade": "RECEIVED_TEXT_VERIFIED"
+      },
+      {
+        "id": "EXT-TIANWEN-15CM-XU-ZHIZHENG-V3",
+        "title": "許有壬《至正集》卷三〈贈談命廖如川〉",
+        "grade": "RECEIVED_TEXT_VERIFIED"
+      }
+    ],
+    "interpretation": "All four are already registered received-text witnesses of Zhu and Xu; new Sibu images supplement scoped existing evidence, not independent Yuan objects or formal source admission.",
+    "artifact": {
+      "id": 17914892033,
+      "digest": "sha256:79999f8231cdb3cb4a89d317ea6139f987df97e1795a75c35fde3d04982334ab",
+      "expires_at": "2027-03-26T13:35:58Z",
+      "metadata_verified": true,
+      "zip_bytes_downloaded": false
+    },
+    "formal_admission": false,
+    "full_historical_semantic_dedup_complete": false,
+    "active_ci_replaced": false
+  }
 }
