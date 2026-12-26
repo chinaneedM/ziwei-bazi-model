@@ -482,5 +482,25 @@
     "id": "tianwen-jingji-v7-v22-self-stage-exact-set-20261226",
     "status": "PENDING_EXACT_HEAD",
     "prior_staged_query_preserved_in": "1ab0de76cfa8e00666286ea58bfbb6cbe565de46"
+  },
+  "forward_only_query_receipt": {
+    "head": "69bd325ced3203aac52bbe90488d6999744a2716",
+    "run_id": 51919401706,
+    "job_id": 160522821224,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 6,
+    "truncated": false,
+    "request_blob_sha": "6a0c92684734ed391282e1068f24444da02b452a",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "ledger_blob_sha": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+    "ledger_bytes": 5792865,
+    "all_matching_shards_reviewed": true,
+    "ci_counts_at_preparation": {
+      "in_progress": 1,
+      "success": 13
+    }
   }
 }

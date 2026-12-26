@@ -1,0 +1,512 @@
+{
+  "schema": "TIANWEN-JINGJI-V7-NONSELF-STAGES-R1",
+  "date": "2026-12-26",
+  "base_head": "69bd325ced3203aac52bbe90488d6999744a2716",
+  "base_tree": "46bdb8d20e7b129958e1eb68f669e9abfa96a13d",
+  "prior_registry_receipt": {
+    "head": "69bd325ced3203aac52bbe90488d6999744a2716",
+    "run_id": 51919401706,
+    "job_id": 160522821224,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 6,
+    "truncated": false,
+    "request_blob_sha": "6a0c92684734ed391282e1068f24444da02b452a",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "ledger_blob_sha": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+    "ledger_bytes": 5792865,
+    "all_matching_shards_reviewed": true,
+    "ci_counts_at_preparation": {
+      "in_progress": 1,
+      "success": 13
+    }
+  },
+  "semantic_preflight": {
+    "tree": "e81a2e4c84f0ebc56df36c5fc11487926ca02d4c",
+    "entries": 3254,
+    "matching_topic_reports_reviewed": 8,
+    "whole_corpus_semantics_completed": false
+  },
+  "sources": {
+    "wiki": {
+      "url": "https://zh.wikisource.org/zh-hant/五行精紀",
+      "lines": [
+        2751,
+        2785,
+        2964
+      ]
+    },
+    "ctext": {
+      "url": "https://ctext.org/wiki.pl?chapter=777975&if=gb&remap=gb",
+      "declared_wiki_dependency": true
+    },
+    "shidian_v7": {
+      "url": "https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvyv74hvc3z",
+      "lines": [
+        424,
+        446
+      ],
+      "specific_variants": [
+        "甲寅",
+        "丁酉"
+      ],
+      "physical_glyph_authority": false
+    },
+    "shidian_v8": {
+      "url": "https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvyv8vw2tyg",
+      "four_matching_examples": true
+    },
+    "modern_received": {
+      "url": "https://www.suanzhun.net/book/2686.html",
+      "lines": [
+        59,
+        67
+      ],
+      "not_independent_ancient_witness": true
+    },
+    "nlc_second": {
+      "file": "NLC892-2621-209380",
+      "commons": "https://commons.wikimedia.org/wiki/File:NLC892-2621-209380_五行精紀_第2冊.pdf",
+      "metadata_pages": 84,
+      "metadata_bytes": 16153462,
+      "metadata_sha1": "9fc91e275d8ae88772e98e2d729a4262a495cdfa",
+      "pdf_access_failed": true,
+      "original_page_seen": false
+    },
+    "k3_second": {
+      "url": "https://jsg.aks.ac.kr/data/serviceFiles/pdf/K3-437_002.pdf",
+      "web_failed": true,
+      "curl_dns_failure": true,
+      "bytes": 0
+    }
+  },
+  "model": {
+    "stems": [
+      "甲",
+      "乙",
+      "丙",
+      "丁",
+      "戊",
+      "己",
+      "庚",
+      "辛",
+      "壬",
+      "癸"
+    ],
+    "branches": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "phase_order": [
+      "生",
+      "沐浴",
+      "冠带",
+      "临官",
+      "旺",
+      "衰",
+      "病",
+      "死",
+      "墓",
+      "绝",
+      "胎",
+      "养"
+    ],
+    "nayin_pairs": [
+      "金",
+      "火",
+      "木",
+      "土",
+      "金",
+      "火",
+      "水",
+      "土",
+      "金",
+      "木",
+      "水",
+      "土",
+      "火",
+      "木",
+      "水",
+      "金",
+      "火",
+      "木",
+      "土",
+      "金",
+      "火",
+      "水",
+      "土",
+      "金",
+      "木",
+      "水",
+      "土",
+      "火",
+      "木",
+      "水"
+    ],
+    "birth": {
+      "木": "亥",
+      "火": "寅",
+      "金": "巳",
+      "水": "申",
+      "土": "申"
+    },
+    "sheng": {
+      "木": "火",
+      "火": "土",
+      "土": "金",
+      "金": "水",
+      "水": "木"
+    },
+    "ke": {
+      "木": "土",
+      "土": "水",
+      "水": "火",
+      "火": "金",
+      "金": "木"
+    },
+    "rows": [
+      {
+        "phase": "生",
+        "reference_element": "水",
+        "literal": "戊申",
+        "literal_valid": true,
+        "expected_branch": "申",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "戊申",
+        "predicted_nayin": "土",
+        "actual_nayin": "土",
+        "literal_match": true
+      },
+      {
+        "phase": "生",
+        "reference_element": "火",
+        "literal": "申寅",
+        "literal_valid": false,
+        "expected_branch": "寅",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "甲寅",
+        "predicted_nayin": "水",
+        "actual_nayin": null,
+        "literal_match": false
+      },
+      {
+        "phase": "生",
+        "reference_element": "木",
+        "literal": "辛亥",
+        "literal_valid": true,
+        "expected_branch": "亥",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "辛亥",
+        "predicted_nayin": "金",
+        "actual_nayin": "金",
+        "literal_match": true
+      },
+      {
+        "phase": "生",
+        "reference_element": "金",
+        "literal": "乙巳",
+        "literal_valid": true,
+        "expected_branch": "巳",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "乙巳",
+        "predicted_nayin": "火",
+        "actual_nayin": "火",
+        "literal_match": true
+      },
+      {
+        "phase": "生",
+        "reference_element": "土",
+        "literal": "庚申",
+        "literal_valid": true,
+        "expected_branch": "申",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "庚申",
+        "predicted_nayin": "木",
+        "actual_nayin": "木",
+        "literal_match": true
+      },
+      {
+        "phase": "旺",
+        "reference_element": "水",
+        "literal": "庚子",
+        "literal_valid": true,
+        "expected_branch": "子",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "庚子",
+        "predicted_nayin": "土",
+        "actual_nayin": "土",
+        "literal_match": true
+      },
+      {
+        "phase": "旺",
+        "reference_element": "火",
+        "literal": "丙午",
+        "literal_valid": true,
+        "expected_branch": "午",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "丙午",
+        "predicted_nayin": "水",
+        "actual_nayin": "水",
+        "literal_match": true
+      },
+      {
+        "phase": "旺",
+        "reference_element": "木",
+        "literal": "癸卯",
+        "literal_valid": true,
+        "expected_branch": "卯",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "癸卯",
+        "predicted_nayin": "金",
+        "actual_nayin": "金",
+        "literal_match": true
+      },
+      {
+        "phase": "旺",
+        "reference_element": "金",
+        "literal": "丁酉",
+        "literal_valid": true,
+        "expected_branch": "酉",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "丁酉",
+        "predicted_nayin": "火",
+        "actual_nayin": "火",
+        "literal_match": true
+      },
+      {
+        "phase": "旺",
+        "reference_element": "土",
+        "literal": "壬子",
+        "literal_valid": true,
+        "expected_branch": "子",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "壬子",
+        "predicted_nayin": "木",
+        "actual_nayin": "木",
+        "literal_match": true
+      },
+      {
+        "phase": "临官",
+        "reference_element": "水",
+        "literal": "丁亥",
+        "literal_valid": true,
+        "expected_branch": "亥",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "丁亥",
+        "predicted_nayin": "土",
+        "actual_nayin": "土",
+        "literal_match": true
+      },
+      {
+        "phase": "临官",
+        "reference_element": "火",
+        "literal": "癸巳",
+        "literal_valid": true,
+        "expected_branch": "巳",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "癸巳",
+        "predicted_nayin": "水",
+        "actual_nayin": "水",
+        "literal_match": true
+      },
+      {
+        "phase": "临官",
+        "reference_element": "木",
+        "literal": "壬寅",
+        "literal_valid": true,
+        "expected_branch": "寅",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "壬寅",
+        "predicted_nayin": "金",
+        "actual_nayin": "金",
+        "literal_match": true
+      },
+      {
+        "phase": "临官",
+        "reference_element": "金",
+        "literal": "丙申",
+        "literal_valid": true,
+        "expected_branch": "申",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "丙申",
+        "predicted_nayin": "火",
+        "actual_nayin": "火",
+        "literal_match": true
+      },
+      {
+        "phase": "临官",
+        "reference_element": "土",
+        "literal": "己亥",
+        "literal_valid": true,
+        "expected_branch": "亥",
+        "relation_of_other_to_reference": "克",
+        "predicted_pillar": "己亥",
+        "predicted_nayin": "木",
+        "actual_nayin": "木",
+        "literal_match": true
+      },
+      {
+        "phase": "死",
+        "reference_element": "水",
+        "literal": "癸卯",
+        "literal_valid": true,
+        "expected_branch": "卯",
+        "relation_of_other_to_reference": "生",
+        "predicted_pillar": "癸卯",
+        "predicted_nayin": "金",
+        "actual_nayin": "金",
+        "literal_match": true
+      },
+      {
+        "phase": "死",
+        "reference_element": "火",
+        "literal": "辛酉",
+        "literal_valid": true,
+        "expected_branch": "酉",
+        "relation_of_other_to_reference": "生",
+        "predicted_pillar": "辛酉",
+        "predicted_nayin": "木",
+        "actual_nayin": "木",
+        "literal_match": true
+      },
+      {
+        "phase": "死",
+        "reference_element": "木",
+        "literal": "丙午",
+        "literal_valid": true,
+        "expected_branch": "午",
+        "relation_of_other_to_reference": "生",
+        "predicted_pillar": "丙午",
+        "predicted_nayin": "水",
+        "actual_nayin": "水",
+        "literal_match": true
+      },
+      {
+        "phase": "死",
+        "reference_element": "金",
+        "literal": "庚子",
+        "literal_valid": true,
+        "expected_branch": "子",
+        "relation_of_other_to_reference": "生",
+        "predicted_pillar": "庚子",
+        "predicted_nayin": "土",
+        "actual_nayin": "土",
+        "literal_match": true
+      },
+      {
+        "phase": "死",
+        "reference_element": "土",
+        "literal": "丁卯",
+        "literal_valid": true,
+        "expected_branch": "卯",
+        "relation_of_other_to_reference": "生",
+        "predicted_pillar": "丁卯",
+        "predicted_nayin": "火",
+        "actual_nayin": "火",
+        "literal_match": true
+      },
+      {
+        "phase": "绝",
+        "reference_element": "水",
+        "literal": "辛巳",
+        "literal_valid": true,
+        "expected_branch": "巳",
+        "relation_of_other_to_reference": "生",
+        "predicted_pillar": "辛巳",
+        "predicted_nayin": "金",
+        "actual_nayin": "金",
+        "literal_match": true
+      },
+      {
+        "phase": "绝",
+        "reference_element": "火",
+        "literal": "己亥",
+        "literal_valid": true,
+        "expected_branch": "亥",
+        "relation_of_other_to_reference": "生",
+        "predicted_pillar": "己亥",
+        "predicted_nayin": "木",
+        "actual_nayin": "木",
+        "literal_match": true
+      },
+      {
+        "phase": "绝",
+        "reference_element": "木",
+        "literal": "甲申",
+        "literal_valid": true,
+        "expected_branch": "申",
+        "relation_of_other_to_reference": "生",
+        "predicted_pillar": "甲申",
+        "predicted_nayin": "水",
+        "actual_nayin": "水",
+        "literal_match": true
+      },
+      {
+        "phase": "绝",
+        "reference_element": "金",
+        "literal": "戊寅",
+        "literal_valid": true,
+        "expected_branch": "寅",
+        "relation_of_other_to_reference": "生",
+        "predicted_pillar": "戊寅",
+        "predicted_nayin": "土",
+        "actual_nayin": "土",
+        "literal_match": true
+      },
+      {
+        "phase": "绝",
+        "reference_element": "土",
+        "literal": "乙巳",
+        "literal_valid": true,
+        "expected_branch": "巳",
+        "relation_of_other_to_reference": "生",
+        "predicted_pillar": "乙巳",
+        "predicted_nayin": "火",
+        "actual_nayin": "火",
+        "literal_match": true
+      }
+    ],
+    "literal_slots": 25,
+    "literal_valid": 24,
+    "literal_matches": 24,
+    "conditional_matches_if_fire_birth_jia_yin": 25,
+    "distinct_pillars_conditional": 20,
+    "all_12_branches_five_distinct_nayin": true,
+    "alternative_fire_death": {
+      "pillar": "丁酉",
+      "nayin": "火",
+      "branch": "酉",
+      "relation": "同气",
+      "matches_model": false
+    },
+    "cross_chapter_four_examples": [
+      "金乙巳",
+      "土庚申",
+      "火甲寅",
+      "木辛亥"
+    ],
+    "actual_algorithm_adjudicated": false,
+    "prediction_tested": false
+  },
+  "registry_query": {
+    "id": "tianwen-jingji-v7-nonself-stages-20261226",
+    "status": "PENDING_EXACT_HEAD"
+  },
+  "source_count_change": 0,
+  "physical_witnesses_added": 0,
+  "risks_changed": 0,
+  "transmission_impact": "NONE",
+  "runtime_changes": 0
+}
