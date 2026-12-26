@@ -27,3 +27,8 @@
 
 ## 6. 查重及候选重新分类（2026-12-09）
 精确HEAD 494ad3e61cc430475e7a8584faad816187be379f，continuity run48313016028/job148334913527，request blob 5399c7d728d258273593bfd1f257de530564b764，manifest dcd3f6565510c3b265507d2b30ad046eaeedd10d，checkpoint TW-CHECKPOINT-15FF-R11-JINGJI-KINSHIP-ADMISSION-20261209；query 15ff-r11-jielan-editorial-layer-20261209 PASS，363文件1815记录、16命中文件、未截断。非零逐词：ziweidoushujielan=1、心一堂=14、虛白廬=2、王氏洛川=1、sndmp.com/library/quanshu/scan=1、KR5h0055=1、子060-0001=1、子０６０－０００１=1；其余0，仅字面。实际读取根记录 EXT-ZIWEI-JIELAN-SHIXINGJI-RECEIVED-RINGS，URL shixingji.club/public/ziweidoushujielan，已有2015编辑及2025网络修订记载；上轮候选降为已登记同源编辑层补充，不新增来源。南阳堂路径复用13ZZ分片，KR5h0055复用R11 Kanripo分片。保留原记录，不把上一轮候选当新物件或正式新增。
+
+
+## 2026-12-26｜印15与现代八干受读的限定图文差异
+
+[本次续校](./TIANWEN-R1-JIELAN-STEM-LIFE-DEATH-PREVIEW-COLLATION-20261226.md)实读2016影印印15，丙戊火同列、丁己形同列；现代拾星集l210—212只有丙火、丁火，未列戊己。丁己疑重在、巳／己形待证，不由现代常用字反校。印13戊土己形土与印15同锚是两个参照层。在外加的生死距7步模型下，按干阴阳10/10、若把男顺女逆直接套固定十干锚10/20；不裁小字的实际所指，也不重计既有五局顺逆对照。此项只证网页与影印所呈文字差异，未证明具体实体点校版发生同样改动。

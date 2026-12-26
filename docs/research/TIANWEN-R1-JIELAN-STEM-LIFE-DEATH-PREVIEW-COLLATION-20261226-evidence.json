@@ -162,5 +162,80 @@
   "risk_changes": 0,
   "transmission_impact": "NONE",
   "runtime_changes": 0,
-  "acceptance": "CANDIDATE_CHECKPOINT_AWAITING_REGISTRY_QUERY_AND_EXACT_CI"
+  "acceptance": "CANDIDATE_CHECKPOINT_AWAITING_REGISTRY_QUERY_AND_EXACT_CI",
+  "forward_only_followup": {
+    "candidate_receipt": {
+      "head": "dd2c1fb2b4fb60e64c07dd0444d946327d89aeed",
+      "run_id": 51915945752,
+      "job_id": 160511753778,
+      "status": "PASS",
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "request_blob_sha": "11502badf5c3cb5ca0ebfaaad7a75338a6b7bb0a",
+      "manifest_blob_sha": "ecb8f57743df556549892952b156d6890902e965",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 6,
+      "truncated": false,
+      "specific_stem_group_terms_matching_files": 0,
+      "additional_generic_match": {
+        "source_id": "EXT-TIANWEN-15CM-ZHU-CUNFUZHAI-CADAL",
+        "report": "docs/research/TIANWEN-15CM-YUAN-MING-LIAO-RUCHUAN-AND-ZIPING-ATTRIBUTION-R1.md",
+        "term": "五行生克制化",
+        "disambiguation": "朱德润序文的四出生字段与论命描述，非捷览印15同一条录文；不新计来源或建传承边"
+      }
+    },
+    "recomputed_sha256": [
+      {
+        "image": "988831712_b4.jpg",
+        "blob": "07024c8870a21fd7bd41ae7064789bb0d5b866f6",
+        "bytes": 150992,
+        "sha256": "f5dd662e270019404804774e9455a2f98cbd5409446de36af0c121085847edfc"
+      },
+      {
+        "image": "988831712_b5.jpg",
+        "blob": "05f46abd524e0d0cf073c5ff7fd3a85ce4fdd3c4",
+        "bytes": 153243,
+        "sha256": "8cebe719d59ad3877d81ba2008d2bb8ea015d485e6f06e2e94a77d3582964a37"
+      },
+      {
+        "image": "988831712_b6.jpg",
+        "blob": "a64f585d39673de71a0923ff58349377aeea9a8f",
+        "bytes": 152275,
+        "sha256": "31eadfd4fd4033093a1cd35119a5f28156855dedb57ae6bbd27822a75b5f6c32"
+      }
+    ],
+    "all_three_match_prior_registry": true,
+    "sha256_self_test": "abc standard test vector passed",
+    "printed_p13_control": {
+      "source_blob": "07024c8870a21fd7bd41ae7064789bb0d5b866f6",
+      "rotated_crop": [
+        270,
+        80,
+        425,
+        605
+      ],
+      "literal_scope": "十干例明确丙火丁火、戊土、己形土；十二支例相近巳／己形仍不终校。",
+      "stem_element_reassignment": false
+    },
+    "previous_13hb_transport": {
+      "run_id": 51915945475,
+      "failed_job_id": 160511753478,
+      "first_attempt_failure": "URLError TimeoutError",
+      "retry_job_id": 160512665034,
+      "rerun_conclusion": "success",
+      "source_hash_verified": true
+    },
+    "registry_attach": {
+      "same_source": true,
+      "old_shard_blob": "b9af1670b7d68013295ca47f01cdaa2e97a74ff4",
+      "new_shard_blob": "67a9d93d88a8f70a295e0f211eed9535b61e0417",
+      "old_manifest_blob": "ecb8f57743df556549892952b156d6890902e965",
+      "new_manifest_blob": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "physical_glyph_authority_changed": false,
+      "source_count_change": 0,
+      "post_attachment_query_id": "tianwen-jielan-stem-life-death-preview-20261226-post-attachment",
+      "exact_final_commit_ci": "PENDING_AT_PREPARATION"
+    }
+  }
 }
