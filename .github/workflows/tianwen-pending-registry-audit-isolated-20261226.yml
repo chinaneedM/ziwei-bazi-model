@@ -1,0 +1,86 @@
+name: tianwen-pending-registry-audit-isolated
+on:
+  push:
+    branches:
+      - agent/tianwen-pending-registry-audit-20261226
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 8ea1c86b7aeeed634a4318694c10f8118af57d5e
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact pinned candidate snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "8ea1c86b7aeeed634a4318694c10f8118af57d5e"
+          test "$(git rev-parse HEAD^{tree})" = "87815278e4a78e91ef064beb5b2029f9736a6ba5"
+          python scripts/project-context-r2.py bootstrap-ledger --head "8ea1c86b7aeeed634a4318694c10f8118af57d5e"
+          python scripts/project-context-r2.py verify
+      - name: Run three original requests with unmodified registry verifier
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, runpy, subprocess
+          from pathlib import Path
+          root = Path.cwd()
+          module = runpy.run_path(str(root / "scripts/project-context-r2.py"))
+          specs = json.loads("[[\"docs/PROJECT-REGISTRY-QUERY-R2.json\",\"f9227b2566c0d6bfd85f90600553eba7a349cead\",\"tianwen-su-boheng-sanmingbian-1442-catalogue-received-witness-20261226\",false],[\"docs/research/TIANWEN-R1-FENG-YAOFU-WYG1121-530-FOUR-TIME-PRACTICE-EVIDENCE-20261226.json\",\"74ddbc35a301666a97a7322336a7258a64599031\",\"tianwen-feng-yaofu-wyg1121-530-actual-four-time-use-20261226\",true],[\"docs/research/TIANWEN-R1-HONGSHI-SIBU1173-110-112-LIXUZHONG-RECEPTION-20261226-evidence.json\",\"6857f7b788a4863cb4f8b086da02ecd85bca1324\",\"tianwen-hongshi-sibu1173-110-112-lixuzhong-reception-20261226\",true]]")
+          target = root / "docs/PROJECT-REGISTRY-QUERY-R2.json"
+          original = target.read_bytes()
+          receipts = []
+          try:
+              for path, expected_blob, expected_id, nested in specs:
+                  raw = (root / path).read_bytes() if not nested else (root / path).read_bytes()
+                  assert module["blob_sha"](raw) == expected_blob, path
+                  obj = json.loads(raw)
+                  query = obj["pending_registry_request"] if nested else obj
+                  assert query["query_id"] == expected_id and len(query["terms"]) == 24
+                  request_bytes = (json.dumps(query, ensure_ascii=False, indent=2) + "\n").encode("utf-8") if nested else raw
+                  target.write_bytes(request_bytes)
+                  result = module["run_request"](root)
+                  assert result["status"] == "PASS" and result["files"] == 409 and result["records"] == 2040
+                  assert result["registry_manifest_blob_sha"] == "7fa8684691091a65f22b9e285921e0ed49002899"
+                  if result["truncated"]:
+                      extended = module["scan_registry"](root, query["terms"], 100)
+                      assert extended["status"] == "PASS" and not extended["truncated"], "extended result still truncated"
+                  else:
+                      extended = None
+                  complete = extended if extended is not None else result
+                  hits = []
+                  for hit in complete["hits"]:
+                      source_raw = (root / hit["path"]).read_bytes()
+                      assert module["blob_sha"](source_raw) == hit["blob_sha"]
+                      data = json.loads(source_raw)
+                      matches = []
+                      for source in data["sources"]:
+                          record_terms = module["matching_terms"](json.dumps(source, ensure_ascii=False), source, hit["terms"])
+                          if record_terms:
+                              matches.append({"id": source["source_id"], "terms": record_terms})
+                      hits.append({"path": hit["path"], "blob_sha": hit["blob_sha"], "terms": hit["terms"], "matched_records": matches})
+                  receipt = {"pinned_head": "8ea1c86b7aeeed634a4318694c10f8118af57d5e", "pinned_tree": "87815278e4a78e91ef064beb5b2029f9736a6ba5", "request_source_path": path, "request_source_blob": expected_blob, "original": result, "extended": extended, "complete_hit_records": hits}
+                  receipts.append(receipt)
+                  print("REGISTRY_RECEIPT " + json.dumps(receipt, ensure_ascii=False, separators=(",", ":")), flush=True)
+          finally:
+              target.write_bytes(original)
+          subprocess.run(["git", "diff", "--exit-code"], check=True)
+          Path("/tmp/tianwen-pending-registry-audit.json").write_text(json.dumps(receipts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print("AUDIT_COMPLETE " + json.dumps({"requests": len(receipts), "terms": 72, "snapshot": "8ea1c86b7aeeed634a4318694c10f8118af57d5e", "tracked_files_restored": True}), flush=True)
+          PY
+      - name: Preserve read-only audit receipts
+        uses: actions/upload-artifact@v4
+        with:
+          name: tianwen-pending-registry-audit-${{ github.run_id }}
+          path: /tmp/tianwen-pending-registry-audit.json
+          if-no-files-found: error
+          retention-days: 90
