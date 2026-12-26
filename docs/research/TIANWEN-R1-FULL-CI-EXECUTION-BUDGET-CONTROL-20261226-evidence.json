@@ -1,0 +1,108 @@
+{
+  "schema": "TIANWEN-FULL-CI-EXECUTION-BUDGET-CONTROL-R1",
+  "date": "2026-12-26",
+  "active_base": "61a35d0dbda9a4db5a241abc31308a8b33714055",
+  "staged_parent": "b8bcfb48b7bf11a2cf9ad065bcf8523f0a31f30a",
+  "staged_parent_tree": "cf7100026adb409189560f7c8d737591f0d32487",
+  "parent_active_ci": {
+    "total": 14,
+    "success": 14
+  },
+  "history": [
+    {
+      "head": "69bd325c",
+      "run": 51919401823,
+      "conclusion": "success",
+      "elapsed_run_seconds": 1176
+    },
+    {
+      "head": "078eb1c9",
+      "run": 51921773720,
+      "conclusion": "success",
+      "elapsed_run_seconds": 1040
+    },
+    {
+      "head": "543d1cf8",
+      "run": 51923745265,
+      "conclusion": "success",
+      "elapsed_run_seconds": 685
+    },
+    {
+      "head": "dca79a3e",
+      "run": 51925351615,
+      "job": 160541960751,
+      "conclusion": "success",
+      "elapsed_run_seconds": 889,
+      "full_unittest_count": 6325,
+      "full_unittest_seconds": 649.714
+    },
+    {
+      "head": "eb16625c",
+      "run": 51927240779,
+      "job": 160547930005,
+      "conclusion": "success",
+      "elapsed_run_seconds": 642,
+      "full_unittest_count": 6325,
+      "full_unittest_seconds": 461.498
+    },
+    {
+      "head": "61a35d0dbda9a4db5a241abc31308a8b33714055",
+      "run": 51928996917,
+      "job": 160553450530,
+      "attempt": 1,
+      "conclusion": "cancelled",
+      "elapsed_run_seconds": 1223,
+      "full_unittest_completed": false,
+      "full_unittest_start": "2026-12-26T09:40:10.3219385Z",
+      "cancellation_log_time": "2026-12-26T09:55:32.0283724Z",
+      "last_error": "The operation was canceled."
+    },
+    {
+      "head": "61a35d0dbda9a4db5a241abc31308a8b33714055",
+      "run": 51928996917,
+      "job": 160562739469,
+      "attempt": 2,
+      "conclusion": "success",
+      "full_unittest_count": 6325,
+      "full_unittest_seconds": 571.525,
+      "skipped": 4,
+      "workbench_smoke_executed": true,
+      "workbench_http_smoke_executed": true
+    }
+  ],
+  "workflow": {
+    "path": ".github/workflows/ci.yml",
+    "old_blob": "ace74618a156db0f7f24af7e86ac5ed7bded93eb",
+    "old_timeout": 20,
+    "new_timeout": 30,
+    "line_count": 951,
+    "step_declarations": 225,
+    "only_timeout_changed": true,
+    "reverse_replacement_exact_match": true,
+    "tests_changed": false,
+    "permissions_changed": false,
+    "other_workflows_changed": false,
+    "source_gates_changed": false,
+    "doc_url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idtimeout-minutes"
+  },
+  "retry": {
+    "run_id": 51928996917,
+    "cancelled_job": 160553450530,
+    "successful_job": 160562739469,
+    "successful_full_unittest_count": 6325,
+    "skipped": 4,
+    "full_unittest_seconds": 571.525
+  },
+  "cancellation_cause": "consistent with 20 minute budget; not independently confirmed by cancellation reason",
+  "publication_gate": "PENDING_EXACT_NEW_HEAD",
+  "preserved_r293_query": {
+    "blob": "b861d98df454f88940cb26677b6d3ef0e988bab2",
+    "query_id": "tianwen-r293-numbered-palace-order-20261226",
+    "terms": 24
+  },
+  "authority_changes": 0,
+  "source_count_change": 0,
+  "runtime_changes": 0,
+  "research_units_added": 0,
+  "transmission_impact": "NONE"
+}
