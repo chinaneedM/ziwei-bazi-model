@@ -131,3 +131,8 @@ HEAD `bf2d1805feac4ec85d82b36bf847d715cd04fd26` / tree `f9b9845e0661ca28e023e155
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: three bounded Baibian holding catalogues (NCL08047, Sinica A041345, Tokyo BC05504939); 1995 sources/394 shards upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Distinguish 1581 print and 1581 preface, physical holding and textual independence, preserve target folio and glyph uncertainty; no ancient technical witness, lineage, prediction or algorithm change. Resume independent early Ziwei and Song-Yuan day-stem operations.
+
+
+## 2026-12-26｜嘉靖刻CBM1218第27册目标影像补证（候选）
+
+[第31幅原字及册首末界](TIANWEN-R1-JIURILU-CBM1218-371033-JIAJING-P31-DAY-FOCUS-VARIANT-20261226.md)实际打开371033扫描PDF39幅并核截图：第29幅就日录起、第31幅二元九氣及專取於日、第32幅同年月日時反例、第39幅就日録終。旧1909本三元读法及天津297225提取层保留，不重计旧图；未核本册确切1544刊记、版本独立性、古代作者原字或日干机制。CBM1218第24册既有登记，不以册数增加古本票。新24词待验，不更改正式来源或算法。
