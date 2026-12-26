@@ -390,5 +390,53 @@
     "risks_closed": 0,
     "runtime_changes": 0,
     "transmission_impact": "NONE"
+  },
+  "forward_only_query_receipt": {
+    "head": "61a35d0dbda9a4db5a241abc31308a8b33714055",
+    "tree": "9679176f1c4db80099e5c89f4e0b8a2617f858cb",
+    "run": 51928996884,
+    "job": 160553450589,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 2,
+    "truncated": false,
+    "request_blob_sha": "d3861d91f03ce98f1ca2da3a97bdd0a5974b811f",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "matched_files": [
+      {
+        "path": "docs/research/TIANWEN-15CH-XINGMING-ZONGKUO-PALACE-DEGREE-AND-ATTRIBUTION-SOURCE-SHARD-R1.json",
+        "blob": "a14ec0c934d29c0edd8b2993feb24ea870ce14da",
+        "scope": "Siku combined carrier, not Zhimifu independent glyph witness"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-ZHIMIFU-EDITION-AND-RECEIVED-SOURCE-SHARD-R1.json",
+        "blob": "a9e57c4ee71f9f48378b72b9b3fe26d632991a56",
+        "scope": "existing six catalogue/received records; no new physical witness"
+      }
+    ],
+    "all_hits_reviewed": true,
+    "ledger_blob_sha": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+    "ledger_bytes": 5792865,
+    "full_new_five_supplemental_terms_scanned": false,
+    "ci_at_preparation": {
+      "success": 13,
+      "in_progress": 1
+    },
+    "cancelled_job": {
+      "run": 51928996917,
+      "job": 160553450530,
+      "attempt": 1,
+      "created": "2026-12-26T09:35:11Z",
+      "updated": "2026-12-26T09:55:34Z",
+      "configured_timeout_minutes": 20,
+      "failed_step": "Full unittest",
+      "last_error": "The operation was canceled.",
+      "cause_assessment": "elapsed duration consistent with configured timeout; no explicit timeout cause in retrieved job log",
+      "retry_requested": true,
+      "retry_attempt": 2,
+      "threshold_changed": false
+    }
   }
 }

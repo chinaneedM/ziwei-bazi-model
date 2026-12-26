@@ -1,0 +1,341 @@
+{
+  "schema": "TIANWEN-R293-NUMBERED-PALACE-ORDER-CONTROL-R1",
+  "date": "2026-12-26",
+  "base_head": "61a35d0dbda9a4db5a241abc31308a8b33714055",
+  "base_tree": "9679176f1c4db80099e5c89f4e0b8a2617f858cb",
+  "prior_zhimifu_receipt": {
+    "head": "61a35d0dbda9a4db5a241abc31308a8b33714055",
+    "tree": "9679176f1c4db80099e5c89f4e0b8a2617f858cb",
+    "run": 51928996884,
+    "job": 160553450589,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 2,
+    "truncated": false,
+    "request_blob_sha": "d3861d91f03ce98f1ca2da3a97bdd0a5974b811f",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "matched_files": [
+      {
+        "path": "docs/research/TIANWEN-15CH-XINGMING-ZONGKUO-PALACE-DEGREE-AND-ATTRIBUTION-SOURCE-SHARD-R1.json",
+        "blob": "a14ec0c934d29c0edd8b2993feb24ea870ce14da",
+        "scope": "Siku combined carrier, not Zhimifu independent glyph witness"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-ZHIMIFU-EDITION-AND-RECEIVED-SOURCE-SHARD-R1.json",
+        "blob": "a9e57c4ee71f9f48378b72b9b3fe26d632991a56",
+        "scope": "existing six catalogue/received records; no new physical witness"
+      }
+    ],
+    "all_hits_reviewed": true,
+    "ledger_blob_sha": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+    "ledger_bytes": 5792865,
+    "full_new_five_supplemental_terms_scanned": false,
+    "ci_at_preparation": {
+      "success": 13,
+      "in_progress": 1
+    },
+    "cancelled_job": {
+      "run": 51928996917,
+      "job": 160553450530,
+      "attempt": 1,
+      "created": "2026-12-26T09:35:11Z",
+      "updated": "2026-12-26T09:55:34Z",
+      "configured_timeout_minutes": 20,
+      "failed_step": "Full unittest",
+      "last_error": "The operation was canceled.",
+      "cause_assessment": "elapsed duration consistent with configured timeout; no explicit timeout cause in retrieved job log",
+      "retry_requested": true,
+      "retry_attempt": 2,
+      "threshold_changed": false
+    }
+  },
+  "source": {
+    "id": "EXT-TIANWEN-13ZV-NLV-R293",
+    "shard_blob": "bfbb6f24eef24831a2ffec19745d887a429a3d92",
+    "catalog": "https://lib.nomfoundation.org/collection/1/volume/666/",
+    "identity": "R.293 / NLVNPF-0508",
+    "anonymous": true,
+    "undated": true,
+    "imaging_date": "2008-08-15",
+    "total_pages": 54,
+    "size_cm": [
+      26,
+      14
+    ],
+    "physical_original_inspected": false
+  },
+  "observed_pages": [
+    {
+      "page": 12,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/12",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-012.jpg",
+      "displayed": true,
+      "previously_documented": false,
+      "raw_bytes_acquired": false
+    },
+    {
+      "page": 15,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/15",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-015.jpg",
+      "displayed": true,
+      "previously_documented": false,
+      "raw_bytes_acquired": false
+    },
+    {
+      "page": 16,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/16",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-016.jpg",
+      "displayed": true,
+      "previously_documented": false,
+      "raw_bytes_acquired": false
+    },
+    {
+      "page": 17,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/17",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-017.jpg",
+      "displayed": true,
+      "previously_documented": false,
+      "raw_bytes_acquired": false
+    },
+    {
+      "page": 18,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/18",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-018.jpg",
+      "displayed": true,
+      "previously_documented": true,
+      "raw_bytes_acquired": false
+    },
+    {
+      "page": 19,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/19",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-019.jpg",
+      "displayed": true,
+      "previously_documented": true,
+      "raw_bytes_acquired": false
+    },
+    {
+      "page": 20,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/20",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-020.jpg",
+      "displayed": true,
+      "previously_documented": true,
+      "raw_bytes_acquired": false
+    },
+    {
+      "page": 21,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/21",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-021.jpg",
+      "displayed": true,
+      "previously_documented": true,
+      "raw_bytes_acquired": false
+    },
+    {
+      "page": 22,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/22",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-022.jpg",
+      "displayed": true,
+      "previously_documented": true,
+      "raw_bytes_acquired": false
+    },
+    {
+      "page": 28,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/28",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-028.jpg",
+      "displayed": true,
+      "previously_documented": true,
+      "raw_bytes_acquired": false
+    },
+    {
+      "page": 36,
+      "viewer": "https://lib.nomfoundation.org/collection/1/volume/666/page/36",
+      "image": "https://lib.nomfoundation.org/site_media/nom/nlvnpf-0508/jpeg/nlvnpf-0508-036.jpg",
+      "displayed": true,
+      "previously_documented": true,
+      "raw_bytes_acquired": false
+    }
+  ],
+  "download": {
+    "host": "lib.nomfoundation.org",
+    "page": 20,
+    "error": "curl: (6) Could not resolve host",
+    "bytes_acquired": false,
+    "sha256": null
+  },
+  "palace_sequence": {
+    "source_pages": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "rows": [
+      {
+        "ordinal": 1,
+        "page": 16,
+        "image_working_label": "命",
+        "normalized_confirmed_label": "命",
+        "early_reference": "命",
+        "modern_reference": "命",
+        "early_matches": true,
+        "modern_matches": true
+      },
+      {
+        "ordinal": 2,
+        "page": 16,
+        "image_working_label": "財帛",
+        "normalized_confirmed_label": "財帛",
+        "early_reference": "財帛",
+        "modern_reference": "兄弟",
+        "early_matches": true,
+        "modern_matches": false
+      },
+      {
+        "ordinal": 3,
+        "page": 17,
+        "image_working_label": "兄弟",
+        "normalized_confirmed_label": "兄弟",
+        "early_reference": "兄弟",
+        "modern_reference": "妻妾",
+        "early_matches": true,
+        "modern_matches": false
+      },
+      {
+        "ordinal": 4,
+        "page": 17,
+        "image_working_label": "田宅",
+        "normalized_confirmed_label": "田宅",
+        "early_reference": "田宅",
+        "modern_reference": "男女",
+        "early_matches": true,
+        "modern_matches": false
+      },
+      {
+        "ordinal": 5,
+        "page": 17,
+        "image_working_label": "子〔末字待核〕",
+        "normalized_confirmed_label": null,
+        "early_reference": "男女",
+        "modern_reference": "財帛",
+        "early_matches": null,
+        "modern_matches": null
+      },
+      {
+        "ordinal": 6,
+        "page": 18,
+        "image_working_label": "奴僕",
+        "normalized_confirmed_label": "奴僕",
+        "early_reference": "奴僕",
+        "modern_reference": "疾厄",
+        "early_matches": true,
+        "modern_matches": false
+      },
+      {
+        "ordinal": 7,
+        "page": 18,
+        "image_working_label": "妻妾",
+        "normalized_confirmed_label": "妻妾",
+        "early_reference": "妻妾",
+        "modern_reference": "遷移",
+        "early_matches": true,
+        "modern_matches": false
+      },
+      {
+        "ordinal": 8,
+        "page": 18,
+        "image_working_label": "疾厄",
+        "normalized_confirmed_label": "疾厄",
+        "early_reference": "疾厄",
+        "modern_reference": "奴僕",
+        "early_matches": true,
+        "modern_matches": false
+      },
+      {
+        "ordinal": 9,
+        "page": 18,
+        "image_working_label": "遷移",
+        "normalized_confirmed_label": "遷移",
+        "early_reference": "遷移",
+        "modern_reference": "官祿",
+        "early_matches": true,
+        "modern_matches": false
+      },
+      {
+        "ordinal": 10,
+        "page": 18,
+        "image_working_label": "官祿",
+        "normalized_confirmed_label": "官祿",
+        "early_reference": "官祿",
+        "modern_reference": "田宅",
+        "early_matches": true,
+        "modern_matches": false
+      },
+      {
+        "ordinal": 11,
+        "page": 18,
+        "image_working_label": "福德",
+        "normalized_confirmed_label": "福德",
+        "early_reference": "福德",
+        "modern_reference": "福德",
+        "early_matches": true,
+        "modern_matches": true
+      },
+      {
+        "ordinal": 12,
+        "page": 19,
+        "image_working_label": "相貌",
+        "normalized_confirmed_label": "相貌",
+        "early_reference": "相貌",
+        "modern_reference": "父母",
+        "early_matches": true,
+        "modern_matches": false
+      }
+    ],
+    "comparison": {
+      "comparable": 11,
+      "early": 11,
+      "modern": 2
+    },
+    "rule": "Compare same numbered textual heading, exclude uncertain fifth, normalize simplified/traditional and equivalent category label only; no geometrical direction inference",
+    "reference_received_url": "https://zh.wikisource.org/zh-hant/紫微斗數",
+    "reference_lines": [
+      472,
+      525,
+      594,
+      653,
+      667,
+      697,
+      711,
+      732,
+      780,
+      802,
+      819
+    ],
+    "fifth_exact_word_adjudicated": false
+  },
+  "scope_controls": {
+    "page20_prior_zodiac_replay_not_recounted": true,
+    "page21_22_prior_star_names_not_recounted": true,
+    "page28_36_prior_calendar_tables_not_recounted": true,
+    "independent_dating_established": false,
+    "algorithm_adjudicated": false
+  },
+  "semantic_preflight": {
+    "tree": "0c0ea80f32833fc49210a2edf0832ea453e3b38a",
+    "entries": 3268,
+    "prior_13zv_full_report_read": true,
+    "existing_r293_and_tn208_related_report_reused": true,
+    "new_scope_only_numbered_order": true,
+    "whole_history_semantics_complete": false
+  },
+  "registry_query": {
+    "id": "tianwen-r293-numbered-palace-order-20261226",
+    "status": "PENDING_EXACT_HEAD"
+  },
+  "source_count_delta": 0,
+  "independent_physical_witness_count_delta": 0,
+  "risk_changes": 0,
+  "transmission_impact": "NONE",
+  "runtime_changes": 0
+}

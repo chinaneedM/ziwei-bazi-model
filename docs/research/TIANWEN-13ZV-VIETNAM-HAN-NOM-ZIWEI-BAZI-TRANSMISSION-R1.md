@@ -179,3 +179,8 @@ NEXT：优先找已登记《全书》实物目标页（长生与博士分段）�
 本輪實讀[AB.316/AB.552](https://hannom.openmuseum.tw/muse/digi_object/ea70b122629ec18a1b628e419ba74679)、[VHb.165](https://hannom.openmuseum.tw/muse/digi_object/37c2738e828e576cb91cc06daa355764)、[AB.424](https://hannom.openmuseum.tw/muse/digi_object/11b99f5befdc485d15d9b9328f2ccc2f)，與13ZV既登館號及篇目重合，不重計；R.293沿已有直接圖讀研究。現代網頁古書整理多據維基文庫三卷轉錄或既有明刊公開替身，不能充作獨立古本。根647條精確 A.868、VHb.165、麻衣祕傳、安紫微五局捷法、0000002538未命中；13ZV及15Y分片對A.868、VHb.166相關標識未命中，不代表全庫零命中。提交新的精確manifest綁定全庫查詢15ff-r11-vietnam-a868-vhb166-catalogue-control-20261215，待CI逐片結果、史綱及語義同本核查。查重前不宣稱新來源或新增古本票。
 
 兩組館藏定位候選（A.868與VHb.166），正式新增0。下一步先判斷是否已登同物件，再找公開原葉、抄寫/序跋年代及五局具體起星表，不把未斷代的越南抄本當作早期明刊以前的證據。全部NEXT、五P0、雙系統獨立、核心CLOSED保持。TRANSMISSION_IMPACT=NONE。
+
+
+## 2026-12-26｜编号十二宫的连续页控制（候选）
+
+[第16–19幅编号宫序](./TIANWEN-R1-R293-NUMBERED-PALACE-ORDER-AND-COMPILATION-BOUNDARY-20261226.md)：本次由馆方Image链实际目读p16–17并衔接已有p18–19，限定11个可辨编号与续道藏受读同位，第5子字后疑字留待校；现代宫序在同11位比较只1、11同位。原p18–22、p28、36及男图黄道12/12等均已在旧报告研究，本次不重复计数。仅核编号篇序与多类材料共存，不判实际安星、方向、年代或师承。来源等级不动，待新查重回执。
