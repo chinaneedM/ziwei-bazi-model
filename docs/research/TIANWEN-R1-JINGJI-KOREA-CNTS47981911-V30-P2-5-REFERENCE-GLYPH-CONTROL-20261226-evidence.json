@@ -191,5 +191,204 @@
   "independent_physical_witness_count_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_isolated_registry_receipt": {
+    "workflow_head": "808f31882cb5fc557c7e723cce1057821b3f7c0f",
+    "run_id": 51965910647,
+    "job_id": 160669499964,
+    "pinned_snapshot": "d2a54c085ff26e9d7f9d0bb5d34fd03d7e1628c1",
+    "pinned_tree": "654f41c45b9b6a1a7b88ac3907614a88a1c07c72",
+    "request_source_blob": "5324114c971c6bb562863ff16fdc27b09c8c2d6f",
+    "original_receipt": {
+      "pinned_head": "d2a54c085ff26e9d7f9d0bb5d34fd03d7e1628c1",
+      "pinned_tree": "654f41c45b9b6a1a7b88ac3907614a88a1c07c72",
+      "request_source_path": "docs/research/TIANWEN-R1-JINGJI-KOREA-CNTS47981911-V30-P2-5-REFERENCE-GLYPH-CONTROL-20261226-evidence.json",
+      "request_source_blob": "5324114c971c6bb562863ff16fdc27b09c8c2d6f",
+      "original": {
+        "query_id": "tianwen-jingji-korea-v30-p2-5-reference-glyph-20261226",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+        "request_blob_sha": "89cc970f825e546f5ccc414ea6bb5d580d497659",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 3,
+        "per_term_matching_files": {
+          "21785735": 0,
+          "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-NLK-CNTS-00047981911": 1,
+          "CNTS-00047981911": 2,
+          "KOL000021672": 1,
+          "五行精紀卷第三十": 0,
+          "子息位": 0,
+          "土命人以木": 0,
+          "土命人以水": 0,
+          "如木命人以金": 0,
+          "如水命人以金": 0,
+          "壬午月木": 0,
+          "壬午月水": 0,
+          "天元變化書": 0,
+          "天元变化书": 0,
+          "時之納音推子": 0,
+          "时之纳音推子": 0,
+          "丁巳土人": 0,
+          "癸未年癸亥月": 0,
+          "若見甲子": 0,
+          "若见申子": 0,
+          "1lmyjaopdfvvf": 1,
+          "1lnvyw8a2yvxk": 0,
+          "1l9qoavybdusu": 0,
+          "87dd8ca442aacb0a4499d450646337023828617c": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json",
+            "blob_sha": "b375738ef8c555a48cbce024ff7e5f2f2e4a5bd4",
+            "terms": [
+              "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-NLK-CNTS-00047981911",
+              "CNTS-00047981911",
+              "KOL000021672"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-JINGJI-KINSHIP-CROSS-TEXT-CANDIDATE-SHARD-R1.json",
+            "blob_sha": "d57c960fc24399f8d74d9289fb4fb17b1060ac54",
+            "terms": [
+              "1lmyjaopdfvvf"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-JOSEON-CURRICULUM-CATALOG-SOURCE-SHARD-R1.json",
+            "blob_sha": "ba64071b629ddb2a00e854c211cb95a2350fdf52",
+            "terms": [
+              "CNTS-00047981911"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "extended": null,
+      "complete_hit_records": [
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json",
+          "blob_sha": "b375738ef8c555a48cbce024ff7e5f2f2e4a5bd4",
+          "terms": [
+            "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-NLK-CNTS-00047981911",
+            "CNTS-00047981911",
+            "KOL000021672"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-NLK-CNTS-00047981911",
+              "terms": [
+                "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-NLK-CNTS-00047981911",
+                "CNTS-00047981911",
+                "KOL000021672"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-JINGJI-KINSHIP-CROSS-TEXT-CANDIDATE-SHARD-R1.json",
+          "blob_sha": "d57c960fc24399f8d74d9289fb4fb17b1060ac54",
+          "terms": [
+            "1lmyjaopdfvvf"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15FF-R11-JINGJI-06857-V30-OFFSPRING",
+              "terms": [
+                "1lmyjaopdfvvf"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-JOSEON-CURRICULUM-CATALOG-SOURCE-SHARD-R1.json",
+          "blob_sha": "ba64071b629ddb2a00e854c211cb95a2350fdf52",
+          "terms": [
+            "CNTS-00047981911"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15FF-R11-JINGJI-NLK-CNTS-00047968483",
+              "terms": [
+                "CNTS-00047981911"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "completion": {
+      "requests": 1,
+      "terms": 24,
+      "snapshot": "d2a54c085ff26e9d7f9d0bb5d34fd03d7e1628c1",
+      "tracked_files_restored": true
+    },
+    "all_hits_read": true,
+    "matched_files_review": [
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json",
+        "blob_sha": "b375738ef8c555a48cbce024ff7e5f2f2e4a5bd4",
+        "terms": [
+          "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-NLK-CNTS-00047981911",
+          "CNTS-00047981911",
+          "KOL000021672"
+        ],
+        "records": [
+          {
+            "id": "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-NLK-CNTS-00047981911",
+            "title": "韩国国立中央图书馆《五行精紀》CNTS-00047981911",
+            "verification_status": "BIBLIOGRAPHIC_METADATA_ONLY",
+            "physical_glyph_authority": false,
+            "quality_notes": "l123–153，KOL000021672，34卷6册，11行20字，半郭21.1×15cm。官方详细入口访问失败；仅镜像馆目，未核PDF字节或目标叶；不按六册加票。"
+          }
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-JINGJI-KINSHIP-CROSS-TEXT-CANDIDATE-SHARD-R1.json",
+        "blob_sha": "d57c960fc24399f8d74d9289fb4fb17b1060ac54",
+        "terms": [
+          "1lmyjaopdfvvf"
+        ],
+        "records": [
+          {
+            "id": "EXT-TIANWEN-15FF-R11-JINGJI-06857-V30-OFFSPRING",
+            "title": "《五行精紀》卷30子息纳音与日干对照受读",
+            "verification_status": "RECEIVED_TEXT_VERIFIED",
+            "physical_glyph_authority": false,
+            "quality_notes": "复用12-04五例旧专项；癸未员郎年纳音木、日纳音土、日干丙三模型差异；壬午木/水及其他原字待核，补登记非新发现。"
+          }
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-JOSEON-CURRICULUM-CATALOG-SOURCE-SHARD-R1.json",
+        "blob_sha": "ba64071b629ddb2a00e854c211cb95a2350fdf52",
+        "terms": [
+          "CNTS-00047981911"
+        ],
+        "records": [
+          {
+            "id": "EXT-TIANWEN-15FF-R11-JINGJI-NLK-CNTS-00047968483",
+            "title": "韩国国图《五行精紀》卷30–33乙亥字残本镜像书目",
+            "verification_status": "BIBLIOGRAPHIC_METADATA_ONLY",
+            "physical_glyph_authority": false,
+            "quality_notes": "l101–106,122–144；4卷1册残本，9行17字双行注，半郭22×15.5cm；KOL000000585、UCI G701:B-00047968483、M古023-72-79。1495在otherNumber字段，不作印年。152页、平台SHA1非自行哈希；原始PDF及本轮馆方详情未取得。与已登34卷6册CNTS-00047981911分列目录物件，版次/文本独立性未裁。"
+          }
+        ]
+      }
+    ],
+    "interpretation": "Existing target six-fascicle Korean holding; existing 06857 received text; separate previously catalogued Korean fragment CNTS-00047968483 whose notes distinguish it from the target. No new holding admission or independent textual witness count.",
+    "artifact": {
+      "id": 17917954486,
+      "digest": "sha256:314267d6fd5b62fa482356650cde2715ef1062441814a8b441cb85a8a31af6e6",
+      "expires_at": "2027-03-26T15:08:55Z",
+      "metadata_verified": true,
+      "zip_bytes_downloaded": false
+    },
+    "formal_admission": false,
+    "full_historical_semantic_dedup_complete": false,
+    "active_ci_replaced": false
+  }
 }
