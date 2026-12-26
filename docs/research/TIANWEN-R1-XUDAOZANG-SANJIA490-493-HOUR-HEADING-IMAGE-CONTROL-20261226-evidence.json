@@ -217,5 +217,160 @@
   "independent_physical_witness_count_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_isolated_registry_receipt": {
+    "workflow_head": "30a75a40da304ed02a0e62784896e4c1533210d8",
+    "run_id": 51958204794,
+    "job_id": 160645235005,
+    "pinned_snapshot": "d87676009447088f94271030faf9dfc1088b32ab",
+    "pinned_tree": "7b0a6a2f5c68af80a3a3852f7463c8c2568a70ef",
+    "request_source_blob": "8fd8bfe18697e40f9288c0fc5186ab604141afbe",
+    "original_receipt": {
+      "pinned_head": "d87676009447088f94271030faf9dfc1088b32ab",
+      "pinned_tree": "7b0a6a2f5c68af80a3a3852f7463c8c2568a70ef",
+      "request_source_path": "docs/research/TIANWEN-R1-XUDAOZANG-SANJIA490-493-HOUR-HEADING-IMAGE-CONTROL-20261226-evidence.json",
+      "request_source_blob": "8fd8bfe18697e40f9288c0fc5186ab604141afbe",
+      "original": {
+        "query_id": "tianwen-xudaozang-sanjia490-493-hour-heading-image-20261226",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+        "request_blob_sha": "fd147f415ed4c0acaaefae2e0fe9ea0e2f305105",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS": 1,
+          "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ": 1,
+          "KR5h0055": 1,
+          "C36-p00494": 0,
+          "C36-p00495": 0,
+          "C36-p00496": 0,
+          "C36-p00497": 0,
+          "360491a": 0,
+          "360491c": 0,
+          "360492a": 0,
+          "360492c": 0,
+          "命星時刻度數總論": 0,
+          "命星時刻度數緫論": 0,
+          "命星时刻度数总论": 0,
+          "又天貫分宫": 0,
+          "又天貫分宮": 0,
+          "天貴巳宮": 0,
+          "天虛午宮": 0,
+          "午時上四刻": 0,
+          "未時中刻": 0,
+          "亥時上四刻": 0,
+          "9789866171710": 0,
+          "daoshuzang.com": 0,
+          "XUDAOZANG-HOUR-STAR-HEADING": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+            "blob_sha": "b682f5b86eb876dfc964cec98e1e6454ffd1ca84",
+            "terms": [
+              "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-SOURCE-SHARD-R1.json",
+            "blob_sha": "4b0a6d105957646a8bebae51f72db4c78dfb58f8",
+            "terms": [
+              "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ",
+              "KR5h0055"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "extended": null,
+      "complete_hit_records": [
+        {
+          "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+          "blob_sha": "b682f5b86eb876dfc964cec98e1e6454ffd1ca84",
+          "terms": [
+            "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS",
+              "terms": [
+                "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-SOURCE-SHARD-R1.json",
+          "blob_sha": "4b0a6d105957646a8bebae51f72db4c78dfb58f8",
+          "terms": [
+            "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ",
+            "KR5h0055"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ",
+              "terms": [
+                "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ",
+                "KR5h0055"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "completion": {
+      "requests": 1,
+      "terms": 24,
+      "snapshot": "d87676009447088f94271030faf9dfc1088b32ab",
+      "tracked_files_restored": true
+    },
+    "all_hits_read": true,
+    "matched_files_review": [
+      {
+        "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+        "blob_sha": "b682f5b86eb876dfc964cec98e1e6454ffd1ca84",
+        "terms": [
+          "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS"
+        ],
+        "records": [
+          {
+            "id": "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS",
+            "title": "国图 02608 著录《续道藏》第167–169册《紫微斗数》三卷原页",
+            "grade": "DIRECT_SOURCE_IMAGE_GLYPH_COLLATED_EDITION_UNBOUND",
+            "physical_glyph_authority": true
+          }
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-SOURCE-SHARD-R1.json",
+        "blob_sha": "4b0a6d105957646a8bebae51f72db4c78dfb58f8",
+        "terms": [
+          "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ",
+          "KR5h0055"
+        ],
+        "records": [
+          {
+            "id": "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ",
+            "title": "Kanripo KR5h0055《紫微鬥數》共享電子底層HFL/ZTDZ固定安星段",
+            "grade": "RECEIVED_TEXT_VERIFIED",
+            "physical_glyph_authority": false
+          }
+        ]
+      }
+    ],
+    "interpretation": "Both records already registered; facsimile observation and bounded text-label count supplement existing research, not new independent early originals or formal admission.",
+    "artifact": {
+      "id": 17915657277,
+      "digest": "sha256:61931ca54f44c21ca408b017def956b9425a6fbbe92c4cd2323939bc02c77036",
+      "expires_at": "2027-03-26T14:02:12Z",
+      "metadata_verified": true,
+      "zip_bytes_downloaded": false
+    },
+    "formal_admission": false,
+    "full_historical_semantic_dedup_complete": false,
+    "active_ci_replaced": false
+  }
 }
