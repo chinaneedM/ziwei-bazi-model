@@ -1,0 +1,156 @@
+{
+  "schema": "TIANWEN-R1-HISTORICAL-RESEARCH-CANDIDATE",
+  "date": "2026-12-27",
+  "base_head": "6117b3c516201bdeb3993db5474b17fd54c65aa2",
+  "base_tree": "b1ffe96424c2db579b536fe2b0d78bbef18b8492",
+  "sources": [
+    {
+      "title": "韩国国立中央图书馆《朝鲜的天文学：紫微数》",
+      "url": "https://www.nl.go.kr/NL/contents/N20103000000.do?schIdSub=CO20211102161426612100&schM=contView",
+      "lines": "546-583",
+      "grade": "official catalogue essay plus one public image; no full original text"
+    },
+    {
+      "title": "NLC record CNTS-00109610231",
+      "shelfmark": "古7300-10",
+      "claim": "乙亥字本, author/date unknown, preserved pages 4-65 per modern article",
+      "grade": "bibliographic identity from prior project record and modern article; page-level identity not reverified this turn"
+    },
+    {
+      "title": "NLC second same-title result",
+      "url": "https://www.nl.go.kr/NL/contents/search.do?kwd=%E7%B4%AB%E5%BE%AE%E6%95%B8&srchTarget=total",
+      "description": "紫微數, author unknown, publisher unknown, external free full text",
+      "grade": "unresolved catalogue search result; no record ID/shelfmark exposed, not counted as independent copy"
+    },
+    {
+      "title": "Elias Chen 2026 article",
+      "url": "https://vocus.cc/article/6b1afbc7fd89780001c02895",
+      "lines": "19-34,47-62,65-79",
+      "grade": "modern hypothesis; author explicitly says not necessarily correct and labels 1250-1550 as inference"
+    },
+    {
+      "title": "Korean Heritage Portal: Eulhae type",
+      "url": "https://www.heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fhwalja%2Fhwalja01_01.jsp",
+      "grade": "official type chronology: cast in 1455; long use; mid-Joseon wear and supplements"
+    },
+    {
+      "title": "AKS: Eulhae type",
+      "url": "https://waks.aks.ac.kr/rsh/dir/rview.aspx?dataID=AKS-2013-CKD-1240001_DIC%4000005251&rshID=AKS-2013-CKD-1240001",
+      "grade": "scholarly institutional encyclopedia: use to 1603; worn and supplemented"
+    },
+    {
+      "title": "Yuan Shi vol52, Shoushi calendar",
+      "url": "https://ctext.org/wiki.pl?chapter=388051&if=gb&remap=gb",
+      "lines": "验气; 至元十八年辛巳岁前冬至",
+      "grade": "received historical text"
+    },
+    {
+      "title": "Zhao Youqin, Gexiang Xinshu vol2",
+      "url": "https://www.shidianguji.com/zh/book/SK1516/chapter/1m10zjlrxw5cr",
+      "section": "时分百刻",
+      "grade": "received historical text, explicit Zi-hour half-day rule"
+    },
+    {
+      "title": "Li Chunfeng memorial",
+      "url": "https://zh.wikisource.org/zh-hans/全唐文/卷0964",
+      "grade": "received historical text on 子初/子半 calendar dispute"
+    },
+    {
+      "title": "Ming Shi vol35",
+      "url": "https://zh.wikisource.org/zh-hans/明史/卷35",
+      "grade": "received historical text: Datong derives from Shoushi but adjusts epoch and year-length treatment"
+    },
+    {
+      "title": "玄藪 manuscript discussion",
+      "url": "https://www.dcard.tw/@u9910134/post/256150654",
+      "grade": "modern secondary repost of manuscript images; not original folio"
+    },
+    {
+      "title": "中天太極紫微數秘訣 transcription",
+      "url": "https://ekachai.pixnet.net/blog/posts/11365237316",
+      "grade": "2015 received transcription; no original folio image"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "The 乙亥字 copy was printed after 1455",
+      "status": "conditionally supported if type attribution is correct; exact impression year unknown"
+    },
+    {
+      "claim": "The whole work was composed around 1250",
+      "status": "unverified; no calendar table page or reproducible matching provided"
+    },
+    {
+      "claim": "The 1430 and 1441 title records refer to the exact surviving text",
+      "status": "not established; title-level attestations only"
+    },
+    {
+      "claim": "The text has a complete modern Ziwei Doushu skeleton",
+      "status": "overstated; structural overlap exists but star nomenclature and layout differ"
+    },
+    {
+      "claim": "The Yuan calendar used midnight as day boundary",
+      "status": "supported in cited Yuan calendar texts"
+    },
+    {
+      "claim": "Ming Datong is identical to Yuan Shoushi",
+      "status": "false simplification; Ming text says derived from Shoushi with adjustments"
+    },
+    {
+      "claim": "The Ziwei Shu explicitly uses continuous late-Zi hour stem",
+      "status": "not established; modern example suggests it but original page/explicit rule absent"
+    }
+  ],
+  "hour_control": {
+    "existing_model": "H(d,i)=(12d+i) mod60; early Zi i=0, continuous late Zi i=12",
+    "mathematical_result": "H(d,12)=H(d+1,0)",
+    "historical_status": "formal control only; no runtime rule change",
+    "missing_evidence": "Original folio explicitly showing 己亥日初七晚子丙子 or a late-Zi exception to 甲己日起甲子"
+  },
+  "access_leads": {
+    "second_nlc_record": "same title, author/publisher unknown, free external original; unresolved record identity",
+    "cnTS_full_text": "digital reading room access restrictions; do not bypass",
+    "yusi": "verify actual manuscript folios 62-63, not just 2015 transcription"
+  },
+  "accounting": {
+    "source_count_delta": 0,
+    "physical_witness_count_delta": 0,
+    "graph_edge_delta": 0,
+    "risk_closure_delta": 0,
+    "runtime_delta": 0,
+    "full_history_semantic_dedup": false
+  },
+  "pending_query": {
+    "id": "tianwen-lixuzhong-true-empty-combination-folio-scope-20261227",
+    "request_blob_sha": "db6c036391d1a30afed45123fca4ab45409e898e",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "terms": [
+      "李虛中命書",
+      "李虚中命书",
+      "SK1601",
+      "CMHJH077",
+      "1kghpraraltsr",
+      "1kxqasnlzv1h0",
+      "真假邪正",
+      "甲子己丑",
+      "己丑見甲子",
+      "己丑见甲子",
+      "丁亥壬辰",
+      "壬辰生而得丁亥",
+      "乙酉得甲辰",
+      "甲辰得己酉",
+      "通理物化",
+      "CADAL06066015",
+      "rb0010170",
+      "故庫018007",
+      "BA70202502",
+      "0809冊.djvu/19",
+      "0809冊.djvu/23",
+      "0809冊.djvu/28",
+      "真合為緊",
+      "空合何榮"
+    ],
+    "status": "PENDING_NEXT_EXACT_ACTIVE_HEAD"
+  },
+  "next": "Run the preserved Li Xuzhong 24-term query on the next active HEAD; inspect all hits. Then identify the second NLC 紫微數 catalogue record and seek authorized folios for the leap-month table and late-Zi example; find a Ming Datong day-boundary primary text."
+}
