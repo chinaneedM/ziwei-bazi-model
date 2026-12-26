@@ -402,5 +402,31 @@
   "physical_witnesses_added": 0,
   "risk_changes": 0,
   "transmission_impact": "NONE",
-  "runtime_changes": 0
+  "runtime_changes": 0,
+  "forward_only_query_receipt": {
+    "head": "eb16625c14e26b084c2bb2dcaea23ccf65652891",
+    "tree": "40c0a6d09a6be8e4db7331b4555cd59b2d7808c8",
+    "run_id": 51927240852,
+    "job_id": 160547930458,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 2,
+    "truncated": false,
+    "request_blob_sha": "d0c3e16ef5294355ed079d88612fd12445d4112e",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "matched_records": [
+      "EXT-TIANWEN-14W-KORCIS-FANG-SANCHE-300480229",
+      "EXT-TIANWEN-14W-BL-FANG-SANCHE-CNTS-00109637789-SCAN",
+      "EXT-TIANWEN-15FF-R11-SANCHE-ZHENGYIN-RECEIVED"
+    ],
+    "all_matching_files_reviewed": true,
+    "ledger_blob": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+    "ledger_bytes": 5792865,
+    "ci_at_preparation": {
+      "in_progress": 2,
+      "success": 13
+    }
+  }
 }

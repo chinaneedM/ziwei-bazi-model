@@ -222,3 +222,8 @@ NEXT：固定電子文本及新異讀已提出精確查重；如匹配既有KR3g
 ## 2026-12-09 — 查重请求前向勘误
 
 上一提交 `f72c9d68c7fb742c7a44ab481fa58df44a54030a` 的 continuity run 48118804811/job147663449931 在 request 阶段报 invalid request manifest SHA。此前 state、registry、63 风险测试、parent forward-only 和 R2 view 均 PASS。错误由手抄 SHA 漏掉一个 c 引起；上一段回执中的 manifest 字符串也有同一漏字。真实固定 blob 是 `7c913e60b186a196232c9bbe78157c71c5ca4d38`（40位），与该回执对应的原始日志一致；原错误字符串 `7c913e60b186a196232c9bbe78157c71c5a4d38` 保留为审计历史，不改变实际查重结果。新请求仅机械修正该字段；terms、limit、query_id、checkpoint 保持不变。通过工具层逐字段校验，与固定 manifest blob 和 view binding 三方一致，未声明新的远端 CI 已成功。所有权威对象不变。
+
+
+## 2026-12-26｜0809册实际目标影印图补证（待完整查重）
+
+[四幅图证与六处对照](./TIANWEN-R1-ZHIMIFU-WYG0809-FOUR-PAGE-VARIANT-COLLATION-20261226.md)已由实际图链目读数字187–190（印182–185），不再仅凭旧WYG电子转录。甲申月土、甲申时水、甲寅日水及乙见庚为偏官，在本次影印替身工作读与旧WYG电子层一致；丁卯戊午及辛亥癸亥两起遁疑例仍见。1939旧记录及统计原样保留，未取影印原始文件字节或证实宋元原稿、清刊依赖。保持TW-OPEN-0062，待全库字面查询与语义消歧，不提升来源等级。TRANSMISSION_IMPACT=NONE。
