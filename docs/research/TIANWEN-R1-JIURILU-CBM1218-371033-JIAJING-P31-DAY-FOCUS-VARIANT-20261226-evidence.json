@@ -174,5 +174,252 @@
   "independent_physical_witness_count_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_isolated_registry_receipt": {
+    "workflow_head": "6fc1c5ee5a2e6bf9b1faf4649c985b00ea736190",
+    "run_id": 51964065163,
+    "job_id": 160663666404,
+    "pinned_snapshot": "0bef2636ea0d04b75fc39b26ec63eb7d62f2681a",
+    "pinned_tree": "015edb09e71bba94de1217192014523742efb43a",
+    "request_source_blob": "d30ae0c335b2fbac892c9cc4f1a135fbe74f05d2",
+    "original_receipt": {
+      "pinned_head": "0bef2636ea0d04b75fc39b26ec63eb7d62f2681a",
+      "pinned_tree": "015edb09e71bba94de1217192014523742efb43a",
+      "request_source_path": "docs/research/TIANWEN-R1-JIURILU-CBM1218-371033-JIAJING-P31-DAY-FOCUS-VARIANT-20261226-evidence.json",
+      "request_source_blob": "d30ae0c335b2fbac892c9cc4f1a135fbe74f05d2",
+      "original": {
+        "query_id": "tianwen-jiurilu-cbm1218-371033-jiajing-p31-day-focus-20261226",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+        "request_blob_sha": "249e65da0543ef9e1f7ca8b8f2b7aff3160eb14f",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 3,
+        "per_term_matching_files": {
+          "297225": 0,
+          "371033": 0,
+          "CBM1218-371033": 0,
+          "NLC892-CBM1218-371033": 0,
+          "CBM1218-371030": 1,
+          "GBZX0301015676-297225": 0,
+          "SSID-11387346": 0,
+          "EXT-TIANWEN-15FF-R11-JIURILU-GUJINSHUOHAI-J108": 1,
+          "EXT-TIANWEN-15FF-R11-JIURILU-SHUOFU-J34A": 1,
+          "EXT-TIANWEN-15FF-R11-JIURILU-XISHANGFUTAN-J2": 1,
+          "就日錄": 0,
+          "就日録": 1,
+          "就日录": 0,
+          "二元九氣": 1,
+          "二元九气": 0,
+          "三元九氣": 0,
+          "三元九气": 0,
+          "專取於日": 1,
+          "專取于日": 0,
+          "专取于日": 0,
+          "平館藏書": 1,
+          "平馆藏书": 0,
+          "岳總卿": 1,
+          "岳总卿": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "平館藏書"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-SONG-FOUR-PILLAR-SOURCE-SHARD-R1.json",
+            "blob_sha": "97c3e6889eecc1fae067387c002d7011f306abcb",
+            "terms": [
+              "CBM1218-371030"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-JIURILU-SOURCE-SHARD-R1.json",
+            "blob_sha": "09189245fa980a163ec8e62858d27073c8dfba0b",
+            "terms": [
+              "EXT-TIANWEN-15FF-R11-JIURILU-GUJINSHUOHAI-J108",
+              "EXT-TIANWEN-15FF-R11-JIURILU-SHUOFU-J34A",
+              "EXT-TIANWEN-15FF-R11-JIURILU-XISHANGFUTAN-J2",
+              "就日録",
+              "二元九氣",
+              "專取於日",
+              "岳總卿"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "extended": null,
+      "complete_hit_records": [
+        {
+          "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+          "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+          "terms": [
+            "平館藏書"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-NLC-YINGZONG-SHILU-V16-1447-NANJING59",
+              "terms": [
+                "平館藏書"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-SONG-FOUR-PILLAR-SOURCE-SHARD-R1.json",
+          "blob_sha": "97c3e6889eecc1fae067387c002d7011f306abcb",
+          "terms": [
+            "CBM1218-371030"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15FF-R11-SONG-FOUR-PILLAR-CBM1218-JIAJING-P6",
+              "terms": [
+                "CBM1218-371030"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-JIURILU-SOURCE-SHARD-R1.json",
+          "blob_sha": "09189245fa980a163ec8e62858d27073c8dfba0b",
+          "terms": [
+            "EXT-TIANWEN-15FF-R11-JIURILU-GUJINSHUOHAI-J108",
+            "EXT-TIANWEN-15FF-R11-JIURILU-SHUOFU-J34A",
+            "EXT-TIANWEN-15FF-R11-JIURILU-XISHANGFUTAN-J2",
+            "就日録",
+            "二元九氣",
+            "專取於日",
+            "岳總卿"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15FF-R11-JIURILU-GUJINSHUOHAI-J108",
+              "terms": [
+                "EXT-TIANWEN-15FF-R11-JIURILU-GUJINSHUOHAI-J108",
+                "就日録",
+                "二元九氣",
+                "專取於日",
+                "岳總卿"
+              ]
+            },
+            {
+              "id": "EXT-TIANWEN-15FF-R11-JIURILU-SHUOFU-J34A",
+              "terms": [
+                "EXT-TIANWEN-15FF-R11-JIURILU-SHUOFU-J34A",
+                "就日録",
+                "二元九氣",
+                "專取於日"
+              ]
+            },
+            {
+              "id": "EXT-TIANWEN-15FF-R11-JIURILU-XISHANGFUTAN-J2",
+              "terms": [
+                "EXT-TIANWEN-15FF-R11-JIURILU-XISHANGFUTAN-J2",
+                "就日録"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "completion": {
+      "requests": 1,
+      "terms": 24,
+      "snapshot": "0bef2636ea0d04b75fc39b26ec63eb7d62f2681a",
+      "tracked_files_restored": true
+    },
+    "all_hits_read": true,
+    "matched_files_review": [
+      {
+        "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+        "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "terms": [
+          "平館藏書"
+        ],
+        "records": [
+          {
+            "id": "EXT-NLC-YINGZONG-SHILU-V16-1447-NANJING59",
+            "title": "《明英宗睿皇帝實錄》三百六十一卷第16冊，卷160，正統十二年十一月甲寅條",
+            "verification_status": null,
+            "physical_glyph_authority": null
+          }
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-SONG-FOUR-PILLAR-SOURCE-SHARD-R1.json",
+        "blob_sha": "97c3e6889eecc1fae067387c002d7011f306abcb",
+        "terms": [
+          "CBM1218-371030"
+        ],
+        "records": [
+          {
+            "id": "EXT-TIANWEN-15FF-R11-SONG-FOUR-PILLAR-CBM1218-JIAJING-P6",
+            "title": "《古今说海》第24册CBM1218-371030嘉靖著录刻本目标数字页6",
+            "verification_status": "RECEIVED_TEXT_VERIFIED",
+            "physical_glyph_authority": false
+          }
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-JIURILU-SOURCE-SHARD-R1.json",
+        "blob_sha": "09189245fa980a163ec8e62858d27073c8dfba0b",
+        "terms": [
+          "EXT-TIANWEN-15FF-R11-JIURILU-GUJINSHUOHAI-J108",
+          "EXT-TIANWEN-15FF-R11-JIURILU-SHUOFU-J34A",
+          "EXT-TIANWEN-15FF-R11-JIURILU-XISHANGFUTAN-J2",
+          "就日録",
+          "二元九氣",
+          "專取於日",
+          "岳總卿"
+        ],
+        "records": [
+          {
+            "id": "EXT-TIANWEN-15FF-R11-JIURILU-GUJINSHUOHAI-J108",
+            "title": "《古今說海》卷108《就日録》",
+            "verification_status": "RECEIVED_TEXT_VERIFIED",
+            "physical_glyph_authority": false
+          },
+          {
+            "id": "EXT-TIANWEN-15FF-R11-JIURILU-SHUOFU-J34A",
+            "title": "《說郛》卷34上《就日録》",
+            "verification_status": "RECEIVED_TEXT_VERIFIED",
+            "physical_glyph_authority": false
+          },
+          {
+            "id": "EXT-TIANWEN-15FF-R11-JIURILU-XISHANGFUTAN-J2",
+            "title": "《席上腐談》卷下引《就日録》",
+            "verification_status": "RECEIVED_TEXT_VERIFIED",
+            "physical_glyph_authority": false
+          }
+        ]
+      }
+    ],
+    "interpretation": "One unrelated custody-stamp literal match; one previously registered fascicle 24 of same CBM1218 holding; three existing Jiurilu received-text records. New target fascicle 27 page evidence is a scoped supplement, not a new independent version or formal source admission.",
+    "artifact": {
+      "id": 17917673832,
+      "digest": "sha256:4667970d766aa5738fa0da365c0b578c473168b1568c265f3c9eaa2c3555e71b",
+      "expires_at": "2027-03-26T14:53:08Z",
+      "metadata_verified": true,
+      "zip_bytes_downloaded": false
+    },
+    "formal_admission": false,
+    "full_historical_semantic_dedup_complete": false,
+    "active_ci_replaced": false
+  },
+  "forward_only_first_fascicle_locator": {
+    "catalogue": "https://commons.wikimedia.org/wiki/File:NLC892-CBM1218-371007_古今說海_一百四十二卷_第1冊.pdf",
+    "catalogue_fascicle": 1,
+    "catalogue_pages": 65,
+    "catalogue_edition": "明嘉靖[1522–1566]刻本",
+    "actual_pdf_click_failed": true,
+    "colophon_seen": false,
+    "precise_1544_binding": false
+  }
 }
