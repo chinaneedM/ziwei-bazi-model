@@ -218,5 +218,302 @@
   "physical_witness_count_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_query_receipt": {
+    "head": "4098f73a5dc3ecb3707911546f9f07a7b709f662",
+    "tree": "8b40dc96df6dc4b4e4fa19c1d7f0baf77f401c73",
+    "run_id": 51944599152,
+    "job_id": 160602627603,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 6,
+    "truncated": false,
+    "request_blob_sha": "ecfebe7bcea02643d6669bd15ff49baaa2895eae",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "hits": [
+      {
+        "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+        "blob": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "ids": [
+          "EXT-SHIDIAN-WANLIXUDAOZANG-WANXIAOLU-DINGSHI",
+          "EXT-SANCAI-HARVARD-1697-V3",
+          "EXT-ZIWEI-ZHANGGUO-NIJL-1594",
+          "EXT-ZIWEI-SHIQIE-LISHU-RISHU-1565-SHIDIAN",
+          "EXT-LIBIAN-LIFA-TONGSHU-DAQUAN-SHIDIAN",
+          "EXT-ZIWEI-LEIBIAN-LIFA-TONGSHU-CADAL02094403",
+          "EXT-ZIWEI-TONGSHU-ZHENGZONG-CADAL02094425",
+          "EXT-CADAL-HUQIANJING-SIKU-CHUANJIAN"
+        ],
+        "scope": "existing related timekeeping and textual records"
+      },
+      {
+        "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+        "blob": "b682f5b86eb876dfc964cec98e1e6454ffd1ca84",
+        "ids": [
+          "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS"
+        ],
+        "scope": "existing NLC set"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-SU-BOHENG-SOURCE-SHARD-R1.json",
+        "blob": "034b83d3aefe43a05317738b32c0c428bea4f872",
+        "ids": [
+          "EXT-TIANWEN-15FF-R11-SU-BOHENG-XU-JINSHAN-SANMINGBIAN"
+        ],
+        "scope": "八刻 match"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-MINGSHU-ZHAODAN-CUSTODY-SOURCE-SHARD-R1.json",
+        "blob": "1d36d95350ce39f8f02b52f42f039c25702edce2",
+        "ids": [],
+        "scope": "top-level transmission_impact.remaining_questions only: 照胆经与续道藏十八飞星术式的实际关系"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-WUDAI-TIMEKEEPING-SOURCE-SHARD-R1.json",
+        "blob": "d64542a1cf396d4a14e8d5a89d1febdee37d030b",
+        "ids": [
+          "EXT-TIANWEN-15FF-R11-WUDAI-HUIYAO-J10-KE-PHASE",
+          "EXT-TIANWEN-15FF-R11-KUNXUE-JIWEN-J09-KE-RECEPTION"
+        ],
+        "scope": "existing 五代 timekeeping"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-DAOZANG-JINGJI-DAY-STEM-CANDIDATE-SHARD-R1.json",
+        "blob": "61de7819f8ed87c61037fbab32b0a085313dab50",
+        "ids": [
+          "EXT-TIANWEN-15FF-R11-CADAL01047030-DAOZANG-REPRINT"
+        ],
+        "scope": "existing Hanfenlou reprint locator"
+      }
+    ],
+    "all_hits_read": true,
+    "ledger_blob_sha": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+    "ledger_bytes": 5792865,
+    "source_count_delta": 0
+  },
+  "forward_only_sanjia_hundred_ke": {
+    "date": "2026-12-26",
+    "base_head": "4098f73a5dc3ecb3707911546f9f07a7b709f662",
+    "base_tree": "8b40dc96df6dc4b4e4fa19c1d7f0baf77f401c73",
+    "prior_receipt": {
+      "head": "4098f73a5dc3ecb3707911546f9f07a7b709f662",
+      "tree": "8b40dc96df6dc4b4e4fa19c1d7f0baf77f401c73",
+      "run_id": 51944599152,
+      "job_id": 160602627603,
+      "status": "PASS",
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 6,
+      "truncated": false,
+      "request_blob_sha": "ecfebe7bcea02643d6669bd15ff49baaa2895eae",
+      "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "hits": [
+        {
+          "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+          "blob": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+          "ids": [
+            "EXT-SHIDIAN-WANLIXUDAOZANG-WANXIAOLU-DINGSHI",
+            "EXT-SANCAI-HARVARD-1697-V3",
+            "EXT-ZIWEI-ZHANGGUO-NIJL-1594",
+            "EXT-ZIWEI-SHIQIE-LISHU-RISHU-1565-SHIDIAN",
+            "EXT-LIBIAN-LIFA-TONGSHU-DAQUAN-SHIDIAN",
+            "EXT-ZIWEI-LEIBIAN-LIFA-TONGSHU-CADAL02094403",
+            "EXT-ZIWEI-TONGSHU-ZHENGZONG-CADAL02094425",
+            "EXT-CADAL-HUQIANJING-SIKU-CHUANJIAN"
+          ],
+          "scope": "existing related timekeeping and textual records"
+        },
+        {
+          "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+          "blob": "b682f5b86eb876dfc964cec98e1e6454ffd1ca84",
+          "ids": [
+            "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS"
+          ],
+          "scope": "existing NLC set"
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-SU-BOHENG-SOURCE-SHARD-R1.json",
+          "blob": "034b83d3aefe43a05317738b32c0c428bea4f872",
+          "ids": [
+            "EXT-TIANWEN-15FF-R11-SU-BOHENG-XU-JINSHAN-SANMINGBIAN"
+          ],
+          "scope": "八刻 match"
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-MINGSHU-ZHAODAN-CUSTODY-SOURCE-SHARD-R1.json",
+          "blob": "1d36d95350ce39f8f02b52f42f039c25702edce2",
+          "ids": [],
+          "scope": "top-level transmission_impact.remaining_questions only: 照胆经与续道藏十八飞星术式的实际关系"
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-WUDAI-TIMEKEEPING-SOURCE-SHARD-R1.json",
+          "blob": "d64542a1cf396d4a14e8d5a89d1febdee37d030b",
+          "ids": [
+            "EXT-TIANWEN-15FF-R11-WUDAI-HUIYAO-J10-KE-PHASE",
+            "EXT-TIANWEN-15FF-R11-KUNXUE-JIWEN-J09-KE-RECEPTION"
+          ],
+          "scope": "existing 五代 timekeeping"
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-DAOZANG-JINGJI-DAY-STEM-CANDIDATE-SHARD-R1.json",
+          "blob": "61de7819f8ed87c61037fbab32b0a085313dab50",
+          "ids": [
+            "EXT-TIANWEN-15FF-R11-CADAL01047030-DAOZANG-REPRINT"
+          ],
+          "scope": "existing Hanfenlou reprint locator"
+        }
+      ],
+      "all_hits_read": true,
+      "ledger_blob_sha": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+      "ledger_bytes": 5792865,
+      "source_count_delta": 0
+    },
+    "repository_preflight": {
+      "research_tree": "1fbceb69b49e2691db886c27a344861d45b17ad2",
+      "entries": 3282,
+      "root_647_and_two_xudaozang_shards_read": true,
+      "related_reports_reviewed": [
+        "13ZI edition separation",
+        "14I NLC folios",
+        "HFL/ZTDZ shared text",
+        "day/night ke layers",
+        "Ziwei outline"
+      ],
+      "no_exact_target_locator_in_selected_records": true,
+      "whole_history_semantic_dedup": false
+    },
+    "image_provider": {
+      "url": "https://daoshuzang.com/zh-hant/dz/1485/yingxiang/",
+      "provider_description": "1988 文物出版社、上海書店、天津古籍出版社影印《道藏》（三家本）第36册；actual printed page identifiers checked; physical print run and underlying impression not independently adjudicated",
+      "catalogued_printed_extent": [
+        490,
+        530
+      ],
+      "page_offset": 4,
+      "raw_download_attempt_failed": true
+    },
+    "pages": [
+      {
+        "printed": 490,
+        "pdf_ordinal": 494,
+        "observed": "紫微斗數驅一，論次序，定時刻例，命星時刻度數總論；頁腳三六—四九〇",
+        "volume": 36,
+        "url": "https://daoshuzang.com/figs/yx/sj/C36-p00494.jpg",
+        "actual_display_seen": true,
+        "raw_bytes_acquired": false,
+        "sha256": null
+      },
+      {
+        "printed": 507,
+        "pdf_ordinal": 511,
+        "observed": "卷一末及卷二太乙金井局陰陽玄妙論起首；頁腳三六—五〇七",
+        "volume": 36,
+        "url": "https://daoshuzang.com/figs/yx/sj/C36-p00511.jpg",
+        "actual_display_seen": true,
+        "raw_bytes_acquired": false,
+        "sha256": null
+      },
+      {
+        "printed": 508,
+        "pdf_ordinal": 512,
+        "observed": "上四刻、下四刻至八刻；卯申昼、酉寅夜；骨肉三局賦起首；頁腳三六—五〇八",
+        "volume": 36,
+        "url": "https://daoshuzang.com/figs/yx/sj/C36-p00512.jpg",
+        "actual_display_seen": true,
+        "raw_bytes_acquired": false,
+        "sha256": null
+      },
+      {
+        "printed": 509,
+        "pdf_ordinal": 513,
+        "observed": "中栏上局貴命末，十二時中分為百刻；頁腳三六—五〇九",
+        "volume": 36,
+        "url": "https://daoshuzang.com/figs/yx/sj/C36-p00513.jpg",
+        "actual_display_seen": true,
+        "raw_bytes_acquired": false,
+        "sha256": null
+      },
+      {
+        "printed": 510,
+        "pdf_ordinal": 514,
+        "observed": "中局貴命段，輔印正時分八刻星分九曜；頁腳三六—五一〇",
+        "volume": 36,
+        "url": "https://daoshuzang.com/figs/yx/sj/C36-p00514.jpg",
+        "actual_display_seen": true,
+        "raw_bytes_acquired": false,
+        "sha256": null
+      }
+    ],
+    "fixed_text": {
+      "repo": "kanripo/KR5h0055",
+      "path": "KR5h0055_000.txt",
+      "files": [
+        {
+          "branch": "HFL",
+          "head": "adffd19e552c397cdb5484f91e61c4c0141d5ea2",
+          "blob": "e2163ff8dd9d6b722c46fe8b8e63dc3df122590b",
+          "upper_lower_lines": [
+            1191,
+            1193
+          ],
+          "upper_lower_folio": "055a",
+          "hundred_line": 1286,
+          "hundred_folio": "059a",
+          "eight_line": 1346,
+          "eight_folio": "062a"
+        },
+        {
+          "branch": "ZTDZ",
+          "head": "32e49d4c1cad591f963749d4ea089167e6270f90",
+          "blob": "9f8b1250860d626e609a33b3b151f38ef255f6e4",
+          "upper_lower_lines": [
+            1188,
+            1190
+          ],
+          "upper_lower_folio": "360508a",
+          "hundred_line": 1283,
+          "hundred_folio": "360509b",
+          "eight_line": 1342,
+          "eight_folio": "360510b"
+        }
+      ],
+      "normalization": "remove pb/md markup and ¶/whitespace only",
+      "four_needles_each_once_in_each_file": [
+        "十二時中分爲百刻",
+        "輔印正時分八刻星分九曜",
+        "產於上四刻",
+        "下四刻至八刻"
+      ],
+      "hundred_clause_equal": true,
+      "shared_text_not_independent_ancient_witness": true
+    },
+    "nlc_target": {
+      "catalogue": "https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139581_續道藏_第168冊.pdf",
+      "candidate_digital_page": 12,
+      "locator_hypothesis": "if HFL 054a corresponds to NLC digital p2 and every following half-leaf corresponds one image, 059a predicts p12; actual mapping not established",
+      "page_and_thumbnail_access_failed": true,
+      "original_pdf_access_failed": true
+    },
+    "conclusions": {
+      "upper_lower_ke_in_taiyi_section": true,
+      "hundred_ke_at_upper_pattern_end": true,
+      "eight_ke_in_middle_pattern_context": true,
+      "not_same_predicate": true,
+      "explicit_reconciliation_in_these_pages": false,
+      "modern_clock_conversion_adjudicated": false,
+      "prior_96_vs_100_and_ming_large_small_ke_not_recounted": true
+    },
+    "registry_query": {
+      "id": "tianwen-xudaozang-sanjia-509-510-hundred-ke-20261226",
+      "status": "PENDING_EXACT_HEAD"
+    },
+    "source_count_delta": 0,
+    "physical_witness_count_delta": 0,
+    "risk_changes": 0,
+    "runtime_changes": 0,
+    "transmission_impact": "NONE"
+  }
 }
