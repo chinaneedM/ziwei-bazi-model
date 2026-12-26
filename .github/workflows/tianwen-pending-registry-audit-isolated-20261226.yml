@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 9b5c097d0210df9568f165438d3da633616411b1
+          ref: 80f6fe7cb8d3ce308cfe2b00a608395501c34faa
           fetch-depth: 2
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -22,9 +22,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "9b5c097d0210df9568f165438d3da633616411b1"
-          test "$(git rev-parse HEAD^{tree})" = "9eb04248c2f8d46773ecc5edbc595454edbb3f43"
-          python scripts/project-context-r2.py bootstrap-ledger --head "9b5c097d0210df9568f165438d3da633616411b1"
+          test "$(git rev-parse HEAD)" = "80f6fe7cb8d3ce308cfe2b00a608395501c34faa"
+          test "$(git rev-parse HEAD^{tree})" = "49df5170a4b4230cb16dbe03298423954618da26"
+          python scripts/project-context-r2.py bootstrap-ledger --head "80f6fe7cb8d3ce308cfe2b00a608395501c34faa"
           python scripts/project-context-r2.py verify
       - name: Run original request with unmodified registry verifier
         shell: bash
@@ -35,7 +35,7 @@ jobs:
           from pathlib import Path
           root = Path.cwd()
           module = runpy.run_path(str(root / "scripts/project-context-r2.py"))
-          specs = json.loads("[[\"docs/research/TIANWEN-R1-LIAO-RUCHUAN-CUNFUZHAI-SIBU447-FOLIOS126-127-20261226-evidence.json\",\"7244fedfc2658fd956d88b4a0d874e14cbdb1533\",\"tianwen-liao-ruchuan-cunfuzhai-sibu447-folios126-127-20261226\",true]]")
+          specs = json.loads("[[\"docs/research/TIANWEN-R1-XUDAOZANG-SANJIA495-AUXILIARY-ANCHOR-FOLIO-CONTROL-20261226-evidence.json\",\"2c9e55ee6947bb53038fa7707a2a2626486d6ceb\",\"tianwen-xudaozang-sanjia495-auxiliary-anchor-folio-20261226\",true]]")
           target = root / "docs/PROJECT-REGISTRY-QUERY-R2.json"
           original = target.read_bytes()
           receipts = []
@@ -68,14 +68,14 @@ jobs:
                           if record_terms:
                               matches.append({"id": source["source_id"], "terms": record_terms})
                       hits.append({"path": hit["path"], "blob_sha": hit["blob_sha"], "terms": hit["terms"], "matched_records": matches})
-                  receipt = {"pinned_head": "9b5c097d0210df9568f165438d3da633616411b1", "pinned_tree": "9eb04248c2f8d46773ecc5edbc595454edbb3f43", "request_source_path": path, "request_source_blob": expected_blob, "original": result, "extended": extended, "complete_hit_records": hits}
+                  receipt = {"pinned_head": "80f6fe7cb8d3ce308cfe2b00a608395501c34faa", "pinned_tree": "49df5170a4b4230cb16dbe03298423954618da26", "request_source_path": path, "request_source_blob": expected_blob, "original": result, "extended": extended, "complete_hit_records": hits}
                   receipts.append(receipt)
                   print("REGISTRY_RECEIPT " + json.dumps(receipt, ensure_ascii=False, separators=(",", ":")), flush=True)
           finally:
               target.write_bytes(original)
           subprocess.run(["git", "diff", "--exit-code"], check=True)
           Path("/tmp/tianwen-pending-registry-audit.json").write_text(json.dumps(receipts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-          print("AUDIT_COMPLETE " + json.dumps({"requests": len(receipts), "terms": 24, "snapshot": "9b5c097d0210df9568f165438d3da633616411b1", "tracked_files_restored": True}), flush=True)
+          print("AUDIT_COMPLETE " + json.dumps({"requests": len(receipts), "terms": 24, "snapshot": "80f6fe7cb8d3ce308cfe2b00a608395501c34faa", "tracked_files_restored": True}), flush=True)
           PY
       - name: Preserve read-only audit receipts
         uses: actions/upload-artifact@v4
