@@ -308,5 +308,174 @@
   "independent_physical_witness_count_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_isolated_registry_receipt": {
+    "workflow_head": "d06922ddcb0cc23fbd376187b5c9171b4dc4e658",
+    "run_id": 51960490678,
+    "job_id": 160652395449,
+    "pinned_snapshot": "8c886de5188e6a77c180419e89ef11ceafc76a08",
+    "pinned_tree": "30c09a696e922dd35c22bfc6dfd5900369852db9",
+    "request_source_blob": "5597863f09c530fa3415a8527fd2a74ba8ad5d5e",
+    "original_receipt": {
+      "pinned_head": "8c886de5188e6a77c180419e89ef11ceafc76a08",
+      "pinned_tree": "30c09a696e922dd35c22bfc6dfd5900369852db9",
+      "request_source_path": "docs/research/TIANWEN-R1-FANGSHU-7-8-12-AUXILIARY-AND-CHILD-LIMIT-CROSS-WITNESS-20261226-evidence.json",
+      "request_source_blob": "5597863f09c530fa3415a8527fd2a74ba8ad5d5e",
+      "original": {
+        "query_id": "tianwen-fangshu-7-8-12-auxiliary-child-limit-cross-witness-20261226",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+        "request_blob_sha": "969cd31da406b14a4b0914ed1bf5821869362f89",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 2,
+        "per_term_matching_files": {
+          "21581878": 1,
+          "EXT-KOREA-NLK-CNTS-00047996572-ZIWEIDOUSHUFANGSHU": 1,
+          "CNTS-00047996572": 1,
+          "KOL200100663": 1,
+          "紫微斗數方書": 2,
+          "紫微斗数方书": 0,
+          "page7-500px": 0,
+          "page8-500px": 0,
+          "page12-500px": 0,
+          "三台左輔": 0,
+          "八座右弼": 0,
+          "龍池辰上": 0,
+          "鳳閣戌上": 0,
+          "左輔起一順": 0,
+          "右弼起一逆": 0,
+          "一命二財三疾": 0,
+          "一命二财三疾": 0,
+          "四配五福六官": 0,
+          "其外順看一般": 0,
+          "其外顺看一般": 0,
+          "兒運": 0,
+          "童限": 0,
+          "zw_korea_fangshu": 0,
+          "c5f5fca291be": 0
+        },
+        "hits": [
+          {
+            "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+            "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+            "terms": [
+              "EXT-KOREA-NLK-CNTS-00047996572-ZIWEIDOUSHUFANGSHU",
+              "CNTS-00047996572",
+              "KOL200100663",
+              "21581878",
+              "紫微斗數方書"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15P-ZIWEI-JOSEON-EDO-SOURCE-SHARD-R1.json",
+            "blob_sha": "e6419982b8680ba5474cbbc88f3f4af7185c6b5a",
+            "terms": [
+              "紫微斗數方書"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "extended": null,
+      "complete_hit_records": [
+        {
+          "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+          "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+          "terms": [
+            "EXT-KOREA-NLK-CNTS-00047996572-ZIWEIDOUSHUFANGSHU",
+            "CNTS-00047996572",
+            "KOL200100663",
+            "21581878",
+            "紫微斗數方書"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-KOREA-NLK-CNTS-00047996572-ZIWEIDOUSHUFANGSHU",
+              "terms": [
+                "EXT-KOREA-NLK-CNTS-00047996572-ZIWEIDOUSHUFANGSHU",
+                "CNTS-00047996572",
+                "KOL200100663",
+                "21581878",
+                "紫微斗數方書"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15P-ZIWEI-JOSEON-EDO-SOURCE-SHARD-R1.json",
+          "blob_sha": "e6419982b8680ba5474cbbc88f3f4af7185c6b5a",
+          "terms": [
+            "紫微斗數方書"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15P-AKS-JANGSEOGAK-C9A23-ZIWEI-BUYI",
+              "terms": [
+                "紫微斗數方書"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "completion": {
+      "requests": 1,
+      "terms": 24,
+      "snapshot": "8c886de5188e6a77c180419e89ef11ceafc76a08",
+      "tracked_files_restored": true
+    },
+    "all_hits_read": true,
+    "matched_files_review": [
+      {
+        "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+        "blob_sha": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "terms": [
+          "EXT-KOREA-NLK-CNTS-00047996572-ZIWEIDOUSHUFANGSHU",
+          "CNTS-00047996572",
+          "KOL200100663",
+          "21581878",
+          "紫微斗數方書"
+        ],
+        "records": [
+          {
+            "id": "EXT-KOREA-NLK-CNTS-00047996572-ZIWEIDOUSHUFANGSHU",
+            "title": "《紫微斗數方書》／封面《秘傳紫微》春岡藏",
+            "verification_status": null,
+            "physical_glyph_authority": null,
+            "quality_notes": "Institution-bound physical manuscript scan. Direct no-OCR page review closes the exact physical wording. The scan proves 五神 and 凡五凶神 coexist in one passage and directly preserves 子有十刻 / 上五刻屬昨夜 / 下五刻屬今夜 without an explicit 亥 glyph. Exact copying date and deeper stemmatic relation to Fullbook/Quanji print lineages remain unresolved. Batch 12AL adjacent-page no-OCR re-collation extends the target-section reading: p125 ends the birth-hour form and immediately changes topic; p126 is already a different limit-period surface. Thus the Fullbook's following 陰雨—羅經 clause is not present at this Korean target location. This is a broader-transmission variant only, not a Fullbook interpolation finding."
+          }
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15P-ZIWEI-JOSEON-EDO-SOURCE-SHARD-R1.json",
+        "blob_sha": "e6419982b8680ba5474cbbc88f3f4af7185c6b5a",
+        "terms": [
+          "紫微斗數方書"
+        ],
+        "records": [
+          {
+            "id": "EXT-TIANWEN-15P-AKS-JANGSEOGAK-C9A23-ZIWEI-BUYI",
+            "title": "韩国学中央研究院张书阁《紫微斗數補遺》C9A 23全一册转写抄本年纪未详馆目",
+            "verification_status": "BIBLIOGRAPHIC_METADATA_ONLY",
+            "physical_glyph_authority": false,
+            "quality_notes": "AKS aggregation lists 紫微斗數補遺 고서(한국본), 진박 old attribution, year [年紀未詳], C9A 23, 全, 筆寫本(轉寫本). Link query URL is an institution aggregator search, item identifiable by C9A23 and title. No original folio seen. Not same as NLK 紫微斗數方書 or 玄藪 or Simgok."
+          }
+        ]
+      }
+    ],
+    "interpretation": "NLK Fangshu is the existing target manuscript. AKS C9A23 Ziwei Buyi is an already registered separate undated catalogue record whose note explicitly distinguishes it from Fangshu; no new physical witness or formal source admission.",
+    "artifact": {
+      "id": 17917270653,
+      "digest": "sha256:1e333a0283e63e8cc19774ba87bf757c64f7cd2f1be34bc97cf8255c21d0cf8b",
+      "expires_at": "2027-03-26T14:21:52Z",
+      "metadata_verified": true,
+      "zip_bytes_downloaded": false
+    },
+    "formal_admission": false,
+    "full_historical_semantic_dedup_complete": false,
+    "active_ci_replaced": false
+  }
 }
