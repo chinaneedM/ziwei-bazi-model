@@ -546,7 +546,39 @@
         "空合何榮"
       ],
       "not_written_to_live_query": true,
-      "whole_history_semantic_dedup": false
+      "whole_history_semantic_dedup": false,
+      "next_query_request": {
+        "id": "tianwen-lixuzhong-true-empty-combination-folio-scope-20261227",
+        "status": "PENDING_EXACT_ACTIVE_HEAD",
+        "terms": [
+          "李虛中命書",
+          "李虚中命书",
+          "SK1601",
+          "CMHJH077",
+          "1kghpraraltsr",
+          "1kxqasnlzv1h0",
+          "真假邪正",
+          "甲子己丑",
+          "己丑見甲子",
+          "己丑见甲子",
+          "丁亥壬辰",
+          "壬辰生而得丁亥",
+          "乙酉得甲辰",
+          "甲辰得己酉",
+          "通理物化",
+          "CADAL06066015",
+          "rb0010170",
+          "故庫018007",
+          "BA70202502",
+          "0809冊.djvu/19",
+          "0809冊.djvu/23",
+          "0809冊.djvu/28",
+          "真合為緊",
+          "空合何榮"
+        ],
+        "bytes": 672,
+        "request_blob_not_yet_written": true
+      }
     },
     "source_count_delta": 0,
     "physical_witness_count_delta": 0,
@@ -554,5 +586,16 @@
     "runtime_changes": [],
     "transmission_impact": "NONE",
     "next": "收束本書同一影印冊，待上一候選精確HEAD全庫回執後才切換至保存的24詞並消歧。優先獨立早期紫微安星及宋元可定年日干實證；不循環重讀同五幅。"
+  },
+  "previous_combined_query_receipt": {
+    "date": "2026-12-27",
+    "query_id": "tianwen-yiyuan-ziweishu-late-zi-controls-20261227",
+    "request_blob_sha": "897d737bfaa1b95f910fe2758d999f99f2a10acd",
+    "scope": "This completed request covered 15 Bao Ba terms plus 9 Ziwei late-Zi terms. It did NOT include the 15 Li Xuzhong terms; those remain pending.",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 4,
+    "truncated": false,
+    "all_hits_read": true
   }
 }

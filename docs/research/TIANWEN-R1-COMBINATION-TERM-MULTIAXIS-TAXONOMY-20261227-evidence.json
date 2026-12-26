@@ -1,0 +1,197 @@
+{
+  "schema": "TIANWEN-R1-HISTORICAL-RESEARCH-CANDIDATE",
+  "date": "2026-12-27",
+  "active_head": "01f70068cf04231d0b2484f44c4b483dcdd5efe7",
+  "base_tree": "7bbb7e320ca5a006dbfc5adf166f09077e03e956",
+  "purpose": "Comparative classification of historical 合 terminology; not a unified ancient rule or runtime model",
+  "sources": [
+    {
+      "source": "李虛中命書四庫本",
+      "folios": [
+        "809-14",
+        "809-18",
+        "809-23",
+        "809-26"
+      ],
+      "scope": "year/day/month/hour roles; directional pairs; true/de/empty categories; relation subtypes",
+      "grade": "received WYG facsimile text; no Tang/Song original glyph authority"
+    },
+    {
+      "source": "五行精紀卷三",
+      "passages": [
+        "ghost-combination ten-stem table",
+        "Li waitai and Wang xianggong cases"
+      ],
+      "scope": "reference anchor and controlled relation, not generic true/false combination",
+      "grade": "existing received-text controls"
+    },
+    {
+      "source": "五行精紀卷四",
+      "passages": [
+        "true five-element examples",
+        "six seated-transformation examples",
+        "five jealousy blockers"
+      ],
+      "scope": "transformation conditions and interference",
+      "grade": "existing received-text controls"
+    },
+    {
+      "source": "五行精紀／三命通會卷32",
+      "passage": "義居假合／掉太歲",
+      "scope": "kinship/social context and scope of exchanged positions",
+      "grade": "existing received-text candidate; glyph unresolved"
+    },
+    {
+      "source": "modern BaZi sidecar",
+      "path": "docs/BAZI-STEM-FIVE-COMBINATION-PRESENTATION-R1.md",
+      "scope": "neutral pair identity only; not historical meaning",
+      "grade": "released product presentation, not a historical source"
+    }
+  ],
+  "classification": [
+    {
+      "axis": "relation_identity",
+      "types": [
+        "天干配对",
+        "地支配对",
+        "同体/同形",
+        "体合",
+        "岁合",
+        "真气德合",
+        "禄气通合",
+        "支合干",
+        "干合支"
+      ],
+      "question": "Which entities are related, and by what rule?"
+    },
+    {
+      "axis": "ordered_reference",
+      "types": [
+        "前后参与者",
+        "年本日主月使时辅",
+        "年为夫日为妇",
+        "鬼合参照干"
+      ],
+      "question": "Who is the anchor, and does swapping roles change the reading?"
+    },
+    {
+      "axis": "efficacy_support",
+      "types": [
+        "真合为紧",
+        "德合不清",
+        "空合",
+        "是否扶六马本命",
+        "四时气力"
+      ],
+      "question": "Does the relation support the relevant natal reference, and how strongly?"
+    },
+    {
+      "axis": "transformation_interference",
+      "types": [
+        "坐下有化",
+        "真五行",
+        "妒合",
+        "月令/四时条件",
+        "未化之合"
+      ],
+      "question": "Does it transform, and what conditions or blocks that?"
+    },
+    {
+      "axis": "semantic_domain",
+      "types": [
+        "命盘技术关系",
+        "义居/亲缘社会关系",
+        "譬喻或其他用法"
+      ],
+      "question": "Is 合 a technical chart relation at all?"
+    }
+  ],
+  "findings": [
+    "809-23 direction-sensitive examples retain different received assessments when participants are swapped; prior 3600-pair enumeration is reused, not recounted.",
+    "809-28 says 真合為緊 and names 子巳、卯申; 德合不清; 空合何榮, glossed by failure to support 六馬本命. This is an efficacy/support axis, not a modern pair-existence bit.",
+    "809-26 lists 体合、歲合、真氣德合、無合有合、祿氣通合、支合干、干合支; preserve separate labels without assuming seven fully reconstructed algorithms.",
+    "Jingji vol4 seated transformation and jealousy blockers concern transformation efficacy, not necessarily the same as Lixuzhong true/empty categories.",
+    "Jingji vol3 ghost-combination is reference-anchored; it is not a generic true/false combination.",
+    "Jingji/Tonghui 義居假合 appears with 离祖、过房、庶出、作赘 in social/kinship context; not evidence for false heavenly-stem combination.",
+    "乙酉得甲辰稱天地合 remains a glyph/definition anomaly; do not silently emend 乙 to 己."
+  ],
+  "non_equivalences": [
+    "真合/空合 != modern stem five-combination/branch six-combination",
+    "坐下有化 != every pair that exists",
+    "妒合/blocker != a pair that never formed",
+    "鬼合 != generic stem combination",
+    "義居假合 != technical chart pseudo-combination without more evidence",
+    "pair identity != ordered role != transformation != prediction"
+  ],
+  "capture_fields": [
+    "source_and_folio",
+    "literal_term",
+    "glyph_confidence",
+    "relation_objects",
+    "ordered_participants",
+    "reference_anchor",
+    "seasonal_context",
+    "support_target",
+    "transformation_state",
+    "interference_or_blocker",
+    "semantic_domain",
+    "edition_and_recension"
+  ],
+  "limits": [
+    "Comparative research classification only, not an ancient unified taxonomy.",
+    "No new original edition or independent physical witness.",
+    "No modern rule used to emend received glyphs.",
+    "No prediction, product algorithm or chart rule change."
+  ],
+  "previous_query_receipt": {
+    "id": "tianwen-yiyuan-ziweishu-late-zi-controls-20261227",
+    "request_blob": "897d737bfaa1b95f910fe2758d999f99f2a10acd",
+    "files": 409,
+    "records": 2040,
+    "matching": 4,
+    "truncated": false,
+    "scope": "Bao Ba + Ziwei late-Zi only; not Li Xuzhong"
+  },
+  "next_query": {
+    "id": "tianwen-lixuzhong-true-empty-combination-folio-scope-20261227",
+    "status": "PENDING_EXACT_ACTIVE_HEAD",
+    "terms": [
+      "李虛中命書",
+      "李虚中命书",
+      "SK1601",
+      "CMHJH077",
+      "1kghpraraltsr",
+      "1kxqasnlzv1h0",
+      "真假邪正",
+      "甲子己丑",
+      "己丑見甲子",
+      "己丑见甲子",
+      "丁亥壬辰",
+      "壬辰生而得丁亥",
+      "乙酉得甲辰",
+      "甲辰得己酉",
+      "通理物化",
+      "CADAL06066015",
+      "rb0010170",
+      "故庫018007",
+      "BA70202502",
+      "0809冊.djvu/19",
+      "0809冊.djvu/23",
+      "0809冊.djvu/28",
+      "真合為緊",
+      "空合何榮"
+    ],
+    "bytes": 672,
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899"
+  },
+  "accounting": {
+    "source_count_delta": 0,
+    "physical_witness_count_delta": 0,
+    "graph_edge_delta": 0,
+    "risk_closure_delta": 0,
+    "runtime_delta": 0,
+    "full_history_semantic_dedup": false
+  },
+  "next": "Execute exact-head 24-term Li Xuzhong query, read all matching shards, then return to independent early Ziwei operational folio or independently dated Song-Yuan day-master evidence."
+}

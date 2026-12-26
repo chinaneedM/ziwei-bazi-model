@@ -828,5 +828,81 @@
   "physical_witness_count_delta": 0,
   "risk_changes": [],
   "runtime_changes": [],
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_exact_head_query_receipt": {
+    "date": "2026-12-27",
+    "head": "01f70068cf04231d0b2484f44c4b483dcdd5efe7",
+    "run_id": 51987747396,
+    "job_id": 160738642293,
+    "query_id": "tianwen-yiyuan-ziweishu-late-zi-controls-20261227",
+    "request_blob_sha": "897d737bfaa1b95f910fe2758d999f99f2a10acd",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "status": "PASS",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 4,
+    "truncated": false,
+    "ziwei_terms": [
+      {
+        "term": "6b1afbc7fd89780001c02895",
+        "matches": 0
+      },
+      {
+        "term": "Elias Chen",
+        "matches": 0
+      },
+      {
+        "term": "紫微斗數早晚子時之謎",
+        "matches": 0
+      },
+      {
+        "term": "己亥日初七",
+        "matches": 0
+      },
+      {
+        "term": "CNTS-00109610231",
+        "matches": 0
+      },
+      {
+        "term": "KOL200200680",
+        "matches": 2
+      },
+      {
+        "term": "11365237316",
+        "matches": 0
+      },
+      {
+        "term": "初六七辰",
+        "matches": 0
+      },
+      {
+        "term": "以本生時納音定安也",
+        "matches": 0
+      }
+    ],
+    "hits": [
+      {
+        "path": "docs/research/TIANWEN-14U-NATAL-HISTORY-SOURCE-SHARD-R1.json",
+        "blob_sha": "fcf7a30bedafed3e485be2ab3618207f9f305313",
+        "terms": [
+          "KOL200200680"
+        ],
+        "scope": "occurs only in transmission_impact node references; no matching source record"
+      },
+      {
+        "path": "docs/research/TIANWEN-14W-XUANSOU-FANG-SANCHE-SOURCE-SHARD-R1.json",
+        "blob_sha": "03e291f364036aa5959102b9d3caaba14f022e9f",
+        "terms": [
+          "KOL200200680"
+        ],
+        "ids": [
+          "EXT-TIANWEN-14W-NLK-ZIWEISHU-KOL200200680-ABSTRACT"
+        ],
+        "scope": "already registered Korean National Library catalogue/abstract identity"
+      }
+    ],
+    "all_hits_read": true,
+    "full_history_semantic_dedup": false,
+    "source_count_delta": 0
+  }
 }

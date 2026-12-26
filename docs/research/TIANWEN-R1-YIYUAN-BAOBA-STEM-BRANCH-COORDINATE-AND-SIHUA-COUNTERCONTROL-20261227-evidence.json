@@ -991,5 +991,108 @@
   "risk_changes": [],
   "runtime_changes": [],
   "transmission_impact": "NONE",
-  "next": "Complete existing active CI, release staged chain without force if exact ancestry and gates pass, retrieve existing combined Jingji/time receipt, then run new literal terms and inspect matches. Reuse 707/708, avoid repeated same-work expansion; return early independent placement and Song-Yuan natal anchor evidence."
+  "next": "Complete existing active CI, release staged chain without force if exact ancestry and gates pass, retrieve existing combined Jingji/time receipt, then run new literal terms and inspect matches. Reuse 707/708, avoid repeated same-work expansion; return early independent placement and Song-Yuan natal anchor evidence.",
+  "completed_combined_query_receipt": {
+    "date": "2026-12-27",
+    "head": "01f70068cf04231d0b2484f44c4b483dcdd5efe7",
+    "run_id": 51987747396,
+    "job_id": 160738642293,
+    "query_id": "tianwen-yiyuan-ziweishu-late-zi-controls-20261227",
+    "request_blob_sha": "897d737bfaa1b95f910fe2758d999f99f2a10acd",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "status": "PASS",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 4,
+    "truncated": false,
+    "bao_ba_terms": [
+      {
+        "term": "易源奧義",
+        "matches": 0
+      },
+      {
+        "term": "易源奥义",
+        "matches": 0
+      },
+      {
+        "term": "易原奧義",
+        "matches": 0
+      },
+      {
+        "term": "保巴",
+        "matches": 0
+      },
+      {
+        "term": "保八",
+        "matches": 0
+      },
+      {
+        "term": "寶巴",
+        "matches": 0
+      },
+      {
+        "term": "周易原旨",
+        "matches": 0
+      },
+      {
+        "term": "甲三",
+        "matches": 1
+      },
+      {
+        "term": "庚九",
+        "matches": 0
+      },
+      {
+        "term": "壬一",
+        "matches": 1
+      },
+      {
+        "term": "0022冊.djvu/707",
+        "matches": 0
+      },
+      {
+        "term": "0022冊.djvu/708",
+        "matches": 0
+      },
+      {
+        "term": "101.2 00058",
+        "matches": 0
+      },
+      {
+        "term": "554164",
+        "matches": 0
+      },
+      {
+        "term": "SK0072",
+        "matches": 0
+      }
+    ],
+    "false_positive_hits": [
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-JINGJI-KINSHIP-CROSS-TEXT-CANDIDATE-SHARD-R1.json",
+        "blob_sha": "d57c960fc24399f8d74d9289fb4fb17b1060ac54",
+        "terms": [
+          "甲三"
+        ],
+        "ids": [
+          "EXT-TIANWEN-15FF-R11-JINGJI-06857-V24-BLADE"
+        ],
+        "scope": "substring in existing note 二甲三甲同名; unrelated"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-HANMO-TAIDING-REN7-SOURCE-SHARD-R1.json",
+        "blob_sha": "619ca714c85d74393207ea69e1905902530b6a5a",
+        "terms": [
+          "壬一"
+        ],
+        "ids": [
+          "EXT-TIANWEN-15FF-R11-HANMO-TAIDING-A006079"
+        ],
+        "scope": "substring in existing note 缺壬一至三; unrelated"
+      }
+    ],
+    "all_hits_read": true,
+    "full_history_semantic_dedup": false,
+    "source_count_delta": 0
+  }
 }
