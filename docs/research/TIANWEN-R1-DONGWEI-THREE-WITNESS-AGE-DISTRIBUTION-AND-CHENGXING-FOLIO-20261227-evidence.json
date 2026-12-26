@@ -1,0 +1,104 @@
+{
+  "schema": "TIANWEN-R1-HISTORICAL-RESEARCH-CANDIDATE",
+  "date": "2026-12-27",
+  "base_head": "0cb169e99e619ad6bfc801206d967b8bfe4c583e",
+  "scope": "three received textual versions of Dongwei limits; no Ming original Xingxue folio acquired",
+  "sources": [
+    {
+      "work": "三辰通载卷29·洞微百六限",
+      "url": "https://www.shidianguji.com/book/7461522579262537769/chapter/1loio46bnc3kq",
+      "lines": "290-306",
+      "status": "received digital text; not Song original"
+    },
+    {
+      "work": "星学大成卷7·洞微百六限起例/洞微飞限详说",
+      "url": "https://www.shidianguji.com/book/SK1609/chapter/1m1qpug7zeejy",
+      "status": "Siku received text; 2015/1993 reproductions are Siku-derived; not Ming original"
+    },
+    {
+      "work": "秤星灵台秘要经·洞微限歌/洞微大数休咎歌",
+      "url": "https://zh.wikisource.org/zh-hant/秤星靈臺秘要經",
+      "lines": "182-194",
+      "status": "received transcription; page images cross-checked against 1988 three-family facsimile"
+    },
+    {
+      "work": "正统道藏三家本第五册",
+      "pages": [
+        29,
+        30,
+        31
+      ],
+      "pdf_pages": [
+        37,
+        38,
+        39
+      ],
+      "images": [
+        "https://daoshuzang.com/figs/yx/sj/C05-p00037.jpg",
+        "https://daoshuzang.com/figs/yx/sj/C05-p00038.jpg",
+        "https://daoshuzang.com/figs/yx/sj/C05-p00039.jpg"
+      ],
+      "image_observed": true,
+      "original_ming_scan": false,
+      "site_explicitly_reports_no_ming_original_image": true
+    },
+    {
+      "work": "2023 comparison article",
+      "url": "https://soyj.cbpt.cnki.net/portal/journal/portal/client/paper/cb8db3223b6c46968e2b7fb97e23dcba",
+      "scope": "reports Ming vs Siku child/wealth value variants and differing flying-limit formulas; secondary only"
+    },
+    {
+      "work": "2022 明刊本《星学大成》版本考",
+      "url": "https://doi.org/10.20204/j.cnki.zgjd.2022.010",
+      "scope": "bibliographic locator for Ming edition; full text/target folio not acquired"
+    }
+  ],
+  "calculations": {
+    "sanchen_first_seven": 77,
+    "sanchen_child_group": 13.5,
+    "sanchen_fixed_subtotal": 90.5,
+    "sanchen_remainder_if_106": 15.5,
+    "xingxue_first_seven": 77,
+    "xingxue_child_group": 13.5,
+    "xingxue_wealth": 5,
+    "xingxue_brother": 5,
+    "xingxue_subtotal": 100.5,
+    "xingxue_remainder_if_106": 5.5,
+    "chengxing_branch_vector": [
+      15,
+      10,
+      11,
+      15,
+      8,
+      7,
+      11,
+      4.5,
+      4.5,
+      4.5,
+      "5强",
+      "5强"
+    ],
+    "chengxing_subtotal_if_strong_means_exactly_5": 100.5,
+    "children_group_three_branches": 13.5,
+    "notes": [
+      "三辰余外宫分岁数未明确指名财帛、兄弟，故不可平均补数",
+      "星学大成明刊与四库的子女/财帛异文只知二手报告存在，具体数字未核明刊原叶",
+      "秤星丑寅五年强中的强字不得删去",
+      "106总数是标题所示的条件解释，未将其当作无条件算术事实"
+    ]
+  },
+  "separate_operations": {
+    "flying_limit_sequence": [
+      "三辰：初交本限里，三四对照同，三合五六载",
+      "星学大成：一二本限里，三四对照冲，三五合六载；三合各一岁，本宫两岁同"
+    ],
+    "age_duration_table": "百六限/大数休咎宫限年数；不得与飞限步进序列混为一式"
+  },
+  "source_count_delta": 0,
+  "physical_witness_count_delta": 0,
+  "graph_edge_delta": 0,
+  "risk_closure_delta": 0,
+  "runtime_delta": 0,
+  "full_history_semantic_dedup": false,
+  "next": "Locate the actual Ming print Xingxue Dachen copy and volume 7 target leaf via the 2022 edition study or library catalog; otherwise keep Ming readings unresolved. After Li Xuzhong query receipt, submit a separate bounded Dongwei/Chengxing search."
+}
