@@ -1,0 +1,172 @@
+{
+  "schema": "TIANWEN-FENG-YAOFU-WYG1121-530-FOUR-TIME-PRACTICE-EVIDENCE-R1",
+  "date": "2026-12-26",
+  "active_base": "8d4c47116a29094a6613beaae4d89dd090fca626",
+  "staged_parent": "656a3d0a547180df0d3cd6563758cc36ff69836f",
+  "staged_tree": "ab7efb1e9135c30d3d325f1592488d5a083f5bbf",
+  "prior_in_branch_report": "docs/research/TIANWEN-R1-FENG-YAOFU-SONG-NATAL-PRACTICE-AND-HONG-CHEN-DEPENDENCY-20261219.md",
+  "prior_report_blob": "f8a9cf4dbcc1fb5f5fdcb11c9bb1b6617488f085",
+  "related_isolated_pr": {
+    "number": 392,
+    "head": "8d76eff9bdf2adc48388e70a04562aa28ed2e4d4",
+    "report_blob": "da2bca220bbe9779e18a624453bc6fd396831857",
+    "reused_not_counted_as_new": true
+  },
+  "preflight": {
+    "root_records_reviewed": 647,
+    "selected_shards_reviewed": [
+      "13ZW",
+      "13ZX",
+      "15FF-R11-SONG-NATAL-TIME-RECEPTION"
+    ],
+    "literal_hits": 0,
+    "research_tree": "31d8ea109a3ee23969456e35ec1666b21f801bed",
+    "entries": 3284,
+    "prior_in_branch_report_found": true,
+    "whole_history_semantic_dedup_complete": false
+  },
+  "source": {
+    "index": "https://zh.wikisource.org/wiki/Index:文淵閣四庫全書_1121冊.djvu",
+    "holding_scope": "Taiwan Commercial Press facsimile of Wenyuan Ge Siku, later witness, not Song original",
+    "printed_volume": 1121,
+    "index_dao_xiang_pages": [
+      161,
+      532
+    ],
+    "visual_controls": [
+      {
+        "digital_page": 530,
+        "printed_page": 525,
+        "page_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1121冊.djvu/530",
+        "observed": "end of volume 39 and start of volume 40",
+        "actual_image_seen": true
+      },
+      {
+        "digital_page": 535,
+        "printed_page": 530,
+        "page_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1121冊.djvu/535",
+        "actual_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_1121%E5%86%8A.djvu/page535-1280px-%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_1121%E5%86%8A.djvu.jpg",
+        "revision": 13800718,
+        "received_lines": [
+          105,
+          137
+        ],
+        "actual_image_seen": true,
+        "visible_scope": "馮貫道傳 heading, four birth time components and ten stems/twelve branches, biographical and ethical context",
+        "raw_bytes_acquired": false,
+        "hash": null
+      }
+    ],
+    "continuation": {
+      "digital_page": 536,
+      "printed_page_candidate": 531,
+      "page_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1121冊.djvu/536",
+      "revision": 13800719,
+      "received_lines": [
+        105,
+        112
+      ],
+      "received_text_read": true,
+      "image_1280_failed": true,
+      "image_3840_failed": true,
+      "visual_claim": false
+    },
+    "received_text": "https://www.shidianguji.com/zh/book/SK2409/chapter/1k07smijszy92",
+    "image_and_received_text_agreement_on_target": true,
+    "earliest_physical_print_unresolved": true
+  },
+  "claim_scope": {
+    "birth_year_month_day_hour_explicit": true,
+    "ten_stems_twelve_branches_explicit": true,
+    "five_element_number_practice_reported": true,
+    "independent_contemporary_author_account_conditional_on_authorship": true,
+    "day_stem_master_explicit": false,
+    "exact_pillar_generation_rules_explicit": false,
+    "nayin_or_ten_gods_adjudicated": false,
+    "prediction_validated": false,
+    "early_print_edition_bound": false
+  },
+  "transport_blocker": {
+    "active_head": "8d4c47116a29094a6613beaae4d89dd090fca626",
+    "active_run": 51946421594,
+    "active_attempts": 2,
+    "isolated_pr": 389,
+    "pilot_head": "0e5f30bad4f31037d9bef2cf3e790ae106f5f985",
+    "pilot_run": 51947869827,
+    "pilot_job": 160612831746,
+    "actual_conclusion": "failure",
+    "mock_tests": 11,
+    "transport_events": [
+      {
+        "attempt": 1,
+        "timeout_seconds": 25,
+        "stage": "open",
+        "reason": "TimeoutError",
+        "http_status": null
+      },
+      {
+        "attempt": 2,
+        "timeout_seconds": 40,
+        "stage": "open",
+        "reason": "TimeoutError",
+        "http_status": null
+      },
+      {
+        "attempt": 3,
+        "timeout_seconds": 55,
+        "stage": "open",
+        "reason": "TimeoutError",
+        "http_status": null
+      }
+    ],
+    "preservation_step": "skipped",
+    "new_raw_artifact": false,
+    "pilot_merged": false,
+    "verification_relaxed": false,
+    "stop_repeat_timeout_experiment": true
+  },
+  "prior_su_request": {
+    "id": "tianwen-su-boheng-sanmingbian-1442-catalogue-received-witness-20261226",
+    "blob": "f9227b2566c0d6bfd85f90600553eba7a349cead",
+    "preserved_unchanged": true
+  },
+  "pending_registry_request": {
+    "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+    "query_id": "tianwen-feng-yaofu-wyg1121-530-actual-four-time-use-20261226",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "terms": [
+      "馮貫道",
+      "冯贯道",
+      "馮堯夫",
+      "冯尧夫",
+      "鄒浩",
+      "邹浩",
+      "道鄉集",
+      "道乡集",
+      "道鄉先生鄒忠公文集",
+      "以人生年月日時",
+      "十干十二支",
+      "1121冊.djvu/535",
+      "1121冊.djvu/536",
+      "13800718",
+      "13800719",
+      "1121-530",
+      "SK2409",
+      "1k07smijszy92",
+      "372369",
+      "111754",
+      "CBM1503",
+      "洪盤洲",
+      "藏一話腴",
+      "FENG-YAOFU"
+    ],
+    "limit": 20
+  },
+  "pending_registry_request_status": "NOT_ACTIVATED_OR_RUN",
+  "source_count_delta": 0,
+  "independent_physical_witness_delta": 0,
+  "risk_changes": 0,
+  "runtime_changes": 0,
+  "transmission_impact": "NONE"
+}
