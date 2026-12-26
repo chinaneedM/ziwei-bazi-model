@@ -118,3 +118,8 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: four bounded Korean catalogue and curriculum records (two metadata, two received institutional texts); 1957 sources/386 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Preserve NLK classification rather than printing date, distinct holding and text identities, exam categories, original leaves and attribution boundaries; no direct lineage, independent ancient witness, runtime or prediction. Return to independent early Ziwei and Song-Yuan day-stem operational evidence.
+
+
+## 2026-12-26｜乙亥字残本目标页补证（候选）
+
+[卷30乙亥字残本与木板本对校](TIANWEN-R1-JINGJI-KOREA-CNTS47968483-YIHAE-V30-FOLIO-CROSS-COLLATION-20261226.md)实际显示封面标签古1495/19和卷30第6–11幅，馆目1495仍不可作印年。四处限定字读与另一已登记木板本相合，原始文件及独立底本关系未核，不提升正式来源权限或新增登记。
