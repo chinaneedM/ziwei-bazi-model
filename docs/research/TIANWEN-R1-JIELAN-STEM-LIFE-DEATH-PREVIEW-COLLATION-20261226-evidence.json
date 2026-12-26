@@ -1,0 +1,166 @@
+{
+  "schema": "TIANWEN-JIELAN-STEM-LIFE-DEATH-PREVIEW-COLLATION-R1",
+  "date": "2026-12-26",
+  "base_head": "12634213da3648f2f2a8490711248201065cdd7c",
+  "base_tree": "5402132a6fdf57ee5cae7d0db577f8040c200e94",
+  "source_id": "EXT-TIANWEN-14G-SANMIN-JIELAN-2016-OPENING-P10-P17",
+  "source_path": "docs/research/evidence/jielan-palace-20261226/988831712_b6.jpg",
+  "source_blob": "a64f585d39673de71a0923ff58349377aeea9a8f",
+  "source_bytes": 152275,
+  "source_size": [
+    650,
+    879
+  ],
+  "prior_verified_sha256": "31eadfd4fd4033093a1cd35119a5f28156855dedb57ae6bbd27822a75b5f6c32",
+  "sha256_recomputed_this_turn": false,
+  "display": {
+    "rotation": "CCW90",
+    "decoder": "JS baseline JPEG luminance, nearest-neighbor x2",
+    "rotated_size": [
+      879,
+      650
+    ],
+    "left_crop": [
+      112,
+      70,
+      430,
+      610
+    ],
+    "right_crop": [
+      440,
+      70,
+      765,
+      610
+    ],
+    "ocr": false,
+    "glyph_repair": false
+  },
+  "reading_groups": [
+    [
+      "甲木生在亥死在午",
+      "乙木生在午死在亥"
+    ],
+    [
+      "丙戊火生在寅死在酉",
+      "丁己生在在酉死在寅"
+    ],
+    [
+      "庚金生在〔巳／己〕死在子",
+      "辛金生在子死在〔巳／己〕"
+    ],
+    [
+      "壬水生在申死在卯",
+      "癸水生在卯死在申"
+    ]
+  ],
+  "uncertainties": [
+    "丁己己形",
+    "丁己行第二个在",
+    "庚辛两处巳／己",
+    "宫位位字",
+    "小字全文未终校",
+    "右半水印遮挡"
+  ],
+  "received_control": {
+    "url": "https://shixingji.club/public/ziweidoushujielan",
+    "lines": [
+      185,
+      214
+    ],
+    "eight_stems": true,
+    "not_independent_physical_witness": true
+  },
+  "conditional_anchors": [
+    {
+      "stem": "甲",
+      "birth": "亥",
+      "death": "午",
+      "stem_polarity_direction": 1
+    },
+    {
+      "stem": "乙",
+      "birth": "午",
+      "death": "亥",
+      "stem_polarity_direction": -1
+    },
+    {
+      "stem": "丙",
+      "birth": "寅",
+      "death": "酉",
+      "stem_polarity_direction": 1
+    },
+    {
+      "stem": "丁",
+      "birth": "酉",
+      "death": "寅",
+      "stem_polarity_direction": -1
+    },
+    {
+      "stem": "戊",
+      "birth": "寅",
+      "death": "酉",
+      "stem_polarity_direction": 1
+    },
+    {
+      "stem": "己",
+      "birth": "酉",
+      "death": "寅",
+      "stem_polarity_direction": -1
+    },
+    {
+      "stem": "庚",
+      "birth": "巳",
+      "death": "子",
+      "stem_polarity_direction": 1
+    },
+    {
+      "stem": "辛",
+      "birth": "子",
+      "death": "巳",
+      "stem_polarity_direction": -1
+    },
+    {
+      "stem": "壬",
+      "birth": "申",
+      "death": "卯",
+      "stem_polarity_direction": 1
+    },
+    {
+      "stem": "癸",
+      "birth": "卯",
+      "death": "申",
+      "stem_polarity_direction": -1
+    }
+  ],
+  "conditional_model": {
+    "external_steps_to_death": 7,
+    "polarity_matches": 10,
+    "total_stems": 10,
+    "male_forward_matches": 5,
+    "female_reverse_matches": 5,
+    "total_stem_sex_cases": 20,
+    "actual_rule_adjudicated": false
+  },
+  "semantic_preflight": {
+    "research_tree_entries": 3250,
+    "filename_filtered_markdown": 24,
+    "read_markdown": 24,
+    "failed": 0,
+    "outline_draft_framework_read": 3,
+    "specific_group_strings_in_filtered_markdown": 0,
+    "prior_registry_query_id": "tianwen-jielan-palace-element-preview-20261226",
+    "prior_registry_files": 409,
+    "prior_registry_records": 2040,
+    "prior_matching_files": 5,
+    "prior_truncated": false,
+    "new_query_id": "tianwen-jielan-stem-life-death-preview-20261226",
+    "new_query_status": "AWAITING_EXACT_COMMIT_CI"
+  },
+  "source_count_delta": 0,
+  "source_registry_changed": false,
+  "physical_glyph_authority_changed": false,
+  "risk_changes": 0,
+  "transmission_impact": "NONE",
+  "runtime_changes": 0,
+  "acceptance": "CANDIDATE_CHECKPOINT_AWAITING_REGISTRY_QUERY_AND_EXACT_CI"
+}
