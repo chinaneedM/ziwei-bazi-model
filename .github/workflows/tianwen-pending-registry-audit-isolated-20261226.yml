@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: d87676009447088f94271030faf9dfc1088b32ab
+          ref: 8c886de5188e6a77c180419e89ef11ceafc76a08
           fetch-depth: 2
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -22,9 +22,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "d87676009447088f94271030faf9dfc1088b32ab"
-          test "$(git rev-parse HEAD^{tree})" = "7b0a6a2f5c68af80a3a3852f7463c8c2568a70ef"
-          python scripts/project-context-r2.py bootstrap-ledger --head "d87676009447088f94271030faf9dfc1088b32ab"
+          test "$(git rev-parse HEAD)" = "8c886de5188e6a77c180419e89ef11ceafc76a08"
+          test "$(git rev-parse HEAD^{tree})" = "30c09a696e922dd35c22bfc6dfd5900369852db9"
+          python scripts/project-context-r2.py bootstrap-ledger --head "8c886de5188e6a77c180419e89ef11ceafc76a08"
           python scripts/project-context-r2.py verify
       - name: Run original request with unmodified registry verifier
         shell: bash
@@ -35,7 +35,7 @@ jobs:
           from pathlib import Path
           root = Path.cwd()
           module = runpy.run_path(str(root / "scripts/project-context-r2.py"))
-          specs = json.loads("[[\"docs/research/TIANWEN-R1-XUDAOZANG-SANJIA490-493-HOUR-HEADING-IMAGE-CONTROL-20261226-evidence.json\",\"8fd8bfe18697e40f9288c0fc5186ab604141afbe\",\"tianwen-xudaozang-sanjia490-493-hour-heading-image-20261226\",true]]")
+          specs = json.loads("[[\"docs/research/TIANWEN-R1-FANGSHU-7-8-12-AUXILIARY-AND-CHILD-LIMIT-CROSS-WITNESS-20261226-evidence.json\",\"5597863f09c530fa3415a8527fd2a74ba8ad5d5e\",\"tianwen-fangshu-7-8-12-auxiliary-child-limit-cross-witness-20261226\",true]]")
           target = root / "docs/PROJECT-REGISTRY-QUERY-R2.json"
           original = target.read_bytes()
           receipts = []
@@ -68,14 +68,14 @@ jobs:
                           if record_terms:
                               matches.append({"id": source["source_id"], "terms": record_terms})
                       hits.append({"path": hit["path"], "blob_sha": hit["blob_sha"], "terms": hit["terms"], "matched_records": matches})
-                  receipt = {"pinned_head": "d87676009447088f94271030faf9dfc1088b32ab", "pinned_tree": "7b0a6a2f5c68af80a3a3852f7463c8c2568a70ef", "request_source_path": path, "request_source_blob": expected_blob, "original": result, "extended": extended, "complete_hit_records": hits}
+                  receipt = {"pinned_head": "8c886de5188e6a77c180419e89ef11ceafc76a08", "pinned_tree": "30c09a696e922dd35c22bfc6dfd5900369852db9", "request_source_path": path, "request_source_blob": expected_blob, "original": result, "extended": extended, "complete_hit_records": hits}
                   receipts.append(receipt)
                   print("REGISTRY_RECEIPT " + json.dumps(receipt, ensure_ascii=False, separators=(",", ":")), flush=True)
           finally:
               target.write_bytes(original)
           subprocess.run(["git", "diff", "--exit-code"], check=True)
           Path("/tmp/tianwen-pending-registry-audit.json").write_text(json.dumps(receipts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-          print("AUDIT_COMPLETE " + json.dumps({"requests": len(receipts), "terms": 24, "snapshot": "d87676009447088f94271030faf9dfc1088b32ab", "tracked_files_restored": True}), flush=True)
+          print("AUDIT_COMPLETE " + json.dumps({"requests": len(receipts), "terms": 24, "snapshot": "8c886de5188e6a77c180419e89ef11ceafc76a08", "tracked_files_restored": True}), flush=True)
           PY
       - name: Preserve read-only audit receipts
         uses: actions/upload-artifact@v4
