@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 8ea1c86b7aeeed634a4318694c10f8118af57d5e
+          ref: 9b5c097d0210df9568f165438d3da633616411b1
           fetch-depth: 2
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -22,11 +22,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "8ea1c86b7aeeed634a4318694c10f8118af57d5e"
-          test "$(git rev-parse HEAD^{tree})" = "87815278e4a78e91ef064beb5b2029f9736a6ba5"
-          python scripts/project-context-r2.py bootstrap-ledger --head "8ea1c86b7aeeed634a4318694c10f8118af57d5e"
+          test "$(git rev-parse HEAD)" = "9b5c097d0210df9568f165438d3da633616411b1"
+          test "$(git rev-parse HEAD^{tree})" = "9eb04248c2f8d46773ecc5edbc595454edbb3f43"
+          python scripts/project-context-r2.py bootstrap-ledger --head "9b5c097d0210df9568f165438d3da633616411b1"
           python scripts/project-context-r2.py verify
-      - name: Run three original requests with unmodified registry verifier
+      - name: Run original request with unmodified registry verifier
         shell: bash
         run: |
           set -euo pipefail
@@ -35,7 +35,7 @@ jobs:
           from pathlib import Path
           root = Path.cwd()
           module = runpy.run_path(str(root / "scripts/project-context-r2.py"))
-          specs = json.loads("[[\"docs/PROJECT-REGISTRY-QUERY-R2.json\",\"f9227b2566c0d6bfd85f90600553eba7a349cead\",\"tianwen-su-boheng-sanmingbian-1442-catalogue-received-witness-20261226\",false],[\"docs/research/TIANWEN-R1-FENG-YAOFU-WYG1121-530-FOUR-TIME-PRACTICE-EVIDENCE-20261226.json\",\"74ddbc35a301666a97a7322336a7258a64599031\",\"tianwen-feng-yaofu-wyg1121-530-actual-four-time-use-20261226\",true],[\"docs/research/TIANWEN-R1-HONGSHI-SIBU1173-110-112-LIXUZHONG-RECEPTION-20261226-evidence.json\",\"6857f7b788a4863cb4f8b086da02ecd85bca1324\",\"tianwen-hongshi-sibu1173-110-112-lixuzhong-reception-20261226\",true]]")
+          specs = json.loads("[[\"docs/research/TIANWEN-R1-LIAO-RUCHUAN-CUNFUZHAI-SIBU447-FOLIOS126-127-20261226-evidence.json\",\"7244fedfc2658fd956d88b4a0d874e14cbdb1533\",\"tianwen-liao-ruchuan-cunfuzhai-sibu447-folios126-127-20261226\",true]]")
           target = root / "docs/PROJECT-REGISTRY-QUERY-R2.json"
           original = target.read_bytes()
           receipts = []
@@ -68,14 +68,14 @@ jobs:
                           if record_terms:
                               matches.append({"id": source["source_id"], "terms": record_terms})
                       hits.append({"path": hit["path"], "blob_sha": hit["blob_sha"], "terms": hit["terms"], "matched_records": matches})
-                  receipt = {"pinned_head": "8ea1c86b7aeeed634a4318694c10f8118af57d5e", "pinned_tree": "87815278e4a78e91ef064beb5b2029f9736a6ba5", "request_source_path": path, "request_source_blob": expected_blob, "original": result, "extended": extended, "complete_hit_records": hits}
+                  receipt = {"pinned_head": "9b5c097d0210df9568f165438d3da633616411b1", "pinned_tree": "9eb04248c2f8d46773ecc5edbc595454edbb3f43", "request_source_path": path, "request_source_blob": expected_blob, "original": result, "extended": extended, "complete_hit_records": hits}
                   receipts.append(receipt)
                   print("REGISTRY_RECEIPT " + json.dumps(receipt, ensure_ascii=False, separators=(",", ":")), flush=True)
           finally:
               target.write_bytes(original)
           subprocess.run(["git", "diff", "--exit-code"], check=True)
           Path("/tmp/tianwen-pending-registry-audit.json").write_text(json.dumps(receipts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-          print("AUDIT_COMPLETE " + json.dumps({"requests": len(receipts), "terms": 72, "snapshot": "8ea1c86b7aeeed634a4318694c10f8118af57d5e", "tracked_files_restored": True}), flush=True)
+          print("AUDIT_COMPLETE " + json.dumps({"requests": len(receipts), "terms": 24, "snapshot": "9b5c097d0210df9568f165438d3da633616411b1", "tracked_files_restored": True}), flush=True)
           PY
       - name: Preserve read-only audit receipts
         uses: actions/upload-artifact@v4
