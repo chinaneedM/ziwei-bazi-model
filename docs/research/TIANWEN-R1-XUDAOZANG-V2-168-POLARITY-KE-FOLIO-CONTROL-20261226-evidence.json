@@ -515,5 +515,73 @@
     "risk_changes": 0,
     "runtime_changes": 0,
     "transmission_impact": "NONE"
+  },
+  "forward_only_sanjia_query_receipt": {
+    "head": "8d4c47116a29094a6613beaae4d89dd090fca626",
+    "tree": "f46f02cf303f94d647973edcf43d821304bc9381",
+    "run_id": 51946421581,
+    "job_id": 160608310962,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 4,
+    "truncated": false,
+    "request_blob_sha": "335277e2807465dc4c56b6d9b11404ebefcd8e61",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "hits": [
+      {
+        "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+        "blob": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
+        "terms": [
+          "062a"
+        ],
+        "source_id": "EXT-TIME-YONGLE-DADIAN-18764-QIANDINGSHU-SIZIJING",
+        "scope": "unrelated page identifier match"
+      },
+      {
+        "path": "docs/research/TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json",
+        "blob": "b682f5b86eb876dfc964cec98e1e6454ffd1ca84",
+        "terms": [
+          "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS"
+        ],
+        "source_id": "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS",
+        "scope": "existing NLC set"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-SOURCE-SHARD-R1.json",
+        "blob": "4b0a6d105957646a8bebae51f72db4c78dfb58f8",
+        "terms": [
+          "KR5h0055",
+          "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ"
+        ],
+        "source_id": "EXT-TIANWEN-15FF-R11-XUDAOZANG-KANRIPO-KR5H0055-HFL-ZTDZ",
+        "scope": "existing shared HFL/ZTDZ received text"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-DAOZANG-JINGJI-DAY-STEM-CANDIDATE-SHARD-R1.json",
+        "blob": "61de7819f8ed87c61037fbab32b0a085313dab50",
+        "terms": [
+          "CADAL01047030"
+        ],
+        "source_id": "EXT-TIANWEN-15FF-R11-CADAL01047030-DAOZANG-REPRINT",
+        "scope": "existing Hanfenlou catalogue locator"
+      }
+    ],
+    "all_hits_read": true,
+    "ledger_blob_sha": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+    "ledger_bytes": 5792865,
+    "source_count_delta": 0
+  },
+  "forward_only_ci_transport_retry": {
+    "head": "8d4c47116a29094a6613beaae4d89dd090fca626",
+    "run_id": 51946421594,
+    "failed_job_id": 160608310773,
+    "failed_step": "Verify previously source-declared official photo4 pixels",
+    "observed_error": "urllib.error.URLError: <urlopen error timed out>",
+    "rerun_accepted": true,
+    "attempt": 2,
+    "verification_changed": false,
+    "completion_status": "PENDING_AT_PREPARATION"
   }
 }
