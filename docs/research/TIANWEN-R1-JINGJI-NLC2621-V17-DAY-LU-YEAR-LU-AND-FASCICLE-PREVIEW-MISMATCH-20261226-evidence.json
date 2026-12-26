@@ -162,5 +162,190 @@
   "independent_physical_witness_count_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_isolated_registry_receipt": {
+    "workflow_head": "8b9c2beed4d8c7a5ebc6597323aa33ac7b467e17",
+    "run_id": 51971270901,
+    "job_id": 160686508834,
+    "pinned_snapshot": "3c9b1cd5364d303a2609c7759bc57b01b0023218",
+    "pinned_tree": "b360310a2485be83b362ff4a0b936aac09120e3c",
+    "request_source_blob": "03224cedb426b1db1051a0e14ef8d33ebdf74231",
+    "original_receipt": {
+      "pinned_head": "3c9b1cd5364d303a2609c7759bc57b01b0023218",
+      "pinned_tree": "b360310a2485be83b362ff4a0b936aac09120e3c",
+      "request_source_path": "docs/research/TIANWEN-R1-JINGJI-NLC2621-V17-DAY-LU-YEAR-LU-AND-FASCICLE-PREVIEW-MISMATCH-20261226-evidence.json",
+      "request_source_blob": "03224cedb426b1db1051a0e14ef8d33ebdf74231",
+      "original": {
+        "query_id": "tianwen-jingji-nlc2621-v17-day-year-lu-fascicle-preview-20261226",
+        "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+        "request_blob_sha": "0c59f9965e5d094549757dbd628db349d8130cbd",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 3,
+        "per_term_matching_files": {
+          "209417": 1,
+          "209456": 1,
+          "NLC892-2621-209417": 1,
+          "NLC892-2621-209456": 1,
+          "1lnvyvnn3hh5u": 1,
+          "1lmyjab24e2i6": 0,
+          "7538551374184185883": 0,
+          "7590885486300135470": 0,
+          "五行精紀卷第十七": 0,
+          "時居日祿": 0,
+          "时居日禄": 0,
+          "甲日得寅時": 0,
+          "甲日得寅时": 0,
+          "戊祿在巳": 0,
+          "戊禄在巳": 0,
+          "辛未日馬": 0,
+          "辛未日马": 1,
+          "甲申人丁丑月": 0,
+          "己亥日丙寅時": 0,
+          "月日二馬": 0,
+          "月日二马": 0,
+          "墨莊": 0,
+          "墨庄": 0,
+          "8a88bc1d766a3a17ac8dd807b28a9a637c49f210": 0
+        },
+        "hits": [
+          {
+            "path": "docs/research/TIANWEN-13ZM-WUXING-JINGJI-SOURCE-SHARD-R1.json",
+            "blob_sha": "19733047cc76707ec1c62fc2022006ac46ce73d1",
+            "terms": [
+              "NLC892-2621-209456",
+              "209456"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15CG-WUXING-JINGJI-18-FOOD-SPIRIT-REFERENCE-STEM-SOURCE-SHARD-R1.json",
+            "blob_sha": "6d746a750ee5a4100a0f2d3ce13905ef3be0bf3f",
+            "terms": [
+              "NLC892-2621-209417",
+              "209417"
+            ]
+          },
+          {
+            "path": "docs/research/TIANWEN-15FF-R11-WUXING-STRENGTH-UPSTREAM-SOURCE-SHARD-R1.json",
+            "blob_sha": "88dfdcad2eff659aabc05314cc6eb5ecada11b39",
+            "terms": [
+              "1lnvyvnn3hh5u",
+              "辛未日马"
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "extended": null,
+      "complete_hit_records": [
+        {
+          "path": "docs/research/TIANWEN-13ZM-WUXING-JINGJI-SOURCE-SHARD-R1.json",
+          "blob_sha": "19733047cc76707ec1c62fc2022006ac46ce73d1",
+          "terms": [
+            "NLC892-2621-209456",
+            "209456"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-13ZM-NLC2621-WUXING-JINGJI-V33",
+              "terms": [
+                "NLC892-2621-209456",
+                "209456"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15CG-WUXING-JINGJI-18-FOOD-SPIRIT-REFERENCE-STEM-SOURCE-SHARD-R1.json",
+          "blob_sha": "6d746a750ee5a4100a0f2d3ce13905ef3be0bf3f",
+          "terms": [
+            "NLC892-2621-209417",
+            "209417"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15CG-NLC2621-WUXING-JINGJI-V18-IMAGE",
+              "terms": [
+                "NLC892-2621-209417",
+                "209417"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-WUXING-STRENGTH-UPSTREAM-SOURCE-SHARD-R1.json",
+          "blob_sha": "88dfdcad2eff659aabc05314cc6eb5ecada11b39",
+          "terms": [
+            "1lnvyvnn3hh5u",
+            "辛未日马"
+          ],
+          "matched_records": [
+            {
+              "id": "EXT-TIANWEN-15FF-R11-JINGJI-2621-V17-DAY-LU",
+              "terms": [
+                "1lnvyvnn3hh5u",
+                "辛未日马"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "completion": {
+      "requests": 1,
+      "terms": 24,
+      "snapshot": "3c9b1cd5364d303a2609c7759bc57b01b0023218",
+      "tracked_files_restored": true
+    },
+    "all_hits_read": true,
+    "matched_files_review": [
+      {
+        "path": "docs/research/TIANWEN-13ZM-WUXING-JINGJI-SOURCE-SHARD-R1.json",
+        "blob_sha": "19733047cc76707ec1c62fc2022006ac46ce73d1",
+        "terms": [
+          "NLC892-2621-209456",
+          "209456"
+        ],
+        "ids": [
+          "EXT-TIANWEN-13ZM-NLC2621-WUXING-JINGJI-V33"
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15CG-WUXING-JINGJI-18-FOOD-SPIRIT-REFERENCE-STEM-SOURCE-SHARD-R1.json",
+        "blob_sha": "6d746a750ee5a4100a0f2d3ce13905ef3be0bf3f",
+        "terms": [
+          "NLC892-2621-209417",
+          "209417"
+        ],
+        "ids": [
+          "EXT-TIANWEN-15CG-NLC2621-WUXING-JINGJI-V18-IMAGE"
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-WUXING-STRENGTH-UPSTREAM-SOURCE-SHARD-R1.json",
+        "blob_sha": "88dfdcad2eff659aabc05314cc6eb5ecada11b39",
+        "terms": [
+          "1lnvyvnn3hh5u",
+          "辛未日马"
+        ],
+        "ids": [
+          "EXT-TIANWEN-15FF-R11-JINGJI-2621-V17-DAY-LU"
+        ]
+      }
+    ],
+    "interpretation": "All three records are already registered: same 2621 holding V33 and V18 page-specific images and V17 received-text record. New V17 contiguous preview is a scoped supplement; duplicate-looking first preview does not create another witness.",
+    "artifact": {
+      "id": 17921266629,
+      "digest": "sha256:7d634986ef68a333ecefb75d279f11c5b19646d1160da1cc86f1244744f68ceb",
+      "expires_at": "2027-03-26T15:54:18Z",
+      "metadata_verified": true,
+      "zip_bytes_downloaded": false
+    },
+    "formal_admission": false,
+    "full_historical_semantic_dedup_complete": false,
+    "active_ci_replaced": false
+  }
 }

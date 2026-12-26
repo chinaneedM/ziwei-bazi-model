@@ -513,3 +513,6 @@ console.log(a);
 ## 2026-12-26｜禄马操作中的不同干支参照
 
 [《五行精纪》卷17图证](research/TIANWEN-R1-JINGJI-NLC2621-V17-DAY-LU-YEAR-LU-AND-FASCICLE-PREVIEW-MISMATCH-20261226.md)显示日禄的甲日寅时与另一例的年干戊禄、日支未马并列存在。这不是日干全面取代年干的证据。国图2621的第4册首二幅连贯，另第6册预览首幅重复卷17但下一幅为卷29，引用时须核图像而非仅据馆目，暂不裁底本先后或预测效验。
+
+
+上列卷17图证候选的[隔离只读查重回执](research/TIANWEN-R1-JINGJI-NLC2621-V17-DAY-LU-YEAR-LU-AND-FASCICLE-PREVIEW-MISMATCH-20261226.md)已通过（24词、409文件/2040记录、3既登条目），不新增正式来源或独立古本，不影响运行时。正式发布仍受原图门禁阻塞。
