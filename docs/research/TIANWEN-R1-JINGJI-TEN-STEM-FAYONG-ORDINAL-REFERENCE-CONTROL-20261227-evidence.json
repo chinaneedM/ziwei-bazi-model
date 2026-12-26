@@ -1,0 +1,883 @@
+{
+  "date": "2026-12-27",
+  "schema": "TIANWEN-R1-HISTORICAL-RESEARCH-CANDIDATE",
+  "base_head": "db2d3573d6626507411cd56420feb9813065205b",
+  "base_tree": "3e0d65aae5470c5db85ef630499576d0a8a35b6b",
+  "source_family": "Wuxing Jingji v3 received text and modern annotation, reuse existing K3-437 witness locator",
+  "base_ci": {
+    "runs": 15,
+    "success": 13,
+    "nonpass": [
+      {
+        "id": 51978137193,
+        "name": "clean-training-system",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 51977762499,
+        "name": "clean-training-system",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "preflight": {
+    "filename_filters": [
+      "JINGJI",
+      "FAYONG",
+      "V3",
+      "MONTH-STEM",
+      "DAYHOUR",
+      "GHOST",
+      "STEM-PATTERNS"
+    ],
+    "reviewed_reports": [
+      "TIANWEN-R1-JINGJI-K3437-FAYONG-ORIGINAL-FOLIO-COLLATION-20261225.md",
+      "TIANWEN-15FF-R11-JINGJI-MONTH-STEM-REFERENCE-AND-BAOWENTANG-COLLATION-CANDIDATE-R1.md",
+      "TIANWEN-15FF-R11-JINGJI-V3-GHOST-COMBINATION-REFERENCE-CASE-CONTROL-R1.md",
+      "TIANWEN-15FF-R11-JINGJI-V3-STEM-PATTERNS-NAYIN-BOUNDARY-R1.md",
+      "TIANWEN-BAZI-HISTORICAL-OUTLINE-R1.md"
+    ],
+    "existing_ids": [
+      "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-JANGSEOGAK-K3-437",
+      "EXT-TIANWEN-15FF-R11-JINGJI-V3-STEM-REFERENCE"
+    ],
+    "root647_literal_screen_no_target_hits": true,
+    "all_history_semantic_dedup": false
+  },
+  "sources": [
+    {
+      "url": "https://zh.wikisource.org/zh-hant/五行精紀",
+      "scope": "卷三1497–1502；电子歌诀及夹注，八位重复；非古页原字"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvyv01dpw5c",
+      "scope": "卷三137–145；数字录文有鷂/雜等疑字，保留六陰收"
+    },
+    {
+      "url": "https://www.shidianguji.com/mid-page/7589399394413002779",
+      "scope": "目标句数字转录；海虞瞿氏藏本标签；未核原图物件同一性"
+    },
+    {
+      "url": "https://www.suanzhun.net/book/2656_3.html",
+      "scope": "现代注释明确阴干六位官印，已作甲例和禄命/十神解释，作者版次及原页未核，不作古证或独创申报"
+    }
+  ],
+  "old_folio": {
+    "provider": "AKS JSG_K3-437",
+    "file": "K3-437_001.pdf",
+    "one_based_page": 92,
+    "prior_report": "TIANWEN-R1-JINGJI-K3437-FAYONG-ORIGINAL-FOLIO-COLLATION-20261225.md",
+    "prior_target": "論發用否定字，旁列十干發用定數",
+    "this_turn": "PDF direct web open failed; no new original image, no new folio glyph reading, rely on old locator only"
+  },
+  "working_models": {
+    "assumptions": [
+      "canonical 10-stem order",
+      "count starting stem as one",
+      "modern five element and polarity relations as explicit comparison",
+      "财 mapped broadly, 鬼 to same-polarity克我, 倒食 to same-polarity生我, 合 to distance five"
+    ],
+    "checks": [
+      {
+        "slot": 3,
+        "kind": "食神"
+      },
+      {
+        "slot": 5,
+        "kind": "财"
+      },
+      {
+        "slot": 6,
+        "kind": "合"
+      },
+      {
+        "slot": 7,
+        "kind": "鬼"
+      },
+      {
+        "slot": 9,
+        "kind": "倒食"
+      }
+    ],
+    "models": [
+      {
+        "name": "ALL_FORWARD",
+        "pass": 50,
+        "total": 50,
+        "checks": [
+          {
+            "slot": 3,
+            "kind": "食神",
+            "pass": 10
+          },
+          {
+            "slot": 5,
+            "kind": "财",
+            "pass": 10
+          },
+          {
+            "slot": 6,
+            "kind": "合",
+            "pass": 10
+          },
+          {
+            "slot": 7,
+            "kind": "鬼",
+            "pass": 10
+          },
+          {
+            "slot": 9,
+            "kind": "倒食",
+            "pass": 10
+          }
+        ]
+      },
+      {
+        "name": "ALL_REVERSE",
+        "pass": 10,
+        "total": 50,
+        "checks": [
+          {
+            "slot": 3,
+            "kind": "食神",
+            "pass": 0
+          },
+          {
+            "slot": 5,
+            "kind": "财",
+            "pass": 0
+          },
+          {
+            "slot": 6,
+            "kind": "合",
+            "pass": 10
+          },
+          {
+            "slot": 7,
+            "kind": "鬼",
+            "pass": 0
+          },
+          {
+            "slot": 9,
+            "kind": "倒食",
+            "pass": 0
+          }
+        ]
+      },
+      {
+        "name": "YANG_FORWARD_YIN_REVERSE",
+        "pass": 30,
+        "total": 50,
+        "checks": [
+          {
+            "slot": 3,
+            "kind": "食神",
+            "pass": 5
+          },
+          {
+            "slot": 5,
+            "kind": "财",
+            "pass": 5
+          },
+          {
+            "slot": 6,
+            "kind": "合",
+            "pass": 10
+          },
+          {
+            "slot": 7,
+            "kind": "鬼",
+            "pass": 5
+          },
+          {
+            "slot": 9,
+            "kind": "倒食",
+            "pass": 5
+          }
+        ]
+      },
+      {
+        "name": "YANG_REVERSE_YIN_FORWARD",
+        "pass": 30,
+        "total": 50,
+        "checks": [
+          {
+            "slot": 3,
+            "kind": "食神",
+            "pass": 5
+          },
+          {
+            "slot": 5,
+            "kind": "财",
+            "pass": 5
+          },
+          {
+            "slot": 6,
+            "kind": "合",
+            "pass": 10
+          },
+          {
+            "slot": 7,
+            "kind": "鬼",
+            "pass": 5
+          },
+          {
+            "slot": 9,
+            "kind": "倒食",
+            "pass": 5
+          }
+        ]
+      }
+    ],
+    "matrix": [
+      {
+        "anchor": "甲",
+        "slots": [
+          {
+            "slot": 1,
+            "stem": "甲",
+            "modern_relation": "比肩"
+          },
+          {
+            "slot": 2,
+            "stem": "乙",
+            "modern_relation": "劫财"
+          },
+          {
+            "slot": 3,
+            "stem": "丙",
+            "modern_relation": "食神"
+          },
+          {
+            "slot": 4,
+            "stem": "丁",
+            "modern_relation": "伤官"
+          },
+          {
+            "slot": 5,
+            "stem": "戊",
+            "modern_relation": "偏财"
+          },
+          {
+            "slot": 6,
+            "stem": "己",
+            "modern_relation": "正财"
+          },
+          {
+            "slot": 7,
+            "stem": "庚",
+            "modern_relation": "七杀"
+          },
+          {
+            "slot": 8,
+            "stem": "辛",
+            "modern_relation": "正官"
+          },
+          {
+            "slot": 9,
+            "stem": "壬",
+            "modern_relation": "偏印"
+          },
+          {
+            "slot": 10,
+            "stem": "癸",
+            "modern_relation": "正印"
+          }
+        ]
+      },
+      {
+        "anchor": "乙",
+        "slots": [
+          {
+            "slot": 1,
+            "stem": "乙",
+            "modern_relation": "比肩"
+          },
+          {
+            "slot": 2,
+            "stem": "丙",
+            "modern_relation": "伤官"
+          },
+          {
+            "slot": 3,
+            "stem": "丁",
+            "modern_relation": "食神"
+          },
+          {
+            "slot": 4,
+            "stem": "戊",
+            "modern_relation": "正财"
+          },
+          {
+            "slot": 5,
+            "stem": "己",
+            "modern_relation": "偏财"
+          },
+          {
+            "slot": 6,
+            "stem": "庚",
+            "modern_relation": "正官"
+          },
+          {
+            "slot": 7,
+            "stem": "辛",
+            "modern_relation": "七杀"
+          },
+          {
+            "slot": 8,
+            "stem": "壬",
+            "modern_relation": "正印"
+          },
+          {
+            "slot": 9,
+            "stem": "癸",
+            "modern_relation": "偏印"
+          },
+          {
+            "slot": 10,
+            "stem": "甲",
+            "modern_relation": "劫财"
+          }
+        ]
+      },
+      {
+        "anchor": "丙",
+        "slots": [
+          {
+            "slot": 1,
+            "stem": "丙",
+            "modern_relation": "比肩"
+          },
+          {
+            "slot": 2,
+            "stem": "丁",
+            "modern_relation": "劫财"
+          },
+          {
+            "slot": 3,
+            "stem": "戊",
+            "modern_relation": "食神"
+          },
+          {
+            "slot": 4,
+            "stem": "己",
+            "modern_relation": "伤官"
+          },
+          {
+            "slot": 5,
+            "stem": "庚",
+            "modern_relation": "偏财"
+          },
+          {
+            "slot": 6,
+            "stem": "辛",
+            "modern_relation": "正财"
+          },
+          {
+            "slot": 7,
+            "stem": "壬",
+            "modern_relation": "七杀"
+          },
+          {
+            "slot": 8,
+            "stem": "癸",
+            "modern_relation": "正官"
+          },
+          {
+            "slot": 9,
+            "stem": "甲",
+            "modern_relation": "偏印"
+          },
+          {
+            "slot": 10,
+            "stem": "乙",
+            "modern_relation": "正印"
+          }
+        ]
+      },
+      {
+        "anchor": "丁",
+        "slots": [
+          {
+            "slot": 1,
+            "stem": "丁",
+            "modern_relation": "比肩"
+          },
+          {
+            "slot": 2,
+            "stem": "戊",
+            "modern_relation": "伤官"
+          },
+          {
+            "slot": 3,
+            "stem": "己",
+            "modern_relation": "食神"
+          },
+          {
+            "slot": 4,
+            "stem": "庚",
+            "modern_relation": "正财"
+          },
+          {
+            "slot": 5,
+            "stem": "辛",
+            "modern_relation": "偏财"
+          },
+          {
+            "slot": 6,
+            "stem": "壬",
+            "modern_relation": "正官"
+          },
+          {
+            "slot": 7,
+            "stem": "癸",
+            "modern_relation": "七杀"
+          },
+          {
+            "slot": 8,
+            "stem": "甲",
+            "modern_relation": "正印"
+          },
+          {
+            "slot": 9,
+            "stem": "乙",
+            "modern_relation": "偏印"
+          },
+          {
+            "slot": 10,
+            "stem": "丙",
+            "modern_relation": "劫财"
+          }
+        ]
+      },
+      {
+        "anchor": "戊",
+        "slots": [
+          {
+            "slot": 1,
+            "stem": "戊",
+            "modern_relation": "比肩"
+          },
+          {
+            "slot": 2,
+            "stem": "己",
+            "modern_relation": "劫财"
+          },
+          {
+            "slot": 3,
+            "stem": "庚",
+            "modern_relation": "食神"
+          },
+          {
+            "slot": 4,
+            "stem": "辛",
+            "modern_relation": "伤官"
+          },
+          {
+            "slot": 5,
+            "stem": "壬",
+            "modern_relation": "偏财"
+          },
+          {
+            "slot": 6,
+            "stem": "癸",
+            "modern_relation": "正财"
+          },
+          {
+            "slot": 7,
+            "stem": "甲",
+            "modern_relation": "七杀"
+          },
+          {
+            "slot": 8,
+            "stem": "乙",
+            "modern_relation": "正官"
+          },
+          {
+            "slot": 9,
+            "stem": "丙",
+            "modern_relation": "偏印"
+          },
+          {
+            "slot": 10,
+            "stem": "丁",
+            "modern_relation": "正印"
+          }
+        ]
+      },
+      {
+        "anchor": "己",
+        "slots": [
+          {
+            "slot": 1,
+            "stem": "己",
+            "modern_relation": "比肩"
+          },
+          {
+            "slot": 2,
+            "stem": "庚",
+            "modern_relation": "伤官"
+          },
+          {
+            "slot": 3,
+            "stem": "辛",
+            "modern_relation": "食神"
+          },
+          {
+            "slot": 4,
+            "stem": "壬",
+            "modern_relation": "正财"
+          },
+          {
+            "slot": 5,
+            "stem": "癸",
+            "modern_relation": "偏财"
+          },
+          {
+            "slot": 6,
+            "stem": "甲",
+            "modern_relation": "正官"
+          },
+          {
+            "slot": 7,
+            "stem": "乙",
+            "modern_relation": "七杀"
+          },
+          {
+            "slot": 8,
+            "stem": "丙",
+            "modern_relation": "正印"
+          },
+          {
+            "slot": 9,
+            "stem": "丁",
+            "modern_relation": "偏印"
+          },
+          {
+            "slot": 10,
+            "stem": "戊",
+            "modern_relation": "劫财"
+          }
+        ]
+      },
+      {
+        "anchor": "庚",
+        "slots": [
+          {
+            "slot": 1,
+            "stem": "庚",
+            "modern_relation": "比肩"
+          },
+          {
+            "slot": 2,
+            "stem": "辛",
+            "modern_relation": "劫财"
+          },
+          {
+            "slot": 3,
+            "stem": "壬",
+            "modern_relation": "食神"
+          },
+          {
+            "slot": 4,
+            "stem": "癸",
+            "modern_relation": "伤官"
+          },
+          {
+            "slot": 5,
+            "stem": "甲",
+            "modern_relation": "偏财"
+          },
+          {
+            "slot": 6,
+            "stem": "乙",
+            "modern_relation": "正财"
+          },
+          {
+            "slot": 7,
+            "stem": "丙",
+            "modern_relation": "七杀"
+          },
+          {
+            "slot": 8,
+            "stem": "丁",
+            "modern_relation": "正官"
+          },
+          {
+            "slot": 9,
+            "stem": "戊",
+            "modern_relation": "偏印"
+          },
+          {
+            "slot": 10,
+            "stem": "己",
+            "modern_relation": "正印"
+          }
+        ]
+      },
+      {
+        "anchor": "辛",
+        "slots": [
+          {
+            "slot": 1,
+            "stem": "辛",
+            "modern_relation": "比肩"
+          },
+          {
+            "slot": 2,
+            "stem": "壬",
+            "modern_relation": "伤官"
+          },
+          {
+            "slot": 3,
+            "stem": "癸",
+            "modern_relation": "食神"
+          },
+          {
+            "slot": 4,
+            "stem": "甲",
+            "modern_relation": "正财"
+          },
+          {
+            "slot": 5,
+            "stem": "乙",
+            "modern_relation": "偏财"
+          },
+          {
+            "slot": 6,
+            "stem": "丙",
+            "modern_relation": "正官"
+          },
+          {
+            "slot": 7,
+            "stem": "丁",
+            "modern_relation": "七杀"
+          },
+          {
+            "slot": 8,
+            "stem": "戊",
+            "modern_relation": "正印"
+          },
+          {
+            "slot": 9,
+            "stem": "己",
+            "modern_relation": "偏印"
+          },
+          {
+            "slot": 10,
+            "stem": "庚",
+            "modern_relation": "劫财"
+          }
+        ]
+      },
+      {
+        "anchor": "壬",
+        "slots": [
+          {
+            "slot": 1,
+            "stem": "壬",
+            "modern_relation": "比肩"
+          },
+          {
+            "slot": 2,
+            "stem": "癸",
+            "modern_relation": "劫财"
+          },
+          {
+            "slot": 3,
+            "stem": "甲",
+            "modern_relation": "食神"
+          },
+          {
+            "slot": 4,
+            "stem": "乙",
+            "modern_relation": "伤官"
+          },
+          {
+            "slot": 5,
+            "stem": "丙",
+            "modern_relation": "偏财"
+          },
+          {
+            "slot": 6,
+            "stem": "丁",
+            "modern_relation": "正财"
+          },
+          {
+            "slot": 7,
+            "stem": "戊",
+            "modern_relation": "七杀"
+          },
+          {
+            "slot": 8,
+            "stem": "己",
+            "modern_relation": "正官"
+          },
+          {
+            "slot": 9,
+            "stem": "庚",
+            "modern_relation": "偏印"
+          },
+          {
+            "slot": 10,
+            "stem": "辛",
+            "modern_relation": "正印"
+          }
+        ]
+      },
+      {
+        "anchor": "癸",
+        "slots": [
+          {
+            "slot": 1,
+            "stem": "癸",
+            "modern_relation": "比肩"
+          },
+          {
+            "slot": 2,
+            "stem": "甲",
+            "modern_relation": "伤官"
+          },
+          {
+            "slot": 3,
+            "stem": "乙",
+            "modern_relation": "食神"
+          },
+          {
+            "slot": 4,
+            "stem": "丙",
+            "modern_relation": "正财"
+          },
+          {
+            "slot": 5,
+            "stem": "丁",
+            "modern_relation": "偏财"
+          },
+          {
+            "slot": 6,
+            "stem": "戊",
+            "modern_relation": "正官"
+          },
+          {
+            "slot": 7,
+            "stem": "己",
+            "modern_relation": "七杀"
+          },
+          {
+            "slot": 8,
+            "stem": "庚",
+            "modern_relation": "正印"
+          },
+          {
+            "slot": 9,
+            "stem": "辛",
+            "modern_relation": "偏印"
+          },
+          {
+            "slot": 10,
+            "stem": "壬",
+            "modern_relation": "劫财"
+          }
+        ]
+      }
+    ],
+    "conditional_annotation": {
+      "officer_yang_slot": 8,
+      "officer_yin_slot": 6,
+      "resource_yang_slot": 10,
+      "resource_yin_slot": 8,
+      "results": [
+        {
+          "anchor": "甲",
+          "officer_slot": 8,
+          "officer_modern": "正官",
+          "resource_slot": 10,
+          "resource_modern": "正印"
+        },
+        {
+          "anchor": "乙",
+          "officer_slot": 6,
+          "officer_modern": "正官",
+          "resource_slot": 8,
+          "resource_modern": "正印"
+        },
+        {
+          "anchor": "丙",
+          "officer_slot": 8,
+          "officer_modern": "正官",
+          "resource_slot": 10,
+          "resource_modern": "正印"
+        },
+        {
+          "anchor": "丁",
+          "officer_slot": 6,
+          "officer_modern": "正官",
+          "resource_slot": 8,
+          "resource_modern": "正印"
+        },
+        {
+          "anchor": "戊",
+          "officer_slot": 8,
+          "officer_modern": "正官",
+          "resource_slot": 10,
+          "resource_modern": "正印"
+        },
+        {
+          "anchor": "己",
+          "officer_slot": 6,
+          "officer_modern": "正官",
+          "resource_slot": 8,
+          "resource_modern": "正印"
+        },
+        {
+          "anchor": "庚",
+          "officer_slot": 8,
+          "officer_modern": "正官",
+          "resource_slot": 10,
+          "resource_modern": "正印"
+        },
+        {
+          "anchor": "辛",
+          "officer_slot": 6,
+          "officer_modern": "正官",
+          "resource_slot": 8,
+          "resource_modern": "正印"
+        },
+        {
+          "anchor": "壬",
+          "officer_slot": 8,
+          "officer_modern": "正官",
+          "resource_slot": 10,
+          "resource_modern": "正印"
+        },
+        {
+          "anchor": "癸",
+          "officer_slot": 6,
+          "officer_modern": "正官",
+          "resource_slot": 8,
+          "resource_modern": "正印"
+        }
+      ],
+      "scope": "Modern six reading and latter received note jointly yield 正官正印 20/20 conditional cells; not historical glyph adjudication. Received Wikisource note repeats 八. No reverse correction by model."
+    },
+    "unresolved_slots": [
+      1,
+      2,
+      4
+    ],
+    "scope": "Demonstrates relative stem structure under assumptions, not exclusive birth-day anchor, prediction or authorship."
+  },
+  "registry_query": {
+    "id": "tianwen-jingji-stem-ordinal-and-time-supplement-20261227",
+    "status": "PENDING_EXACT_ACTIVE_HEAD",
+    "retained_time_supplement_count": 4
+  },
+  "source_count_delta": 0,
+  "physical_witness_count_delta": 0,
+  "risk_changes": [],
+  "runtime_changes": [],
+  "transmission_impact": "NONE",
+  "next": "Receive combined query, inspect hits; only revisit actual original poem when access available. Independent early Ziwei placement / datable Song-Yuan day-stem evidence remains NEXT."
+}
