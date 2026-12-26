@@ -630,5 +630,244 @@
     "runtime_changes": [],
     "transmission_impact": "NONE",
     "next": "If activity HEAD remains exact and all applicable parent runs pass, fast-forward staged candidate without force, run and inspect new continuity receipt; then exit bounded time package and return independent early Ziwei/Song-Yuan day-stem research."
+  },
+  "forward_only_event_coordinate_order_control": {
+    "date": "2026-12-27",
+    "base_active_head": "e0b90320eff2e1578535c47d2f0472d33fb77b8d",
+    "base_candidate": "cef9d3aa507790c33909dc71785c60afb723fb70",
+    "base_tree": "2d223b8cfe30be274c56dfdc12c3f531d3d0c6f1",
+    "active_ci": {
+      "runs": 15,
+      "success": 13,
+      "nonpass": [
+        {
+          "id": 51976524792,
+          "name": "clean-training-system",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51975996527,
+          "name": "clean-training-system",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    "source": {
+      "work": "御製厯象考成",
+      "juan": "上編4",
+      "section": "節氣時刻",
+      "volume": "0790",
+      "digital": 179,
+      "printed": "790-174",
+      "page_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0790冊.djvu/179",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0790%E5%86%8A.djvu/page179-3840px-%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0790%E5%86%8A.djvu.jpg",
+      "image_observed": true,
+      "original_image_sha256": null,
+      "transcription_page_revision": 13553801,
+      "scope": "目读恒气/定气、同一节气各地时刻差、非天行之故、每度四分偏东加偏西减；同一四库物件，未取原字节，末句京师后疑字不据转录终裁。"
+    },
+    "prior_evidence_reused": {
+      "regional_rows": 16,
+      "source_page_631_reopened": true,
+      "not_counted_as_new": true,
+      "existing_batch_09A": "Astronomical solar-term instants and natal boundary doctrine separated",
+      "existing_batch_11G": "Datong internal clock scale and midnight day boundary; no absolute geographic anchor",
+      "existing_batch_12PI": "Same hidden coordinate internal fit cannot identify absolute meridian"
+    },
+    "coordinate_order_control": {
+      "method": "Use same printed integer-second geographic offset for both events; fixed illustrative term anchors, signed day offsets retained; >= is explicit test convention only. Mixed frames and modulo-only wall clocks are negative controls.",
+      "anchors_seconds": [
+        0,
+        60,
+        43200,
+        86340
+      ],
+      "birth_minus_term_seconds": [
+        -3600,
+        -1800,
+        -600,
+        -60,
+        -1,
+        0,
+        1,
+        60,
+        600,
+        1800,
+        3600
+      ],
+      "total_cases": 704,
+      "consistent_pass": 704,
+      "birth_only_mismatch": 232,
+      "term_only_mismatch": 216,
+      "clock_without_date_mismatch": 93,
+      "by_region": [
+        {
+          "name": "盛京",
+          "offset_seconds": 1740,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 12,
+          "term_only_mismatch": 16,
+          "clock_without_date_mismatch": 5
+        },
+        {
+          "name": "浙江",
+          "offset_seconds": 886,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 12,
+          "term_only_mismatch": 16,
+          "clock_without_date_mismatch": 6
+        },
+        {
+          "name": "福建",
+          "offset_seconds": 716,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 12,
+          "term_only_mismatch": 16,
+          "clock_without_date_mismatch": 6
+        },
+        {
+          "name": "江南",
+          "offset_seconds": 552,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 8,
+          "term_only_mismatch": 12,
+          "clock_without_date_mismatch": 8
+        },
+        {
+          "name": "山東",
+          "offset_seconds": 540,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 8,
+          "term_only_mismatch": 12,
+          "clock_without_date_mismatch": 8
+        },
+        {
+          "name": "江西",
+          "offset_seconds": -148,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 12,
+          "term_only_mismatch": 8,
+          "clock_without_date_mismatch": 9
+        },
+        {
+          "name": "河南",
+          "offset_seconds": -464,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 12,
+          "term_only_mismatch": 8,
+          "clock_without_date_mismatch": 9
+        },
+        {
+          "name": "湖廣",
+          "offset_seconds": -548,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 12,
+          "term_only_mismatch": 8,
+          "clock_without_date_mismatch": 8
+        },
+        {
+          "name": "廣東",
+          "offset_seconds": -853,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 16,
+          "term_only_mismatch": 12,
+          "clock_without_date_mismatch": 6
+        },
+        {
+          "name": "山西",
+          "offset_seconds": -951,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 16,
+          "term_only_mismatch": 12,
+          "clock_without_date_mismatch": 6
+        },
+        {
+          "name": "廣西",
+          "offset_seconds": -1499,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 16,
+          "term_only_mismatch": 12,
+          "clock_without_date_mismatch": 6
+        },
+        {
+          "name": "陜西",
+          "offset_seconds": -1815,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 20,
+          "term_only_mismatch": 16,
+          "clock_without_date_mismatch": 4
+        },
+        {
+          "name": "貴州",
+          "offset_seconds": -2371,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 20,
+          "term_only_mismatch": 16,
+          "clock_without_date_mismatch": 3
+        },
+        {
+          "name": "四川",
+          "offset_seconds": -2944,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 20,
+          "term_only_mismatch": 16,
+          "clock_without_date_mismatch": 3
+        },
+        {
+          "name": "雲南",
+          "offset_seconds": -3268,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 20,
+          "term_only_mismatch": 16,
+          "clock_without_date_mismatch": 3
+        },
+        {
+          "name": "朝鮮",
+          "offset_seconds": 2520,
+          "cases": 44,
+          "consistent_pass": 44,
+          "birth_only_mismatch": 16,
+          "term_only_mismatch": 20,
+          "clock_without_date_mismatch": 3
+        }
+      ],
+      "strict_monotonic_order_argument": "For a strictly increasing common f, b>=j iff f(b)>=f(j). A constant shift is an exact special case; do not compare unqualified wall clocks through DST folds or discard date, and do not assume time-varying corrections are a shared fixed offset.",
+      "not_prediction_accuracy": true,
+      "not_runtime_test": true
+    },
+    "query": {
+      "preserved_pending_request_id": "tianwen-kaocheng-time-unit-geographic-replay-20261227",
+      "preserved_request_blob": "b7dbd10ec4a4f276846205662f1f586bd8988f47",
+      "supplemental_terms_not_yet_scanned": [
+        "0790冊.djvu/179",
+        "非天行之故",
+        "地平經差",
+        "東西之里差"
+      ],
+      "scope": "Same registered-work candidate; no formal source admission; no all-history dedup claim."
+    },
+    "source_count_delta": 0,
+    "physical_witness_count_delta": 0,
+    "risk_changes": [],
+    "runtime_changes": [],
+    "transmission_impact": "NONE",
+    "next": "After active parent CI passes, fast-forward this staged chain only if exact parent/ancestry verified and authorized, execute existing query and inspect supplemental literal terms or keep explicit candidate limits; return to independent early Ziwei and Song-Yuan day-stem research. Do not expand this same-work timing branch absent material new evidence."
   }
 }
