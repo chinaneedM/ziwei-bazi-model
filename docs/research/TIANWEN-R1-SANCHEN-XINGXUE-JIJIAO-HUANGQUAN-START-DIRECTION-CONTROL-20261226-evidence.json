@@ -1,0 +1,211 @@
+{
+  "schema": "TIANWEN-SANCHEN-XINGXUE-JIJIAO-HUANGQUAN-START-DIRECTION-CONTROL-R1",
+  "date": "2026-12-26",
+  "active_base": "27fb7cde1c18848a71366302b33a00e49491bc7d",
+  "staged_parent": "6f34bed513b802a7b982ba4fdf5de2d1b6123124",
+  "staged_tree": "bc862f6e6e8766a481f8b50f2b0b87af4c956cf8",
+  "preparation_ci": {
+    "active": {
+      "in_progress": 1,
+      "success": 14
+    },
+    "staged": {
+      "in_progress": 1
+    }
+  },
+  "prior_request": {
+    "id": "tianwen-luoluzi-xu-wyg0809-day-stem-glyph-20261226",
+    "blob": "f54d2d0627a216c3208a7423defd8acf2b53583f",
+    "unchanged": true
+  },
+  "received": {
+    "sanchen": {
+      "url": "https://www.shidianguji.com/zh/book/7461522579262537769/chapter/1lomxj13kcjz7",
+      "lines": [
+        158,
+        183
+      ],
+      "partial_table": true,
+      "mao_variant": "辰",
+      "physical_target_page_seen": false
+    },
+    "xingxue": {
+      "url": "https://www.shidianguji.com/book/SK1609/chapter/1m1qpug7zl2r2",
+      "lines": [
+        6,
+        10
+      ],
+      "full_table": true
+    },
+    "wikisource": {
+      "url": "https://zh.wikisource.org/zh-hant/星學大成_(四庫全書本)/卷07",
+      "lines": [
+        320,
+        332
+      ],
+      "glyph_normalization": "己 to 巳 for branch working model only",
+      "independent_physical_witness": false
+    },
+    "mak": {
+      "url": "https://www.sciamvs.org/files/SCIAMVS_15_105-169_Mak.pdf",
+      "screenshot_zero_based": 61,
+      "printed": 166,
+      "embedded_folios": "7.39–40",
+      "actual_screenshot_seen": true,
+      "target_start_table_present": false,
+      "previously_registered": true
+    }
+  },
+  "model": {
+    "branches": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "rows": [
+      {
+        "input": "子",
+        "start": "亥",
+        "offset": 11
+      },
+      {
+        "input": "丑",
+        "start": "寅",
+        "offset": 1
+      },
+      {
+        "input": "寅",
+        "start": "巳",
+        "offset": 3
+      },
+      {
+        "input": "卯",
+        "start": "申",
+        "offset": 5
+      },
+      {
+        "input": "辰",
+        "start": "卯",
+        "offset": 11
+      },
+      {
+        "input": "巳",
+        "start": "午",
+        "offset": 1
+      },
+      {
+        "input": "午",
+        "start": "酉",
+        "offset": 3
+      },
+      {
+        "input": "未",
+        "start": "子",
+        "offset": 5
+      },
+      {
+        "input": "申",
+        "start": "戌",
+        "offset": 2
+      },
+      {
+        "input": "酉",
+        "start": "未",
+        "offset": 10
+      },
+      {
+        "input": "戌",
+        "start": "丑",
+        "offset": 3
+      },
+      {
+        "input": "亥",
+        "start": "辰",
+        "offset": 5
+      }
+    ],
+    "distinct_outputs": 12,
+    "affine_candidates": [],
+    "conditional_mao_replacement": {
+      "distinct_outputs": 11,
+      "duplicate": "辰",
+      "missing": "申"
+    },
+    "samples": [
+      {
+        "age": 1,
+        "forward": "亥",
+        "reverse": "亥"
+      },
+      {
+        "age": 11,
+        "forward": "酉",
+        "reverse": "丑"
+      },
+      {
+        "age": 21,
+        "forward": "未",
+        "reverse": "卯"
+      }
+    ],
+    "same_start_forward_reverse": {
+      "total": 144,
+      "same": 24,
+      "different": 120,
+      "age_labels_same": [
+        1,
+        7
+      ]
+    },
+    "scope": "conditional textual ring coordinates only; not confirmed same start for Huangquan, historical effect, age convention or drawing orientation"
+  },
+  "semantic_preflight": {
+    "research_tree": "4d7cd47c461ce37ab278a8cf9ae223e6945125a7",
+    "entries": 3276,
+    "topic_reports_and_outlines_read": 6,
+    "whole_history_semantics_complete": false,
+    "older_three_limits_not_recounted": true
+  },
+  "pending_registry_request": {
+    "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+    "query_id": "tianwen-sanchen-jijiao-huangquan-start-direction-20261226",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "terms": [
+      "急脚限",
+      "急腳限",
+      "黄泉急脚",
+      "黃泉急腳",
+      "急脚限例",
+      "急腳限例",
+      "卯起申",
+      "卯起辰",
+      "子起亥",
+      "酉上一十一",
+      "未上二十一",
+      "1m1qpug7zl2r2",
+      "1lomxj13kcjz7",
+      "斗底急腳限",
+      "斗底急脚限",
+      "7461522579262537769",
+      "星學大成",
+      "三辰通載"
+    ],
+    "limit": 20
+  },
+  "pending_registry_request_status": "NOT_RUN_OR_ACTIVATED",
+  "source_count_delta": 0,
+  "physical_witness_count_delta": 0,
+  "risk_changes": 0,
+  "runtime_changes": 0,
+  "transmission_impact": "NONE"
+}
