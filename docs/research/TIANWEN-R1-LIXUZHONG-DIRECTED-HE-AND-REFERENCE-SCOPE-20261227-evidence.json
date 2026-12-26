@@ -1,0 +1,394 @@
+{
+  "schema": "TIANWEN-R1-HISTORICAL-RESEARCH-CANDIDATE",
+  "date": "2026-12-27",
+  "active_head": "f5110655a6f0040d941b65cc71560a591bde7605",
+  "candidate_parent": "044e1bc036d0d88a76410c2eda3e1427911bd1f5",
+  "candidate_tree": "a4fe0a1ada1fc334d600a82096ce9c6d803dbc31",
+  "active_ci": {
+    "total": 15,
+    "success": 15,
+    "other": []
+  },
+  "scope": "Historical semantics of directed combinations and input anchors, not prediction",
+  "preflight": {
+    "tree_filters": [
+      "LIXUZHONG",
+      "LI.XUZHONG",
+      "COMBINATION",
+      "JIAHE",
+      "HEHUA",
+      "TIANDI.HE"
+    ],
+    "reviewed_reports": [
+      "TIANWEN-13ZD-TANG-LIXUZHONG-SIKU-CRITICAL-RECEIVED-WITNESSES-R1.md",
+      "TIANWEN-15FF-R11-JINGJI-V4-COMBINATION-BLOCKER-AND-SEATED-TRANSFORMATION-CONTROL-R1.md",
+      "TIANWEN-R1-JINGJI-TONGHUI-DIAOTAISUI-REFERENCE-AND-JIAHE-PHILOLOGY-20261225.md",
+      "TIANWEN-BAZI-HISTORICAL-OUTLINE-R1.md",
+      "TIANWEN-R1-DEEP-RESEARCH-DISCRIMINATING-CASES-20261216.md"
+    ],
+    "targeted_exact_string_scan_no_pair_hit_in_first_four_reports": true,
+    "root647_literal_screen_no_target_hits": true,
+    "whole_history_semantic_dedup": false
+  },
+  "sources": [
+    {
+      "url": "https://zh.wikisource.org/zh-hant/李虛中命書_(四庫全書本)/卷中",
+      "scope": "received WYG electronic text, L114–115; 通理物化 and 真假邪正, exact paired and directional clauses; no folio image"
+    },
+    {
+      "url": "https://cialloshushu.com/hant/library/SK1601/3.html",
+      "scope": "same WYG title family electronic received 通理物化 example, not independent ancient witness"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/SK1601/chapter/1kghpraraltsr",
+      "scope": "chapter title and opening received, exact target search not reproduced; not affirmative corroboration"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/CMHJH077/chapter/1kxqasnlzv1h0",
+      "scope": "chapter title/opening only; target search not reproduced"
+    }
+  ],
+  "ziwei_access": {
+    "url": "https://commons.wikimedia.org/wiki/File:CNTS-00047996572_紫微斗數方書.pdf",
+    "scope": "existing 153-page public surrogate metadata rechecked; PDF web open and two page previews inaccessible; container DNS lookup failed; no new folio; no more probes"
+  },
+  "formal_model": {
+    "description": "Use modern conventional stem five-combination and branch six-combination as symmetric comparator, not historical definition. Jia=Zi=0; stem gap=5 mod10, branch sum=1 mod12. All 60x60 ordered pairs (including self); no actual birth-calendar constraints or transformation assertions.",
+    "stats": {
+      "both": 60,
+      "stem_only": 300,
+      "branch_only": 240,
+      "neither": 3000
+    },
+    "reverse_invariant": 3600,
+    "unordered_double": 30,
+    "double_pairs": [
+      [
+        "甲子",
+        "己丑"
+      ],
+      [
+        "乙丑",
+        "庚子"
+      ],
+      [
+        "丙寅",
+        "辛亥"
+      ],
+      [
+        "丁卯",
+        "壬戌"
+      ],
+      [
+        "戊辰",
+        "癸酉"
+      ],
+      [
+        "己巳",
+        "甲申"
+      ],
+      [
+        "庚午",
+        "乙未"
+      ],
+      [
+        "辛未",
+        "丙午"
+      ],
+      [
+        "壬申",
+        "丁巳"
+      ],
+      [
+        "癸酉",
+        "戊辰"
+      ],
+      [
+        "甲戌",
+        "己卯"
+      ],
+      [
+        "乙亥",
+        "庚寅"
+      ],
+      [
+        "丙子",
+        "辛丑"
+      ],
+      [
+        "丁丑",
+        "壬子"
+      ],
+      [
+        "戊寅",
+        "癸亥"
+      ],
+      [
+        "己卯",
+        "甲戌"
+      ],
+      [
+        "庚辰",
+        "乙酉"
+      ],
+      [
+        "辛巳",
+        "丙申"
+      ],
+      [
+        "壬午",
+        "丁未"
+      ],
+      [
+        "癸未",
+        "戊午"
+      ],
+      [
+        "甲申",
+        "己巳"
+      ],
+      [
+        "乙酉",
+        "庚辰"
+      ],
+      [
+        "丙戌",
+        "辛卯"
+      ],
+      [
+        "丁亥",
+        "壬寅"
+      ],
+      [
+        "戊子",
+        "癸丑"
+      ],
+      [
+        "己丑",
+        "甲子"
+      ],
+      [
+        "庚寅",
+        "乙亥"
+      ],
+      [
+        "辛卯",
+        "丙戌"
+      ],
+      [
+        "壬辰",
+        "丁酉"
+      ],
+      [
+        "癸巳",
+        "戊申"
+      ],
+      [
+        "甲午",
+        "己未"
+      ],
+      [
+        "乙未",
+        "庚午"
+      ],
+      [
+        "丙申",
+        "辛巳"
+      ],
+      [
+        "丁酉",
+        "壬辰"
+      ],
+      [
+        "戊戌",
+        "癸卯"
+      ],
+      [
+        "己亥",
+        "甲寅"
+      ],
+      [
+        "庚子",
+        "乙丑"
+      ],
+      [
+        "辛丑",
+        "丙子"
+      ],
+      [
+        "壬寅",
+        "丁亥"
+      ],
+      [
+        "癸卯",
+        "戊戌"
+      ],
+      [
+        "甲辰",
+        "己酉"
+      ],
+      [
+        "乙巳",
+        "庚申"
+      ],
+      [
+        "丙午",
+        "辛未"
+      ],
+      [
+        "丁未",
+        "壬午"
+      ],
+      [
+        "戊申",
+        "癸巳"
+      ],
+      [
+        "己酉",
+        "甲辰"
+      ],
+      [
+        "庚戌",
+        "乙卯"
+      ],
+      [
+        "辛亥",
+        "丙寅"
+      ],
+      [
+        "壬子",
+        "丁丑"
+      ],
+      [
+        "癸丑",
+        "戊子"
+      ],
+      [
+        "甲寅",
+        "己亥"
+      ],
+      [
+        "乙卯",
+        "庚戌"
+      ],
+      [
+        "丙辰",
+        "辛酉"
+      ],
+      [
+        "丁巳",
+        "壬申"
+      ],
+      [
+        "戊午",
+        "癸未"
+      ],
+      [
+        "己未",
+        "甲午"
+      ],
+      [
+        "庚申",
+        "乙巳"
+      ],
+      [
+        "辛酉",
+        "丙辰"
+      ],
+      [
+        "壬戌",
+        "丁卯"
+      ],
+      [
+        "癸亥",
+        "戊寅"
+      ]
+    ],
+    "examples": [
+      {
+        "first": "甲子",
+        "second": "己丑",
+        "first_nayin": "金",
+        "second_nayin": "火",
+        "stem_he": true,
+        "branch_he": true,
+        "scope": "卷中真假邪正：正向相较不及反向"
+      },
+      {
+        "first": "己丑",
+        "second": "甲子",
+        "first_nayin": "火",
+        "second_nayin": "金",
+        "stem_he": true,
+        "branch_he": true,
+        "scope": "同段明示相对较优"
+      },
+      {
+        "first": "丁亥",
+        "second": "壬辰",
+        "first_nayin": "土",
+        "second_nayin": "水",
+        "stem_he": true,
+        "branch_he": false,
+        "scope": "同段称清洁会，述丁壬合气"
+      },
+      {
+        "first": "壬辰",
+        "second": "丁亥",
+        "first_nayin": "水",
+        "second_nayin": "土",
+        "stem_he": true,
+        "branch_he": false,
+        "scope": "同段称未为尽善"
+      },
+      {
+        "first": "甲辰",
+        "second": "己酉",
+        "first_nayin": "火",
+        "second_nayin": "土",
+        "stem_he": true,
+        "branch_he": true,
+        "scope": "同段以年为夫日为妇之例，明示角色方向"
+      },
+      {
+        "first": "乙酉",
+        "second": "甲辰",
+        "first_nayin": "水",
+        "second_nayin": "火",
+        "stem_he": false,
+        "branch_he": true,
+        "scope": "通理物化传文称天地合，按现代五合不相合；待原字/术义"
+      }
+    ]
+  },
+  "conclusion": "Two directed comparisons have identical unordered structural inputs but distinct received assessments. Ding-Hai/Ren-Chen lacks conventional branch 六合 despite stem 合 and named clean combination; Yi-You/Jia-Chen received '天地合' disagrees with standard stem-five definition; glyph/semantics remain candidates. This cannot be repaired by a symmetric boolean, but does not establish a quantitative or predictive model.",
+  "dating": "Received WYG edition, compiled/attributed layers; reuse 13ZD and later historiography; not an independent Tang or Song original or founder chronology proof.",
+  "pending_query": {
+    "preserved_id": "tianwen-yiyuan-ziweishu-late-zi-controls-20261227",
+    "preserved_blob": "897d737bfaa1b95f910fe2758d999f99f2a10acd",
+    "new_terms_pending": [
+      "李虛中命書",
+      "李虚中命书",
+      "SK1601",
+      "CMHJH077",
+      "1kghpraraltsr",
+      "1kxqasnlzv1h0",
+      "真假邪正",
+      "甲子己丑",
+      "己丑見甲子",
+      "己丑见甲子",
+      "丁亥壬辰",
+      "壬辰生而得丁亥",
+      "乙酉得甲辰",
+      "甲辰得己酉",
+      "通理物化"
+    ],
+    "scope": "Do not replace previous query until its exact-head receipt obtained; dedup incomplete."
+  },
+  "source_count_delta": 0,
+  "physical_witness_count_delta": 0,
+  "risk_changes": [],
+  "runtime_changes": [],
+  "transmission_impact": "NONE",
+  "next": "Complete pending active CI, prior candidate release and query; check these terms and existing records; only seek better source if needed; no prediction implementation."
+}
