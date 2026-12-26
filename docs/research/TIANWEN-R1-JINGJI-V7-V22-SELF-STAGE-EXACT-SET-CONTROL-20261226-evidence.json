@@ -1,0 +1,486 @@
+{
+  "schema": "TIANWEN-JINGJI-V7-V22-SELF-STAGE-EXACT-SET-R1",
+  "date": "2026-12-26",
+  "base_head": "e6585c13cc87bc0201d1fb4fc5c0d7103b73aa06",
+  "base_tree": "02ed51a7424ed25c0263ae10d09ca32a8bdbfcea",
+  "base_ci": {
+    "total": 35,
+    "success": 35,
+    "continuity_run": 51917103960,
+    "job": 160515455813
+  },
+  "prior_overlap": {
+    "report": "docs/research/TIANWEN-15FF-R11-JINGJI-LUOLUZI-YEAR-DAY-NAYIN-DUAL-REFERENCE-R1.md",
+    "section": "9 and forward-only calculation erratum",
+    "old_10_rows_not_recounted": true
+  },
+  "evidence_layers": {
+    "wiki": {
+      "url": "https://zh.wikisource.org/zh-hant/五行精紀",
+      "v7_lines": [
+        2749,
+        2785
+      ],
+      "v22_lines": [
+        5985,
+        5987
+      ],
+      "independent_physical_witness": false
+    },
+    "ctext": {
+      "url": "https://ctext.org/wiki.pl?chapter=348064&if=gb&remap=gb",
+      "search_result_line": 78
+    },
+    "nlk": {
+      "id": "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-NLK-CNTS-00047981911",
+      "pdf_lines": [
+        1907,
+        1914
+      ],
+      "screenshot_indexes_failed": [
+        131,
+        132
+      ],
+      "file_page": "https://commons.wikimedia.org/wiki/File:CNTS-00047981911_4_五行精紀.pdf",
+      "metadata_bytes": 32722774,
+      "metadata_sha1": "9c241a4774bf36a68504bf3f2d448bc31dabec65",
+      "hash_independently_recomputed": false,
+      "original_page_seen": false
+    },
+    "digital_chapter_endings": [
+      {
+        "url": "https://www.shidianguji.com/zh/book/NGJ892411999013122114408/chapter/1lmyjag2jo9bm",
+        "observed_lines": [
+          119,
+          129
+        ],
+        "end": "三元有地，四柱迎合；卷尾"
+      },
+      {
+        "url": "https://www.shidianguji.com/zh/book/NGJ8922621209348/chapter/1lnvyvv9vetk8",
+        "observed_lines": [
+          231,
+          243
+        ],
+        "end": "守刑者不亂、人生元命；下一篇"
+      }
+    ],
+    "physical_absence_inferred": false
+  },
+  "model": {
+    "stems": [
+      "甲",
+      "乙",
+      "丙",
+      "丁",
+      "戊",
+      "己",
+      "庚",
+      "辛",
+      "壬",
+      "癸"
+    ],
+    "branches": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "phase_sequence": [
+      "生",
+      "沐浴",
+      "冠带",
+      "临官",
+      "旺",
+      "衰",
+      "病",
+      "死",
+      "墓",
+      "绝",
+      "胎",
+      "养"
+    ],
+    "nayin_30_pairs": [
+      "金",
+      "火",
+      "木",
+      "土",
+      "金",
+      "火",
+      "水",
+      "土",
+      "金",
+      "木",
+      "水",
+      "土",
+      "火",
+      "木",
+      "水",
+      "金",
+      "火",
+      "木",
+      "土",
+      "金",
+      "火",
+      "水",
+      "土",
+      "金",
+      "木",
+      "水",
+      "土",
+      "火",
+      "木",
+      "水"
+    ],
+    "nayin_birth": {
+      "金": "巳",
+      "木": "亥",
+      "水": "申",
+      "火": "寅",
+      "土": "申"
+    },
+    "stem_birth": [
+      "亥",
+      "午",
+      "寅",
+      "酉",
+      "寅",
+      "酉",
+      "巳",
+      "子",
+      "申",
+      "卯"
+    ],
+    "formulas": {
+      "nayin": "phase[(branchIndex-birthIndex[nayinElement]) mod 12]",
+      "stem": "phase[((branchIndex-stemBirthIndex)*(yang?1:-1)) mod 12]"
+    },
+    "rows": [
+      {
+        "phase": "生",
+        "records": [
+          {
+            "pillar": "甲申",
+            "printed_element": "水",
+            "nayin_element": "水",
+            "nayin_phase": "生",
+            "stem_phase": "绝"
+          },
+          {
+            "pillar": "丙寅",
+            "printed_element": "火",
+            "nayin_element": "火",
+            "nayin_phase": "生",
+            "stem_phase": "生"
+          },
+          {
+            "pillar": "己亥",
+            "printed_element": "木",
+            "nayin_element": "木",
+            "nayin_phase": "生",
+            "stem_phase": "胎"
+          },
+          {
+            "pillar": "辛巳",
+            "printed_element": "金",
+            "nayin_element": "金",
+            "nayin_phase": "生",
+            "stem_phase": "死"
+          },
+          {
+            "pillar": "戊申",
+            "printed_element": "土",
+            "nayin_element": "土",
+            "nayin_phase": "生",
+            "stem_phase": "病"
+          }
+        ],
+        "match_nayin": 5,
+        "match_stem": 1,
+        "generated": [
+          "丙寅",
+          "辛巳",
+          "甲申",
+          "己亥",
+          "戊申"
+        ],
+        "exact_set": true
+      },
+      {
+        "phase": "旺",
+        "records": [
+          {
+            "pillar": "丙子",
+            "printed_element": "水",
+            "nayin_element": "水",
+            "nayin_phase": "旺",
+            "stem_phase": "胎"
+          },
+          {
+            "pillar": "戊午",
+            "printed_element": "火",
+            "nayin_element": "火",
+            "nayin_phase": "旺",
+            "stem_phase": "旺"
+          },
+          {
+            "pillar": "辛卯",
+            "printed_element": "木",
+            "nayin_element": "木",
+            "nayin_phase": "旺",
+            "stem_phase": "绝"
+          },
+          {
+            "pillar": "癸酉",
+            "printed_element": "金",
+            "nayin_element": "金",
+            "nayin_phase": "旺",
+            "stem_phase": "病"
+          },
+          {
+            "pillar": "庚子",
+            "printed_element": "土",
+            "nayin_element": "土",
+            "nayin_phase": "旺",
+            "stem_phase": "死"
+          }
+        ],
+        "match_nayin": 5,
+        "match_stem": 1,
+        "generated": [
+          "癸酉",
+          "丙子",
+          "辛卯",
+          "庚子",
+          "戊午"
+        ],
+        "exact_set": true
+      },
+      {
+        "phase": "临官",
+        "records": [
+          {
+            "pillar": "癸亥",
+            "printed_element": "水",
+            "nayin_element": "水",
+            "nayin_phase": "临官",
+            "stem_phase": "旺"
+          },
+          {
+            "pillar": "乙巳",
+            "printed_element": "火",
+            "nayin_element": "火",
+            "nayin_phase": "临官",
+            "stem_phase": "沐浴"
+          },
+          {
+            "pillar": "庚寅",
+            "printed_element": "木",
+            "nayin_element": "木",
+            "nayin_phase": "临官",
+            "stem_phase": "绝"
+          },
+          {
+            "pillar": "壬申",
+            "printed_element": "金",
+            "nayin_element": "金",
+            "nayin_phase": "临官",
+            "stem_phase": "生"
+          },
+          {
+            "pillar": "丁亥",
+            "printed_element": "土",
+            "nayin_element": "土",
+            "nayin_phase": "临官",
+            "stem_phase": "胎"
+          }
+        ],
+        "match_nayin": 5,
+        "match_stem": 0,
+        "generated": [
+          "壬申",
+          "丁亥",
+          "庚寅",
+          "乙巳",
+          "癸亥"
+        ],
+        "exact_set": true
+      },
+      {
+        "phase": "死",
+        "records": [
+          {
+            "pillar": "乙卯",
+            "printed_element": "水",
+            "nayin_element": "水",
+            "nayin_phase": "死",
+            "stem_phase": "临官"
+          },
+          {
+            "pillar": "丁酉",
+            "printed_element": "火",
+            "nayin_element": "火",
+            "nayin_phase": "死",
+            "stem_phase": "生"
+          },
+          {
+            "pillar": "壬午",
+            "printed_element": "木",
+            "nayin_element": "木",
+            "nayin_phase": "死",
+            "stem_phase": "胎"
+          },
+          {
+            "pillar": "甲子",
+            "printed_element": "金",
+            "nayin_element": "金",
+            "nayin_phase": "死",
+            "stem_phase": "沐浴"
+          },
+          {
+            "pillar": "己卯",
+            "printed_element": "土",
+            "nayin_element": "土",
+            "nayin_phase": "死",
+            "stem_phase": "病"
+          }
+        ],
+        "match_nayin": 5,
+        "match_stem": 0,
+        "generated": [
+          "甲子",
+          "己卯",
+          "壬午",
+          "丁酉",
+          "乙卯"
+        ],
+        "exact_set": true
+      },
+      {
+        "phase": "绝",
+        "records": [
+          {
+            "pillar": "癸巳",
+            "printed_element": "水",
+            "nayin_element": "水",
+            "nayin_phase": "绝",
+            "stem_phase": "胎"
+          },
+          {
+            "pillar": "乙亥",
+            "printed_element": "火",
+            "nayin_element": "火",
+            "nayin_phase": "绝",
+            "stem_phase": "死"
+          },
+          {
+            "pillar": "庚申",
+            "printed_element": "木",
+            "nayin_element": "木",
+            "nayin_phase": "绝",
+            "stem_phase": "临官"
+          },
+          {
+            "pillar": "壬寅",
+            "printed_element": "金",
+            "nayin_element": "金",
+            "nayin_phase": "绝",
+            "stem_phase": "病"
+          },
+          {
+            "pillar": "丁巳",
+            "printed_element": "土",
+            "nayin_element": "土",
+            "nayin_phase": "绝",
+            "stem_phase": "旺"
+          }
+        ],
+        "match_nayin": 5,
+        "match_stem": 0,
+        "generated": [
+          "乙亥",
+          "癸巳",
+          "壬寅",
+          "丁巳",
+          "庚申"
+        ],
+        "exact_set": true
+      },
+      {
+        "phase": "墓",
+        "records": [
+          {
+            "pillar": "壬辰",
+            "printed_element": "水",
+            "nayin_element": "水",
+            "nayin_phase": "墓",
+            "stem_phase": "墓"
+          },
+          {
+            "pillar": "甲戌",
+            "printed_element": "火",
+            "nayin_element": "火",
+            "nayin_phase": "墓",
+            "stem_phase": "养"
+          },
+          {
+            "pillar": "癸未",
+            "printed_element": "木",
+            "nayin_element": "木",
+            "nayin_phase": "墓",
+            "stem_phase": "墓"
+          },
+          {
+            "pillar": "乙丑",
+            "printed_element": "金",
+            "nayin_element": "金",
+            "nayin_phase": "墓",
+            "stem_phase": "衰"
+          },
+          {
+            "pillar": "丙辰",
+            "printed_element": "土",
+            "nayin_element": "土",
+            "nayin_phase": "墓",
+            "stem_phase": "冠带"
+          }
+        ],
+        "match_nayin": 5,
+        "match_stem": 2,
+        "generated": [
+          "乙丑",
+          "甲戌",
+          "癸未",
+          "壬辰",
+          "丙辰"
+        ],
+        "exact_set": true
+      }
+    ],
+    "total_unique_input_pillars": 30,
+    "total_nayin_matches": 30,
+    "total_stem_matches": 4,
+    "all_six_generated_sets_exact": true,
+    "old_two_groups_overlap": 10,
+    "remaining_four_groups": 20,
+    "algorithm_validation": false
+  },
+  "source_count_change": 0,
+  "physical_witnesses_added": 0,
+  "risk_changes": 0,
+  "runtime_changes": 0,
+  "transmission_impact": "NONE",
+  "registry_query": {
+    "id": "tianwen-jingji-v7-v22-self-stage-exact-set-20261226",
+    "status": "PENDING_EXACT_HEAD",
+    "prior_staged_query_preserved_in": "1ab0de76cfa8e00666286ea58bfbb6cbe565de46"
+  }
+}
