@@ -337,5 +337,83 @@
   "independent_physical_witness_count_delta": 0,
   "risk_changes": 0,
   "transmission_impact": "NONE",
-  "runtime_changes": 0
+  "runtime_changes": 0,
+  "forward_only_registry_receipt": {
+    "head": "96d76f6928b42b39cba42f8fe7494eb96a666dc8",
+    "tree": "df49cb52a20e776515580c4836e39287100fb7ef",
+    "run_id": 51933727682,
+    "job_id": 160568387583,
+    "receipt": {
+      "query_id": "tianwen-r293-numbered-palace-order-20261226",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "request_blob_sha": "b861d98df454f88940cb26677b6d3ef0e988bab2",
+      "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "status": "PASS",
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 1,
+      "per_term_matching_files": {
+        "EXT-TIANWEN-13ZV-NLV-R293": 1,
+        "R.293": 1,
+        "R293": 1,
+        "NLVNPF-0508": 1,
+        "nlvnpf-0508": 0,
+        "安紫微國語歌": 1,
+        "安紫微国语歌": 0,
+        "An tử vi quốc ngữ ca": 0,
+        "volume/666/page/16": 0,
+        "volume/666/page/17": 0,
+        "nlvnpf-0508-016.jpg": 0,
+        "nlvnpf-0508-017.jpg": 0,
+        "nlvnpf-0508-018.jpg": 0,
+        "nlvnpf-0508-019.jpg": 0,
+        "一命宮": 0,
+        "二財帛": 0,
+        "三兄弟": 0,
+        "四田宅": 0,
+        "五子媳": 0,
+        "六奴僕": 0,
+        "十二相貌": 0,
+        "十二相貌宮": 0,
+        "星辰入宮": 0,
+        "R293-NUMBERED-PALACE": 0
+      },
+      "hits": [
+        {
+          "path": "docs/research/TIANWEN-13ZV-VIETNAM-HAN-NOM-ZIWEI-BAZI-SOURCE-SHARD-R1.json",
+          "blob_sha": "bfbb6f24eef24831a2ffec19745d887a429a3d92",
+          "terms": [
+            "EXT-TIANWEN-13ZV-NLV-R293",
+            "R.293",
+            "R293",
+            "NLVNPF-0508",
+            "安紫微國語歌"
+          ]
+        }
+      ],
+      "truncated": false
+    },
+    "matched_records": [
+      {
+        "source_id": "EXT-TIANWEN-13ZV-NLV-R293",
+        "verification_status": "BIBLIOGRAPHIC_METADATA_ONLY",
+        "physical_glyph_authority": false
+      }
+    ],
+    "all_hits_read": true,
+    "interpretation": "One registered holding/digital-surrogate record; no additional physical object or source admission.",
+    "ci_at_preparation": {
+      "total": 22,
+      "success": 21,
+      "unfinished": [
+        {
+          "name": "clean-training-system",
+          "run": 51933727612,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  }
 }
