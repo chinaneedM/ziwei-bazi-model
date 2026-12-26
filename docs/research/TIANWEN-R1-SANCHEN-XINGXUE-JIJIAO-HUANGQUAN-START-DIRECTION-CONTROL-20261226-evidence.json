@@ -207,5 +207,322 @@
   "physical_witness_count_delta": 0,
   "risk_changes": 0,
   "runtime_changes": 0,
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "forward_only_mnemonic_control": {
+    "date": "2026-12-26",
+    "base_head": "8fb8febe4d2662eaa7e219820b4e66c2a0a4792b",
+    "base_tree": "751c3310eeb3b54e75253b000e04fdfc7f1d9a0b",
+    "prior_luoluzi_receipt": {
+      "head": "8fb8febe4d2662eaa7e219820b4e66c2a0a4792b",
+      "tree": "751c3310eeb3b54e75253b000e04fdfc7f1d9a0b",
+      "run_id": 51940984667,
+      "job_id": 160591249264,
+      "status": "PASS",
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 6,
+      "truncated": false,
+      "request_blob_sha": "f54d2d0627a216c3208a7423defd8acf2b53583f",
+      "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "hits": [
+        {
+          "path": "docs/research/TIANWEN-13ZO-LUOLUZI-SOURCE-SHARD-R1.json",
+          "blob": "d1b4e09b8d74517633b8517ba06bb4129aacb26f",
+          "source_id": "EXT-TIANWEN-13ZO-LUOLUZI-XU-RECEIVED",
+          "grade": "RECEIVED_TEXT_VERIFIED",
+          "scope": "徐题署既有记录"
+        },
+        {
+          "path": "docs/research/TIANWEN-14W-XUANSOU-FANG-SANCHE-SOURCE-SHARD-R1.json",
+          "blob": "03e291f364036aa5959102b9d3caaba14f022e9f",
+          "source_id": "EXT-TIANWEN-14W-BL-FANG-SANCHE-CNTS-00109637789-SCAN",
+          "grade": "BIBLIOGRAPHIC_METADATA_ONLY",
+          "scope": "官印同词"
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json",
+          "blob": "b375738ef8c555a48cbce024ff7e5f2f2e4a5bd4",
+          "source_id": "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-JANGSEOGAK-K3-437",
+          "grade": "BIBLIOGRAPHIC_METADATA_ONLY",
+          "scope": "官印同词"
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-RECENT-CANDIDATE-SOURCE-SHARD-R1.json",
+          "blob": "9585232ab0ca78b43e7eb4d4aa0f01d97473b60a",
+          "source_id": "EXT-TIANWEN-15FF-R11-TAOAN-SIKU-TAOXUESHIJI-LIUZHONGBIN",
+          "grade": "RECEIVED_TEXT_VERIFIED",
+          "scope": "官印同词"
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-ZIPING-YISHU-SOURCE-SHARD-R1.json",
+          "blob": "1e8a856ebcc25e95c8c0e4b6c6088ca2bf877881",
+          "source_id": "EXT-TIANWEN-15FF-R11-ZIPING-A00899-J2-RECEIVED",
+          "grade": "RECEIVED_TEXT_VERIFIED",
+          "scope": "官印同词"
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-WUXING-STRENGTH-UPSTREAM-SOURCE-SHARD-R1.json",
+          "blob": "88dfdcad2eff659aabc05314cc6eb5ecada11b39",
+          "source_id": "EXT-TIANWEN-15FF-R11-SANMING-DAY-LU-HOUR",
+          "grade": "RECEIVED_TEXT_VERIFIED",
+          "scope": "官印同词"
+        }
+      ],
+      "all_hits_read": true,
+      "ledger_blob_sha": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+      "ledger_bytes": 5792865,
+      "source_count_delta": 0
+    },
+    "semantic_preflight": {
+      "root_searched": 647,
+      "related_shards_read": 7,
+      "exact_terms_no_hit_in_selected_root_and_shards": true,
+      "whole_history_semantic_dedup": false
+    },
+    "received": {
+      "sanchen": {
+        "url": "https://www.shidianguji.com/zh/book/7461522579262537769/chapter/1lomxj13kcjz7",
+        "lines": [
+          158,
+          172
+        ],
+        "table_mao": "辰",
+        "mnemonic": "蛇蝎奔申"
+      },
+      "xingxue": {
+        "url": "https://zh.wikisource.org/zh-hant/星學大成_(四庫全書本)/卷07",
+        "lines": [
+          318,
+          332
+        ],
+        "table_mao": "申"
+      },
+      "zodiac_control": [
+        {
+          "url": "https://eluc.app/read/DZ1471/4",
+          "line": 119
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hans/明史/卷37",
+          "line": 131
+        }
+      ]
+    },
+    "mnemonic": {
+      "map": {
+        "寶瓶": "子",
+        "磨羯": "丑",
+        "人馬": "寅",
+        "蛇蝎": "卯",
+        "天秤": "辰",
+        "雙女": "巳",
+        "獅子": "午",
+        "蟹": "未",
+        "陰陽": "申",
+        "金牛": "酉",
+        "白羊": "戌",
+        "雙魚": "亥"
+      },
+      "literal": [
+        {
+          "label": "寶瓶",
+          "source": "子",
+          "target": "亥",
+          "agrees": true
+        },
+        {
+          "label": "丑",
+          "source": "丑",
+          "target": "寅",
+          "agrees": true
+        },
+        {
+          "label": "蛇蝎",
+          "source": "卯",
+          "target": "申",
+          "agrees": true
+        },
+        {
+          "label": "天秤",
+          "source": "辰",
+          "target": "卯",
+          "agrees": true
+        },
+        {
+          "label": "雙女",
+          "source": "巳",
+          "target": "午",
+          "agrees": true
+        },
+        {
+          "label": "陰陽",
+          "source": "申",
+          "target": "戌",
+          "agrees": true
+        },
+        {
+          "label": "金牛",
+          "source": "酉",
+          "target": "未",
+          "agrees": true
+        },
+        {
+          "label": "白羊",
+          "source": "戌",
+          "target": "丑",
+          "agrees": true
+        },
+        {
+          "label": "亥",
+          "source": "亥",
+          "target": "辰",
+          "agrees": true
+        }
+      ],
+      "conditional": [
+        {
+          "label": "獅子",
+          "source": "午",
+          "target_label": "金牛",
+          "target": "酉",
+          "agrees": true,
+          "conditional_on_pair_segmentation": true
+        },
+        {
+          "label": "蟹",
+          "source": "未",
+          "target_label": "寶瓶",
+          "target": "子",
+          "agrees": true,
+          "conditional_on_pair_segmentation": true
+        }
+      ],
+      "unresolved": "寅／人馬來缺明示目标支；不补巳",
+      "sanchen_internal_conflict": {
+        "table": "卯起辰",
+        "verse": "蛇蝎奔申",
+        "not_original_glyph_adjudication": true
+      }
+    },
+    "fixed_text": {
+      "repo": "kanripo/KR3g0041",
+      "head": "bd037e049d6d7fca2374537f6f9ee6f5a677348b",
+      "path": "KR3g0041_007.txt",
+      "blob": "71da3afe7fac25447f684dea928327dc1c054578",
+      "lines": [
+        646,
+        662
+      ],
+      "target_folios": [
+        "37b",
+        "38a",
+        "38b"
+      ]
+    },
+    "digital_surrogate": {
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:CADAL06066025_星學大成·卷七~卷八.djvu",
+      "file_id": "06066025",
+      "catalog_pages": 147,
+      "catalog_bytes": 4604026,
+      "catalog_sha1": "64d3689ebe66604bc3744b082da48c5c4d402a1a",
+      "actual_images_seen": [
+        {
+          "page": 1,
+          "scope": "蓝色四库封面"
+        },
+        {
+          "page": 2,
+          "scope": "卷七题签及校录官名"
+        },
+        {
+          "page": 3,
+          "scope": "卷七首叶、版心一、总论诸限"
+        }
+      ],
+      "candidate_pages": [
+        76,
+        77
+      ],
+      "mapping_verified": false,
+      "target_navigation_and_thumbnail_failed": [
+        76,
+        77
+      ],
+      "original_file_open_failed": true,
+      "container_curl_error": "Could not resolve host: upload.wikimedia.org",
+      "raw_bytes_acquired": false,
+      "other_catalogue": {
+        "id": "06054195",
+        "extent": 167
+      },
+      "ctext_305698_direct_open_failed": true
+    },
+    "old_request_preserved": {
+      "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+      "query_id": "tianwen-sanchen-jijiao-huangquan-start-direction-20261226",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "terms": [
+        "急脚限",
+        "急腳限",
+        "黄泉急脚",
+        "黃泉急腳",
+        "急脚限例",
+        "急腳限例",
+        "卯起申",
+        "卯起辰",
+        "子起亥",
+        "酉上一十一",
+        "未上二十一",
+        "1m1qpug7zl2r2",
+        "1lomxj13kcjz7",
+        "斗底急腳限",
+        "斗底急脚限",
+        "7461522579262537769",
+        "星學大成",
+        "三辰通載"
+      ],
+      "limit": 20
+    },
+    "new_request": {
+      "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+      "query_id": "tianwen-sanchen-jijiao-huangquan-mnemonic-folio-20261226",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "terms": [
+        "急脚限",
+        "急腳限",
+        "黄泉急脚",
+        "黃泉急腳",
+        "急脚限例",
+        "急腳限例",
+        "卯起申",
+        "卯起辰",
+        "子起亥",
+        "酉上一十一",
+        "未上二十一",
+        "1m1qpug7zl2r2",
+        "1lomxj13kcjz7",
+        "斗底急腳限",
+        "斗底急脚限",
+        "7461522579262537769",
+        "星學大成",
+        "三辰通載",
+        "蛇蝎奔申",
+        "KR3g0041",
+        "06066025",
+        "06054195",
+        "305698",
+        "地盤名號例"
+      ],
+      "limit": 20
+    },
+    "new_request_status": "PENDING_EXACT_HEAD",
+    "source_count_delta": 0,
+    "independent_physical_witness_count_delta": 0,
+    "risks_closed": 0,
+    "runtime_changes": 0,
+    "transmission_impact": "NONE"
+  }
 }

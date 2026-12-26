@@ -170,5 +170,67 @@
   "physical_witness_count_delta": 0,
   "risk_changes": 0,
   "transmission_impact": "NONE",
-  "runtime_changes": 0
+  "runtime_changes": 0,
+  "forward_only_query_receipt": {
+    "head": "8fb8febe4d2662eaa7e219820b4e66c2a0a4792b",
+    "tree": "751c3310eeb3b54e75253b000e04fdfc7f1d9a0b",
+    "run_id": 51940984667,
+    "job_id": 160591249264,
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 6,
+    "truncated": false,
+    "request_blob_sha": "f54d2d0627a216c3208a7423defd8acf2b53583f",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "hits": [
+      {
+        "path": "docs/research/TIANWEN-13ZO-LUOLUZI-SOURCE-SHARD-R1.json",
+        "blob": "d1b4e09b8d74517633b8517ba06bb4129aacb26f",
+        "source_id": "EXT-TIANWEN-13ZO-LUOLUZI-XU-RECEIVED",
+        "grade": "RECEIVED_TEXT_VERIFIED",
+        "scope": "徐题署既有记录"
+      },
+      {
+        "path": "docs/research/TIANWEN-14W-XUANSOU-FANG-SANCHE-SOURCE-SHARD-R1.json",
+        "blob": "03e291f364036aa5959102b9d3caaba14f022e9f",
+        "source_id": "EXT-TIANWEN-14W-BL-FANG-SANCHE-CNTS-00109637789-SCAN",
+        "grade": "BIBLIOGRAPHIC_METADATA_ONLY",
+        "scope": "官印同词"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json",
+        "blob": "b375738ef8c555a48cbce024ff7e5f2f2e4a5bd4",
+        "source_id": "EXT-TIANWEN-15FF-R11-WUXING-JINGJI-JANGSEOGAK-K3-437",
+        "grade": "BIBLIOGRAPHIC_METADATA_ONLY",
+        "scope": "官印同词"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-RECENT-CANDIDATE-SOURCE-SHARD-R1.json",
+        "blob": "9585232ab0ca78b43e7eb4d4aa0f01d97473b60a",
+        "source_id": "EXT-TIANWEN-15FF-R11-TAOAN-SIKU-TAOXUESHIJI-LIUZHONGBIN",
+        "grade": "RECEIVED_TEXT_VERIFIED",
+        "scope": "官印同词"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-ZIPING-YISHU-SOURCE-SHARD-R1.json",
+        "blob": "1e8a856ebcc25e95c8c0e4b6c6088ca2bf877881",
+        "source_id": "EXT-TIANWEN-15FF-R11-ZIPING-A00899-J2-RECEIVED",
+        "grade": "RECEIVED_TEXT_VERIFIED",
+        "scope": "官印同词"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-WUXING-STRENGTH-UPSTREAM-SOURCE-SHARD-R1.json",
+        "blob": "88dfdcad2eff659aabc05314cc6eb5ecada11b39",
+        "source_id": "EXT-TIANWEN-15FF-R11-SANMING-DAY-LU-HOUR",
+        "grade": "RECEIVED_TEXT_VERIFIED",
+        "scope": "官印同词"
+      }
+    ],
+    "all_hits_read": true,
+    "ledger_blob_sha": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
+    "ledger_bytes": 5792865,
+    "source_count_delta": 0
+  }
 }
