@@ -1723,3 +1723,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-27｜卷下日干取官与卷上异文
 
 [墨海及两守山卷上、四路卷下](research/TIANWEN-R1-LUOLUZI-XU-WOOD-WATER-20261227.md)补足上条缺图。08000350、01036329数字79及墨海116册数字6均作水，三件同形不加独立年代票。戊寅年甲申日例有日干指示、取官和回指。另见[《精纪》三路卷十一与宋、明历日检验](research/TIANWEN-R1-JINGJI-V11-YAN-AND-FOUR-JIA-20261227.md)和[明刊子遥巳与六乙鼠贵的参照分歧](research/TIANWEN-R1-YUANHAI-ZI-YAO-SI-AND-LIUYI-20261227.md)。日期试排仅作条件控制。
+
+### 2026-12-27｜用同干反例限定日干条款
+
+[卷二例表、卷五诗诀与徐注子时对读](research/TIANWEN-R1-YUANHAI-GONGGUI-AND-XU-JIALU-20261227.md)。两组不同年月都排除从年、月干起天乙，格下注明日干。卷二与卷五各六项共有四项，另两项分取正官、天乙。徐注前后两次子时无法由一律改取次日干统解。[读画斋、文渊阁与1939年排印本逐栏对读](research/TIANWEN-R1-ZHIMIFU-TIANYI-DUHUAZHAI-20261227.md)。天乙例三个贵字限1939印本，禄马例清刊第三柱原标月。明清所见不倒推宋元。0062、0064、0065仍未决。

@@ -68,3 +68,7 @@
 - [115 第45幅](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-115/jpeg/tnvnpf-115-045.jpg) `e78bd1339a3a672a98d00e1ba2def9c80a14465ed04dfc14f88698b6aa98116a`
 - [115 第60幅](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-115/jpeg/tnvnpf-115-060.jpg) `731a4d3133a12fefd7f2235f51bb046478302f0ebbf6e28420e368cdca7da3dd`
 - [115 第61幅](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-115/jpeg/tnvnpf-115-061.jpg) `d0879d3848cc00b23d33b6defaf7d45cc1f17931bdc797fa4a6a9db6c64b8d84`
+
+### 2026-12-27｜目标栏位补校
+
+TN208第13幅列尾跨列读作天將的可能性已保留，旧文按天相称说只作星位索引。候字不并入原十二星统计。[书影位置与对照表](TIANWEN-R1-TN213-SAME-DAY-CONTROL-AND-TIANJIANG-20261227.md)。
