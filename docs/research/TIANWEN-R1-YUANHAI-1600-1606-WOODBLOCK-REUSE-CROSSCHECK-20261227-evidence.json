@@ -1,0 +1,188 @@
+{
+  "schema": "TIANWEN_YUANHAI_1600_1606_WOODBLOCK_REUSE_CROSSCHECK_R1",
+  "date": "2026-12-27",
+  "kind": "SECONDARY_BIBLIOGRAPHY_AND_EDITION_RELATION_RECHECK",
+  "baseline": {
+    "head_sha": "d63e280685e1e3ba0af4e2eac0efabf8bc5a4498",
+    "tree_sha": "93e41a851e8b7e5ca223d7ace2788aa87e8dbed7",
+    "state_version": "1.1723.0",
+    "matrix": {
+      "rows": 222,
+      "audited": 222
+    },
+    "registry": {
+      "sources": 2040,
+      "shards": 408
+    },
+    "graph": {
+      "nodes": 819,
+      "edges": 581
+    },
+    "open_issues": 69,
+    "p0_issues": 5
+  },
+  "scholarly_source": {
+    "author": "磯部彰",
+    "title": "建陽本「萬暦新歳」刊記考",
+    "journal": "東北アジア研究",
+    "volume": 22,
+    "pages": "1-28",
+    "publication_date": "2018-02-28",
+    "pdf_url": "https://files.core.ac.uk/download/236169096.pdf",
+    "handle": "http://hdl.handle.net/10097/00122376",
+    "relevant_pages": "20-21",
+    "role": "SECONDARY_EDITIONAL_HISTORY_AND_COLLOPHON_READING",
+    "verification_status": "RECEIVED_TEXT_VERIFIED",
+    "physical_glyph_authority": false,
+    "findings": [
+      "Tokyo University of Oriental Culture Institute copy: volume 6 colophon 萬曆丙午歳春月／宗文堂鄭繼華梓.",
+      "Same copy: volume 5 lotus colophon 萬暦新春之吉鄭／氏宗文堂鄭繼華梓.",
+      "Old Beiping Library Qiaoshan Tang copy: volume 6 colophon 萬曆庚子歳春月／喬山堂劉龍田梓.",
+      "The author hypothesizes that the 1606 publisher may have reused the 1600 woodblocks or re-cut from the earlier edition; not a completed block-identity proof.",
+      "The Tokyo copy lacks volumes 1-2 according to the article; no target leaf was acquired in this project."
+    ]
+  },
+  "registry_recheck": {
+    "query_id": "tianwen-dongwei-yuanhai-woodblock-and-douwei-original-folio-crosscheck-20261227",
+    "request_blob_sha": "e9e5f86083462103a56a6f582857c83934e0ca95",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "terms": 20,
+    "matching_files": 11,
+    "truncated": false,
+    "per_term": {
+      "BB19248228": 0,
+      "東京大学東洋文化研究所": 3,
+      "磯部彰": 0,
+      "建陽本「萬暦新歳」刊記考": 0,
+      "萬曆丙午歳春月": 0,
+      "萬曆庚子歳春月": 0,
+      "宗文堂鄭繼華梓": 0,
+      "喬山堂劉龍田梓": 0,
+      "NCL-06593": 1,
+      "NLC892-2642-210317": 0,
+      "星學大成十卷": 3,
+      "星學大成十八卷": 3,
+      "星學大成三十卷": 1,
+      "新編星學大成五卷": 0,
+      "洞微飛限詳説": 0,
+      "洞微飞限详说": 1,
+      "洞微百六限起例": 1,
+      "秤星靈臺秘要經": 1,
+      "洞微限歌": 0,
+      "洞微大數休咎歌": 0
+    },
+    "hits": [
+      {
+        "path": "docs/research/MING-DATONG-YEHUOBIAN-12SN-IOC-REPRODUCTION-SERVICE-SOURCE-SHARD-R1.json",
+        "terms": [
+          "東京大学東洋文化研究所"
+        ],
+        "interpretation": "Unrelated IOC record."
+      },
+      {
+        "path": "docs/research/MING-DATONG-YEHUOBIAN-12SO-TOKYO-2005-DIGITIZATION-SOURCE-SHARD-R1.json",
+        "terms": [
+          "東京大学東洋文化研究所"
+        ],
+        "interpretation": "Unrelated Tokyo digitalization record."
+      },
+      {
+        "path": "docs/research/TIANWEN-14T-CHUOGENG-YUANHAI-SOURCE-SHARD-R1.json",
+        "terms": [
+          "NCL-06593"
+        ],
+        "interpretation": "Existing 1600 Qiaoshan Tang catalog record."
+      },
+      {
+        "path": "docs/research/TIANWEN-15BZ-XINGXUE-GUJIN-NCL-SOURCE-SHARD-R1.json",
+        "terms": [
+          "星學大成三十卷"
+        ],
+        "interpretation": "Existing 30-volume Wenyuange Siku physical-holding record."
+      },
+      {
+        "path": "docs/research/TIANWEN-15CA-XINGXUE-SIKU-BIBLIOGRAPHY-SOURCE-SHARD-R1.json",
+        "terms": [
+          "星學大成十卷"
+        ],
+        "interpretation": "Existing ten-volume Siku general-catalog entry."
+      },
+      {
+        "path": "docs/research/TIANWEN-15CB-XINGXUE-RUSSIA-MINGQING-VARIANTS-SOURCE-SHARD-R1.json",
+        "terms": [
+          "星學大成十卷",
+          "星學大成十八卷"
+        ],
+        "interpretation": "Existing 10/18-juan bibliography and Russian five-volume Qing-copy leads."
+      },
+      {
+        "path": "docs/research/TIANWEN-15CC-MINGSHI-YIWENZHI-NLC-SCAN-SOURCE-SHARD-R1.json",
+        "terms": [
+          "星學大成十八卷"
+        ],
+        "interpretation": "Existing Ming History received bibliography."
+      },
+      {
+        "path": "docs/research/TIANWEN-15CD-MINGSHI-CRITICAL-NOTE-SOURCE-SHARD-R1.json",
+        "terms": [
+          "星學大成十八卷"
+        ],
+        "interpretation": "Existing modern critical emendation record."
+      },
+      {
+        "path": "docs/research/TIANWEN-15CE-XUWENXIANTONGKAO-182-WYG-SOURCE-SHARD-R1.json",
+        "terms": [
+          "星學大成十卷"
+        ],
+        "interpretation": "Existing Xuwenxian Tongkao/WenyuanGe catalog crosswalk."
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-DONGWEI-SANCHEN-RECEIVED-SOURCE-SHARD-R1.json",
+        "terms": [
+          "洞微飞限详说",
+          "洞微百六限起例",
+          "秤星靈臺秘要經"
+        ],
+        "interpretation": "Existing three-witness received-text boundary."
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-LAIJIZHI-BAIJUYI-HUYINGLIN-CANDIDATE-SHARD-R1.json",
+        "terms": [
+          "東京大学東洋文化研究所"
+        ],
+        "interpretation": "Unrelated Laijizhi/Poetry catalog lead."
+      }
+    ]
+  },
+  "existing_sources": {
+    "ncl_06593": "Already registered as BIBLIOGRAPHIC_METADATA_ONLY; not a new source.",
+    "nlc_210317": "Existing project locator in 14T research; physical-copy identity with NCL-06593 not established.",
+    "edition_1634": "Separate five-volume/five-juan system; not linked to the 1600/1606 woodblock hypothesis.",
+    "tokyo_1606": "Only located via Isobe 2018 article; no exact item-level catalog record or original target pages acquired."
+  },
+  "unverified_lead": {
+    "doi": "10.20204/j.cnki.zgjd.2022.010",
+    "status": "UNVERIFIED",
+    "reason": "Exact DOI/title did not resolve in current public search; not used as evidence. Similar DOI prefix results belong to Smart Power (j.sp), which does not validate this citation.",
+    "treatment": "Retain only as an unverified search lead until publisher metadata or a full text is acquired."
+  },
+  "changes": {
+    "new_sources_admitted": 0,
+    "independent_witnesses_added": 0,
+    "transmission_edges_added": 0,
+    "issues_closed": 0,
+    "runtime_changes": 0,
+    "algorithm_changes": 0,
+    "transmission_impact": "NONE"
+  },
+  "next_actions": [
+    "Find an item-level Tokyo University of Oriental Culture Institute catalog record or legitimate scan for the 1606 Zongwentang copy.",
+    "Acquire volume 5 and volume 6 target leaves and compare block frame, damage, ink loss, glyph shape, and colophon changes against the 1600 Qiaoshan Tang witness.",
+    "Do not count the 1606 imprint as an independent textual witness until block reuse/re-cut is resolved.",
+    "Keep TW-OPEN-0065 open."
+  ]
+}
