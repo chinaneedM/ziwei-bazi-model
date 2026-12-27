@@ -82,7 +82,7 @@
     "runtime_delta": 0,
     "full_history_semantic_dedup": false
   },
-  "next": "领取本次24词精确HEAD全库查询回执；随后优先取得2016影印本479–747页中卷十八、十九、三十的目标原叶，核对天乙紫微/紫气及三方主阳阴异文；在原叶核读前保持所有传承关系未决。",
+  "next": "Continue with direct folio acquisition only if the exact 2016 Zihai subvolume can be bound. Otherwise prioritize independently accessible Xixia 重刻聿斯歌并注 images, 865 catalogue/玉海 folios, and early independent Ziwei natal-rule witnesses. Do not repeat the same digital transcription or count derivative copies as separate witnesses.",
   "prior_registry_receipts": [
     {
       "date": "2026-12-01",
@@ -210,5 +210,190 @@
     "source_registry_changed": false,
     "transmission_edges_added": 0,
     "reason": "本轮仅扩展既有数字对象的文本位置与目录异文校勘；原始影印目标页尚未取得，不新增正式来源或传承边。"
+  },
+  "scholarly_correction_20261227": {
+    "query_receipt": {
+      "query_id": "tianwen-sanchen-yusi-method-and-ziqi-title-variant-20261227",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "request_blob_sha": "dde4f603cf4732056109b3ac9369cd5360da6f8a",
+      "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "status": "PASS",
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 2,
+      "truncated": false,
+      "hits": [
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-SANCHEN-YUSI-COMPILATION-SOURCE-SHARD-R1.json",
+          "blob_sha": "3cd7d6d0707676db36e3b2354bcee9cc52fe318b",
+          "terms": [
+            "秦光永",
+            "9—14世纪星命知识在中国的传播与本土化"
+          ]
+        },
+        {
+          "path": "docs/research/TIANWEN-15FF-R11-DONGWEI-SANCHEN-RECEIVED-SOURCE-SHARD-R1.json",
+          "blob_sha": "76df4ba65eb939ed23a452825442e456bcaf2efe",
+          "terms": [
+            "BB22529145",
+            "9787550624023"
+          ]
+        }
+      ],
+      "exact_head": "c4bb747b22e5b2f7a42b729ccb282bcec622f80b",
+      "continuity_run_id": 52113848315,
+      "continuity_job_id": 161142780753,
+      "continuity_job_conclusion": "success",
+      "per_term_matching_files": {
+        "卯上星辰是命宫": 0,
+        "卯上星辰是命宮": 0,
+        "天轮初出地平转": 0,
+        "天輪初出地平轉": 0,
+        "七曜阴阳各三主": 0,
+        "七曜陰陽各三主": 0,
+        "阴主三方月火金": 0,
+        "陰主三方月火金": 0,
+        "阳主三方日木土": 0,
+        "陽主三方日木土": 0,
+        "阴主三方日木土": 0,
+        "陰主三方日木土": 0,
+        "其阴阳主三方日木土": 0,
+        "行年初起从东起": 0,
+        "行年初起從東起": 0,
+        "天乙紫微星": 0,
+        "天乙紫气星": 0,
+        "天乙紫氣星": 0,
+        "紫气元是木之余": 0,
+        "紫氣元是木之餘": 0,
+        "BB22529145": 1,
+        "9787550624023": 1,
+        "秦光永": 1,
+        "9—14世纪星命知识在中国的传播与本土化": 1
+      }
+    },
+    "primary_texts": {
+      "sanchen": "《三辰通载》卷30《西天聿斯经》：现存30卷数字转录中的一处文本位置；不是宋代原叶。",
+      "xingxue": "《星学大成》所收《西天聿斯经》：明代汇编/四库受传文本；Mak 2014的直接分析和附录影印应按此文本层理解。",
+      "zihai": "2016《子海珍本编·海外卷（日本）》：现代影印出版物；赵江红2023官方期刊页注释76定位《三辰通载》相关文字至479–747页，具体分册与本项目目标页仍未绑定。"
+    },
+    "scholarship": [
+      {
+        "author": "赵江红",
+        "year": 2020,
+        "title": "静嘉堂藏孤本《三辰通载》考略",
+        "journal": "中国典籍与文化",
+        "issue": "2020(02)",
+        "pages": "131-144",
+        "official_url": "https://ccj.pku.edu.cn/article/info?id=250431513",
+        "claims": [
+          "静嘉堂本为清人影宋抄本，旧属陆心源",
+          "原本34卷、现存30卷，末四卷亡佚，部分内容见《星学大成》"
+        ],
+        "evidence_scope": "official abstract only; not direct folio collation"
+      },
+      {
+        "author": "赵江红",
+        "year": 2023,
+        "title": "星平合参：域外星命术的本土化路径",
+        "journal": "宋史研究论丛",
+        "issue": "2023(03)",
+        "pages": "123-137",
+        "doi": "10.16764/b.cnki.ssyjlc.2023.0082",
+        "official_url": "https://soyj.cbpt.cnki.net/portal/journal/portal/client/paper/cb8db3223b6c46968e2b7fb97e23dcba",
+        "note76": "table text cites Sanchen 2016 facsimile pp.479-747; divides Yusi into 16 sections",
+        "note78": "阳疑为阴之讹",
+        "note110": "Sanchen 六曜配属五行 says 紫炁属木",
+        "evidence_scope": "official journal page footnotes; modern scholarly citations, not original folio"
+      },
+      {
+        "author": "秦光永",
+        "year": 2025,
+        "title": "9—14世纪星命知识在中国的传播与本土化",
+        "journal": "史林",
+        "issue": "2025(02)",
+        "pages": "32-42,217",
+        "official_url": "https://lwbi.cbpt.cnki.net/portal/journal/portal/client/paper/f19736ada27e31239555cf90e2e402ff",
+        "full_text_access": "non-official repost read; official journal metadata/abstract checked",
+        "claims": [
+          "identifies four surviving Yusi text versions",
+          "discusses Sanchen卷30, Xixia 重刻聿斯歌并注, Japanese materials and Xingxue Dachen",
+          "cites Zhao 2020 for the view that Xingxue Dachen mainly excerpted/recompiled Sanchen"
+        ],
+        "evidence_scope": "secondary scholarship; relation treated as same textual family/dependency hypothesis, not same physical copy"
+      }
+    ],
+    "corrected_mak_scope": "Mak 2014 compares Dorotheus with the received Xitian Yusi Jing text as transmitted in the Xingxue Dachen context and its reproduced facsimile; it is not a direct inspection of a Song Sanchen original folio. The 2023 Zhao article cites the 2016 Sanchen facsimile; the 2025 Qin article discusses the dependency relation between the two Chinese witnesses.",
+    "purple_qi_adjudication": "2023 Zhao note 110 explicitly cites Sanchen 六曜配属五行 as saying 紫炁属木. This supports identification as an Eleven-Luminaries extra luminary, but does not settle the catalogue OCR variant 天乙紫微星 vs received-text title 天乙紫气星.",
+    "title_variant_status": "UNRESOLVED: directory transcription may reflect original variant, cataloguing error, or OCR/column-order corruption; require first-hand folio image from the relevant Bison Tower catalogue and Sanchen vols.18/19.",
+    "triplicity_variant_status": "Zhao 2023 note 78 explicitly suggests 阳 may be a corruption of 阴; preserve as a scholarly emendation candidate, do not silently alter received text.",
+    "transmission_status": "NO_DIRECT_ZIWEI_FOURTEEN_MAIN_STAR_LINEAGE_ESTABLISHED; no graph edge.",
+    "formal_admission": {
+      "new_sources": 0,
+      "new_physical_witnesses": 0,
+      "graph_edges_added": 0,
+      "matrix_rows_added": 0,
+      "runtime_changes": 0
+    }
+  },
+  "registry_query_receipt": {
+    "query_id": "tianwen-sanchen-yusi-method-and-ziqi-title-variant-20261227",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "request_blob_sha": "dde4f603cf4732056109b3ac9369cd5360da6f8a",
+    "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 2,
+    "truncated": false,
+    "hits": [
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-SANCHEN-YUSI-COMPILATION-SOURCE-SHARD-R1.json",
+        "blob_sha": "3cd7d6d0707676db36e3b2354bcee9cc52fe318b",
+        "terms": [
+          "秦光永",
+          "9—14世纪星命知识在中国的传播与本土化"
+        ]
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-DONGWEI-SANCHEN-RECEIVED-SOURCE-SHARD-R1.json",
+        "blob_sha": "76df4ba65eb939ed23a452825442e456bcaf2efe",
+        "terms": [
+          "BB22529145",
+          "9787550624023"
+        ]
+      }
+    ],
+    "exact_head": "c4bb747b22e5b2f7a42b729ccb282bcec622f80b",
+    "continuity_run_id": 52113848315,
+    "continuity_job_id": 161142780753,
+    "continuity_job_conclusion": "success",
+    "per_term_matching_files": {
+      "卯上星辰是命宫": 0,
+      "卯上星辰是命宮": 0,
+      "天轮初出地平转": 0,
+      "天輪初出地平轉": 0,
+      "七曜阴阳各三主": 0,
+      "七曜陰陽各三主": 0,
+      "阴主三方月火金": 0,
+      "陰主三方月火金": 0,
+      "阳主三方日木土": 0,
+      "陽主三方日木土": 0,
+      "阴主三方日木土": 0,
+      "陰主三方日木土": 0,
+      "其阴阳主三方日木土": 0,
+      "行年初起从东起": 0,
+      "行年初起從東起": 0,
+      "天乙紫微星": 0,
+      "天乙紫气星": 0,
+      "天乙紫氣星": 0,
+      "紫气元是木之余": 0,
+      "紫氣元是木之餘": 0,
+      "BB22529145": 1,
+      "9787550624023": 1,
+      "秦光永": 1,
+      "9—14世纪星命知识在中国的传播与本土化": 1
+    }
   }
 }
