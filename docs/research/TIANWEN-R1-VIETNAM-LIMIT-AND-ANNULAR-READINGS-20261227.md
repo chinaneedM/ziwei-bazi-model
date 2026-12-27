@@ -80,3 +80,7 @@ TN208 [第23幅](https://lib.nomfoundation.org/collection/4/volume/1510/page/23)
 |[115-037](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-115/jpeg/tnvnpf-115-037.jpg)|JPEG|`7eb056cf4865371ff5c9df4d7d0778b5c02d5e4628805d97d15b80fec7d2f839`|
 |[115-041](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-115/jpeg/tnvnpf-115-041.jpg)|JPEG|`9b5222016c8c7dba8c51f5466ff4b8ec6eedfa717c37fd483431e107106b0e8d`|
 |[115-042](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-115/jpeg/tnvnpf-115-042.jpg)|JPEG|`a50e77460c47931c6ec2742bc815d9fc3c4d677c166498e0d936bea324f0e6e6`|
+
+### 2026-12-27｜续校与范围限定
+
+第53幅年栏与第39幅月时题再验。末三图按年顺排与写对宫全圈重合，须另找能分开的年份。[读图和复算](TIANWEN-R1-TN213-ANNUAL-RINGS-AND-COUNTEREXAMPLES-20261227.md)。

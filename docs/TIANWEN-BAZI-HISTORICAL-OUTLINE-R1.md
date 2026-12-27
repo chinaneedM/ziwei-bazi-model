@@ -1735,3 +1735,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-27｜日干、生日和节月分开取证
 
 [哀册、日记、日序和两历换算](research/TIANWEN-R1-OUYANG-TWO-SIXTH-MONTHS-20261227.md)。景德四年六月葬郭后，日名和日序与哀册明书的乙未朔相合。景祐三年戊辰庆生另据当年戊申朔。[《仪天历》气策的两种读法与日序复算](research/TIANWEN-R1-JINGDE-YITIAN-AUTUMN-CONTROL-20261227.md)。常气双读均在二十一、二十二之前。依节不能复现卷十六四柱。直配六月虽能复现，未据此断宋人定月。
+
+### 2026-12-27｜生辰先于月柱，旁证怎样改变定月问题
+
+[王相公两卷原图、具名生辰与三个月的朔日](research/TIANWEN-R1-WANG-FU-CALENDAR-MONTH-AND-BIRTH-NOTICE-20261227.md)。王黼生日可以用《长编》两朔核日。认人若成立，直接按朔定月无解，节月保留。欧阳例仍另案核验。[卷十二的配时、推节与卷三十三的起运](research/TIANWEN-R1-JINGJI-MONTH-TERMS-AND-QI-20261227.md)。卷十二“日为引”须连读时与用。卷三十三十二月的二见于图，交节折龄与换月分检。
