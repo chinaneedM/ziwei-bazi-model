@@ -81,3 +81,7 @@ TN208 [第11幅下图](https://lib.nomfoundation.org/collection/4/volume/1510/pa
 115-060 JPEG 700×598 731a4d3133a12fefd7f2235f51bb046478302f0ebbf6e28420e368cdca7da3dd
 115-061 JPEG 700×598 d0879d3848cc00b23d33b6defaf7d45cc1f17931bdc797fa4a6a9db6c64b8d84
 ```
+
+### 2026-12-27｜续校与范围限定
+
+第59幅巨门与化禄同在戌，61贪狼、太阴与各自化字同在辰、卯。61另见昌空同格。第4、20幅仍未核，未得第二张金四初八。[书影与反证](TIANWEN-R1-TN213-JINSI-AND-COUNTERCHECKS-20261227.md)。
