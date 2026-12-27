@@ -1,0 +1,132 @@
+{
+  "schema": "TIANWEN_LUOLUZI_06580_REGISTRY_RECHECK_AND_VARIANT_BOUNDARY_R1",
+  "date": "2026-12-27",
+  "kind": "EXISTING_SOURCE_RECHECK_NO_NEW_ADMISSION",
+  "baseline": {
+    "head_sha": "efdfeeb60a5b1782380e731a1a0e2aa408ea3e50",
+    "tree_sha": "c8b633133fb6ddb5bbee9655e454357daffc3a06",
+    "state_version": "1.1723.0",
+    "registry": {
+      "sources": 2040,
+      "shards": 408
+    },
+    "matrix": {
+      "rows": 222,
+      "audited": 222
+    },
+    "graph": {
+      "nodes": 819,
+      "edges": 581
+    },
+    "open_issues": 69,
+    "p0_issues": 5,
+    "core": "CLOSED"
+  },
+  "registry_recheck": {
+    "query_id": "tianwen-luoluzi-06580-yuan-edition-crosscheck-20261227",
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "terms": 20,
+    "matching_files": 4,
+    "truncated": false,
+    "hits": [
+      {
+        "path": "docs/research/TIANWEN-15DH-REPUBLICAN-ZIWEI-GUANCELU-SOURCE-SHARD-R1.json",
+        "terms": [
+          "06581"
+        ],
+        "classification": "FALSE_POSITIVE_HASH_SUBSTRING",
+        "detail": "The string occurs inside an unrelated image SHA256 beginning 0e06581; not the NCL catalogue number."
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-LUOLUZI-EDITION-SOURCE-SHARD-R1.json",
+        "terms": [
+          "守山閣叢書"
+        ],
+        "classification": "RELATED_EXISTING_EDITION_RECORD"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-WEIZHAI-LUOLUZI-SOURCE-SHARD-R1.json",
+        "terms": [
+          "NCL-06580",
+          "06580",
+          "NCL-06581",
+          "06581",
+          "新編四家註解經進珞琭子消息賦",
+          "胡珽",
+          "永樂大典本",
+          "元刊本"
+        ],
+        "classification": "EXISTING_METADATA_RECORDS"
+      },
+      {
+        "path": "docs/research/TIANWEN-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-CANDIDATE-SHARD-R1.json",
+        "terms": [
+          "NGJ892411013121121839"
+        ],
+        "classification": "EXISTING_RECEIVED_TEXT_REFERENCE"
+      }
+    ],
+    "zero_literal_terms": [
+      "壬戌日壬子時",
+      "壬戊壬子時",
+      "壬戌壬子",
+      "壬子時",
+      "夹禄",
+      "夾祿",
+      "CADAL08000350",
+      "NLC121839",
+      "徐子平曰"
+    ],
+    "interpretation_limit": "Zero literal matches do not mean the text or source is absent; source registry records do not necessarily contain full transcriptions."
+  },
+  "existing_source_records": [
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-NCL-06580-YUAN-PRINT",
+      "status": "BIBLIOGRAPHIC_METADATA_ONLY",
+      "physical_glyph_authority": false,
+      "independent_witness_increment": 0
+    },
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-NCL-06581-YUAN-PHOTOCOPY",
+      "status": "BIBLIOGRAPHIC_METADATA_ONLY",
+      "physical_glyph_authority": false,
+      "relationship": "Reproduction of NCL-06580; not an independent witness."
+    },
+    {
+      "source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NGJ121839-V1",
+      "status": "RECEIVED_TEXT_VERIFIED",
+      "physical_glyph_authority": false,
+      "relationship": "Six-juan manuscript copy labeled 影元; text-level receipt only."
+    }
+  ],
+  "text_variant": {
+    "source_url": "https://www.shidianguji.com/zh/book/NGJ892411013121121839/chapter/1lmyhwu06760a",
+    "locator": "卷三，网页行572–585",
+    "electronic_reading": "壬戊壬子时",
+    "image_boundary": "NLC-121839第56幅既有图像中，壬后字形近戊；戌为依平行受读作出的工作读法，未终裁。电子层未录日字，不证明原图无日字。",
+    "later_received_reading": "壬戌日壬子时",
+    "status": "UNRESOLVED_VARIANT"
+  },
+  "access_boundary": {
+    "ncl_06580_front_matter": "Commons扫描前部题序页已有限查看；可辨宣和五年八月初四日序文。",
+    "target_leaf": "NOT_ACQUIRED",
+    "reason": "NCL目录影像入口依赖当前检索接口无法操作的网页交互；整本PDF目标页未能直接取得。",
+    "no_claim_of_visual_verification": true
+  },
+  "authority_changes": [],
+  "new_registered_sources": 0,
+  "independent_witnesses_added": 0,
+  "transmission_edges_added": 0,
+  "risk_issues_closed": 0,
+  "runtime_changes": 0,
+  "algorithm_changes": 0,
+  "transmission_impact": "NONE",
+  "next_actions": [
+    "Acquire the NCL-06580 juan-three Xu-commentary Jia Lu target leaf.",
+    "Compare the target glyph and presence/absence of 日 against NLC-121839 and later Shoushan/Siku witnesses.",
+    "Only after text stabilization compare candidate day/hour reference rules; do not promote a mathematical possibility into a historical rule."
+  ]
+}
