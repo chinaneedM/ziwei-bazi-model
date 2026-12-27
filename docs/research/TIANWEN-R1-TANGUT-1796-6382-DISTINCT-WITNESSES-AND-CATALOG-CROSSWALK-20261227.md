@@ -87,3 +87,17 @@
 本轮拟核对作者、论文题名、两馆藏号、Tang.315/No.751、两种目录题名及《聿斯歌》异名。请求ID：tianwen-tangut-1796-6382-yusi-dongwei-catalog-crosswalk-20261227；精确来源manifest及检查点绑定见 docs/PROJECT-REGISTRY-QUERY-R2.json。回执未取得前，不新增来源记录、不新增图谱边、不修改Matrix/算法。
 
 本轮裁决：1796与6382分属两件对象、两条文本研究线；6382很可能是包含多种星命文本的复合手抄册，但两篇文本与1963/1999目录条目的对应仍待原件图像。transmission_impact=NONE。
+
+
+## 7. 全库查重回执及现有来源复用
+
+请求 tianwen-tangut-1796-6382-yusi-dongwei-catalog-crosswalk-20261227 在精确HEAD连续性run 52119592225 / job 161161114261 返回 PASS：409个文件、2040条记录、1个命中文件，truncated=false。
+
+唯一字面命中为 docs/research/TIANWEN-15FF-R11-DONGWEI-SANCHEN-RECEIVED-SOURCE-SHARD-R1.json，blob 76df4ba65eb939ed23a452825442e456bcaf2efe，命中词 Or.12380-1796。逐项读取后确认，该字串只出现在 transmission_impact.unresolved_lineage_questions 中，是尚未解决问题的文字提及，不是Or.12380-1796的独立source record。
+
+作者名、百六吉凶歌、Tang.315、Inv.6382、No.751、1963/1999目录题名和西夏文聿斯歌题名等检索词均未命中。故：
+- 徐阳、韦兵2020论文尚未在当前source registry中定位到正式来源记录；目前仅有Or.12380-1796的既有问题清单提及。
+- 1963与1999目录在线提要也未定位到正式来源记录。
+- 秦光永2025论文已经正式登记为 EXT-TIANWEN-15FF-R11-SANCHEN-QIN-2025-ABSTRACT-NOTES，位于 TIANWEN-15FF-R11-SANCHEN-YUSI-COMPILATION-SOURCE-SHARD-R1.json；该记录的quality_notes已包含俄藏Инв.№6382、未刊照片及2016影印479–747页线索。此为复用既有现代二级来源，不新增来源。
+
+本轮仍不正式准入徐/韦2020论文或1963/1999目录条目；如后续需要将其纳入source registry，须先做完整语义去重并明确其二级研究/书目定位的证据上限。无来源数量增加、无图谱边、无Matrix行或算法变化，transmission_impact=NONE。
