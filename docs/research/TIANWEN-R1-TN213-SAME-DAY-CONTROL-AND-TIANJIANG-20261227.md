@@ -85,3 +85,7 @@ TN208 [第11幅下图](https://lib.nomfoundation.org/collection/4/volume/1510/pa
 ### 2026-12-27｜续校与范围限定
 
 第59幅巨门与化禄同在戌，61贪狼、太阴与各自化字同在辰、卯。61另见昌空同格。第4、20幅仍未核，未得第二张金四初八。[书影与反证](TIANWEN-R1-TN213-JINSI-AND-COUNTERCHECKS-20261227.md)。
+
+### 2026-12-27｜续校与范围限定
+
+第3与2合读的外栏月序和35的月序不同。壬辰与六十七的并见不增加独立样本。[读图和复算](TIANWEN-R1-VIETNAM-LIMIT-AND-ANNULAR-READINGS-20261227.md)。
