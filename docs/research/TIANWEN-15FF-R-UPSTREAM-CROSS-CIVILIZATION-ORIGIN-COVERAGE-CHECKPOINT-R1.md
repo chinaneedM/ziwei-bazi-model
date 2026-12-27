@@ -3185,3 +3185,26 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 ### 后续
 
 优先取《五行精纪》卷十八论合神／论吉神下真合至干合支同叶，核巳／已、甲／申与尾题；李书优先《墨海金壺》115册、守山阁对应刻页。检索拱座另例时保留仅日庚、夹外庚和四干无乙三个条件。紫微优先非巳时带月命原盘，或同底本五鬼叙文、歌诀及定身原叶。留意能独立分开甲子与甲戌的日支，不以历日符合代替版次。缺新入口即转独立早期术式，不再反复探测受阻网页。仍为考据候选，69未决与五P0、2040来源／408分片、Matrix 222/222、图819/581、排盘 CLOSED 均保持，无新增正式来源、谱系边、算法或预测功能。TRANSMISSION_IMPACT=NONE。
+
+## 2026-12-27｜三种印面、五位与月令，紫微八月异时对读
+
+续研父 `a1ba854522bfdd03b0c18f69b21f8c24c51de39e`，tree `10d6e011ca1addcd9d60d33979d88e7aca26357b`。已按 R1、工作包、R2 恢复，相关开放 PR 无同源分支变更。六权威绑定、两批次、研究焦点及完整 NEXT 不变。1.1723.0，逻辑台账 `a53d6d3c3a82767255a93e513534fd7e9e3732bf` 由分片复原。上批精确父提交14项检查成功，[连续性作业](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52061173766/job/160974297554)请求 `11bf70a0de4f648dcb9bf224db0d48464e994184` 与[上批 current_request.result](TIANWEN-R1-ZHENHE-PARALLELS-AND-ARCH-ROLES-20261227-evidence.json)逐字段一致，409文件、2040记录、4文件命中、未截断。逐词与消歧见前段。
+
+### 交付与前向补证
+
+- [李书夹注、合全与暗合](TIANWEN-R1-LIXUZHONG-ANNOTATION-ORDER-20261227.md)。前批缺影处现核《墨海金壺》115册60、62、65、70–71、74–76，守山阁08000350图36、41、46、57–59、66、68。卷中子巳卯申与卷下子丑卯戌同本并存，后者不能仅归因于商务排印。两件同处均甲见亥，韩国国图第四件图24见申见亥。实图与算例分栏。李书、王注、精纪区分五干合起、表序、所缺支对及外加条件。双路枚举所得四组相同，四柱与加胎模型仍不能同时容纳两种“四”。
+- [卷十八重金与节月](TIANWEN-R1-JINGJI-V18-DOUBLE-HE-AND-HIDDEN-COUNTS-20261227.md)。韩本标题工作读论合神，图24–26与29–31补目标段图证。庚辰人下明刻乙酉月，另见日時、己酉合甲辰是。十一朔、两历元、明代五个庚辰年及清代、现代独立控制，明武宗实录第44册抄本图2、14核常闰两朔。时支试设，不认作传主生辰。未立真假合的通用判定。
+- [八月酉时与实录纪日](TIANWEN-R1-ZIWEI-AUGUST-DATED-CONTROLS-20261227.md)。X 时柱起局与 Q 命宫纳音的两组同星交集、九年和十四年初四反差、相邻两首反查。六个纪日均有来源，时支系试配。此举增加识别方法，未获独立早期非巳时原盘。两线各入史稿，八字第二章另补同一对干支在两处承担不同柱位。
+- 上述[脚本结果、图像预览指纹及全库回执](TIANWEN-R1-JINGJI-V18-DOUBLE-HE-AND-HIDDEN-COUNTS-20261227-evidence.json)按受读范围保留。无影像文件并入仓库。公开文件可从分类页进入分幅预览，单张链接失效不等于整件缺图。图序、下标、原叶三层各记，影像哈希只指所见返回图。
+
+### 前置语义查重与本批请求
+
+基于上述父 tree 筛选 docs 4328 路径，专题名命中1067。对4159个可读 md、json、txt、csv、yml、yaml、py 路径逐轮筛查，JSON解码；另查根647及408片1393项。第一轮暗合、紫微及版本组各命中文档80、138、69，登记11、14、8；补查重金与三奇、昌曲与纪日分别89、36文档和12、2登记；明历与合全补查2、76文档和0、6登记。组间重叠，不合计。含 XUANSOU、ZIWEISHU、古7300-10、时诗繁简、昌曲、天宜／衣／醫、SDZJ0170、世宗年与各章ID、LIXUZHONG、JINGJI、真合、四甲四未、申／甲见亥、乙酉得甲辰、重金、主旺本成、合起、三奇、KOL／CNTS、丛书号、朔日及气策。
+
+核[覆盖表](../TIANWEN-DUAL-HISTORY-COVERAGE-ATLAS-R1.md)、史稿、[14W原图](TIANWEN-14W-XUANSOU-ORIGINAL-AND-FANG-SANCHE-R1.md)、[15AV](TIANWEN-15AV-JOSEON-EULHAE-ZIWEISHU-INSTITUTIONAL-CONTENT-AND-EDITION-FIREWALL-R1.md)、14U、15AM、15CG、双星同宫、印本合表、[珞注六处回执](TIANWEN-15FF-R11-LUOLUZI-JINGJI-SIX-LOCI-PREFLIGHT-RECEIPT-R1.md)、[卷三既登入口](TIANWEN-15FF-R11-JINGJI-V4-V5-BOUNDED-ADMISSION-R1.md)、[卷十八食神](TIANWEN-15FF-R11-RETREAT-FOOD-YINGTIAN-ATTRIBUTION-BOUNDED-ADMISSION-R1.md)及专题交叉链接。旧气策、同旬、重复干、藏禄、拱座、卷首食神、王注五位、壬子盘及池阁几何均沿用。518400命中的宋濂等属另题。新范围限本次定位的印面、分层对读和有辨别力的模型、反例。
+
+[新请求](../PROJECT-REGISTRY-QUERY-R2.json) `e4cce6d181e3bc0d9871467a3fce5625a5011727` 沿用 TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220，manifest `7fa8684691091a65f22b9e285921e0ed49002899`，verifier `51814aef28d9c49ef16bb3baf5b48db4c1da5eb0`。本地409文件2040记录，6文件，未截断。CNTS号两片涉及[馆藏](TIANWEN-15FF-R11-WUXING-JINGJI-NIAN-RI-ZHUBEN-MECHANICAL-CONTROL-R1.md)本件及[另本辨别](TIANWEN-15FF-R11-JOSEON-CURRICULUM-CATALOG-CANDIDATE-R1.md)，KOL号只命中前者。1lnvyvp6o9u03 是已登食神，06jh007403-20674和SSID-11199669是珞注排本和补印，1jvzooy7dkbhh是根表同卷四化。其余18词字面为零，不说明未研究。新请求以其精确提交的远端作业对照。
+
+### 后续
+
+下一包优先取国图2621、06857相应抄页，分辨甲／申、五位／丑位、日时及“支辰”的断读。以同件韩本前后卷查“命宫足支”或“四甲”实排，须有位次和人字所指才改变当前结论。另寻宋元独立日干取用反例。紫微优先能同时读出命、日干支和两组星的早期异时盘或五鬼原叶。无独立新材料即转他本，不据同盘多星增加见证。正式来源2040、408片、69未决含五P0、Matrix 222/222、图819/581均保持，排盘 CLOSED，无预测、AI解盘或生产时制修改。TRANSMISSION_IMPACT=NONE。
