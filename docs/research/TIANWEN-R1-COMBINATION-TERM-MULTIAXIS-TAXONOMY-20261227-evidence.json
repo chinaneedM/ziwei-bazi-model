@@ -193,5 +193,33 @@
     "runtime_delta": 0,
     "full_history_semantic_dedup": false
   },
-  "next": "Execute exact-head 24-term Li Xuzhong query, read all matching shards, then return to independent early Ziwei operational folio or independently dated Song-Yuan day-master evidence."
+  "next": "Execute exact-head 24-term Li Xuzhong query, read all matching shards, then return to independent early Ziwei operational folio or independently dated Song-Yuan day-master evidence.",
+  "folio_correction_20261227": {
+    "supersedes": [
+      "§三 卷中的真合",
+      "§二 第26幅、第14幅的链接标示",
+      "809-28 says"
+    ],
+    "scan_to_print": {
+      "19": "809-14",
+      "23": "809-18",
+      "26": "809-21",
+      "28": "809-23",
+      "30": "809-25",
+      "31": "809-26"
+    },
+    "middle_scans": [
+      19,
+      23
+    ],
+    "lower_scans": [
+      26,
+      28,
+      30,
+      31
+    ],
+    "true_empty_scan": 28,
+    "lower_heading_scan": 26,
+    "report": "TIANWEN-R1-HE-TABLES-20261227.md"
+  }
 }

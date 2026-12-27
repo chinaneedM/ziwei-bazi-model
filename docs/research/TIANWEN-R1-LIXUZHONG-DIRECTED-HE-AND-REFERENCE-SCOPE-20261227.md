@@ -49,3 +49,7 @@
 ## 2026-12-27｜前批查重范围纠偏与下一请求
 
 上一个24词请求已PASS，但仅包含《易源奥义》15词与《紫微数》9词；不包含本报告的《李虚中命书》15个目标词。4个命中均属既有馆藏或无关字符串，详见附证JSON。现将本报告原15词与五幅影印目标定位的9词合并为新24词请求 `tianwen-lixuzhong-true-empty-combination-folio-scope-20261227`，绑定当前checkpoint `TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220` 与manifest `7fa8684691091a65f22b9e285921e0ed49002899`；请求UTF-8大小672字节，尚待新活动HEAD执行，不提前宣称查重通过。
+
+## 2026-12-27 续校 · 本书24词实际回执
+
+[87b7ff17 的连续性检查](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/51992908130/job/160755052291)已成功。对照本地同提交完整重建，请求 `db6c036391d1a30afed45123fca4ab45409e898e`，409文件、2040条、24词逐一零文件命中，无截断，完整字段见同名附证末项。前文672字节指紧凑序列化，Git实际文件为821字节。字面零命中不表示本书无人研究。扩展检索李虚中、李虛中、Li Xuzhong、鬼谷遺文、天承地禄及表中原例，复用13ZD、旧15FF-R11 §5C与本篇影印。卷题及新查的支干不合夹注见[校勘及两表复算](TIANWEN-R1-HE-TABLES-20261227.md)。
