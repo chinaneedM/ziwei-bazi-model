@@ -3166,3 +3166,22 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 ### 下一步
 
 优先在可公开核读且明确身份的另一生时图上分辨“固定巳上正月”和“随时支起正月”，或核同本〈起天数〉和安命明文。没有新入口时不重复探测该阅览器。另一线优先查异本壬午丁未夹注、《五行精纪》卷四正化原叶或年日不同干的宋元例，按具体取用排除一方。乙亥字本闰月表、印年、两书承袭与晚子规则均未裁定。仍为研究候选，完整NEXT、69未决及五P0不变，2040来源、408分片、图819/581、Matrix 222/222、排盘CLOSED。没有新增正式史源、谱系边、风险关闭或算法重开。
+
+## 2026-12-27｜壬子历日与异时歌诀，真合异文与拱座合干
+
+固定续研父 `59cbba93b4f950226815edd5a7904923e58b23fb`，树 `e61d2df7f8796857a5a88c00193b4e5d71500e04`。六项绑定及台账恢复同前，活动状态 1.1723.0。完整 NEXT、两批次和五项 P0 复用不变。旧包[精确提交的连续性检查](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52056739407/job/160960201189)成功，14项皆过。请求 `b8f48e91f0c041941ec856259db4d5d515fa4407` 与[旧附证 dial_check.result](TIANWEN-R1-ZIWEISHU-CHEN-LIFE-PALACE-20261227-evidence.json)全字段相同，409文件、2040记录、5文件命中、未截断，逐词回执与前段消歧保留。
+
+### 结果与限制
+
+* [紫微旧图与六月、八月歌诀](TIANWEN-R1-ZIWEISHU-RENZI-AND-HOUR-VERSES-20261227.md)及[复算](TIANWEN-R1-ZIWEISHU-RENZI-AND-HOUR-VERSES-20261227.py)。用朝鲜与明的纪日、历史朔表作条件检验，1432可合，但1012宋历给出不唯一反例。歌诀的六月亥时能在特定读法下辨起月，不能满足五鬼并临身命。八月酉时池阁可以对上，强读命在子则不通。仍无另一张明确命宫与月时的独立旧图。
+* [李书异文、《精纪》卷十八平行文与卷二十二角色](TIANWEN-R1-ZHENHE-PARALLELS-AND-ARCH-ROLES-20261227.md)、[图式](TIANWEN-R1-ZHENHE-PARALLELS-AND-ARCH-ROLES-20261227.svg)及[复算](TIANWEN-R1-ZHENHE-PARALLELS-AND-ARCH-ROLES-20261227.py)。1939年合刊第二文件另见“支干不合”，卷下真合举例与空合夹注均异。条文分布交叉；卷十八支合干、干合支另有甲／申待校。卷二十二的两个庚保留并称候选。以年、月、日三处固定夹卯条件生成1350个形式组合，49个符合筛选，4个唯一日庚。生成例不计原例。已回接紫微、八字两史稿及八字第二章第十一节。
+
+### 查重及回执
+
+按父树 docs 4322条路径（research 3633条）筛文件名，对其中4154份 md、txt、json、csv、yml、yaml、py 作两轮内容筛选，JSON解码；另逐项查根及全部408分片。检索含 ZIWEISHU、XUANSOU、JOSEON、WUGUI、SILLOK、壬子七月、甲子日己巳时、五鬼臨身、六月亥、八月酉、LIXUZHONG、SIZIJING、墨海金壺、06jh007404、5561、BA62766003、真合、子巳／已／丑、六／祿馬、甲／申見亥、拱門／座／坐、JINGJI、兩戊及各章ID。查[覆盖表](../TIANWEN-DUAL-HISTORY-COVERAGE-ATLAS-R1.md)、史稿、14U、14W、15AV、15CG、前案辰命、五鬼空亡、12月27日李书两案、卷三、卷十八食神、卷二十二原图及卷三十例，定位见两报告。1411永乐、1593万历同朔干命中另属别年。旧宋历1192、1430书名、商印同系列《珞琭子》、清刻另一册、卷十八他章及 K3 既存图均不重计。
+
+[新请求](../PROJECT-REGISTRY-QUERY-R2.json) `11bf70a0de4f648dcb9bf224db0d48464e994184` 与前请求沿用 TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220，manifest `7fa8684691091a65f22b9e285921e0ed49002899`，verifier `51814aef28d9c49ef16bb3baf5b48db4c1da5eb0`。本地409文件2040条，4文件命中，未截断。古7300-10命中14U，1lnvyvp6o9u03命中[食神等准入](TIANWEN-15FF-R11-RETREAT-FOOD-YINGTIAN-ATTRIBUTION-BOUNDED-ADMISSION-R1.md)，CNTS-00047981911命中[韩国馆藏](TIANWEN-15FF-R11-WUXING-JINGJI-NIAN-RI-ZHUBEN-MECHANICAL-CONTROL-R1.md)与[卷30–33残本说明中的区别记录](TIANWEN-15FF-R11-JOSEON-CURRICULUM-CATALOG-CANDIDATE-R1.md)，K3-437命中前者。其余20词各零，只论登记文字。见[逐词结果及证据索引](TIANWEN-R1-ZHENHE-PARALLELS-AND-ARCH-ROLES-20261227-evidence.json)，须以包含新请求的精确提交验收。
+
+### 后续
+
+优先取《五行精纪》卷十八论合神／论吉神下真合至干合支同叶，核巳／已、甲／申与尾题；李书优先《墨海金壺》115册、守山阁对应刻页。检索拱座另例时保留仅日庚、夹外庚和四干无乙三个条件。紫微优先非巳时带月命原盘，或同底本五鬼叙文、歌诀及定身原叶。留意能独立分开甲子与甲戌的日支，不以历日符合代替版次。缺新入口即转独立早期术式，不再反复探测受阻网页。仍为考据候选，69未决与五P0、2040来源／408分片、Matrix 222/222、图819/581、排盘 CLOSED 均保持，无新增正式来源、谱系边、算法或预测功能。TRANSMISSION_IMPACT=NONE。
