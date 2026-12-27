@@ -100,5 +100,156 @@
   "risk_closure_delta": 0,
   "runtime_delta": 0,
   "full_history_semantic_dedup": false,
-  "next": "Locate the actual Ming print Xingxue Dachen copy and volume 7 target leaf via the 2022 edition study or library catalog; otherwise keep Ming readings unresolved. After Li Xuzhong query receipt, submit a separate bounded Dongwei/Chengxing search."
+  "next": "Locate the actual Ming print Xingxue Dachen copy and volume 7 target leaf via the 2022 edition study or library catalog; otherwise keep Ming readings unresolved. After Li Xuzhong query receipt, submit a separate bounded Dongwei/Chengxing search.",
+  "forward_only_duration_correction_and_folio433": {
+    "date": "2026-12-27",
+    "base_head": "87b7ff1748e2b8e9f29304a55b0283fdfb1060b3",
+    "base_tree": "8e7a5cdf0067ac23cc4eded8d5fc1f8cfd97dc1a",
+    "prior_report_preserved": true,
+    "prior_known_evidence": {
+      "report": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
+      "sections": [
+        "12j",
+        "12n",
+        "12o–12w (lines 1038,1151)",
+        "13o (line 1425)"
+      ],
+      "scope": "100.5-year base and 99-year printed-summary conflict were already recorded; not new discoveries"
+    },
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hant/星學大成_(四庫全書本)/卷07",
+        "lines": "116–118,163–170,259–270",
+        "scope": "received WYG text; 100 years 6 months, each of three 4.5, brother/wealth each 5, detailed flying-limit summary durations"
+      },
+      {
+        "url": "https://www.shidianguji.com/book/7461522579262537769/chapter/1loio4scflycm",
+        "lines": "466–479,567–580",
+        "scope": "Sanchen vol28 received text, same explicit total and each 5 years"
+      },
+      {
+        "url": "https://www.shidianguji.com/book/7461522579262537769/chapter/1lomxizhdeqrz",
+        "lines": "8–16",
+        "scope": "Sanchen vol29 起限 gives same nominal values; do not generalize separate variable adjustment passage"
+      },
+      {
+        "url": "https://github.com/kanripo/KR3g0041/blob/master/KR3g0041_007.txt",
+        "blob_sha": "71da3afe7fac25447f684dea928327dc1c054578",
+        "folios": [
+          "007-1a",
+          "007-24a",
+          "007-24b"
+        ],
+        "scope": "page-marked WYG electronic transcription, no independent ancient vote"
+      },
+      {
+        "url": "https://zh.wikisource.org/w/index.php?title=Page:文淵閣四庫全書_0809冊.djvu/433&oldid=13560102",
+        "printed_page": "809-428",
+        "digital_page": 433,
+        "observed_image": true,
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0809%E5%86%8A.djvu/page433-1280px-%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0809%E5%86%8A.djvu.jpg",
+        "scope": "visual inspection of reproduced WYG facsimile, top half actual 4.5/4/4.5/5/4; no downloaded bytes or SHA256; not Ming original"
+      },
+      {
+        "url": "https://soyj.cbpt.cnki.net/portal/journal/portal/client/paper/cb8db3223b6c46968e2b7fb97e23dcba",
+        "scope": "public abstract and references only; no search hit for 子女宫 or 版本考; no full article reviewed"
+      }
+    ],
+    "calculation": {
+      "base_years": [
+        15,
+        10,
+        11,
+        15,
+        8,
+        7,
+        11,
+        4.5,
+        4.5,
+        4.5,
+        5,
+        5
+      ],
+      "base_total": 100.5,
+      "detail_printed_subtotals": [
+        15,
+        10,
+        11,
+        15,
+        8,
+        7,
+        11,
+        4.5,
+        4,
+        4.5,
+        5,
+        4
+      ],
+      "detail_total": 99,
+      "difference": 1.5,
+      "first_seven": 77,
+      "tail_base": 23.5,
+      "tail_detail": 22,
+      "tail_difference_by_group": [
+        0,
+        0.5,
+        0,
+        0,
+        1
+      ],
+      "age_labels_not_duration": true
+    },
+    "retractions": [
+      "Prior §IV conditional 106-year remainder calculation is not applicable to explicitly defined 百六 here; withdraw both 15.5 and 5.5 remainders.",
+      "Prior §III/VI claims Sanchen lacks fixed wealth/brother durations are overgeneralized from an isolated passage; vol28/29 show both fixed baseline and possible adjustments; retract as cross-work difference.",
+      "Do not assert 2022 Ming edition study / DOI or specific child/wealth variants as verified: direct DOI access failed and targeted bibliographic search did not establish title. 2023 abstract and references do not substantiate that specific comparison; full article not examined."
+    ],
+    "unresolved": [
+      "Ming original folio not acquired",
+      "WYG heading facsimile pages 421/422 attempted but not acquired; heading read from received text and page-marked transcription",
+      "99-year summary vs 100.5-year nominal schedule; age labels and fractional boundaries may reflect omission, transcription or different algorithm; no silent correction",
+      "Other text families and direct lineage unresolved"
+    ],
+    "accounting": {
+      "source_count_delta": 0,
+      "physical_witness_count_delta": 0,
+      "graph_edge_delta": 0,
+      "risk_closure_delta": 0,
+      "runtime_delta": 0,
+      "full_history_semantic_dedup": false
+    },
+    "next_query": {
+      "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+      "query_id": "tianwen-dongwei-duration-folio433-and-edition-controls-20261227",
+      "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+      "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+      "terms": [
+        "洞微百六限",
+        "洞微大限",
+        "洞微飛限",
+        "洞微飞限",
+        "洞微大數休咎歌",
+        "秤星靈臺秘要經",
+        "秤星灵台秘要经",
+        "一百年零六箇月",
+        "一百年零六个月",
+        "財帛兄弟各五年",
+        "财帛兄弟各五年",
+        "共四年半",
+        "809-428",
+        "0809冊.djvu/433",
+        "13560102",
+        "KR3g0041",
+        "1lomxizhdeqrz",
+        "1loio4scflycm",
+        "1m1qpug7z7qcu",
+        "1m1qpug7zeejy",
+        "CADAL06066025",
+        "CADAL06054195",
+        "C05-p00039",
+        "rb0010178"
+      ],
+      "limit": 20
+    }
+  }
 }

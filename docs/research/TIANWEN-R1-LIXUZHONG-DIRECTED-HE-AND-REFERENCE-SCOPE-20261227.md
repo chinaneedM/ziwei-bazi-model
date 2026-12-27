@@ -49,3 +49,7 @@
 ## 2026-12-27｜前批查重范围纠偏与下一请求
 
 上一个24词请求已PASS，但仅包含《易源奥义》15词与《紫微数》9词；不包含本报告的《李虚中命书》15个目标词。4个命中均属既有馆藏或无关字符串，详见附证JSON。现将本报告原15词与五幅影印目标定位的9词合并为新24词请求 `tianwen-lixuzhong-true-empty-combination-folio-scope-20261227`，绑定当前checkpoint `TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220` 与manifest `7fa8684691091a65f22b9e285921e0ed49002899`；请求UTF-8大小672字节，尚待新活动HEAD执行，不提前宣称查重通过。
+
+## 2026-12-27｜精确查重闭环
+
+活动HEAD 87b7ff1748e2b8e9f29304a55b0283fdfb1060b3（tree 8e7a5cdf0067ac23cc4eded8d5fc1f8cfd97dc1a），[continuity run51992908130](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/51992908130)/job160755052291成功。请求 tianwen-lixuzhong-true-empty-combination-folio-scope-20261227，request db6c036391d1a30afed45123fca4ab45409e898e，manifest 7fa8684691091a65f22b9e285921e0ed49002899，24词全部0命中、409文件2040记录、无截断，14/14 push Actions均已核成功。查重仅正式登记根及分片的字面范围；13ZD、13ad等既有研究报告并不因此成为新发现，不宣称完整历史语义无重复。五幅同一景印册不增加独立古本数；不升格、不改权威计数或运行时。该回执保存后方可切换下一请求。
