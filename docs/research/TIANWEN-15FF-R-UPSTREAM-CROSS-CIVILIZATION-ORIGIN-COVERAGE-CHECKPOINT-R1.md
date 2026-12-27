@@ -3233,3 +3233,29 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 ### 后续
 
 下一包先核精确作业，再以卷十八「甲中有寅」与「申見亥」分查早期同句带解者，优先带年、胎、月、日、时、命宫明标的原例。若只有同书翻印，回归独立宋元日干操作与命宫过宫界线的实例，不扩大假设枚举。紫微先查同起点可辨天府、太阴的另一盘与独立早期异时盘，尤其另有年干、命宫干支和明确日子的图，分清层次再讨论异法。无新增正式来源或传承边，不改六权威、软件、算法及既有风险状态。Matrix 222/222，图谱819/581，69 OPEN含五P0，core CLOSED，TRANSMISSION_IMPACT=NONE，非终验。
+
+## 2026-12-27｜晏相历日、五位四甲、日干取官与胜严寺异盘复核
+
+父提交 `4db6f3978418465824bfe27a4f08327b6f4268d3`，tree `9f9aa65db92356a334c724ca1fa3a0fa265320ba`。按 R1、R2 及持续工作包核分支、PR、六绑定、焦点、两批次及完整 NEXT。父提交14项检查成功。[连续性运行52073680252，作业161014040543](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52073680252/job/161014040543) 的请求 `ab8d4d1b5eb1bcfb945045e93695820bed3b3c12` 与[上次记录](TIANWEN-R1-JINGJI-V28-PALACE-AND-HE-20261227-evidence.json) current_request.result 全字段相同，409文件、2040条、8文件命中、未截断。[父版主检查](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52073680314/job/161014040917)运行6325项，跳过4。逻辑台账 `a53d6d3c3a82767255a93e513534fd7e9e3732bf`，完整 NEXT SHA-256 `32364fb10d47fa13b95f8052127514f11b34a278b484e0af7aab5a4ea48eca3d`。
+
+### 本次判别
+
+- [《五行精纪》卷十一与亥年四甲](TIANWEN-R1-JINGJI-V11-YAN-AND-FOUR-JIA-20261227.md)。N13–15、Q54–56、K152–156，乙卯和己卯均有图面依据。淳化二年两朔独立约束日差295，首尾296。若限宋历辛卯年，五年中仅此年有闰二月。晏殊是待核具名候选。试用王注三百日，万历十五年二月初五添宫只三甲，三月十五戌时不添宫已有四甲。实录仅证纪日。四未及实际格文取位未裁。
+- [徐题署注本的水木异文与取官四案](TIANWEN-R1-LUOLUZI-XU-WOOD-WATER-20261227.md)。核四路30幅含旧W164，两守山及墨海上卷水字可见。下卷戊寅年甲申日案明取甲，另有年日同干和换参照案。不以清代传本数量断宋元。
+- [明刊子遥巳、六乙鼠贵与羊击猪蛇](TIANWEN-R1-YUANHAI-ZI-YAO-SI-AND-LIUYI-20261227.md)。核13幅和14行柱式。六乙曹例已有年巳，日文再版本题有子中癸合巳中戊。格论、时断和相邻题各守原句。两种署《鬼谷遗文》的网页未得独立底本，申见亥、甲见亥继续两存。
+- [胜严寺星组偏移、内缘及昌曲](TIANWEN-R1-TN213-XIAOXIAN-AND-OFFSETS-20261227.md)与[匿名对照图](TIANWEN-R1-TN213-XIAOXIAN-AND-OFFSETS-20261227.svg)。TN213 第59、61幅同见两对异常同宫，分别要求天府后逆、顺移一格。内缘试按小限分解，合并疑似同一输入后14组首格合14、按男女定方向合12。第61幅命身与昌曲时支无交，第60幅定局两难。TN208 第4幅仍未取得。31份显示件指纹含旧图，无人名和个人全盘入库。
+- 两史纲、两读稿、八字第二章及相关旧校追加后证。见[全套重放、分项指纹与请求](TIANWEN-R1-JINGJI-V11-YAN-AND-FOUR-JIA-20261227-evidence.json)。普通与优化模式重放四个脚本，复核图上每格星名和两行位置。缩图、旧幅与旧算不增物件。研究候选，1.1723.0、根647及408分片1393、Matrix 222/222、图谱819/581、69未决及五P0均不变。TRANSMISSION_IMPACT=NONE，核心 CLOSED，阶段不终验。
+
+### 前置查重与本批核验
+
+父树 docs 共4343路径。依文件名和主题筛2100，补筛2113。查4172份文本，能解析的 JSON 解码，另查全体登记。暗合／四未与卷册号、推胎／取宫、越南盘组各中180、61、58篇及27、1、3条。再查晏相／淳化／三百日、万历十四十五年、册与章号，各中11、8、112篇及0、0、28条。补查四甲各柱、实录具体章号与晏公碑等中25、3篇及1、0条。各组有交集。详见各专题内的复用路径。卷十一旧日时表、12月4日的合日同余试算、HPA-BAZI-010及上批六位计数均保留。核两史纲、双史覆盖表和相关准入回执。未将旧版已核位置重复报新。
+
+[24词请求](../PROJECT-REGISTRY-QUERY-R2.json) `16c5f07781d16fc97347f4d350e13cb44f5960de`，检查点 TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220，manifest `7fa8684691091a65f22b9e285921e0ed49002899`。本地预查409文件2040记录，命中11片，未截断。精确提交后另对照 Actions。逐片检查的结果如下。
+
+- [卷十一原登记](TIANWEN-15FF-R11-JINGJI-DAYHOUR-MONTH-CANDIDATE-SHARD-R1.json)与[日时局部异文](TIANWEN-15FF-R11-DAOZANG-JINGJI-DAY-STEM-CANDIDATE-SHARD-R1.json)为同一章前部和册目。[韩国馆藏](TIANWEN-15FF-R11-WUXING-JINGJI-KOREAN-HOLDINGS-SOURCE-SHARD-R1.json)复用同一物件。[朝鲜课程](TIANWEN-15FF-R11-JOSEON-CURRICULUM-CATALOG-SOURCE-SHARD-R1.json)另一卷30–33残本说明中提及本号。
+- [14T](TIANWEN-14T-CHUOGENG-YUANHAI-SOURCE-SHARD-R1.json)、[14U](TIANWEN-14U-NATAL-HISTORY-SOURCE-SHARD-R1.json)、[蜀地遥象](TIANWEN-15FF-R11-SHUDI-YAOXIANG-SOURCE-SHARD-R1.json)及[日主](TIANWEN-15FF-R11-YUANHAI-DAY-MASTER-SOURCE-SHARD-R1.json)四片涉及06593本、同组版式或参照。210317在[直道录](TIANWEN-15FF-R11-ZHIDAOLU-RECEIVED-AND-EDITION-SOURCE-SHARD-R1.json)为 BA86210317 的尾数。“四甲”在[商舶书目](TIANWEN-15P-ZIWEI-JOSEON-EDO-SOURCE-SHARD-R1.json)为宝历四甲戌年，均不相干。
+- TN208及TN213复用[15R](TIANWEN-15R-VIETNAM-THANGNGHIEM-TN208-TN213-SOURCE-SHARD-R1.json)三条。正文限定图次，分册与数字幅、日期与绘制年代分开。
+
+### 后续
+
+下一包先核本次精确运行。紫微优先另找独立安星图或同金四初八、火六廿八的命图，检验天府之后的星序及小限方向。八字优先找以明文点出“主”的早期具例，逐句区分起算干、支中所取和回指。仅在有独立生日依据或实际数位实例时重开晏氏、四甲专题。保留既有未决、上下文恢复约定及阶段边界。
