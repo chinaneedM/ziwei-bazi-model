@@ -82,5 +82,133 @@
     "runtime_delta": 0,
     "full_history_semantic_dedup": false
   },
-  "next": "First receive the Li Xuzhong exact-head 24-term query and complete CI. Then decide whether a separate Yusi query adds coverage beyond existing 20261209 and 20261201 receipts."
+  "next": "领取本次24词精确HEAD全库查询回执；随后优先取得2016影印本479–747页中卷十八、十九、三十的目标原叶，核对天乙紫微/紫气及三方主阳阴异文；在原叶核读前保持所有传承关系未决。",
+  "prior_registry_receipts": [
+    {
+      "date": "2026-12-01",
+      "query_id": "15FF-R11-yusi-v30-verse-variants-20261201",
+      "files": 304,
+      "records": 1587,
+      "matching_files": 5,
+      "truncated": false,
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "note": "旧checkpoint回执；词项主要覆盖题名、版本异文及既有数字物件。"
+    },
+    {
+      "date": "2026-12-01",
+      "query_id": "15FF-R11-yusi-tang-bibliography-and-p4071-20261201",
+      "files": 307,
+      "records": 1597,
+      "matching_files": 4,
+      "truncated": false,
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "note": "旧checkpoint回执；覆盖唐代目录、P.4071及聿斯传承线索。"
+    },
+    {
+      "date": "2026-12-09",
+      "query_id": "15ff-r11-sanchen-yusi-siku-image-and-niqian-20261209",
+      "files": 363,
+      "records": 1815,
+      "matching_files": 4,
+      "truncated": false,
+      "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+      "note": "精确HEAD c6102df6063e4e18b830a86ef4aad6f11aba992f；命中根登记、13ZW Mak 2014、既有三辰数字对象及三辰馆目/星平材料。"
+    }
+  ],
+  "lixuzhong_current_checkpoint_receipt": {
+    "query_id": "tianwen-lixuzhong-true-empty-combination-folio-scope-20261227",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "request_blob_sha": "e28d35f690a1c9b77179784a1365a584501d6aec",
+    "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 0,
+    "per_term_matching_files": {
+      "李虛中命書": 0,
+      "李虚中命书": 0,
+      "SK1601": 0,
+      "CMHJH077": 0,
+      "1kghpraraltsr": 0,
+      "1kxqasnlzv1h0": 0,
+      "真假邪正": 0,
+      "甲子己丑": 0,
+      "己丑見甲子": 0,
+      "己丑见甲子": 0,
+      "丁亥壬辰": 0,
+      "壬辰生而得丁亥": 0,
+      "乙酉得甲辰": 0,
+      "甲辰得己酉": 0,
+      "通理物化": 0,
+      "CADAL06066015": 0,
+      "rb0010170": 0,
+      "故庫018007": 0,
+      "BA70202502": 0,
+      "0809冊.djvu/19": 0,
+      "0809冊.djvu/23": 0,
+      "0809冊.djvu/28": 0,
+      "真合為緊": 0,
+      "空合何榮": 0
+    },
+    "hits": [],
+    "truncated": false,
+    "exact_head": "79d60fb4b24ce0b5be9bac0d6aabfc748e21e9d4",
+    "continuity_run_id": 52111477269,
+    "continuity_job_conclusion": "success"
+  },
+  "new_source_text_observations": [
+    "三辰通载卷三十《西天聿斯经》受读文本：以卯为上升点/命宫起点，配置十二位；按昼夜区分三方主；行年从东方起，每年移一宫，并以生日为交年点。该对象7461522579262537769已在既有三辰数字对象线索中出现，卷三十是同一数字书中的另一文本位置，不另计独立物件。",
+    "三辰通载卷十八受读标题及正文作《天乙紫气星》，正文有“紫气元是木之余”；《星学大成》卷十九受读亦作“天乙紫气星”。皕宋楼藏书志电子转录在卷次错乱行中出现“天乙紫微星”，尚未目验原目录页，不能据OCR裁定目录原字。",
+    "2023年赵江红论文注释指出“阳”字疑为“阴”字之讹；Mak 2014将三方主句译为阳/阴两组triplicity rulers，并指出该处昼夜/阴阳规则与Dorotheus I.6存在方向差异。三辰受读本出现“其阴阳主三方日木土”，必须保留“阳/阴”及衍字候选，等待2016影印原页。",
+    "“天乙紫气星”按正文自身“木之余”及七政四余上下文，应先按余曜紫气研究，不得与紫微斗数十四主星或北极紫微星直接合并。目录“紫微”读法未核前，不将三辰通载列为十四主星体系的直接见证。"
+  ],
+  "source_hierarchy_update": {
+    "mak_2014": "已读SCIAMVS 15, pp.105–169全文；作为现代比较研究，明确将命宫起点、三方主和行年一岁一宫与Dorotheus《Carmen Astrologicum》对读。其中文底本为《星学大成》受传文本，不能替代三辰通载原叶。",
+    "zhao_2023": "官方期刊页可见摘要及注释线索；注78提出“阳”疑为“阴”之讹，全文图版及原始底本仍未核。",
+    "qin_2025": "官方期刊记录/摘要已登记；另读到非官方全文转载，作为二手研究线索而非原刊或原叶。该文将2016凤凰出版社《子海珍本编·海外卷（日本）》479–747页作为三辰通载影印入口，并提出《星学大成》受传文本与三辰文本的依赖关系。",
+    "facsimile_2016": "CiNii BB22529145，凤凰出版社2016年影印本，866页，ISBN 9787550624023；这是现代影印出版物，不是宋代物理原本。所据静嘉堂影宋抄本的原始物件身份与逐页字形仍待核。"
+  },
+  "current_request": {
+    "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+    "query_id": "tianwen-sanchen-yusi-method-and-ziqi-title-variant-20261227",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "terms": [
+      "卯上星辰是命宫",
+      "卯上星辰是命宮",
+      "天轮初出地平转",
+      "天輪初出地平轉",
+      "七曜阴阳各三主",
+      "七曜陰陽各三主",
+      "阴主三方月火金",
+      "陰主三方月火金",
+      "阳主三方日木土",
+      "陽主三方日木土",
+      "阴主三方日木土",
+      "陰主三方日木土",
+      "其阴阳主三方日木土",
+      "行年初起从东起",
+      "行年初起從東起",
+      "天乙紫微星",
+      "天乙紫气星",
+      "天乙紫氣星",
+      "紫气元是木之余",
+      "紫氣元是木之餘",
+      "BB22529145",
+      "9787550624023",
+      "秦光永",
+      "9—14世纪星命知识在中国的传播与本土化"
+    ],
+    "limit": 20,
+    "request_blob_sha": "dde4f603cf4732056109b3ac9369cd5360da6f8a",
+    "status": "COMMITTED_PENDING_EXACT_HEAD_CI",
+    "added_coverage": "本轮不再重复宽泛题名/馆号扫描，增加命宫上升点、昼夜三方主、年度推运、阳阴异文、天乙紫微/紫气标题差异及2016影印/2025研究书目识别。"
+  },
+  "formal_admission": {
+    "new_sources": 0,
+    "source_registry_changed": false,
+    "transmission_edges_added": 0,
+    "reason": "本轮仅扩展既有数字对象的文本位置与目录异文校勘；原始影印目标页尚未取得，不新增正式来源或传承边。"
+  }
 }

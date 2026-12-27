@@ -53,3 +53,12 @@
 ## 2026-12-27 续校 · 本书24词实际回执
 
 [87b7ff17 的连续性检查](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/51992908130/job/160755052291)已成功。对照本地同提交完整重建，请求 `db6c036391d1a30afed45123fca4ab45409e898e`，409文件、2040条、24词逐一零文件命中，无截断，完整字段见同名附证末项。前文672字节指紧凑序列化，Git实际文件为821字节。字面零命中不表示本书无人研究。扩展检索李虚中、李虛中、Li Xuzhong、鬼谷遺文、天承地禄及表中原例，复用13ZD、旧15FF-R11 §5C与本篇影印。卷题及新查的支干不合夹注见[校勘及两表复算](TIANWEN-R1-HE-TABLES-20261227.md)。
+
+
+## 4. 2026-12-27 全库字面查重回执
+
+精确HEAD 79d60fb4b24ce0b5be9bac0d6aabfc748e21e9d4；continuity run 52111477269 / job 161135271825 success。查询ID：tianwen-lixuzhong-true-empty-combination-folio-scope-20261227；checkpoint TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220；request blob e28d35f690a1c9b77179784a1365a584501d6aec；registry manifest blob 7fa8684691091a65f22b9e285921e0ed49002899。
+
+回执：PASS / ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY / 409 files / 2040 records / 24 terms / 0 matching files / truncated=false。24个查询词逐词均为0命中文件，包含“真合為緊”“空合何榮”“真合”“假合”“三合”等关键异文与术语。
+
+裁定边界：这只说明当前正式来源登记根及全部分片没有这些精确字串，不等于历史资料或项目研究报告中没有相关内容，也不等于语义上不存在同本、异名或相近术式。李虚中相关文字仍保持受读候选；不新增正式来源、不新增传承边、不关闭风险、不改变排盘核心。
