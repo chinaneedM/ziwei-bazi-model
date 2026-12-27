@@ -1,0 +1,99 @@
+{
+  "schema": "TIANWEN_XINGXUE_SHAO_CATALOG_8_JUAN_VARIANT_BOUNDARY_R1",
+  "date": "2026-12-27",
+  "kind": "CATALOGUE_TEXT_VARIANT_NOT_ORIGINAL_FOLIO",
+  "baseline": {
+    "head_sha": "d0f233199c8a00ec7210aefe119cc6a1f08404c9",
+    "tree_sha": "7a71dbda08a099084ab3c6954735a5736ec3ef33",
+    "state_version": "1.1723.0",
+    "matrix": {
+      "rows": 222,
+      "audited": 222
+    },
+    "registry": {
+      "sources": 2040,
+      "shards": 408
+    },
+    "graph": {
+      "nodes": 819,
+      "edges": 581
+    },
+    "open_issues": 69,
+    "p0_issues": 5
+  },
+  "witness_readings": [
+    {
+      "source": "邵懿辰《四库简明目录标注》识典古籍数字受读",
+      "url": "https://www.shidianguji.com/zh/mid-page/7613512493302792243",
+      "locator": "卷十上，子部天文算法类，《星学大成》条",
+      "reading": "星学大成十卷，明万民英撰。明刊本。",
+      "verification": "RECEIVED_TEXT_READING",
+      "physical_glyph_authority": false
+    },
+    {
+      "source": "国家图书馆《四库全书简明目录标注》第三册PDF",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/NLC892-411999029717-161181_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E7%B0%A1%E6%98%8E%E7%9B%AE%E9%8C%84%E6%A8%99%E6%B3%A8_%E7%AC%AC3%E5%86%8A.pdf#page=74",
+      "locator": "PDF page=74，文本提取层",
+      "reading": "星学大成十卷，明万民英撰。明刊本八卷。",
+      "verification": "PDF_TEXT_LAYER_ONLY",
+      "physical_glyph_authority": false,
+      "limitation": "原页图像本轮未能直接复核；八卷可能是原书目字样、旁注、版面串行或OCR/提取层误识。"
+    }
+  ],
+  "registry_recheck": {
+    "query_id": "tianwen-xingxue-shao-mingprint-eight-juan-catalog-variant-20261227",
+    "request_blob_sha": "d1ea19b9a284cad66586427af660f0a1ecd468ce",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "terms": 20,
+    "matching_files": 14,
+    "truncated": false,
+    "per_term": {
+      "161181": 0,
+      "明刊本八卷": 0,
+      "明刊本": 6,
+      "淡生堂目十八卷": 1,
+      "星學大成十卷": 3,
+      "星學大成十八卷": 3,
+      "星學大成三十卷": 1,
+      "NLC892-411999029717-161181": 0,
+      "邵懿辰": 1,
+      "四庫簡明目錄標註": 1,
+      "星學大成": 9,
+      "萬民英": 5,
+      "陸位": 4,
+      "洞微飛限": 0,
+      "洞微飞限": 1,
+      "子女財帛": 0,
+      "財帛": 0,
+      "子女": 1,
+      "10.20204/j.cnki.zgjd.2022.010": 0,
+      "明刊本《星學大成》版本考": 0
+    },
+    "interpretation_limit": "Literal registry absence only; does not establish internet-wide absence or original-page reading."
+  },
+  "existing_source_boundary": {
+    "shao_catalog_record": "Already registered in TIANWEN-15CB as a received catalog text; no new source.",
+    "ming_history_18_juan": "Separate Ming bibliography record, not automatically identical to Danshengtang 18-juan note.",
+    "siku_general_catalog_10_juan": "Existing bibliographic record.",
+    "wenyuange_siku_30_juan": "Existing physical holding/received text record.",
+    "alleged_8_juan_ming_print": "Not admitted; depends on original-page verification."
+  },
+  "changes": {
+    "new_sources_admitted": 0,
+    "independent_witnesses_added": 0,
+    "transmission_edges_added": 0,
+    "issues_closed": 0,
+    "runtime_changes": 0,
+    "algorithm_changes": 0,
+    "transmission_impact": "NONE"
+  },
+  "next_actions": [
+    "Acquire a viewable original image of the NLC catalog page and resolve the 明刊本／明刊本八卷 discrepancy.",
+    "Locate the actual Ming printed Xingxue Dachen copy and its Dongwei Feixian target leaf.",
+    "Keep the 8-juan reading as an unverified transcription variant; do not promote it into a new edition count."
+  ]
+}
