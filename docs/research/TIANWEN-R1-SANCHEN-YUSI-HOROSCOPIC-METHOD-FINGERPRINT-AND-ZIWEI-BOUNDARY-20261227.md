@@ -147,3 +147,15 @@ Kotyk 2018 是本轮新增的**现代二级研究候选**，尚未正式加入�
 该回执同时给出重要线索：作者“Jeffrey Kotyk”命中3个文件，“Kotyk 2018”命中2个文件，论文完整题名及“Sino-Platonic Papers 282”各命中1个文件。这意味着该论文**很可能已经以某种形式进入现有登记语料**，不能按新来源准入；但首轮截断的命中路径清单不足以定位和消歧。精确短语“天乙紫微星／天乙紫炁星／天乙紫气星／天乙紫罴星”均为0字面命中，不能据此否定语义上已存在的相关记录。
 
 现已移除宽泛的独立“紫微”检索词，提交第二轮精确请求 `tianwen-kotyk-2018-ziqi-ocr-precise-dedup-20261227`，只查作者、论文题名、刊名/期号、引文页位、具体异读及P.4071线索。待新回执列出完整命中路径后，逐个读取对应根记录和分片，确认该2018论文是否已登记、是否仅被引用、是否与Kotyk其他年份论文混淆。第二轮未完成前不新增来源、不建立重复source ID。
+
+### 8.10 精确全库查重完成：Kotyk 2018 SPP 282 已有正式来源ID
+
+第二轮窄词请求 tianwen-kotyk-2018-ziqi-ocr-precise-dedup-20261227 在精确HEAD连续性run 52118647730 / job 161158123835 返回 PASS：409文件、2040记录、7个命中文件，truncated=false。
+
+逐一读取7个命中分片后，确认：
+- Kotyk 2018 The Sinicization of Indo-Iranian Astrology in Medieval China 已登记为 EXT-TIANWEN-15FF-R-KOTYK-SPP282，位于 TIANWEN-15FF-R-UPSTREAM-ASTRAL-SOURCE-SHARD-R1.json。
+- EXT-TIANWEN-15CW-KOTYK-2018-JJRS-45-1 是同作者另一篇2018年日本佛教占星/宿曜研究，不能与SPP 282合并。
+- EXT-TIANWEN-15FF-R6-KOTYK-2017-ASIA-MAJOR 是2017年另一篇论文，也须独立保留。
+- 其余四个命中分片是既有P.4071相关来源。
+
+结论：本轮没有新增来源。已完成的是对既有SPP 282来源印刷页79脚注139的直接图像复核，纠正同一PDF文字层的“紫微”误读；原source ID、来源计数及传承图均不变。

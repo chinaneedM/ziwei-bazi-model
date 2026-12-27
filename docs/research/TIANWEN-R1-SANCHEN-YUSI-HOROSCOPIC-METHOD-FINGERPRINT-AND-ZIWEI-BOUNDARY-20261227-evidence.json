@@ -170,38 +170,11 @@
     "qin_2025": "官方期刊记录/摘要已登记；另读到非官方全文转载，作为二手研究线索而非原刊或原叶。该文将2016凤凰出版社《子海珍本编·海外卷（日本）》479–747页作为三辰通载影印入口，并提出《星学大成》受传文本与三辰文本的依赖关系。",
     "facsimile_2016": "CiNii BB22529145，凤凰出版社2016年影印本，866页，ISBN 9787550624023；这是现代影印出版物，不是宋代物理原本。所据静嘉堂影宋抄本的原始物件身份与逐页字形仍待核。",
     "kotyk_2018": {
-      "role": "MODERN_SECONDARY_SCHOLARSHIP_CANDIDATE",
-      "scope": "Ziqi terminology, SKQS 809:66b14-15, and modern Indo-Iranian origin hypothesis",
-      "url": "https://sino-platonic.org/complete/spp282_Indo-Iranian_Astrology_China.pdf",
-      "visual_review": "Printed p.79 footnote 139 directly reviewed; distinguish printed glyph from PDF text layer.",
-      "status": "EXISTING_REGISTRY_MATCHES_DETECTED_PENDING_EXACT_PATH_RESOLUTION",
-      "authority_ceiling": "Secondary interpretation only; no primary-source, physical-copy, or direct-lineage authority."
+      "source_id": "EXT-TIANWEN-15FF-R-KOTYK-SPP282",
+      "source_shard": "docs/research/TIANWEN-15FF-R-UPSTREAM-ASTRAL-SOURCE-SHARD-R1.json",
+      "status": "EXISTING_REGISTRY_RECORD_REUSED",
+      "authority_ceiling": "Modern secondary scholarship only; the p.79 footnote visual review adds a bounded text-extraction correction, not a new historical witness."
     }
-  },
-  "current_request": {
-    "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
-    "query_id": "tianwen-kotyk-2018-ziqi-ocr-precise-dedup-20261227",
-    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
-    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
-    "terms": [
-      "Jeffrey Kotyk",
-      "Kotyk 2018",
-      "The Sinicization of Indo-Iranian Astrology in Medieval China",
-      "Sino-Platonic Papers 282",
-      "SPP 282",
-      "SKQS 809:66b14-15",
-      "天乙紫微星",
-      "天乙紫炁星",
-      "天乙紫气星",
-      "天乙紫罴星",
-      "钮卫星",
-      "敦煌遗书开宝七年星命书",
-      "P.4071"
-    ],
-    "limit": 20,
-    "request_blob_sha": "e0e1a12c89c6e8d4a3fb019a9a0c6132c976f495",
-    "status": "COMMITTED_PENDING_EXACT_HEAD_CI",
-    "added_coverage": "Resolve the exact root/shard paths for the already detected Jeffrey Kotyk / Kotyk 2018 / SPP 282 hits without broad standalone 紫微 matches; decide whether this is an existing citation or source record."
   },
   "formal_admission": {
     "new_sources": 0,
@@ -355,7 +328,7 @@
         "It does not bind the 2016 Zihai facsimile target page or the Jingjiatang physical copy.",
         "Kotyk is modern secondary scholarship, not an independent ancient witness."
       ],
-      "source_admission": "PENDING_FULL_REGISTRY_LITERAL_QUERY_AND_SEMANTIC_DEDUP",
+      "source_admission": "NO_NEW_SOURCE; REUSE_EXISTING_SOURCE_ID_EXT-TIANWEN-15FF-R-KOTYK-SPP282",
       "first_query_receipt": {
         "query_id": "tianwen-kotyk-2018-ziqi-ocr-and-catalog-variant-20261227",
         "run_id": 52118062792,
@@ -390,7 +363,27 @@
         "truncated": true,
         "interpretation": "The exact author/title terms show existing registry hits, but the broad standalone term 紫微 generated 115 matching files and forced truncation. No complete dedup decision can be made from this run."
       },
-      "registry_query_status": "FIRST_QUERY_PASS_BUT_TRUNCATED; EXACT_AUTHOR_AND_TITLE_MATCHES_EXIST; PRECISE_PATH_RESOLUTION_PENDING"
+      "registry_query_status": "PASS_NOT_TRUNCATED; EXACT_SPP282_PAPER_ALREADY_REGISTERED_AS_EXT-TIANWEN-15FF-R-KOTYK-SPP282",
+      "precise_query_receipt": {
+        "query_id": "tianwen-kotyk-2018-ziqi-ocr-precise-dedup-20261227",
+        "run_id": 52118647730,
+        "job_id": 161158123835,
+        "request_blob_sha": "e0e1a12c89c6e8d4a3fb019a9a0c6132c976f495",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 7,
+        "truncated": false,
+        "exact_paper_source_id": "EXT-TIANWEN-15FF-R-KOTYK-SPP282",
+        "exact_paper_shard": "docs/research/TIANWEN-15FF-R-UPSTREAM-ASTRAL-SOURCE-SHARD-R1.json",
+        "separate_publications": [
+          "EXT-TIANWEN-15CW-KOTYK-2018-JJRS-45-1",
+          "EXT-TIANWEN-15FF-R6-KOTYK-2017-ASIA-MAJOR"
+        ],
+        "new_source_admission": "NO; exact SPP282 article already registered"
+      }
     },
     "kotyk_2018_source_admission": "PENDING_FULL_REGISTRY_QUERY"
   },
@@ -452,6 +445,37 @@
       "9787550624023": 1,
       "秦光永": 1,
       "9—14世纪星命知识在中国的传播与本土化": 1
+    }
+  },
+  "kotyk_precise_query_request": {
+    "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
+    "query_id": "tianwen-kotyk-2018-ziqi-ocr-precise-dedup-20261227",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "terms": [
+      "Jeffrey Kotyk",
+      "Kotyk 2018",
+      "The Sinicization of Indo-Iranian Astrology in Medieval China",
+      "Sino-Platonic Papers 282",
+      "SPP 282",
+      "SKQS 809:66b14-15",
+      "天乙紫微星",
+      "天乙紫炁星",
+      "天乙紫气星",
+      "天乙紫罴星",
+      "钮卫星",
+      "敦煌遗书开宝七年星命书",
+      "P.4071"
+    ],
+    "limit": 20,
+    "request_blob_sha": "e0e1a12c89c6e8d4a3fb019a9a0c6132c976f495",
+    "status": "PASS",
+    "added_coverage": "Resolve the exact root/shard paths for the already detected Jeffrey Kotyk / Kotyk 2018 / SPP 282 hits without broad standalone 紫微 matches; decide whether this is an existing citation or source record.",
+    "receipt": {
+      "run_id": 52118647730,
+      "job_id": 161158123835,
+      "matching_files": 7,
+      "truncated": false
     }
   }
 }
