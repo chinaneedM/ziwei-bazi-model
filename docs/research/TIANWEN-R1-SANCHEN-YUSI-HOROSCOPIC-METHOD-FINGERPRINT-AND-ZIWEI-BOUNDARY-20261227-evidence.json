@@ -174,13 +174,13 @@
       "scope": "Ziqi terminology, SKQS 809:66b14-15, and modern Indo-Iranian origin hypothesis",
       "url": "https://sino-platonic.org/complete/spp282_Indo-Iranian_Astrology_China.pdf",
       "visual_review": "Printed p.79 footnote 139 directly reviewed; distinguish printed glyph from PDF text layer.",
-      "status": "PENDING_FULL_REGISTRY_LITERAL_QUERY_AND_SEMANTIC_DEDUP",
+      "status": "EXISTING_REGISTRY_MATCHES_DETECTED_PENDING_EXACT_PATH_RESOLUTION",
       "authority_ceiling": "Secondary interpretation only; no primary-source, physical-copy, or direct-lineage authority."
     }
   },
   "current_request": {
     "schema": "TIANWEN-REGISTRY-QUERY-REQUEST-R2",
-    "query_id": "tianwen-kotyk-2018-ziqi-ocr-and-catalog-variant-20261227",
+    "query_id": "tianwen-kotyk-2018-ziqi-ocr-precise-dedup-20261227",
     "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
     "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
     "terms": [
@@ -194,19 +194,14 @@
       "天乙紫炁星",
       "天乙紫气星",
       "天乙紫罴星",
-      "紫炁",
-      "紫氣",
-      "紫气",
-      "紫微",
       "钮卫星",
       "敦煌遗书开宝七年星命书",
-      "P.4071",
-      "紫气行度"
+      "P.4071"
     ],
     "limit": 20,
-    "request_blob_sha": "457964eeaceed44242854509a855d65ab1e0e06b",
+    "request_blob_sha": "e0e1a12c89c6e8d4a3fb019a9a0c6132c976f495",
     "status": "COMMITTED_PENDING_EXACT_HEAD_CI",
-    "added_coverage": "Full-registry check for Kotyk 2018/Sino-Platonic Papers 282 and exact title/glyph variants; distinguishes the confirmed PDF text-layer OCR error from the still-unverified Lu Xinyuan catalog transcription."
+    "added_coverage": "Resolve the exact root/shard paths for the already detected Jeffrey Kotyk / Kotyk 2018 / SPP 282 hits without broad standalone 紫微 matches; decide whether this is an existing citation or source record."
   },
   "formal_admission": {
     "new_sources": 0,
@@ -360,7 +355,42 @@
         "It does not bind the 2016 Zihai facsimile target page or the Jingjiatang physical copy.",
         "Kotyk is modern secondary scholarship, not an independent ancient witness."
       ],
-      "source_admission": "PENDING_FULL_REGISTRY_LITERAL_QUERY_AND_SEMANTIC_DEDUP"
+      "source_admission": "PENDING_FULL_REGISTRY_LITERAL_QUERY_AND_SEMANTIC_DEDUP",
+      "first_query_receipt": {
+        "query_id": "tianwen-kotyk-2018-ziqi-ocr-and-catalog-variant-20261227",
+        "run_id": 52118062792,
+        "job_id": 161156218788,
+        "request_blob_sha": "457964eeaceed44242854509a855d65ab1e0e06b",
+        "registry_manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+        "status": "PASS",
+        "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 120,
+        "per_term_matching_files": {
+          "Jeffrey Kotyk": 3,
+          "Kotyk 2018": 2,
+          "The Sinicization of Indo-Iranian Astrology in Medieval China": 1,
+          "Sino-Platonic Papers 282": 1,
+          "SPP 282": 0,
+          "SKQS 809:66b14-15": 0,
+          "天乙紫微星": 0,
+          "天乙紫炁星": 0,
+          "天乙紫气星": 0,
+          "天乙紫罴星": 0,
+          "紫炁": 0,
+          "紫氣": 0,
+          "紫气": 0,
+          "紫微": 115,
+          "钮卫星": 0,
+          "敦煌遗书开宝七年星命书": 0,
+          "P.4071": 4,
+          "紫气行度": 0
+        },
+        "truncated": true,
+        "interpretation": "The exact author/title terms show existing registry hits, but the broad standalone term 紫微 generated 115 matching files and forced truncation. No complete dedup decision can be made from this run."
+      },
+      "registry_query_status": "FIRST_QUERY_PASS_BUT_TRUNCATED; EXACT_AUTHOR_AND_TITLE_MATCHES_EXIST; PRECISE_PATH_RESOLUTION_PENDING"
     },
     "kotyk_2018_source_admission": "PENDING_FULL_REGISTRY_QUERY"
   },
