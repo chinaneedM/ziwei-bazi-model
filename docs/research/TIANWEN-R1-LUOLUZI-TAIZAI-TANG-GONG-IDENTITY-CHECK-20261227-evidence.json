@@ -1,0 +1,107 @@
+{
+  "schema": "TIANWEN_LUOLUZI_TAIZAI_TANG_GONG_IDENTITY_CHECK_EVIDENCE_R1",
+  "date": "2026-12-27",
+  "kind": "BOUNDED_IDENTITY_AUDIT_NOT_SOURCE_ADMISSION",
+  "baseline": {
+    "head_sha": "cb70bee23875a373a050461257720b690cb5534f",
+    "tree_sha": "9f80b93ea2c5618f5534d89d4c8ced0c8d3d5f9f",
+    "state_version": "1.1723.0",
+    "matrix": {
+      "rows": 222,
+      "audited": 222
+    },
+    "registry": {
+      "root_sources": 647,
+      "extension_sources": 1393,
+      "total_sources": 2040,
+      "shards": 408
+    },
+    "graph": {
+      "nodes": 819,
+      "edges": 581
+    },
+    "open_issues": 69,
+    "p0_issues": 5,
+    "deterministic_chart_core": "CLOSED"
+  },
+  "registry_recheck": {
+    "query_id": "tianwen-luoluozi-taizai-tang-ke-identity-crosscheck-20261227",
+    "request_blob_sha": "9d179aec7c94d8a14288232a7acb8a55724942c8",
+    "manifest_blob_sha": "7fa8684691091a65f22b9e285921e0ed49002899",
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 0,
+    "terms": 20,
+    "truncated": false,
+    "interpretation_limit": "Literal registry absence only; not semantic or internet-wide exhaustiveness."
+  },
+  "historical_claims": [
+    {
+      "claim": "Tang Ke's documented 1126 office was Shaozai, not Taizai.",
+      "evidence": "Song History 352 records his promotion to 少宰兼中书侍郎 and later 罢少宰; Song Chancellor Chronicle 13 separately names Taizai holders and records 唐恪罢少宰.",
+      "confidence": "STRONGLY_SUPPORTED_WITHIN_SURVIVING_RECEIVED_HISTORICAL_RECORDS",
+      "urls": [
+        "https://zh.wikisource.org/zh-hans/宋史/卷352",
+        "https://zh.wikisource.org/zh-hans/宋宰輔編年錄/卷13",
+        "https://upload.wikimedia.org/wikipedia/commons/d/d4/NLC892-GBZX0301011510-257162_%E9%9D%96%E5%BA%B7%E8%A6%81%E9%8C%84_%E5%8D%81%E5%85%AD%E5%8D%B7_%E7%AC%AC4%E5%86%8A.pdf#page=77"
+      ]
+    },
+    {
+      "claim": "The received phrase 太宰唐公 cannot yet be securely identified as Tang Ke.",
+      "evidence": "The formal title is inconsistent with his recorded 1126 office; a later generic/honorific usage or another person remains possible.",
+      "confidence": "UNRESOLVED; TANG KE HYPOTHESIS DOWNGRADED",
+      "urls": [
+        "https://www.sina.cn/news/detail/4696662415511067.html"
+      ]
+    },
+    {
+      "claim": "Tang Ke's birth year is not established by the primary biographical text reviewed.",
+      "evidence": "Song History biography says 四岁而孤 but gives no birth year; Sina gives 1066 without a primary citation; Ctext DataWiki has conflicting born/died fields; BiogRef lists separate 唐恪 and 唐庚 entries with overlapping 1071/1121 values.",
+      "confidence": "UNRESOLVED",
+      "urls": [
+        "https://zh.wikisource.org/zh-hans/宋史/卷352",
+        "https://ctext.org/datawiki.pl?if=gb&res=995049",
+        "https://biogref.org/mm.pl?born_year=1071&method=search",
+        "https://www.sina.cn/news/detail/4696662415511067.html"
+      ]
+    }
+  ],
+  "source_roles_and_limits": [
+    {
+      "source": "宋史卷352",
+      "role": "Yuan-period historical biography; later compilation, not contemporaneous original record."
+    },
+    {
+      "source": "宋宰辅编年录卷13",
+      "role": "Southern Song chronicle; near-period office chronology, received text."
+    },
+    {
+      "source": "靖康要录",
+      "role": "Received printed text of an appointment decree; not the original decree artifact."
+    },
+    {
+      "source": "Sina article",
+      "role": "Modern secondary identification; not independent primary evidence."
+    },
+    {
+      "source": "Ctext DataWiki / BiogRef",
+      "role": "Structured modern data; birth-year fields require provenance and revision-history audit."
+    }
+  ],
+  "authority_changes": [],
+  "new_registered_sources": 0,
+  "independent_witnesses_added": 0,
+  "transmission_edges_added": 0,
+  "risk_issues_closed": 0,
+  "runtime_changes": 0,
+  "algorithm_changes": 0,
+  "transmission_impact": "NONE",
+  "next_actions": [
+    "Inspect Ctext DataWiki record 995049 revision history and field provenance.",
+    "Search for alternative Tang-surname candidates with documented Taizai appointment.",
+    "Trace the earliest independent witness of 太宰唐公命 and the title's semantic scope.",
+    "Keep 壬子/壬午 readings separate pending original-leaf collation."
+  ]
+}
