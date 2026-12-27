@@ -59,6 +59,17 @@ def hour_pairs():
     return pairs
 
 
+def month_for_branch(year_stem, month_branch):
+    # Ordinary Five Tigers arithmetic only. No solar-term or Gregorian dating.
+    month_offset = (ZHI.index(month_branch) - 2) % 12
+    s = (2 * STEMS.index(year_stem) + 2 + month_offset) % 10
+    return STEMS[s] + month_branch
+
+
+def opposite(pair):
+    return ZHI[(ZHI.index(pair[-1]) + 6) % 12]
+
+
 def compare():
     check(len(set(LI)) == len(LI) == 30 and len(set(JING)) == len(JING) == 16, 'list size')
     check(all(p[:2] in DAYS and p[2:] in DAYS for p in LI + JING), 'invalid pillar')
@@ -66,6 +77,7 @@ def compare():
     check(set(LI) == {a+b for a in DAYS[::2] for b in DAYS if double_pair(a+b)}, 'table')
     pairs = hour_pairs()
     check(len(pairs) == 720 and set(JING) <= pairs, 'day–hour comparison')
+    check(all(adjacent(p) for p in JING), 'adjacency in Zhenghua')
     direct = [p for p in JING if p in LI]
     inverse = [p for p in JING if reverse(p) in LI]
     check(direct == ['戊子癸丑', '壬午丁未'], 'same direction')
@@ -77,7 +89,10 @@ def compare():
     constrained = {p for p in pairs if adjacent(p) and double_pair(p)}
     check(constrained == set(direct + inverse), 'constrained intersection')
     check(sum(map(double_pair, pairs)) == 12, 'remove adjacency')
-    check('丙戌辛卯' in pairs and '甲子己丑' not in pairs, 'role control')
+    check(month_for_branch('甲','丑') == '丁丑' and '丙戌辛卯' in pairs, 'four pillars?')
+    check(month_for_branch('庚','亥') == '丁亥', 'K3-437, vol. 22: month')
+    check([p for p in ('庚辰乙酉','乙酉庚辰') if p in pairs and opposite(p) == '卯']
+          == ['庚辰乙酉'], 'K3-437, vol. 22: opposition')
     return dict(both_directions=sorted(set(valid) & set(other)), same=direct, reversed_in_li=inverse, li_day_hour=valid,
                 li_valid_after_reversal=[reverse(p) for p in other],
                 double_and_adjacent_day_hour=sorted(constrained))

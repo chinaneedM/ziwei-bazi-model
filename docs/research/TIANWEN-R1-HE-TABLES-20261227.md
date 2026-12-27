@@ -49,3 +49,9 @@
 已复核[李书旧例及五幅影印](TIANWEN-R1-LIXUZHONG-DIRECTED-HE-AND-REFERENCE-SCOPE-20261227.md)、[分类稿](TIANWEN-R1-COMBINATION-TERM-MULTIAXIS-TAXONOMY-20261227.md)、[旧报告 §5C 三十对](TIANWEN-15FF-R11-JINGJI-LUOLUZI-YEAR-DAY-NAYIN-DUAL-REFERENCE-R1.md)、[精纪卷四 §4](TIANWEN-15FF-R11-JINGJI-V4-TRANSFORMED-WEALTH-AND-DAY-HOUR-DIRECTION-CONTROL-R1.md)、[八字史纲](../TIANWEN-BAZI-HISTORICAL-OUTLINE-R1.md)及覆盖总表。既有30对、16对和3600组的各自统计归旧成果。本次增加卷题定位、同表夹注相反用字、两书有向交集及双向均可排的反例。旧录“乙酉得甲辰”仍保留，不以“乙酉庚辰”替换。
 
 后续以可识别的异本同条夹注及《五行精纪》卷四原叶为判据。暂不把“空合”直接释为“假合”。亦不把义居假合归入干合。无新正式来源、图谱边或生产改动。
+
+## 续核 · 庚辰、乙酉可以倒排，原文可否倒读？
+
+[《五行精纪》藏书阁本卷二十二拱座例](TIANWEN-R1-JINGJI-K3437-V21-V22-DIZUO-ORIGINAL-FOLIO-COLLATION-20261225.md)是一次有用的交叉检查。旧图明标庚辰日、乙酉时且言冲卯。倒置仍可起时，却成辰时冲戌，故该条可定次序。夹注以乙禄在卯与庚合，庚寅年、庚辰日的天干重复，不能据合字确定是哪一庚。卷二十二是拱座例，李书按阳干在前列对，本身不提供相同的柱位标记。两种方向的试算是外部控制，不以该例反推李书表序就是日时或主客次序。
+
+脚本续补独立五虎遁算式（与[现行月干运算](../../src/fortune_training/calendar_foundation/bazi.py)对读），分别检查甲年丑月和庚年亥月，并逐项断言正化16组支相邻。旧脚本对甲子己丑调用日时集合的检查不能代替年月检验，现已分开。卷下题署本轮实际见扫描26图上半右栏，按印页809-21记录。
