@@ -3208,3 +3208,28 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 ### 后续
 
 下一包优先取国图2621、06857相应抄页，分辨甲／申、五位／丑位、日时及“支辰”的断读。以同件韩本前后卷查“命宫足支”或“四甲”实排，须有位次和人字所指才改变当前结论。另寻宋元独立日干取用反例。紫微优先能同时读出命、日干支和两组星的早期异时盘或五鬼原叶。无独立新材料即转他本，不据同盘多星增加见证。正式来源2040、408片、69未决含五P0、Matrix 222/222、图819/581均保持，排盘 CLOSED，无预测、AI解盘或生产时制修改。TRANSMISSION_IMPACT=NONE。
+
+## 2026-12-27｜同册章例、命宫补支与越南四盘的方位校读
+
+父提交 `ee17d3f492389b78329f4d4e876a81c910980a05`，tree `b3651dba3d26da442740e2bbabf06390377ff95e`。按 R1、R2、工作包和史纲恢复，核分支、PR、六绑定、焦点、两批次、完整 NEXT。父提交14项检查均成功，[连续性 run 52066043868 job 160989775193](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52066043868/job/160989775193) 的请求 `e4cce6d181e3bc0d9871467a3fce5625a5011727` 与[上批结果](TIANWEN-R1-JINGJI-V18-DOUBLE-HE-AND-HIDDEN-COUNTS-20261227-evidence.json) current_request.result 全字段相同，409文件、2040条、6文件命中、未截断。父主检查6325项，跳过4。1.1723.0，逻辑台账 `a53d6d3c3a82767255a93e513534fd7e9e3732bf`，全文NEXT摘要 `32364fb10d47fa13b95f8052127514f11b34a278b484e0af7aab5a4ea48eca3d`。
+
+### 核读及交付
+
+- [两组国图抄本](TIANWEN-R1-JINGJI-NLC-V17-V18-PARALLELS-20261227.md)。2621第四册23、06857第三册40均两申，丑形不径改为五，25／42乙酉月丙戌日，26／43日時、庚、是否。06857图26章例丁亥、41乙亥兼丁见壬，同册异字可把后者定位为日取时，不与卷首年干食神混写。另对2621卷三夹注、卷四正化及进退表和题署。沿用[藏书阁119](TIANWEN-R1-JINGJI-K3437-V17-GUANYIN-ORIGINAL-FOLIO-COLLATION-20261226.md)、[进退章前算](TIANWEN-15FF-R11-JINGJI-V4-TRANSFORMED-WEALTH-AND-DAY-HOUR-DIRECTION-CONTROL-R1.md)、[两张合表](TIANWEN-R1-HE-TABLES-20261227.md)。只补影图和异文层。
+- [卷二十八起命宫原页与历日](TIANWEN-R1-JINGJI-V28-PALACE-AND-HE-20261227.md)。N 66、Q 44–45、K 110–111，先分太阳当生宫与月序约法，再核太阴危至参。复用13ch、13ci的方位与[五位枚举](TIANWEN-R1-LIXUZHONG-ANNOTATION-ORDER-20261227.md)，2496行中约法可补416。四个纪日另核闰十一月及正月十九戊辰／戊戌冲突。若另从后书起宫干，按年属亥有18行达四甲，甲年四未仍0。明神宗实录卷183确有相符纪日，配时自设，无原命例认定。
+- [越南四幅命图](TIANWEN-R1-TN213-CHART-COORDINATES-20261227.md)。回查[15CY](TIANWEN-15CY-VIETNAM-TN208-TN213-BOUNDED-RULE-CHART-REPLAY-R1.md) §3、6、9。由TN208图10、12独立确定局日和纸面坐标，TN213图44、45、60、61的十二星按纸格合42/48，按各自内标合1/48。三组同格反例不随统一重标改变。[匿名对照图](TIANWEN-R1-TN213-CHART-COORDINATES-20261227.svg)与TW-OPEN-0017一同保留。未取得可独立断年的早期非巳时盘。
+- 两史读稿及八字第二章同步追加。见[图像指纹、重放结果及请求](TIANWEN-R1-JINGJI-V28-PALACE-AND-HE-20261227-evidence.json)。34个物件内图位、35份显示件（Q第四册44两档大小）。无原图入库，不把缩放件作为新传本。
+
+### 前置复用与查询
+
+筛父树 docs 4336项，首轮专题名1982、补筛2018，读可检文本4166份，JSON解码，另扫根647与408片1393条。按合全／甲见亥／带悬重金／CNTS等、命宫卯锚及月时、紫微安星与命图三组，文档114、170、288，登记8、4、33。再以NLC四个分册号与章子厚、起身与危参，太阳躔次、宫式、四柱及朝鲜纪日，TN213等复查，文档28、13、25，登记3、0、3。最后按近邻章号、万历、宫干和0017补查107份、5登记。分组有交叠。另查卷180–183链接号，零字面命中不证明独立性。核[覆盖表](../TIANWEN-DUAL-HISTORY-COVERAGE-ATLAS-R1.md)、[八字纲](../TIANWEN-BAZI-HISTORICAL-OUTLINE-R1.md)、[紫微纲](../TIANWEN-ZIWEI-HISTORICAL-OUTLINE-R1.md)、15R与15CY、15CG两册定位、[互取旧案](TIANWEN-15FF-R11-WUXING-JINGJI-NIAN-RI-ZHUBEN-MECHANICAL-CONTROL-R1.md)、[五位与干头支第六](TIANWEN-15FF-R11-DONGXUAN-FIVE-INPUT-THREE-HE-R1.md)及以下来源与准入记录。登记过的物件、已算输入不重复计。
+
+[24词请求](../PROJECT-REGISTRY-QUERY-R2.json) `ab8d4d1b5eb1bcfb945045e93695820bed3b3c12`，检查点 TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220，manifest `7fa8684691091a65f22b9e285921e0ed49002899`，verifier `51814aef28d9c49ef16bb3baf5b48db4c1da5eb0`。本地409文件2040条，8文件命中，未截断。消歧如下。
+
+- 209417／114453复用[15CG](TIANWEN-15CG-WUXING-JINGJI-18-FOOD-SPIRIT-REFERENCE-STEM-R1.md)卷首，114503 复用14U卷32，不重复物件。CNTS号在韩藏目录及另一残本说明中出现，47968483未用于本次影校。
+- 卷十八号是[退神与食神限域准入](TIANWEN-15FF-R11-RETREAT-FOOD-YINGTIAN-ATTRIBUTION-BOUNDED-ADMISSION-R1.md)，卷三号是[月干参照](TIANWEN-15FF-R11-JINGJI-XUBIJING-BAOWENTANG-COMBINED-CANDIDATE-R1.md)，卷二十八号是[金锁关](TIANWEN-15FF-R11-JINGJI-V24-V26-V28-V29-V30-RELATIVE-ANCHOR-CANDIDATE-R1.md)。本次分别取后段、同幅夹注、早于金锁关的命身段。
+- TN208与TN213复用[15R](TIANWEN-15R-VIETNAM-THANGNGHIEM-TN208-TN213-MANUAL-CHART-COPY-AND-PAGEBOUNDARY-R1.md)同一分片中的两物件和收藏群。无早期定年、师承或刻绘性质升级。逐词及文件 blob 见上附 JSON。本地预演等本提交精确 CI 回执再比。
+
+### 后续
+
+下一包先核精确作业，再以卷十八「甲中有寅」与「申見亥」分查早期同句带解者，优先带年、胎、月、日、时、命宫明标的原例。若只有同书翻印，回归独立宋元日干操作与命宫过宫界线的实例，不扩大假设枚举。紫微先查同起点可辨天府、太阴的另一盘与独立早期异时盘，尤其另有年干、命宫干支和明确日子的图，分清层次再讨论异法。无新增正式来源或传承边，不改六权威、软件、算法及既有风险状态。Matrix 222/222，图谱819/581，69 OPEN含五P0，core CLOSED，TRANSMISSION_IMPACT=NONE，非终验。
