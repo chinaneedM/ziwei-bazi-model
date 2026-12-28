@@ -480,3 +480,11 @@
 现在我们可以写“照这些星位，画盘时很可能用了酉年”。回到盘心，还是得写“卯？”。往后若能见到更清楚的原件，这个问号就是要复核的地方。
 
 [两盘对读](research/TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.md) · [纸格和内圈](research/TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.svg)
+
+### 同一个申字，读两遍
+
+在纸上找申时，先从这个月的初一数到所问的日子。这道题数到初三在巳。把子时写在巳宫，丑时写在午宫，寅时写在未宫。写到申宫，里面装的是卯时。再走五格，申时才到，落在丑宫。
+
+《精成》的一段话恰好把这九个位置都写了出来，接着却说到申宫。究竟用了哪一个？往下读一行。数第十刻时，书中从申起，落到了巳。若接着逐项表的丑走，同一刻会到戌。后面这一行告诉我们，结语里的申确实拿来算过。我们仍然不知道这处差错出在写、抄，还是排印。
+
+[把两条路径画到刻](research/TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.svg) · [两则明题算例与两种取干](research/TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.md)

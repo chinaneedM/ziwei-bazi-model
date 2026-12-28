@@ -3387,3 +3387,9 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 [正文](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.md) · [重绘](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.svg) · [证据](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228-evidence.json) · [复算](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.py)。父 `5d7f1cf4683365a988f7635b423a8914c4f3c4ca`，树 `2e7af9a129401c1cb64c0178bfa2b0776941b0e1`，14/14。前批 5cfd9e8dd7cb9f370c632eccb728755559b39b14，run 52265937948，job 161630849415，409文件2040条，14P一片两记录已核。查 TN208/213、TNVNPF、内圈、太岁、天马桃花、四月、辛卯、历谱、越历用时及旧校。请求 `tianwen-tn213-39-birth-stars-and-42-fourth-month-20261228` 随批待核。
 
 撤回由第39幅充卯年男明例。原字近卯仍存，安星酉案优先。第45幅对读与六幅校验、二十九岁旁记、卅日候读和朔时差分开。未定抄年、实际用历。后接中文流月、日时刻例证的逐步核对，再转《五行精纪》卷十五与二十一同题命例参照。完整 NEXT、五P0、旧未决和生产门禁保留。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-28　《精成》两则时刻例及流月起点
+
+[正文](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.md) · [重绘](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.svg) · [证据](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228-evidence.json) · [复算](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.py)。父 `29a0698df242320c390fcd56211de5e8a3545be1`，树 `8e5d8c0f126448b759c692526689bf34c0dff93d`，14/14。前批 356d0e5ee4cc709d6c8021a45d41512b40d164de，run 52268246677，job 161638474315，409文件2040条，15R一片三记录已核，馆藏移交、TN208、TN213分列。前查《精成》书目与第十四章气数位、一六共宗受读、蔡明宏、太乙、斗君、流日、闰月和中州15／16日旧校。请求 `tianwen-ziwei-jingcheng-hour-quarter-and-year-contradictions-20261228` 随批待核。
+
+甲例逐项到丑、结语取申，49流分回申不能代证连续步数。乙例2000能合月日时，巳年能合推宫，两者分存。下一步据三个传本复核《五行精纪》旬中禄与锦衣特赐格，另核TN213同宫四化。 保留完整 NEXT、五P0和生产门禁。TRANSMISSION_IMPACT=NONE。

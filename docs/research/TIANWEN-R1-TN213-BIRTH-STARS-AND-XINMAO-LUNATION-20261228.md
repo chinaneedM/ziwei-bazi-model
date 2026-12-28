@@ -109,3 +109,7 @@
 [图号、坐标和历日输入](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228-evidence.json)记录17张实际显示图，其中12张散列与先前图读记录相同。坐标为图像左上起的近似阅读框。可检索文字另列网址，不混作图像。[复算器](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.py)核对两套生年、另年起算、删去弱读后的格数、三十六岁内反例、三组朔日及两种越文日期。用 Python 标准库，附 `--images 目录` 按键核实字节。正常与优化模式均通过。改动盘心原读、硬并旁注、错星、错时差、错月日等十二项破坏测试均被拒绝。
 
 固定父 [5d7f1cf4](https://github.com/chinaneedM/ziwei-bazi-model/commit/5d7f1cf4683365a988f7635b423a8914c4f3c4ca)，树 `2e7af9a129401c1cb64c0178bfa2b0776941b0e1`，14/14。[上一批查重回执](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52265937948/job/161630849415)409文件2040条，未截断，14P一片两条已对摘要与记录。复用 TN208、TN213 已登记对象和图号，按本次核读修订论证权重。未把字面零命中解释为首次发现，未给图册断代、定抄手或确认传授，不判人事，不动排盘。TRANSMISSION_IMPACT=NONE。
+
+### 同日复核
+
+[本批查重回执](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52268246677/job/161638474315)，409文件2040条，未截断。15R一片三记录已核，馆藏移交、TN208、TN213分列。本批所涉图读和历谱均按原范围保留。[后篇](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.md)另核中文教材的日期和时宫。
