@@ -1739,3 +1739,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-27｜生辰先于月柱，旁证怎样改变定月问题
 
 [王相公两卷原图、具名生辰与三个月的朔日](research/TIANWEN-R1-WANG-FU-CALENDAR-MONTH-AND-BIRTH-NOTICE-20261227.md)。王黼生日可以用《长编》两朔核日。认人若成立，直接按朔定月无解，节月保留。欧阳例仍另案核验。[卷十二的配时、推节与卷三十三的起运](research/TIANWEN-R1-JINGJI-MONTH-TERMS-AND-QI-20261227.md)。卷十二“日为引”须连读时与用。卷三十三十二月的二见于图，交节折龄与换月分检。
+
+### 2026-12-28｜节先与朔先的对读
+
+[晁、朱、张三例](research/TIANWEN-R1-CHAO-ZHU-SONG-MONTH-CONTROLS-20261228.md)及[卷十两条](research/TIANWEN-R1-JINGJI-SPRING-QI-BEFORE-NEW-MOON-20261228.md)。同一《广录》题名下可以对照月末得气与具名四柱。晁例按庚日起时、从丑年查日时两申可通。以1097为假设，正月与闰二月朔日干支相同，庚申只落在其间普通二月初五。两次冬至郊祀可校观天历年步，不能校定晁氏生年。朱例恰在大雪后、十一月朔前的试算区间，缺明载月柱。张例两法同解，亦有异年同柱。保留1090说、奉元历注日与具名原书未决。

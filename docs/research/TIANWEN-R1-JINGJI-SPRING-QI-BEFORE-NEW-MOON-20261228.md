@@ -42,3 +42,7 @@
 若暂借绍圣四年丁丑，[《宋史》卷十八](https://zh.wikisource.org/wiki/宋史/卷018)正月丙戌朔，二月后闰月仍丙戌朔，两个月共六十日。庚申距正月朔三十四日，只能在普通二月初五。这里的先后是朔已到而节可能未到，与[王黼案](TIANWEN-R1-WANG-FU-CALENDAR-MONTH-AND-BIRTH-NOTICE-20261227.md)同侧。人物同定、1090 年说、历法与版面均须另检。另一侧可从[庄绰名单](https://xuoda.com/bj/jlb/035.htm)朱勔的十月二十六日入手，在找到带名的月柱前，两侧证据仍不对称。
 
 承接既有来源 `EXT-TIANWEN-15FF-R11-WUXING-JINGJI-JANGSEOGAK-K3-437`、`EXT-TIANWEN-15FF-R11-JINGJI-06857-V26-PARENT-TABLE`。仅为校读候选，检索回执未取前不判独有。未增加馆藏、正式来源或传承边。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-28｜两条朔日约束与一项待定生年
+
+[卷十旁字与卷二十六晁例](TIANWEN-R1-CHAO-ZHU-SONG-MONTH-CONTROLS-20261228.md)续校。国图06857第二册28左栏确见小末，29右首尾注可读並廣錄。两部国图抄本中，晁侍郎庚申下都有日字。朝代及生年仍须另核，未以晁例为卷十补月柱。

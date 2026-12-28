@@ -3355,3 +3355,9 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 [卷十跨月校读](TIANWEN-R1-JINGJI-SPRING-QI-BEFORE-NEW-MOON-20261228.md)复用藏书阁第二册图89–90，分出“末”字、中／終及“廣錄”署名疑字。标题与正文对应范围见文。以当前树按 JINGJI V10/V26、K3437、MONTH、GUANGLU、JILEIBIAN、WANGFU、CHAO QIANZHI、ZHUMIAN、WANGSHEN 等题名及中繁简异名筛查。核八字史纲、双史图、母稿、既存批次与 15CP 晁补之后序及来源片、KINSHIP-CROSS-TEXT 与 V24-V26-V28-V29-V30 准入段、WUXING-JINGJI-KOREAN-HOLDINGS 的局部补证及旧图、卷十二、王黼历日、欧阳、鸡肋编版本地图与候选片。晁谦之后序并非生年；卷二十六父母表已覆盖同段；K3 既有图只扩校读范围，均不作新物件。请求 `tianwen-jingji-guanglu-cross-month-chao-zhu-and-calendar-witnesses-20261228` 同批送查，回执及新增范围待核。
 
 下一步分核晁氏命例与墓志、生岁反证、观天历“加二”及两朔；庄绰名单朱勔、张邦昌同日时误接及节朔反向控制；独立紫微图证继续，完整 NEXT、既有未决及五 P0 保留。无正式准入、传承边、生产或权威统计变动。TRANSMISSION_IMPACT=NONE。
+
+## 2026-12-28｜晁氏月柱、郊礼冬至与年日参照
+
+[晁谦之命例与庄绰名单](TIANWEN-R1-CHAO-ZHU-SONG-MONTH-CONTROLS-20261228.md) · [原图及回执](TIANWEN-R1-CHAO-ZHU-SONG-MONTH-CONTROLS-20261228-evidence.json) · [复算](TIANWEN-R1-CHAO-ZHU-SONG-MONTH-CONTROLS-20261228.py)。承上一个提交 `6576906c927094e363b2e7954acdae00bb326b98`，树 `0bad674ccaa2edde31f9c978be9650de74932a55`，14/14。请求 `6a7b5641d6d8c0f24a4fea47da20d32f152815ca`，run 52255290300，job 161595830104，五片五条的既有范围见文末。06857 二28–29“末”旁补与“並廣錄”，2621 二70–71定位，恬裕斋四27、2621五49各见庚申日及广录。年支起亡神与日干配时分别检验，1097条件盘不能独立证生年。90609 图76–78与《集成》影面保留“每年加二”，1098冬至实录排除照字面两步。朱勔有反向历日缺独立月柱，张邦昌与1141同柱对照无节朔辨别力。
+
+承前题名、母稿及全库查重，另筛 GUANTIAN、ZHANG-BANGCHANG、WANGSHEN、YUANSHUSHAN、MINGPU、章号及卷册，重读 15U/V/W、13ZK 日本香草社不同《命譜》、旧卷三四、十八、真合、假合与化气对照。不计同段受读、摄影替身、重算王黼为新增。补查 `tianwen-guantian-annual-step-chao-two-manuscripts-zhang-witness-control-20261228` 随本提交，待核。下一步核《袁氏命谱》两辛夹丙、两庚夹乙对读，查《通会》名题和争合条件，勿倒署宋人。另续紫微同名命图与越南年栏，旧 NEXT、五P0与未决全保留。无生产、授权或正式登记变化。TRANSMISSION_IMPACT=NONE。
