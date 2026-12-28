@@ -3461,3 +3461,9 @@ O03同批远端验收：360083d84723d44d928b63a836d89e8d8e3e6479 的 run52345942
 ### 2026-12-29｜宋元日干月令技术史整合与参照可辨识性
 
 [专题](TIANWEN-R1-SONG-YUAN-DAY-MONTH-REFERENCE-EVIDENCE-CROSSWALK-20261229.md) · [复算](TIANWEN-R1-SONG-YUAN-DAY-MONTH-REFERENCE-EVIDENCE-CROSSWALK-20261229.js)。父 2c5b66ed3ac94bd1ea9f6f74489771094a44506d、tree 3b151631b53a88d0ef828730d243ae9eed83a94d；复用既有宋元证据及命例，胡炳文馆目/原图探针仍未得目标图，不重复计数。1000抽象干关系比较五类等200、十类等100、官杀二值等680；锦衣100年日干对42具区分力，非实际出生或效验概率。新查询 tianwen-song-yuan-day-month-reference-crosswalk-20261229 待验，全部权威和NEXT保持。后续优先有明确月柱、节朔及参照的新史料，或转紫微独立早期术式。TRANSMISSION_IMPACT=NONE。
+
+宋元日干月令综合批次 efc21e5e29faf094338e7755bc51afcde1d8e989 continuity run52354829643/job161931476935 PASS；409文件2040记录三命中，均既有K3、三车精纪、胡炳文关联，未截断。
+
+### 2026-12-29｜北宋节朔判别窗（现代复原数据研究候选）
+
+[专题](TIANWEN-R1-SONG-JIE-SHUO-DISCRIMINATING-DATE-SCREEN-20261229.md) · [脚本](TIANWEN-R1-SONG-JIE-SHUO-DISCRIMINATING-DATE-SCREEN-20261229.js) · [摘要](TIANWEN-R1-SONG-JIE-SHUO-DISCRIMINATING-DATE-SCREEN-20261229-summary.json)。父 efc21e5e29faf094338e7755bc51afcde1d8e989、tree 7cf73590a38c9622a1a57ffb7c2abefb9cc1a727。固定外部历表 2900a9782910b15532440c293e748c7ba10e21cb/71d363e732fed0fff2d018b30cf8a4dcaf6b8536，960–1126、1670交界、10047严格日期、7251两日距离；五旧案控制，未取得新独立宋元命例。请求 tianwen-song-jie-shuo-screen-20261229 待实核；全部权威/NEXT/五P0/核心CLOSED不变。下轮回紫微独立术式或区域传承；本窗为历史查证工具而非算法裁决。TRANSMISSION_IMPACT=NONE。
