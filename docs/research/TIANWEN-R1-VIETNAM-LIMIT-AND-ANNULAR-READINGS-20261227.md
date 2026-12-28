@@ -84,3 +84,7 @@ TN208 [第23幅](https://lib.nomfoundation.org/collection/4/volume/1510/page/23)
 ### 2026-12-27｜续校与范围限定
 
 第53幅年栏与第39幅月时题再验。末三图按年顺排与写对宫全圈重合，须另找能分开的年份。[读图和复算](TIANWEN-R1-TN213-ANNUAL-RINGS-AND-COUNTEREXAMPLES-20261227.md)。
+
+### 2026-12-28　第42幅历日条件补核
+
+第42幅盘心年记旁四月后的字暂疑卅。所记他年、内缘查年与盘内太岁、斗君星名须分层。三个辛卯年历谱与两种时差的逐项结果见[第39、42、45幅及同册对照](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.md)。

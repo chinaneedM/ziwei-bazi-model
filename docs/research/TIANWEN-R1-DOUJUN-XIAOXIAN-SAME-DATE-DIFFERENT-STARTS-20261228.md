@@ -81,3 +81,7 @@ Mother Kouryu 署记的日本教材，[印页34](https://uranaischool.com/wp-con
 基线 [32ca934f](https://github.com/chinaneedM/ziwei-bazi-model/commit/32ca934f0876921b274b8fb7d12bd3f02e786892)，树 `4569f73630d0d4ce8b1e2b544f303f2a25eb635c`，14项通过。[前批回执](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52263343123/job/161622339011)查409文件2040条，命中根登记及14P两文件，均已对 blob 和条目。韩国《方书》、越南排印节本序和2012馆目与本次新增的月日时例文分别记账。未命中也不据以宣称首见。
 
 本批只在可读版本内比较。未定同源、年代先后、跨国传授、效验或古书通例。原有[斗君](../ZIWEI-DOUJUN-R1.md)、[流月](../ZIWEI-MONTHLY-FRAMES-R1.md)及闰月处理均未改动。TRANSMISSION_IMPACT=NONE。
+
+### 同日复核
+
+[检索回执](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52265937948/job/161630849415)409文件2040条，未截断，14P的节本序与2012馆目两条。第39幅的[年字与星位冲突](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.md)已有进一步对读，盘心保留疑字，安星倾向酉。上文从亥经未又回亥的条件试算不随两案改变。

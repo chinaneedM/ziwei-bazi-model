@@ -3381,3 +3381,9 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 父 `32ca934f0876921b274b8fb7d12bd3f02e786892`，树 `4569f73630d0d4ce8b1e2b544f303f2a25eb635c`，14/14。上批请求 e39a78a8700e1fa758d7b6a470a717f9310bc43c，run 52263343123，job 161622339011，409文件2040条，两文件未截断，根登记与14P三项均核 blob 与条目。本批预查 TN208/213、14P、第253/261篇、小限、流日、斗君、Jielan和两表，复用已取页，按本次明确题号、条文、表格和可分性补证。请求 `tianwen-annual-start-vietnam-month-day-hour-and-japan-lookup-20261228` 随批待核。
 
 小限起同逆顺字不保证等于本支起。四月辰时例两解在辰相遇，三月对照可拆。Vũ 逆日顺时与时例三字冲突、日表男酉重亥缺分记。下一步核39盘心与岁星、小字是否同层、42历日条件，另以有时分的中文明例检查日时刻。保留全文 NEXT、五P0及既有未决，未动生产。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-28　TN213 第39幅生年支前向修订及第42幅历日
+
+[正文](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.md) · [重绘](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.svg) · [证据](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228-evidence.json) · [复算](TIANWEN-R1-TN213-BIRTH-STARS-AND-XINMAO-LUNATION-20261228.py)。父 `5d7f1cf4683365a988f7635b423a8914c4f3c4ca`，树 `2e7af9a129401c1cb64c0178bfa2b0776941b0e1`，14/14。前批 5cfd9e8dd7cb9f370c632eccb728755559b39b14，run 52265937948，job 161630849415，409文件2040条，14P一片两记录已核。查 TN208/213、TNVNPF、内圈、太岁、天马桃花、四月、辛卯、历谱、越历用时及旧校。请求 `tianwen-tn213-39-birth-stars-and-42-fourth-month-20261228` 随批待核。
+
+撤回由第39幅充卯年男明例。原字近卯仍存，安星酉案优先。第45幅对读与六幅校验、二十九岁旁记、卅日候读和朔时差分开。未定抄年、实际用历。后接中文流月、日时刻例证的逐步核对，再转《五行精纪》卷十五与二十一同题命例参照。完整 NEXT、五P0、旧未决和生产门禁保留。TRANSMISSION_IMPACT=NONE。
