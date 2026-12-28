@@ -3455,3 +3455,9 @@ O03同批远端验收：360083d84723d44d928b63a836d89e8d8e3e6479 的 run52345942
 ### 2026-12-29｜北宋掌禹锡四出生干支与易卦术式（非权威候选）
 
 [专题](TIANWEN-R1-ZHANG-YUXI-FOUR-BIRTH-PILLARS-HEXAGRAM-AND-CALENDAR-CONTROL-20261229.md) · [复算](TIANWEN-R1-ZHANG-YUXI-FOUR-BIRTH-PILLARS-HEXAGRAM-AND-CALENDAR-CONTROL-20261229.js)。父 2ba79a07dc7e268069e78276c7cf218e34792f99、tree 43ad6eaceaff846e594170785899f240b031ed4b。苏魏公文集卷56第13a/b分页受读、宋史294月字段省略及术语异序、青箱杂记三月十日、本纪990丙子朔，时间相容；后出纳甲直配仅2/4；选录6组13人故事不可做效验样本。原图未得，正式来源不变，查重请求 tianwen-zhang-yuxi-four-birth-pillars-20261229 待验。保留全部既有NEXT、69未决五P0和核心CLOSED；后续转独立宋元日干月令及紫微安星。TRANSMISSION_IMPACT=NONE。
+
+掌禹锡批次 2c5b66ed3ac94bd1ea9f6f74489771094a44506d 的continuity run52353089615/job161925540792 实查PASS，409文件2040记录零字面命中未截断，逻辑台账和69事项完整。
+
+### 2026-12-29｜宋元日干月令技术史整合与参照可辨识性
+
+[专题](TIANWEN-R1-SONG-YUAN-DAY-MONTH-REFERENCE-EVIDENCE-CROSSWALK-20261229.md) · [复算](TIANWEN-R1-SONG-YUAN-DAY-MONTH-REFERENCE-EVIDENCE-CROSSWALK-20261229.js)。父 2c5b66ed3ac94bd1ea9f6f74489771094a44506d、tree 3b151631b53a88d0ef828730d243ae9eed83a94d；复用既有宋元证据及命例，胡炳文馆目/原图探针仍未得目标图，不重复计数。1000抽象干关系比较五类等200、十类等100、官杀二值等680；锦衣100年日干对42具区分力，非实际出生或效验概率。新查询 tianwen-song-yuan-day-month-reference-crosswalk-20261229 待验，全部权威和NEXT保持。后续优先有明确月柱、节朔及参照的新史料，或转紫微独立早期术式。TRANSMISSION_IMPACT=NONE。
