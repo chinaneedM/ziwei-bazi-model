@@ -3373,3 +3373,11 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 [图校](TIANWEN-R1-TN213-XIAOXIAN-STAR-TEST-AND-ANNUAL-CAPTIONS-20261228.md) · [方盘](TIANWEN-R1-TN213-XIAOXIAN-STAR-TEST-AND-ANNUAL-CAPTIONS-20261228.svg) · [图录及回执](TIANWEN-R1-TN213-XIAOXIAN-STAR-TEST-AND-ANNUAL-CAPTIONS-20261228-evidence.json) · [复算](TIANWEN-R1-TN213-XIAOXIAN-STAR-TEST-AND-ANNUAL-CAPTIONS-20261228.py)。基线 `cd79de7b35ab7c6899bad1ab0e70d3d5c178931c`，树 `d40790ea22121a15c6b18ff7593cbb1ced2c3a17`，14/14。请求 d9f9c42b5faa5016f8ad590adcf30be7c6d2c6a4，run 52260787189、job 161613830635，8片5个本体与3个交叉参照。前查 TN213/208、TNVNPF、VIETNAM、THAI-THU、TAN-BIEN、XIAOXIAN、FANGSHU、KOL、年栏与小限。复用15幅、14P旧序和馆目、15CY与方书及12月27日盘格、两半、起月旧案。请求 `tianwen-tn213-annual-captions-and-star-positions-20261228` 随批待核。
 
 54酉栏小限候接贪狼，配盘则五处全异。57逆排14/16，巨门与太阳不在所到格，合栏并取三合后方向不再可辨。现代《新编》两例明题，己未男另书文字可判方向，不能替59–61定性。下接《新编》10.4与Anh Việt第261篇、Vũ Đức Huynh月日时分歧，核原例与TN213月注，保留原件、五P0、完整NEXT及生产门禁。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-28　小限、年支与流月起点
+
+[三种月法和两种日向](TIANWEN-R1-DOUJUN-XIAOXIAN-SAME-DATE-DIFFERENT-STARTS-20261228.md) · [三处抄注及日文两表](TIANWEN-R1-DOUJUN-XIAOXIAN-SAME-DATE-DIFFERENT-STARTS-20261228-evidence.json) · [复算](TIANWEN-R1-DOUJUN-XIAOXIAN-SAME-DATE-DIFFERENT-STARTS-20261228.py) · [同宫路径](TIANWEN-R1-DOUJUN-XIAOXIAN-SAME-DATE-DIFFERENT-STARTS-20261228.svg)。
+
+父 `32ca934f0876921b274b8fb7d12bd3f02e786892`，树 `4569f73630d0d4ce8b1e2b544f303f2a25eb635c`，14/14。上批请求 e39a78a8700e1fa758d7b6a470a717f9310bc43c，run 52263343123，job 161622339011，409文件2040条，两文件未截断，根登记与14P三项均核 blob 与条目。本批预查 TN208/213、14P、第253/261篇、小限、流日、斗君、Jielan和两表，复用已取页，按本次明确题号、条文、表格和可分性补证。请求 `tianwen-annual-start-vietnam-month-day-hour-and-japan-lookup-20261228` 随批待核。
+
+小限起同逆顺字不保证等于本支起。四月辰时例两解在辰相遇，三月对照可拆。Vũ 逆日顺时与时例三字冲突、日表男酉重亥缺分记。下一步核39盘心与岁星、小字是否同层、42历日条件，另以有时分的中文明例检查日时刻。保留全文 NEXT、五P0及既有未决，未动生产。TRANSMISSION_IMPACT=NONE。

@@ -80,3 +80,7 @@
 基线 [cd79de7b](https://github.com/chinaneedM/ziwei-bazi-model/commit/cd79de7b35ab7c6899bad1ab0e70d3d5c178931c)，树 `d40790ea22121a15c6b18ff7593cbb1ced2c3a17`，14项通过。[前批回执](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52260787189/job/161613830635)409文件2040条，8片未截断。核14D、15U、15V、15BD、韩国《精纪》馆目五个既有对象，另15W待辨同版、99036与35296辨异、00047968483与00047981911辨异三处旁引。并非八份独立实物。前批主张限于新核版面、题签和发言者。
 
 本篇对照旧图、14P、15CY、[旧限岁读法](TIANWEN-R1-TN213-XIAOXIAN-AND-OFFSETS-20261227.md)、[角格和月时](TIANWEN-R1-VIETNAM-LIMIT-AND-ANNULAR-READINGS-20261227.md)和方书旧案。增量是具体栏位同星反证、单幅消除拼合依赖与明题图表，保留原来未决。未定抄写人、年代、直传、原装次序或实际效验，不改排盘。TRANSMISSION_IMPACT=NONE。
+
+### 同日后核
+
+[全登记检索](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52263343123/job/161622339011)通过，409文件2040条，未截断。逐条核对根登记的韩国《方书》与14P的越南序、馆目。命中范围没有覆盖本篇的图格判断，检索结果也不能证明孤本。回执明细及小限之后的月日时例在[后篇](TIANWEN-R1-DOUJUN-XIAOXIAN-SAME-DATE-DIFFERENT-STARTS-20261228.md)。
