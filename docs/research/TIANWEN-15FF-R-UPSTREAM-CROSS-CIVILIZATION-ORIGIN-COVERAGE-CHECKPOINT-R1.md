@@ -3347,3 +3347,11 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 [国图17623原页及三十卷题对读](TIANWEN-R1-XINGXUE-SHAO-P74-P75-AND-JUAN-CONCORDANCE-20261228.md)补正八卷断读，卷二十二三辰题反证严格等拆。[洞微飞限复核](TIANWEN-R1-DONGWEI-FEIXIAN-TABLE-AND-CATALOG-20261228.md)承接本文件旧77槽重放及13ZX，修正目录误用，补图三、图四、表三、卷七四路对读，附数据、脚本与对照图。第一查询见 [955fa408](https://github.com/chinaneedM/ziwei-bazi-model/commit/955fa408b6d11127059569fd0964d1e68b5c0da8) 连续性任务。第二查询请求 `6fdc28e5baf41f9b5850daf2337c19cb63b5cb75`，核验本提交完整结果后沿用。状态1.1723.0，未改登记、台账、图谱、生产及权限。TRANSMISSION_IMPACT=NONE。
 
 下一步若取得明刊优先按“飞限详说”定位表尾，黑水城原文先查44、59与两组三合次序。同一清抄目录的八卷问题不再重复检索。原完整 NEXT 与前批各线保持，继续独立早期紫微命图或印证宋元日干参照的异书命例。
+
+## 2026-12-28｜卷十节气与月名并存，晁、朱两侧待检
+
+父版 `eca99ba76cc2bd5340b2b3fe5179bde1a69a04be`，tree `6362f979acbc1d15bde33e0518c4eee338341097`。核对上包第二请求与实际命中两片 DONGWEI-SANCHEN-RECEIVED、SANCHEN-GUANKU-XINGPING，409文件2040条，未截断，14项通过。沿用旧结论，不增源。
+
+[卷十跨月校读](TIANWEN-R1-JINGJI-SPRING-QI-BEFORE-NEW-MOON-20261228.md)复用藏书阁第二册图89–90，分出“末”字、中／終及“廣錄”署名疑字。标题与正文对应范围见文。以当前树按 JINGJI V10/V26、K3437、MONTH、GUANGLU、JILEIBIAN、WANGFU、CHAO QIANZHI、ZHUMIAN、WANGSHEN 等题名及中繁简异名筛查。核八字史纲、双史图、母稿、既存批次与 15CP 晁补之后序及来源片、KINSHIP-CROSS-TEXT 与 V24-V26-V28-V29-V30 准入段、WUXING-JINGJI-KOREAN-HOLDINGS 的局部补证及旧图、卷十二、王黼历日、欧阳、鸡肋编版本地图与候选片。晁谦之后序并非生年；卷二十六父母表已覆盖同段；K3 既有图只扩校读范围，均不作新物件。请求 `tianwen-jingji-guanglu-cross-month-chao-zhu-and-calendar-witnesses-20261228` 同批送查，回执及新增范围待核。
+
+下一步分核晁氏命例与墓志、生岁反证、观天历“加二”及两朔；庄绰名单朱勔、张邦昌同日时误接及节朔反向控制；独立紫微图证继续，完整 NEXT、既有未决及五 P0 保留。无正式准入、传承边、生产或权威统计变动。TRANSMISSION_IMPACT=NONE。
