@@ -3443,3 +3443,9 @@ O03同批远端验收：360083d84723d44d928b63a836d89e8d8e3e6479 的 run52345942
 ### 2026-12-29｜秦简出生纪日与出生记录（非权威候选）
 
 [专题](TIANWEN-R1-SHUIHUDI-RISHU-NATAL-DAY-AND-BIRTH-RECORD-20261229.md) · [复算](TIANWEN-R1-SHUIHUDI-RISHU-NATAL-DAY-AND-BIRTH-RECORD-20261229.js)。父 3f82a3e0f0f1c6f0b5e8a76b666aaf4908651673，tree 56cd9261923d0d9e31ef7aed85d476420f30fb20。史语所受读《日书》甲种印202–205完整60键、编年记印3–7两组出生时标，甲午/己亥/乙未表址复算；陆平孔家坡/港简比较及医心方线索，原简与历日仍待核。当前查询 tianwen-shuihudi-rishu-natal-day-20261229 待验。续查秦汉同类日书与出生坐标，回八字独立史纲，不外推传承。69未决、五P0、完整NEXT、核心CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+睡虎地批次 e7a15ff7586d71af1186e052daeb6a63ee3f141f 的continuity run52348550643/job161909912375 PASS；409文件2040记录零字面命中，未截断。发现12-18《医心方》旧专题与此前周秦汉移交已涵盖陆平整理等，按旧成果复用，不以零命中认定首见。
+
+### 2026-12-29｜《医心方》五行关系、月宿锚与太岁七星坐标（非权威候选）
+
+[研究](TIANWEN-R1-ISHINPO-V24-FIVE-RELATIONS-AND-MANSION-ANCHORS-20261229.md) · [复算](TIANWEN-R1-ISHINPO-V24-FIVE-RELATIONS-AND-MANSION-ANCHORS-20261229.js)。父 e7a15ff7586d71af1186e052daeb6a63ee3f141f、tree fe494230e13a99a58af132f0bae3bb6783b17290。19篇基本标签23/25与水行异词归槽候选25，20篇规范化25，21表有向25/25反向5/25；月宿两个明例及十二朔四处连续模型反例，七星公式复用旧研究。NDL 14670994独立晚期刊本目录定位，目标图未取得。查询 tianwen-ishinpo-v24-five-relations-20261229 待验。保留完整NEXT、69未决五P0及核心CLOSED。下一阶段转唐宋出生多参数实际组合机制和传承，不扩大医籍。TRANSMISSION_IMPACT=NONE。

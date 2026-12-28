@@ -33,3 +33,7 @@
 ## 五、治理与范围
 
 父 3f82a3e0f0f1c6f0b5e8a76b666aaf4908651673、tree 56cd9261923d0d9e31ef7aed85d476420f30fb20、research tree e4e2f24a84407b4a344bd989a8c96e7ac953da3d（3443项未截断）。父continuity run52347783626/job161907285820实查PASS，先秦筮法查询409文件2040条，零字面命中未截断；逻辑台账及69原事项完整，五P0保留，父综合13成功1运行。按RISHU/RI.SHU/SHUIHUDI/FANGMATAN/KONGJIAPO/SHENGZI/DAYBOOK等筛父实际研究树无直接匹配，复读先秦实占报告、八字史纲与根647条，睡虎地/放马滩/孔家坡/日书/生子篇等无直接命中。全分片查重随批提交，未实核当前回执前不报新准入或学术首见，字面零命中亦不等于无语义重复。所有六绑定、完整NEXT、未决、排盘CLOSED不变。下一步核原整理本印页/图像、秦历坐标及同类出生日期术式的实际参照，形成秦汉出生信息至后世禄命的分层历史骨架，不以命断印证古人命运。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29 后续查重说明（前向补充）
+
+后续查实[周秦汉隋唐移交](TIANWEN-ORIGIN-ZHOU-QIN-HAN-SUI-TANG-BREADTH-HANDOFF-R1.md)和[12-18医心方候选](TIANWEN-R1-ISHINPO-V24-QIN-HAN-BIRTH-DAY-TRANSMISSION-CANDIDATE-20261218.md)已涵盖陆平整理、日干支与日支性别类型及医心方传文。父批查重409文件2040条零字面命中（run52348550643/job161909912375）不证明该背景首见。保留本篇具体60键和编年记两条出生记录的限定复算；不重复计算已研究背景。详见[本轮后续](TIANWEN-R1-ISHINPO-V24-FIVE-RELATIONS-AND-MANSION-ANCHORS-20261229.md)。
