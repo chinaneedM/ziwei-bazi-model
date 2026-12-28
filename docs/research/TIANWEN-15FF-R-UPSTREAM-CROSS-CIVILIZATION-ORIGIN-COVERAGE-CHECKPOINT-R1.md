@@ -3399,3 +3399,9 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 [正文](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228.md) · [重绘](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228.svg) · [证据](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228-evidence.json) · [复算](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228.py)。父 `477ff59cb8601b8f892f3bf961c9e06df14ab2c1`，树 `20cdd989c14d1e82340d753f74389c37c4b56cff`，14/14。前批 3dbdbf53f7a1efc56ef84a6a65ab83dc8bbdea74，run 52271001420，job 161647722364，409文件2040条，根登记八条已读，三条《精成》、两条中州、三条仅同域。前查18篇越南相关专题、紫微史纲、历表、七元旧校及完整台账。恢复视图、六绑定、408分片与69条未决复核通过。请求 `tianwen-tn213-name-list-pairing-and-xinmao-guisi-day-20261228` 随批待核。
 
 第48幅次二辛酉与39五月十一辰相合，盘心邻笔另留。第45与49辛卯正月十七、癸巳、斗，四个样本中1951最合。1651年一月初的干支宿名同现因月内日号排除。42不得借定，46与47、35与36分别合计。接《五行精纪》卷十五／二十一三本对读，再核第39、45与同册四化。 保留完整 NEXT、五P0和生产门禁。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-28　《五行精纪》黄、丁、石三例与命书自述
+
+[正文](TIANWEN-R1-JINGJI-XUNLU-DINGDU-HUANGMIANZHONG-AND-SHI-20261228.md) · [重绘](TIANWEN-R1-JINGJI-XUNLU-DINGDU-HUANGMIANZHONG-AND-SHI-20261228.svg) · [证据](TIANWEN-R1-JINGJI-XUNLU-DINGDU-HUANGMIANZHONG-AND-SHI-20261228-evidence.json) · [复算](TIANWEN-R1-JINGJI-XUNLU-DINGDU-HUANGMIANZHONG-AND-SHI-20261228.py)。父 `5dbb506fb2a766d37973eabdacbacdfefb0432ea`，树 `f0709ef0e8e01e206fac007b40d2d993ca74619b`，14/14。前批 4be57c07ef52a84c3e54d78964535bec9dbb3afe，run 52274320131，job 161658706043，409文件2040条，15R越南一片三条已读，捐赠、TN208及TN213馆目，未另登记名录逐幅对读。前查《精纪》等八篇、根登记、史纲与读稿。六绑定、408分片、完整台账及未决数复核通过。请求 `tianwen-jingji-xunlu-dingdu-huang-shi-ganzhi-20261228` 随批待核。
+
+黄、丁同旬年对时或月反向也通，石参政才分开锦衣的年干和日干。丁度长短两读并存，墓志九年不覆盖。黄裳自述他人为己作命书，程瑀碑、李心传纪年冲突，两个十月都能有丙辰，稿中同时保留。转TN213四化同宫与异宫复算，再查壬年府辅及宋人河图历数授受。 保留完整 NEXT、五P0和生产门禁。TRANSMISSION_IMPACT=NONE。

@@ -102,3 +102,7 @@
 [复算器](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228.py)默认只用 Python 标准库，查月份与日号相配、加时辰复核、年支冲突、相邻次序、旧图摘要与重绘。附 `--images 目录` 对照本批原始显示图的大小和散列，另加 `--measure` 时用 Pillow 和 NumPy 从图像重算六组窗口。该选项比较解码后的灰度值，解码器差异可能改变绝对差和。正常、优化、实图重测通过。强改辛酉、回填盘心、移日、删去早年反例、假定古书已给绝对宿序起点等15项破坏测试均被拒绝。
 
 基线 [477ff59c](https://github.com/chinaneedM/ziwei-bazi-model/commit/477ff59cb8601b8f892f3bf961c9e06df14ab2c1)，树 `20cdd989c14d1e82340d753f74389c37c4b56cff`，14/14。[前批检索](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52271001420/job/161647722364)409文件2040条，根登记一文件，未截断。八条分为《精成》书目与受读三条、中州读本两条、同站不同书三条。重核逻辑台账5,792,865字节、408分片、69未决含五P0与恢复视图。未按新藏本、独立师承或正式准入计数。TRANSMISSION_IMPACT=NONE。
+
+### 同日复核
+
+[本批查重回执](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52274320131/job/161658706043)，409文件2040条，未截断。15R越南一片三条已读，捐赠、TN208及TN213馆目，未另登记名录逐幅对读。下一批[宋代三例](./TIANWEN-R1-JINGJI-XUNLU-DINGDU-HUANGMIANZHONG-AND-SHI-20261228.md)另校命例与生年，不把术书内合当成实际生日。
