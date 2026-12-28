@@ -3449,3 +3449,9 @@ O03同批远端验收：360083d84723d44d928b63a836d89e8d8e3e6479 的 run52345942
 ### 2026-12-29｜《医心方》五行关系、月宿锚与太岁七星坐标（非权威候选）
 
 [研究](TIANWEN-R1-ISHINPO-V24-FIVE-RELATIONS-AND-MANSION-ANCHORS-20261229.md) · [复算](TIANWEN-R1-ISHINPO-V24-FIVE-RELATIONS-AND-MANSION-ANCHORS-20261229.js)。父 e7a15ff7586d71af1186e052daeb6a63ee3f141f、tree fe494230e13a99a58af132f0bae3bb6783b17290。19篇基本标签23/25与水行异词归槽候选25，20篇规范化25，21表有向25/25反向5/25；月宿两个明例及十二朔四处连续模型反例，七星公式复用旧研究。NDL 14670994独立晚期刊本目录定位，目标图未取得。查询 tianwen-ishinpo-v24-five-relations-20261229 待验。保留完整NEXT、69未决五P0及核心CLOSED。下一阶段转唐宋出生多参数实际组合机制和传承，不扩大医籍。TRANSMISSION_IMPACT=NONE。
+
+医心方批次 2ba79a07dc7e268069e78276c7cf218e34792f99 的连续性 run52350526546/job161916734874 实查PASS，409文件2040条零字面命中未截断。旧图像CI run52350526489 初次网络超时、仅重跑失败项后成功，原门禁未弱化。
+
+### 2026-12-29｜北宋掌禹锡四出生干支与易卦术式（非权威候选）
+
+[专题](TIANWEN-R1-ZHANG-YUXI-FOUR-BIRTH-PILLARS-HEXAGRAM-AND-CALENDAR-CONTROL-20261229.md) · [复算](TIANWEN-R1-ZHANG-YUXI-FOUR-BIRTH-PILLARS-HEXAGRAM-AND-CALENDAR-CONTROL-20261229.js)。父 2ba79a07dc7e268069e78276c7cf218e34792f99、tree 43ad6eaceaff846e594170785899f240b031ed4b。苏魏公文集卷56第13a/b分页受读、宋史294月字段省略及术语异序、青箱杂记三月十日、本纪990丙子朔，时间相容；后出纳甲直配仅2/4；选录6组13人故事不可做效验样本。原图未得，正式来源不变，查重请求 tianwen-zhang-yuxi-four-birth-pillars-20261229 待验。保留全部既有NEXT、69未决五P0和核心CLOSED；后续转独立宋元日干月令及紫微安星。TRANSMISSION_IMPACT=NONE。
