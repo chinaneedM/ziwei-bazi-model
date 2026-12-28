@@ -3417,3 +3417,7 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 ### 2026-12-29｜TN213四化同宫/异宫识别力（非权威候读）
 
 [正文](TIANWEN-R1-TN213-SIHUA-SAME-CELL-IDENTIFIABILITY-20261229.md) · [复算](TIANWEN-R1-TN213-SIHUA-SAME-CELL-IDENTIFIABILITY-20261229.py)。TN208 21/22馆方图，TN213 40、45、59与51/52同组对照；辛权科2→1候选，庚同阴同宫且T4疑忌为条件反例，壬府字候读未有异宫生年盘反查。既有15R来源复用，不加权、不增来源、不改排盘。请求 tianwen-tn213-sihua-same-cell-20261229 待验，保留完整NEXT、五P0。续查壬年府辅及宋人河图历数授受，庚疑字有新图再复核。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜四化壬府辅反证与宋代共同前史（非权威候选）
+
+[紫微第44幅](TIANWEN-R1-TN213-REN-TIANFU-ZUOFU-20261229.md) · [脚本](TIANWEN-R1-TN213-REN-TIANFU-ZUOFU-20261229.py) · [黄裳河图历数](TIANWEN-R1-HUANGSHANG-HETU-LISHU-TRANSMISSION-BOUNDARIES-20261229.md)。父 7b4d75f1b15eb8b7255994c58b3cc6ebcb6a9dae，tree 010d51b6b50a44803b82d6286882ba1eec55b883；父连续性 run52341372820/job161885301258 PASS，409文件2040条单文件命中未截断，69未决/五P0/六权威不变。馆方22、44、40、45、59原图实际渲染；本地44原文件下载失败，未报图字节哈希。府科候选4/4、辅科3/4；同宫科忌2个映射，反事实本地常规和-O通过。黄裳书信纪年1119、南京应天府、传授层级及河图名实冲突受读比较，不直接立新传承。当前查重请求 tianwen-ren-fu-huangshang-hetu-20261229 待实核。后续如能取得另一独立壬年盘、明清早刻四化表或宋人命书原页再补；共同前史优先进行O03先秦名称/宋代点阵分层、已有框架整合，保留全部原NEXT及未决；不无限扩大外围。TRANSMISSION_IMPACT=NONE。
