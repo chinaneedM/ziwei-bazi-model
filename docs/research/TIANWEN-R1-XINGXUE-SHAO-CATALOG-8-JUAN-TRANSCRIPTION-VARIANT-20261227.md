@@ -59,3 +59,7 @@ R2 请求 tianwen-xingxue-shao-mingprint-eight-juan-catalog-variant-20261227 通
 4. 在明刊原本目标叶取得前，不用四库三十卷本的子女、财帛数值代替明刊读数；TW-OPEN-0065及洞微飞限原叶缺口继续开放。
 
 **变更边界：**0项新来源准入、0项独立古本新增、0条传承边、0项风险关闭、0项算法／运行时变更。TRANSMISSION_IMPACT=NONE。
+
+## 2026-12-28 影页校正
+
+保留以上提取记录。现已目验国图善本 17623 第三册第 74、75 幅数字影像。第 74 幅右页大字十卷，双行小字右为明刊本，左为澹生堂目十八卷。“明刊本八卷”在此页不成立。原引识典分类及风险号见[定位勘误](TIANWEN-R1-XINGXUE-CATALOG-LOCATOR-ERRATUM-20261228.md)，详见[影页栏位、分目小计与十卷三十卷对读](TIANWEN-R1-XINGXUE-SHAO-P74-P75-AND-JUAN-CONCORDANCE-20261228.md)。明刊实际版本与澹生堂著录的物件关系仍未定。
