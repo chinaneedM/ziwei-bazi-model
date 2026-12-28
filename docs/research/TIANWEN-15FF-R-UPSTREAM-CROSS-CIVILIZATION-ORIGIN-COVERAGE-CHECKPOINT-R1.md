@@ -3367,3 +3367,9 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 [校读](TIANWEN-R1-ZHANG-YUAN-SHEN-HE-HUA-AND-ATTRIBUTION-20261228.md) · [原图索引和回执](TIANWEN-R1-ZHANG-YUAN-SHEN-HE-HUA-AND-ATTRIBUTION-20261228-evidence.json) · [示意图](TIANWEN-R1-ZHANG-YUAN-SHEN-HE-HUA-AND-ATTRIBUTION-20261228.svg) · [复算](TIANWEN-R1-ZHANG-YUAN-SHEN-HE-HUA-AND-ATTRIBUTION-20261228.py)。基线 `71558fe36053cec0fce8a22970093a5984a4bef7`，树 `e179ad117d794069176855c9fe5baf57d852175d`，14/14。请求50a8989429f0ce77d2cfe7b9d3ea19d9b63851f2，run 52257912148 / job 161604396230，三片四条逐一对回，前批七条缩图字段后缀前向勘误。筛 ZHENQUAN、YUANSHUSHAN、SHENFENG、HUAQI、ZHENGHE、DUHE、V20/QINGCHI、JIAHE、ZHENHE、卷三四十八、双史稿与同义题，保留馆目、相神、通根、拱座、序跋和历日旧结论的限界。不以版面重读另增书数。补检 `tianwen-zhang-zhenghe-shen-yuan-hua-fang-li-illustration-20261228` 随批待核。
 
 32幅复核，12组两遁自洽。辛酉丙申无署名，张学士在下题。袁书两例、沈说隔位、《通会》支中取丙及正偏分层。《神峰》李例从火与袁引化木相异。未决早刊和袁据本、历代名人生卒录对应页。下一步回到紫微 TN213 年栏与同盘取星的反例，分开核明确标小限与仅列星名，勿预定整圈。维持全部 NEXT、五P0、证据准入及生产边界。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-28｜15FF-R11　TN213年栏、星名及明题例图
+
+[图校](TIANWEN-R1-TN213-XIAOXIAN-STAR-TEST-AND-ANNUAL-CAPTIONS-20261228.md) · [方盘](TIANWEN-R1-TN213-XIAOXIAN-STAR-TEST-AND-ANNUAL-CAPTIONS-20261228.svg) · [图录及回执](TIANWEN-R1-TN213-XIAOXIAN-STAR-TEST-AND-ANNUAL-CAPTIONS-20261228-evidence.json) · [复算](TIANWEN-R1-TN213-XIAOXIAN-STAR-TEST-AND-ANNUAL-CAPTIONS-20261228.py)。基线 `cd79de7b35ab7c6899bad1ab0e70d3d5c178931c`，树 `d40790ea22121a15c6b18ff7593cbb1ced2c3a17`，14/14。请求 d9f9c42b5faa5016f8ad590adcf30be7c6d2c6a4，run 52260787189、job 161613830635，8片5个本体与3个交叉参照。前查 TN213/208、TNVNPF、VIETNAM、THAI-THU、TAN-BIEN、XIAOXIAN、FANGSHU、KOL、年栏与小限。复用15幅、14P旧序和馆目、15CY与方书及12月27日盘格、两半、起月旧案。请求 `tianwen-tn213-annual-captions-and-star-positions-20261228` 随批待核。
+
+54酉栏小限候接贪狼，配盘则五处全异。57逆排14/16，巨门与太阳不在所到格，合栏并取三合后方向不再可辨。现代《新编》两例明题，己未男另书文字可判方向，不能替59–61定性。下接《新编》10.4与Anh Việt第261篇、Vũ Đức Huynh月日时分歧，核原例与TN213月注，保留原件、五P0、完整NEXT及生产门禁。TRANSMISSION_IMPACT=NONE。

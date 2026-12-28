@@ -126,3 +126,7 @@ TN208 [第25幅〈安斗君〉](https://lib.nomfoundation.org/collection/4/volum
 |[115-059](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-115/jpeg/tnvnpf-115-059.jpg)|JPEG 700×598|`965d4145a0149a99cce10db770f90eae0e3253ae0f1a7466fa487589f488a5e3`|
 |[115-060](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-115/jpeg/tnvnpf-115-060.jpg)|JPEG 700×598|`731a4d3133a12fefd7f2235f51bb046478302f0ebbf6e28420e368cdca7da3dd`|
 |[115-061](https://lib.nomfoundation.org/site_media/nom/TNVNPF_II/tnvnpf-115/jpeg/tnvnpf-115-061.jpg)|JPEG 700×598|`d0879d3848cc00b23d33b6defaf7d45cc1f17931bdc797fa4a6a9db6c64b8d84`|
+
+### 2026-12-28　续看下一栏
+
+[第54幅酉栏与第57幅星名反证](TIANWEN-R1-TN213-XIAOXIAN-STAR-TEST-AND-ANNUAL-CAPTIONS-20261228.md)。后续看见酉二八下“小限”，贪狼二字候读。配前图时五个位置分开，仍不能单据年支证明配页。57的巨门重复见两栏，同一星全部取坐宫的读法不成立。越南语《新编》例图能直接读出子男、午女圈字，保留本抄本末三盘未见圈名的边界。
