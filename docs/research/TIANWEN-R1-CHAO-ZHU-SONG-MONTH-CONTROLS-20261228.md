@@ -135,3 +135,7 @@
 同目录运行 `python TIANWEN-R1-CHAO-ZHU-SONG-MONTH-CONTROLS-20261228.py`，普通模式与 `-O` 均须通过。脚本读取同名证据表，实核既存两张 K3 图摘要，其他图记录本次实际收到的缩图指纹，不在离线测试中假装重新取得。计算包括两朔四种组合、改读敏感性、经朔误用、四个起查位置和异年同柱。各表使用研究用比较规则，不向生产代码写入默认值。
 
 [6576906c](https://github.com/chinaneedM/ziwei-bazi-model/commit/6576906c927094e363b2e7954acdae00bb326b98)的[全库检索](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52255290300/job/161595830104)覆盖409文件2040条，五片命中，未截断。逐条核对15CP后序、韩国馆藏、卷二十六父母表、卷十〈三主〉及卷十日时表的原登记。复用既有书目与受读，不增原件计数。本篇的增量限定于图中位置、不同分栏、史日与算法的辨别条件。补检物件和历法异名待本次提交回执。无正式准入、谱系裁决或效验结论。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-28　后续核对张例及地址勘误
+
+[万历本、四库本、《集成》与具名命谱](TIANWEN-R1-ZHANG-YUAN-SHEN-HE-HUA-AND-ATTRIBUTION-20261228.md)逐栏核得辛丑题下辛酉丙申未署名。下题张学士为辛卯日。不能由四柱相合直接补姓名。另前表 Q26、Q27、N48、N49、J76、J77、J78 的 url 字段末多出右括号及检索标记。请用[后附图录](TIANWEN-R1-ZHANG-YUAN-SHEN-HE-HUA-AND-ATTRIBUTION-20261228-evidence.json)的 previous_url_fix 同键地址，原 source、图位及返回图摘要未变。前批请求三片四条命中范围亦见后附图录。

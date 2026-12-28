@@ -3361,3 +3361,9 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 [晁谦之命例与庄绰名单](TIANWEN-R1-CHAO-ZHU-SONG-MONTH-CONTROLS-20261228.md) · [原图及回执](TIANWEN-R1-CHAO-ZHU-SONG-MONTH-CONTROLS-20261228-evidence.json) · [复算](TIANWEN-R1-CHAO-ZHU-SONG-MONTH-CONTROLS-20261228.py)。承上一个提交 `6576906c927094e363b2e7954acdae00bb326b98`，树 `0bad674ccaa2edde31f9c978be9650de74932a55`，14/14。请求 `6a7b5641d6d8c0f24a4fea47da20d32f152815ca`，run 52255290300，job 161595830104，五片五条的既有范围见文末。06857 二28–29“末”旁补与“並廣錄”，2621 二70–71定位，恬裕斋四27、2621五49各见庚申日及广录。年支起亡神与日干配时分别检验，1097条件盘不能独立证生年。90609 图76–78与《集成》影面保留“每年加二”，1098冬至实录排除照字面两步。朱勔有反向历日缺独立月柱，张邦昌与1141同柱对照无节朔辨别力。
 
 承前题名、母稿及全库查重，另筛 GUANTIAN、ZHANG-BANGCHANG、WANGSHEN、YUANSHUSHAN、MINGPU、章号及卷册，重读 15U/V/W、13ZK 日本香草社不同《命譜》、旧卷三四、十八、真合、假合与化气对照。不计同段受读、摄影替身、重算王黼为新增。补查 `tianwen-guantian-annual-step-chao-two-manuscripts-zhang-witness-control-20261228` 随本提交，待核。下一步核《袁氏命谱》两辛夹丙、两庚夹乙对读，查《通会》名题和争合条件，勿倒署宋人。另续紫微同名命图与越南年栏，旧 NEXT、五P0与未决全保留。无生产、授权或正式登记变化。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-28｜15FF-R11　张例名题与两辛一丙
+
+[校读](TIANWEN-R1-ZHANG-YUAN-SHEN-HE-HUA-AND-ATTRIBUTION-20261228.md) · [原图索引和回执](TIANWEN-R1-ZHANG-YUAN-SHEN-HE-HUA-AND-ATTRIBUTION-20261228-evidence.json) · [示意图](TIANWEN-R1-ZHANG-YUAN-SHEN-HE-HUA-AND-ATTRIBUTION-20261228.svg) · [复算](TIANWEN-R1-ZHANG-YUAN-SHEN-HE-HUA-AND-ATTRIBUTION-20261228.py)。基线 `71558fe36053cec0fce8a22970093a5984a4bef7`，树 `e179ad117d794069176855c9fe5baf57d852175d`，14/14。请求50a8989429f0ce77d2cfe7b9d3ea19d9b63851f2，run 52257912148 / job 161604396230，三片四条逐一对回，前批七条缩图字段后缀前向勘误。筛 ZHENQUAN、YUANSHUSHAN、SHENFENG、HUAQI、ZHENGHE、DUHE、V20/QINGCHI、JIAHE、ZHENHE、卷三四十八、双史稿与同义题，保留馆目、相神、通根、拱座、序跋和历日旧结论的限界。不以版面重读另增书数。补检 `tianwen-zhang-zhenghe-shen-yuan-hua-fang-li-illustration-20261228` 随批待核。
+
+32幅复核，12组两遁自洽。辛酉丙申无署名，张学士在下题。袁书两例、沈说隔位、《通会》支中取丙及正偏分层。《神峰》李例从火与袁引化木相异。未决早刊和袁据本、历代名人生卒录对应页。下一步回到紫微 TN213 年栏与同盘取星的反例，分开核明确标小限与仅列星名，勿预定整圈。维持全部 NEXT、五P0、证据准入及生产边界。TRANSMISSION_IMPACT=NONE。
