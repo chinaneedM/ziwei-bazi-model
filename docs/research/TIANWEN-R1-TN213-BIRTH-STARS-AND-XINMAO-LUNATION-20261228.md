@@ -113,3 +113,7 @@
 ### 同日复核
 
 [本批查重回执](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52268246677/job/161638474315)，409文件2040条，未截断。15R一片三记录已核，馆藏移交、TN208、TN213分列。本批所涉图读和历谱均按原范围保留。[后篇](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.md)另核中文教材的日期和时宫。
+
+### 2026-12-28　名录回查
+
+[第48幅左三下的另一处年题](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228.md)与39的姓名、五月十一辰相合，年题读辛酉。酉案补得同册文字依据，盘心疑字不径改。另第45与49幅所核辛卯年属一条正月十七的记录，不能移定第42幅的辛卯年或整册年代。

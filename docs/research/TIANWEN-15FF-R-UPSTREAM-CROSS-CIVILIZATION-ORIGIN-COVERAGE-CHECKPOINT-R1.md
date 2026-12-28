@@ -3393,3 +3393,9 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 [正文](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.md) · [重绘](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.svg) · [证据](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228-evidence.json) · [复算](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.py)。父 `29a0698df242320c390fcd56211de5e8a3545be1`，树 `8e5d8c0f126448b759c692526689bf34c0dff93d`，14/14。前批 356d0e5ee4cc709d6c8021a45d41512b40d164de，run 52268246677，job 161638474315，409文件2040条，15R一片三记录已核，馆藏移交、TN208、TN213分列。前查《精成》书目与第十四章气数位、一六共宗受读、蔡明宏、太乙、斗君、流日、闰月和中州15／16日旧校。请求 `tianwen-ziwei-jingcheng-hour-quarter-and-year-contradictions-20261228` 随批待核。
 
 甲例逐项到丑、结语取申，49流分回申不能代证连续步数。乙例2000能合月日时，巳年能合推宫，两者分存。下一步据三个传本复核《五行精纪》旬中禄与锦衣特赐格，另核TN213同宫四化。 保留完整 NEXT、五P0和生产门禁。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-28　TN213 名录、盘心与辛卯癸巳日
+
+[正文](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228.md) · [重绘](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228.svg) · [证据](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228-evidence.json) · [复算](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228.py)。父 `477ff59cb8601b8f892f3bf961c9e06df14ab2c1`，树 `20cdd989c14d1e82340d753f74389c37c4b56cff`，14/14。前批 3dbdbf53f7a1efc56ef84a6a65ab83dc8bbdea74，run 52271001420，job 161647722364，409文件2040条，根登记八条已读，三条《精成》、两条中州、三条仅同域。前查18篇越南相关专题、紫微史纲、历表、七元旧校及完整台账。恢复视图、六绑定、408分片与69条未决复核通过。请求 `tianwen-tn213-name-list-pairing-and-xinmao-guisi-day-20261228` 随批待核。
+
+第48幅次二辛酉与39五月十一辰相合，盘心邻笔另留。第45与49辛卯正月十七、癸巳、斗，四个样本中1951最合。1651年一月初的干支宿名同现因月内日号排除。42不得借定，46与47、35与36分别合计。接《五行精纪》卷十五／二十一三本对读，再核第39、45与同册四化。 保留完整 NEXT、五P0和生产门禁。TRANSMISSION_IMPACT=NONE。

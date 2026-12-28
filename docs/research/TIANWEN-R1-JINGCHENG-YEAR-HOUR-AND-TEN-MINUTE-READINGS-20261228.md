@@ -107,3 +107,7 @@
 [证据与输入](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228-evidence.json)将所见拼字、列举、结句、题面、日期对照和计算假设分开。23张显示图的摘要只绑定这批取回的页面渲染。[复算器](TIANWEN-R1-JINGCHENG-YEAR-HOUR-AND-TEN-MINUTE-READINGS-20261228.py)检查书内表格、三组年历、流日方向、十分钟各段、流分序列、闰月分界、两种取干及重绘。可在本目录用 Python 运行，附 `--images 目录` 按键核图。普通、优化模式通过，故意改错原字、结句、年柱、历日、刻长、篇属等十三项均被拒绝。
 
 基线 [29a0698d](https://github.com/chinaneedM/ziwei-bazi-model/commit/29a0698df242320c390fcd56211de5e8a3545be1)，树 `8e5d8c0f126448b759c692526689bf34c0dff93d`，14/14。[前批检索](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52268246677/job/161638474315)409文件2040条，未截断。15R分片中捐赠说明及 TN208、TN213 两个馆藏对象均已核对。根登记已有《精成》书目及第十四章气数位、一六共宗两页。这里核具体题面、两版本异同和计算，未按新书登记。未改[斗君](../ZIWEI-DOUJUN-R1.md)、流月、候选方案和生产规则，不进入预测。TRANSMISSION_IMPACT=NONE。
+
+### 同日复核
+
+[本批查重回执](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/52271001420/job/161647722364)，409文件2040条，未截断。根登记八条已读，三条《精成》、两条中州、三条仅同域。[下一篇](TIANWEN-R1-TN213-LIST-BIRTH-ENTRIES-AND-GUISI-DATE-20261228.md)另核胜严寺名录与历日，不改变此处时宫和取干读法。
