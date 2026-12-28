@@ -3405,3 +3405,7 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 [正文](TIANWEN-R1-JINGJI-XUNLU-DINGDU-HUANGMIANZHONG-AND-SHI-20261228.md) · [重绘](TIANWEN-R1-JINGJI-XUNLU-DINGDU-HUANGMIANZHONG-AND-SHI-20261228.svg) · [证据](TIANWEN-R1-JINGJI-XUNLU-DINGDU-HUANGMIANZHONG-AND-SHI-20261228-evidence.json) · [复算](TIANWEN-R1-JINGJI-XUNLU-DINGDU-HUANGMIANZHONG-AND-SHI-20261228.py)。父 `5dbb506fb2a766d37973eabdacbacdfefb0432ea`，树 `f0709ef0e8e01e206fac007b40d2d993ca74619b`，14/14。前批 4be57c07ef52a84c3e54d78964535bec9dbb3afe，run 52274320131，job 161658706043，409文件2040条，15R越南一片三条已读，捐赠、TN208及TN213馆目，未另登记名录逐幅对读。前查《精纪》等八篇、根登记、史纲与读稿。六绑定、408分片、完整台账及未决数复核通过。请求 `tianwen-jingji-xunlu-dingdu-huang-shi-ganzhi-20261228` 随批待核。
 
 黄、丁同旬年对时或月反向也通，石参政才分开锦衣的年干和日干。丁度长短两读并存，墓志九年不覆盖。黄裳自述他人为己作命书，程瑀碑、李心传纪年冲突，两个十月都能有丙辰，稿中同时保留。转TN213四化同宫与异宫复算，再查壬年府辅及宋人河图历数授受。 保留完整 NEXT、五P0和生产门禁。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜卷十五相合禄、禄气相亲（非权威受读候选）
+
+[正文](TIANWEN-R1-JINGJI-V15-LUQI-PAIRING-AND-PARITY-20261229.md) · [复算](TIANWEN-R1-JINGJI-V15-LUQI-PAIRING-AND-PARITY-20261229.py)。父 `58ec356a088d9a702fd99a1dc17b3deb19e0fe37`，树 `d53c8f68d64963492ce44435dcd54e7b704c7c39`，14/14。父查询 run52276842193/job161667086770，409文件2040条4命中未截断；本批请求 `tianwen-jingji-v15-luqi-parity-20261229` 待验。十项奇偶模型N/Q 10/10、W 9/10；十二对D 12/12，专位异读保留，目标原叶访问受阻。候选非正式准入，不改六绑定、完整NEXT、五P0、排盘CLOSED。下一步保持上一批TN213四化同宫/异宫、壬年府辅及宋人河图历数授受的入口，原叶有新证据再补。不把一次复算当独立历史来源。TRANSMISSION_IMPACT=NONE。
