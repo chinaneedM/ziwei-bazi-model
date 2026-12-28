@@ -3437,3 +3437,9 @@ O03同批远端验收：360083d84723d44d928b63a836d89e8d8e3e6479 的 run52345942
 ### 2026-12-29｜先秦实占数爻及方位、历日语义（非权威候选）
 
 [专题](TIANWEN-R1-O03-SHIFA-BAOSHAN-DIRECTION-TIME-SEMANTICS-20261229.md) · [独立复算](TIANWEN-R1-O03-SHIFA-BAOSHAN-DIRECTION-TIME-SEMANTICS-20261229.js)。父 750757af8545c776eed5233a1154342c4e27a6c4，tree b9ad2e40a38106dbf3d6935e7566446a0fe5f372，父continuity run52346447255/job161902673375 PASS。西汉原式盘原刊及程氏全文仍未取，关闭重复访问探针但保留未决。清华发布图实际浏览、程浩现代论文105–107三页截图，包山201同本受读对照。D4最大6/8，乙未第32，29/30月末锚点反事实。查询 tianwen-o03-shifa-baoshan-time-20261229 待验。不增登记、既有权威与NEXT/五P0/核心CLOSED不改。下一阶段先秦秦汉历日与出生坐标过渡史，避免扩大独立筮法断课。TRANSMISSION_IMPACT=NONE。
+
+先秦筮法批次 3f82a3e0f0f1c6f0b5e8a76b666aaf4908651673 的 continuity run52347783626/job161907285820 PASS，409文件2040条零字面命中且未截断；不据此声明原创或正式准入。原权威blob与逻辑ledger不变。
+
+### 2026-12-29｜秦简出生纪日与出生记录（非权威候选）
+
+[专题](TIANWEN-R1-SHUIHUDI-RISHU-NATAL-DAY-AND-BIRTH-RECORD-20261229.md) · [复算](TIANWEN-R1-SHUIHUDI-RISHU-NATAL-DAY-AND-BIRTH-RECORD-20261229.js)。父 3f82a3e0f0f1c6f0b5e8a76b666aaf4908651673，tree 56cd9261923d0d9e31ef7aed85d476420f30fb20。史语所受读《日书》甲种印202–205完整60键、编年记印3–7两组出生时标，甲午/己亥/乙未表址复算；陆平孔家坡/港简比较及医心方线索，原简与历日仍待核。当前查询 tianwen-shuihudi-rishu-natal-day-20261229 待验。续查秦汉同类日书与出生坐标，回八字独立史纲，不外推传承。69未决、五P0、完整NEXT、核心CLOSED不变。TRANSMISSION_IMPACT=NONE。
