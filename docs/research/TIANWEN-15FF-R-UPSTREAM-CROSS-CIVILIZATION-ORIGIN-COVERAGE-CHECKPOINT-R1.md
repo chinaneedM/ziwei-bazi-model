@@ -3411,3 +3411,9 @@ R8六项限定来源经原子Git提交正式准入，正式来源1505/分片280�
 [正文](TIANWEN-R1-JINGJI-V15-LUQI-PAIRING-AND-PARITY-20261229.md) · [复算](TIANWEN-R1-JINGJI-V15-LUQI-PAIRING-AND-PARITY-20261229.py)。父 `58ec356a088d9a702fd99a1dc17b3deb19e0fe37`，树 `d53c8f68d64963492ce44435dcd54e7b704c7c39`，14/14。父查询 run52276842193/job161667086770，409文件2040条4命中未截断；本批请求 `tianwen-jingji-v15-luqi-parity-20261229` 待验。十项奇偶模型N/Q 10/10、W 9/10；十二对D 12/12，专位异读保留，目标原叶访问受阻。候选非正式准入，不改六绑定、完整NEXT、五P0、排盘CLOSED。下一步保持上一批TN213四化同宫/异宫、壬年府辅及宋人河图历数授受的入口，原叶有新证据再补。不把一次复算当独立历史来源。TRANSMISSION_IMPACT=NONE。
 
 同批修订：父 `17a56d4bc13eab90a153d234a724ce75d7a613c2` 的 run52339853295 失败于 query limit 1..20 合同；限幅改为20，移除泛作者项，联合N/Q工作表明确非两份独立10/10。新HEAD查重与CI待实核，未改变权威输入或研究结论层级。
+
+《精纪》修订父 6a1c2ec89076456dea5ac5467768fb8ccb66bce4 的连续性 run52340116721/job161880980573 已通过：409文件2040条、14文件命中、未截断，13项CI通过、综合项仍运行（当时实查）。不把查询零命中作首见。
+
+### 2026-12-29｜TN213四化同宫/异宫识别力（非权威候读）
+
+[正文](TIANWEN-R1-TN213-SIHUA-SAME-CELL-IDENTIFIABILITY-20261229.md) · [复算](TIANWEN-R1-TN213-SIHUA-SAME-CELL-IDENTIFIABILITY-20261229.py)。TN208 21/22馆方图，TN213 40、45、59与51/52同组对照；辛权科2→1候选，庚同阴同宫且T4疑忌为条件反例，壬府字候读未有异宫生年盘反查。既有15R来源复用，不加权、不增来源、不改排盘。请求 tianwen-tn213-sihua-same-cell-20261229 待验，保留完整NEXT、五P0。续查壬年府辅及宋人河图历数授受，庚疑字有新图再复核。TRANSMISSION_IMPACT=NONE。
