@@ -1659,3 +1659,7 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 ### 2026-12-29　天贵与八座的末步
 
 [TN213 末幅组、R.293 与越文教材](research/TIANWEN-R1-TN213-TIANGUI-REVERSE-STOP-AND-R293-20261229.md) · [复算](research/TIANWEN-R1-TN213-TIANGUI-REVERSE-STOP-AND-R293-20261229.py)。59、60 逆至生日即停可合，见字仍待另图互证。10／11、16／17 两组同生日均回退一格，越文夹宫例亦支持回退。61 留异读。
+
+### 2026-12-29　从生年还是旁题年起斗君
+
+[南阳堂第195至202幅](research/TIANWEN-R1-NANYANG-195-202-TN213-DOUJUN-AND-TIANCAI-20261229.md) · [十二图复算](research/TIANWEN-R1-NANYANG-195-202-TN213-DOUJUN-AND-TIANCAI-20261229.py) · [两图对读](research/TIANWEN-R1-NANYANG-195-202-TN213-DOUJUN-AND-TIANCAI-20261229.svg)。卷三安诀和卷六十二图一致用旁题年起太岁。TN213 末三图斗君与天财相邻，共用年支走全式无解，另用流年有解，待查图外纪年。
