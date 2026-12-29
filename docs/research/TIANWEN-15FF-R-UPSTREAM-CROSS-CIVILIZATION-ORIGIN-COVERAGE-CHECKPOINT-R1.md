@@ -3479,3 +3479,9 @@ O03同批远端验收：360083d84723d44d928b63a836d89e8d8e3e6479 的 run52345942
 上批 d0d0bda821bf592d93ae2190ef53d7caa0ce9442 连续性 run52444803823/job162236369241 成功，三案请求 5edc90d1fac72c6cb421ea09dbb2fbf3dc01656d 核 409 文件、2040 条，K3-437 与卷二十四旧章分片命中，无截断。综合 13 成功、完整测试运行中。
 
 [校读](TIANWEN-R1-TN213-GENGCHEN-AND-CHART-DOUBLET-20261229.md) · [复算](TIANWEN-R1-TN213-GENGCHEN-AND-CHART-DOUBLET-20261229.py) · [纸格](TIANWEN-R1-TN213-GENGCHEN-AND-CHART-DOUBLET-20261229.svg) · [定位](TIANWEN-R1-TN213-GENGCHEN-AND-CHART-DOUBLET-20261229-evidence.json)。南阳堂 76 左、77 右和 TN208 朱圈，TN213 8＋9 年命分歧、26＋27 与名录。父 tree 40fdaaa9f92e315d6e0edfa01ade03bb20601114。请求 tianwen-tn213-geng-chen-and-chart-doublet-20261229 待远端验。五 P0、69 未决、完整 NEXT 及权威绑定不动，CLOSED。续核宋代萧昭学士与陆徽猷。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜萧昭学士人选与同日交节次序
+
+前批 d0d0bda821bf592d93ae2190ef53d7caa0ce9442 的 14 项 push 均通过。胜严寺 8ff6a7c7063806e7c5b34a95525768c8178eb0a5 连续性 run52446890037/job162243196147 成功，请求 7b8f0fdd6ac74c597eb7d4072dc4831a92b07192 核 409 文件、2040 条，命中 15R，无截断。13hb 原图下载初次超时，run52446890041 失败任务重跑后通过。该批 13 项完成，综合测试仍在运行。
+
+[萧固候选及历日](TIANWEN-R1-XIAO-ZHAO-GUILIN-YITIAN-1002-20261229.md) · [原文件和定位](TIANWEN-R1-XIAO-ZHAO-GUILIN-YITIAN-1002-20261229-evidence.json) · [复算](TIANWEN-R1-XIAO-ZHAO-GUILIN-YITIAN-1002-20261229.py)。本批父树 01aa46741e5e622617bd5dc58f972ae608ecb023。两朔夹定六月乙酉，气策双读与辰时次序，未取得独立生日。请求 tianwen-xiao-zhao-guilin-yitian-1002-20261229 待远端核。权威、完整 NEXT、69 未决及五 P0 不变，CLOSED。后续优先对开图重复输入与日系小星，宋代节先朔后候选。TRANSMISSION_IMPACT=NONE。
