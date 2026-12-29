@@ -1655,3 +1655,7 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 ### 2026-12-29　R.293 的三个四化字组
 
 [庚辛癸校读](research/TIANWEN-R1-R293-GENG-XIN-GUI-AND-LARGE-CHART-CONTROLS-20261229.md) · [排列复算](research/TIANWEN-R1-R293-GENG-XIN-GUI-AND-LARGE-CHART-CONTROLS-20261229.py)。区分墨字、朱圈、摘录、实际同宫及后人配法。大图上 9 辰科、40 申忌明确，保留 8 亥格下残及 51 申格压墨。
+
+### 2026-12-29　天贵与八座的末步
+
+[TN213 末幅组、R.293 与越文教材](research/TIANWEN-R1-TN213-TIANGUI-REVERSE-STOP-AND-R293-20261229.md) · [复算](research/TIANWEN-R1-TN213-TIANGUI-REVERSE-STOP-AND-R293-20261229.py)。59、60 逆至生日即停可合，见字仍待另图互证。10／11、16／17 两组同生日均回退一格，越文夹宫例亦支持回退。61 留异读。
