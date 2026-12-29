@@ -3665,3 +3665,10 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 父 2ad5b112f4a542a84a8e7b5d429deaf98cba8b87 / 4713b1e45d40ad2e1ce21b7c70a2dd2821094bd7；精确14/14 Actions success、连续性52539186685/job162552232414 PASS，上一query d27907573e52d9d089a4ad0ad9b549c1d2ba823d全登记409文件2040条1命中未截断，实读确认旧EXT-TIANWEN-15FF-R11-XINTANGSHU-V25-ZIBAN及TANGHUIYAO-V42-ZIBAN均已登同事件。逻辑ledger a53d6d3c3a82767255a93e513534fd7e9e3732bf/5792865 bytes；全部六绑定、69未决五P0保持。
 
 [辛未夜子立春候选](TIANWEN-R1-KANGXI-XINWEI-LICHUN-DATE-AND-HOUR-ANCHOR-20261229.md) · [复算](TIANWEN-R1-KANGXI-XINWEI-LICHUN-DATE-AND-HOUR-ANCHOR-20261229.py)，blob 5933c7f4e244bda7e18a1d7bfbe29cbca087d332 / 4f368ef22db99858d5da3ebe70c0c04cafad0f67。旧59235印41—43原页及日旧时新例查重后不再计新增；本轮实际目见同件图，新增历日锚点、丁酉进春、现代Moshier北京示例02-04 02:00:19及同夜子内交节前后年月候选。容器普通及-O实测输出一致。1722《星平大成》及1691时宪历目标叶未得，图书善本书目截图失败，馆目提取不升原证。新请求 tianwen-kangxi-xinwei-lichun-date-hour-anchor-20261229 待承载HEAD回执；不改权威、排盘核心CLOSED、完整NEXT及风险。转独立早期紫微和宋元实际日干，停止重复探测同页。TRANSMISSION_IMPACT=NONE。
+
+
+### 2026-12-30｜1611《命海全編》卷五月柱锚与惊蛰计日分层
+
+父 289008b3b3fb502ddea7c69d9a636e05a2c8e859 / 319d9d6ebb611af22affa73e0484a99bf9b64a9c，精确14/14 Actions success，continuity52542633053/job162564096121 PASS；逻辑ledger a53d6d3c3a82767255a93e513534fd7e9e3732bf/5792865 bytes；上一请求8054ab4b071a064f844c7b3d7fbc8a67b472fbef，409文件2040记录1匹配文件。保留六绑定、69未决五P0、完整NEXT、2040/408、222/222、819/581及CLOSED。
+
+[研究候选](TIANWEN-R1-MINGHAI-1611-V5-MONTH-ANCHOR-JINGZHE-20261230.md)。实际目验哈佛DRS53263996第四册卷五数字3、4幅，假设二月初五、十二惊蛰与提纲丁卯；确认戊辰、十三岁己巳、女逆丙寅。旧12月8日复算、1611馆目、HY1442序与卷七既登，不重计。竞争现代惊蛰换月模型以丙寅为锚，顺丁卯/戊辰、逆乙丑/甲子；工具内六十干支索引断言通过。不能据孤例证明古代朔日换月、宋元机制或预测效验。原PDF直取失败，公开逐页影像已读但未整件哈希；比较本目标原页未得。新query tianwen-minghai-1611-v5-month-anchor-jingzhe-20261230待承载HEAD实查。TRANSMISSION_IMPACT=NONE。
