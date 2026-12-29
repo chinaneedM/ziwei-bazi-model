@@ -1,0 +1,240 @@
+{
+  "schema": "TIANWEN-BOUNDED-TIME-SEMANTIC-CANDIDATE-R1",
+  "date": "2026-12-29",
+  "parent": "c6b9fa14a6ec93e98197deda0ce12be2df4a6988",
+  "tree": "3ae4d71bb225007321e095562d4114c2465801b4",
+  "related_p0": [
+    "TW-OPEN-0006",
+    "TW-OPEN-0007"
+  ],
+  "scope": "Received text only; no target original folio retrieved. Prior century/time subdivision controls reused, no new independent algorithm or formal source count.",
+  "witnesses": [
+    {
+      "role": "received_text",
+      "url": "https://zh.wikisource.org/wiki/七修類稿/卷04",
+      "locator": "十二生肖，网页L209",
+      "scope": "上四刻乃昨夜之陰，下四刻今日之陽；非具体排盘令"
+    },
+    {
+      "role": "received_text",
+      "url": "https://www.shidianguji.com/book/CADAL02095558/chapter/1lftig8o6gzyh",
+      "locator": "卷之四·十二生肖",
+      "scope": "同文，书目与扫描替身同CADAL号"
+    },
+    {
+      "role": "received_text",
+      "url": "https://www.shidianguji.com/zh/book/CADAL02056533/chapter/1lmkqep0heqsm",
+      "locator": "卷四·十二生肖",
+      "scope": "同文，未取得原叶，底本关系未证"
+    },
+    {
+      "role": "received_text",
+      "url": "https://www.shidianguji.com/zh/book/NA09580/chapter/1m7y5v1hvc0f8",
+      "locator": "卷四·十二生肖",
+      "scope": "同文，非独立版本票"
+    },
+    {
+      "role": "bibliographic_digital_surrogate",
+      "url": "https://archive.org/details/02095558.cn",
+      "locator": "Contributor 北京大学图书馆；77页；Addeddate 2010",
+      "scope": "不据数字化年定古本年代"
+    },
+    {
+      "role": "bibliographic_digital_surrogate",
+      "url": "https://commons.wikimedia.org/wiki/File:七修類稿(一).djvu",
+      "locator": "77页，IA 02095558.cn",
+      "scope": "同一来源路线，web原件访问失败，容器DNS失败"
+    },
+    {
+      "role": "modern_printed_text_extraction",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/NLC511-023031404036408-36515_%E4%B8%83%E4%BF%AE%E9%A1%9E%E7%A8%BF_%E4%B8%8A.pdf#page=82",
+      "locator": "1959中华书局本，数字第82页提取层；零基81截图失败",
+      "scope": "非原刊，未目验目标图"
+    },
+    {
+      "role": "later_received_parallel",
+      "url": "https://www.shidianguji.com/book/AMNL0241/chapter/1ma30cr3st6wb",
+      "locator": "说略卷十，内题律历三",
+      "scope": "后置小刻与夜半归日，与旧革象/通会段平行，非独立术式；30卷/60卷题名不混"
+    },
+    {
+      "role": "later_received_parallel",
+      "url": "https://www.shidianguji.com/book/JDLS0239/chapter/1meb3vxngfnen",
+      "locator": "古今疏·历",
+      "scope": "前置与后置小刻及夜半归日，未核原页及传本关系"
+    }
+  ],
+  "formal_control": {
+    "method": "JS enumeration in this tool turn of 12 regular month labels; no civil/local-time conversion, no leap month, no historical/prediction adjudication.",
+    "ming": "M=1+m-h mod12",
+    "shen": "S=1+m+h mod12",
+    "case_definitions": "Upper physical Zi: A retains branch Zi=0 and distinguishes physical-half polarity; B maps to Hai=11 and reads branch parity. Both can label the upper half yin and the lower Zi half yang; polarity observation does not identify branch mapping.",
+    "counts": {
+      "months": 12,
+      "ming_distinct": 12,
+      "shen_distinct": 12
+    },
+    "cases": [
+      {
+        "month": 1,
+        "keep_zi": {
+          "ming": "寅",
+          "shen": "寅"
+        },
+        "relabel_hai": {
+          "ming": "卯",
+          "shen": "丑"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 2,
+        "keep_zi": {
+          "ming": "卯",
+          "shen": "卯"
+        },
+        "relabel_hai": {
+          "ming": "辰",
+          "shen": "寅"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 3,
+        "keep_zi": {
+          "ming": "辰",
+          "shen": "辰"
+        },
+        "relabel_hai": {
+          "ming": "巳",
+          "shen": "卯"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 4,
+        "keep_zi": {
+          "ming": "巳",
+          "shen": "巳"
+        },
+        "relabel_hai": {
+          "ming": "午",
+          "shen": "辰"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 5,
+        "keep_zi": {
+          "ming": "午",
+          "shen": "午"
+        },
+        "relabel_hai": {
+          "ming": "未",
+          "shen": "巳"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 6,
+        "keep_zi": {
+          "ming": "未",
+          "shen": "未"
+        },
+        "relabel_hai": {
+          "ming": "申",
+          "shen": "午"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 7,
+        "keep_zi": {
+          "ming": "申",
+          "shen": "申"
+        },
+        "relabel_hai": {
+          "ming": "酉",
+          "shen": "未"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 8,
+        "keep_zi": {
+          "ming": "酉",
+          "shen": "酉"
+        },
+        "relabel_hai": {
+          "ming": "戌",
+          "shen": "申"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 9,
+        "keep_zi": {
+          "ming": "戌",
+          "shen": "戌"
+        },
+        "relabel_hai": {
+          "ming": "亥",
+          "shen": "酉"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 10,
+        "keep_zi": {
+          "ming": "亥",
+          "shen": "亥"
+        },
+        "relabel_hai": {
+          "ming": "子",
+          "shen": "戌"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 11,
+        "keep_zi": {
+          "ming": "子",
+          "shen": "子"
+        },
+        "relabel_hai": {
+          "ming": "丑",
+          "shen": "亥"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      },
+      {
+        "month": 12,
+        "keep_zi": {
+          "ming": "丑",
+          "shen": "丑"
+        },
+        "relabel_hai": {
+          "ming": "寅",
+          "shen": "子"
+        },
+        "ming_delta": 1,
+        "shen_delta": 11
+      }
+    ],
+    "scope": "Known palatial formula reused; calculation not new independent historical evidence."
+  },
+  "status": "CANDIDATE_ONLY",
+  "source_count_change": 0,
+  "transmission_impact": "NONE"
+}
