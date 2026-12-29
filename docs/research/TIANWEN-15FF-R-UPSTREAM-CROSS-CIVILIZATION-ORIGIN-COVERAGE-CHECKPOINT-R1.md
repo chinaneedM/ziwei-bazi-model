@@ -3545,3 +3545,29 @@ a3513370553735afa2808db3e7c7d70b85a9bc67 14 项已过。50ed7d86fc675ac6ed37d993
 94619231871918b252964ce15c4be2b9f2400fae 连续性 run 52460009367 / job 162286363808 成功，请求 fd09b4cc4313f5327c810ed5cbe486f66ef73f37 查 409 文件 2040 条，七文件命中，未截断。13 项通过，综合测试待回查。前次 b73f2e65b8b4ef817edd6abbca3f58f13d134013 已 14/14。
 
 [陈右相](TIANWEN-R1-CHEN-JUNQING-YUHU-AND-JIYUAN-CALENDAR-20261229.md)、[影印](TIANWEN-R1-CHEN-JUNQING-YUHU-AND-JIYUAN-CALENDAR-20261229-evidence.json)、[复算](TIANWEN-R1-CHEN-JUNQING-YUHU-AND-JIYUAN-CALENDAR-20261229.py)已用普通及优化模式、固定日表与八件哈希核查。父树 91cd5bccfba24bb14c636c2d37e4dfe09aa4260e。请求 tianwen-chen-junqing-yuhu-and-jiyuan-calendar-20261229 待远端回执。续查南阳堂魁钺与火铃、韩魏公家传、邻宫起限和流禄交叠。五 P0、六绑定、完整 NEXT、69 未决与 CLOSED 保留。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜项羽图刻岁更正与卷六流禄反查
+
+076d09bab808836617474c872fc0721e35000769 连续性 run 52461435388 / job 162291034050 成功。请求 5be5af380432a39a715faaf05ea4d20d45b3b3c0 查 409 文件 2040 条，四文件命中，未截断。13 项通过，综合测试待回查。94619231871918b252964ce15c4be2b9f2400fae 14 项已过。
+
+[题岁更正与流禄](TIANWEN-R1-NANYANG-PRINTED-AGES-AND-TRANSIT-LU-20261229.md)、[图号](TIANWEN-R1-NANYANG-PRINTED-AGES-AND-TRANSIT-LU-20261229-evidence.json)、[位移](TIANWEN-R1-NANYANG-PRINTED-AGES-AND-TRANSIT-LU-20261229.svg)、[脚本](TIANWEN-R1-NANYANG-PRINTED-AGES-AND-TRANSIT-LU-20261229.py)复核。斗君十二读全合保留，题岁十四对合、一对冲突，另有一图只核支。父树 8ce64d0dbd1eb504d17c48a61bf0c8b12d883ec6。请求 tianwen-nanyang-printed-ages-and-transit-lu-20261229 待远端回执。续查韩魏公与秦太师同页异日、魁钺与火铃。五 P0、六绑定、完整 NEXT、69 未决与 CLOSED 保留。TRANSMISSION_IMPACT=NONE。
+
+#### 同日十三项回执的逐词统计补记
+
+下表各行以本节及前文所列完整提交和请求为键，对应各自连续性 run、job。共同 checkpoint 为 TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220，manifest 7fa8684691091a65f22b9e285921e0ed49002899，scripts/project-context-r2.py 为 51814aef28d9c49ef16bb3baf5b48db4c1da5eb0。逐次核对提交所存请求及验证程序与日志，均为 ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY，409 文件、2040 条，PASS，truncated=false。末列照各自请求中的 terms 原序，含全部零值，单位为匹配文件数，重叠不相加。仅保全查重回执，不作准入。
+
+|提交前缀|请求前缀|命中文件|逐词命中文件数|
+|---|---|---:|---|
+|d0d0bda821bf|5edc90d1fac7|2|0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0|
+|8ff6a7c70638|7b8f0fdd6ac7|1|1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0|
+|8e48427d27aa|d262ca3ba263|2|0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0|
+|f39dbceaba1a|dec5cb4a50e6|3|1 1 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0|
+|0e30413a3730|e6eeb882b37d|11|0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 9 1 2 0 0 0 0 0|
+|8fafb3a2080e|2c06a79ac18a|2|1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0|
+|a35133705537|b1fd961ad162|4|0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1 2|
+|9e86738b658b|12699d8c8e61|4|1 1 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0|
+|50ed7d86fc67|a992677660d9|9|0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 2 6 1 0|
+|2cbff342e499|724cddb3aed5|6|0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 2 1 1 0 1 2 0 0 0|
+|b73f2e65b8b4|805f42edaf6c|9|1 1 0 0 0 1 2 0 0 0 0 0 1 1 3 0 0 0 0 0 0 0 0 0|
+|946192318719|fd09b4cc4313|7|0 0 1 0 0 0 0 0 0 0 0 0 0 1 1 2 2 1 0 0 0 0 0 0|
+|076d09bab808|5be5af380432|4|0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 1 2 0|

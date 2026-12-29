@@ -1663,3 +1663,7 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 ### 2026-12-29　从生年还是旁题年起斗君
 
 [南阳堂第195至202幅](research/TIANWEN-R1-NANYANG-195-202-TN213-DOUJUN-AND-TIANCAI-20261229.md) · [十二图复算](research/TIANWEN-R1-NANYANG-195-202-TN213-DOUJUN-AND-TIANCAI-20261229.py) · [两图对读](research/TIANWEN-R1-NANYANG-195-202-TN213-DOUJUN-AND-TIANCAI-20261229.svg)。卷三安诀和卷六十二图一致用旁题年起太岁。TN213 末三图斗君与天财相邻，共用年支走全式无解，另用流年有解，待查图外纪年。
+
+### 2026-12-29　项羽图刻岁更正与卷六流禄反查
+
+[两张阴男水二局的位移](research/TIANWEN-R1-NANYANG-PRINTED-AGES-AND-TRANSIT-LU-20261229.svg)仅差一格，题岁差二十八。同一起岁首宫、十年一步、图限对应题岁三项不可兼取。[逐图检验](research/TIANWEN-R1-NANYANG-PRINTED-AGES-AND-TRANSIT-LU-20261229.py)

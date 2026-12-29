@@ -21,7 +21,7 @@ def peg(y, m, h):
 
 
 def printed():
-    # birth, marginal year, nominal age, month, branch, actually read, expected four trials
+    # Ages transcribed separately. 198R uses the paragraph. 202R gives 32 twice.
     rows = [
         ("195R", "庚申", "甲寅", 55, 3, "子", "子", "午午子子"),
         ("195L", "乙卯", "乙未", 41, 3, "丑", "午", "丑寅巳午"),
@@ -29,7 +29,7 @@ def printed():
         ("196L", "乙卯", "己未", 65, 2, "子", None, "寅寅午午"),
         ("197R", "癸丑", "丙辰", 64, 9, "戌", None, "巳卯申午"),
         ("197L", "辛未", "甲辰", 34, 2, "寅", "巳", "午申卯巳"),
-        ("198R", "庚申", "?寅", None, 9, "午", "子", "子午午子"),
+        ("198R", "庚申", "?寅", 43, 9, "午", "子", "子午午子"),
         ("198L", "甲辰", "戊午", 75, 9, "寅", "子", "申戌戌子"),
         ("199R", "甲辰", "庚辰", 37, 9, "酉", "巳", "申巳申巳"),
         ("199L", "己酉", "己未", 71, 3, "辰", "酉", "未亥巳酉"),
@@ -37,13 +37,16 @@ def printed():
         ("200L", "庚戌", "乙丑", 76, 3, "辰", "卯", "申子亥卯"),
         ("201R", "癸丑", "戊午", 66, 3, "辰", "申", "亥卯辰申"),
         ("201L", "辛巳", "乙巳", 25, 4, "寅", None, "寅辰寅辰"),
-        ("202R", "丁卯", "己亥", 33, 8, "卯", "未", "申亥辰未"),
+        ("202R", "丁卯", "己亥", 32, 8, "卯", "未", "申亥辰未"),
         ("202L", "甲午", "己酉", 76, 5, "辰", None, "寅午巳酉"),
     ]
     hits = [0]*4
+    conflicts = []
     for tag, b, y, age, m, hour, obs, ref in rows:
-        if age is not None:
-            check((GZ.index(y)-GZ.index(b)+1-age) % 60 == 0, tag)
+        # Keep the printed date even when age-derived year disagrees.
+        implied = GZ[(GZ.index(b)+age-1) % 60]
+        if not implied.endswith(y.lstrip("?")):
+            conflicts.append((tag, age, y, implied))
         h = I(hour)
         result = "".join(Z[peg(I(s[-1]), m, step)] for s in (b, y) for step in (0, h))
         check(result == ref, (tag, result))
@@ -52,6 +55,8 @@ def printed():
                 hits[j] += trial == obs
             check((I(obs)+m-1-h) % 12 == I(y[-1]), tag)
         print(tag, obs or "?", result)
+    check(conflicts == [("202R", 32, "己亥", "戊戌")], conflicts)
+    print("age conflicts", conflicts)
     check(hits == [1, 1, 1, 12], hits)
     print("four methods", hits)
     # Test all affine rules, even those adding a term for the birth-year branch.

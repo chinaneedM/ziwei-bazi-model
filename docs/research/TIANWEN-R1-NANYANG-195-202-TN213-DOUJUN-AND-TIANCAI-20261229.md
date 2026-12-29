@@ -75,3 +75,7 @@
 ## 四　证据及复核
 
 [旧稿](TIANWEN-15FF-R11-NANYANGTANG-CHARTS-193-194-DIRECT-REPLAY-R1.md)记当时未能访问 195、196。此次网页图链可取，逐张核像素及字节，仍是后出的数字影印，未与馆方母图逐字校。另核 13ZZ、14P、15R、[捷览篇章](TIANWEN-15FF-R11-JIELAN-DOUJUN-CHAPTER-AND-EDITORIAL-LAYER-CONTROL-R1.md)、[小限不同起点](TIANWEN-R1-DOUJUN-XIAOXIAN-SAME-DATE-DIFFERENT-STARTS-20261228.md)及近期胜严寺材料。请求 tianwen-nanyang-195-202-tn213-doujun-and-tiancai-20261229，805f42edaf6ce70632860d8733ca4ad28db5188a，登记 409 文件 2040 条，九文件命中，无截断。脚本无参复算，传入按清单命名的缓存目录可校验二十件。图号不可换作版心页码。两地间传递方向、抄本年代及逐图流年均未定。无权威输入或排盘变动。TRANSMISSION_IMPACT=NONE。
+
+### 同日续校　刻岁与反推分列
+
+第二节「十五张的旁年减生年，按六十循环均与题岁减一相合」撤回，以[重校表](TIANWEN-R1-NANYANG-PRINTED-AGES-AND-TRANSIT-LU-20261229.md)为准。202 右图心和正文均作三十二岁。丁卯到己亥依含首年计得三十三，是推数。其余十四张可比较的完整年对按含首年相合。另有 198 右图下明言四十三岁，旁年只校支，不补干。脚本改用刻岁并要求主动报出冲突。斗君仍以实际题年支作输入，十二读及留一检验不变。
