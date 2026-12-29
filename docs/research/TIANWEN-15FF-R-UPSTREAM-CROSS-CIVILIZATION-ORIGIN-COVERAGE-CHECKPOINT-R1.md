@@ -3595,3 +3595,9 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 36c150757a3288fd9fc4337f10fcfdb841b88cee 连续性 run 52466794612/job 162308643069 实际成功，14/14 Actions success。旧京例请求 053315de1224d0e49bcdb722f6157e3075732649 在409文件/2040条中命中7文件，未截断。SHARDED PASS 25片/5792865 bytes，父检查69/69。此次语义查重发现12月2日§9及12月26日完整集合已覆盖自生自墓、戊申及CNTS OCR；全部重复计数撤回。
 
 [京例交叉控制](TIANWEN-R1-JINGJI-V22-JING-TANG-SAME-NAME-REFERENCE-CONTROL-20261229.md) · [复算](TIANWEN-R1-JINGJI-V22-JING-TANG-SAME-NAME-REFERENCE-CONTROL-20261229.py)普通及-O模式通过。区分《精纪》卷22生位词馆/墓位印堂与《三车》生位学堂/临官词馆，再核卷19非本家印作用域。请求 tianwen-jingji-v22-jing-tang-reference-control-20261229 待承载HEAD回执；候选可能语义重叠，不新增正式来源、原叶或图谱。续查南阳堂入限、终岁标记。完整NEXT、五P0、69 OPEN、六绑定、CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜大限入岁、小限终岁与史传年龄
+
+父 d318633891c4decb8d424f74b7fb6c5de49963c9 连续性 run 52470398188/job162320416126 PASS，SHARDED逻辑a53d6d3c3a82767255a93e513534fd7e9e3732bf/5792865 bytes/25片；此前京镗查询4f48692429af6c330a9bf0cfdc7b16b28f199bdc在409文件2040记录中4匹配，无截断；写前父14/14 Actions success。前批京镗脚本精确blob 66e885ec013c9dfe32676775a9f19e5e6cf660ce于本轮实际普通及-O复验通过，非回溯前轮本地执行证明。
+
+[卷六双年龄及石崇史传](TIANWEN-R1-NANYANG-LIMIT-AGE-COORDINATE-AND-SHICHONG-20261229.md) · [复算](TIANWEN-R1-NANYANG-LIMIT-AGE-COORDINATE-AND-SHICHONG-20261229.py) 本轮普通及-O通过，脚本blob d0838ad2e47d75a01e3e1f493659187ecac32241。四篇电子受读双年龄，子羔44/45条件性交集反证、旧水二三图独立偏移下界4–5年、史传石崇44/52。新请求 tianwen-nanyang-limit-age-coordinate-shichong-20261229 待承载HEAD回执。未取新原页，不正式准入，不改六绑定、69 OPEN、五P0、完整NEXT、CLOSED。下一步核196R/232R图题与运限格；原图不可得则转独立早期紫微或宋元实际术式。TRANSMISSION_IMPACT=NONE。
