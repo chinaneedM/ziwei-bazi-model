@@ -1667,3 +1667,7 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 ### 2026-12-29　项羽图刻岁更正与卷六流禄反查
 
 [两张阴男水二局的位移](research/TIANWEN-R1-NANYANG-PRINTED-AGES-AND-TRANSIT-LU-20261229.svg)仅差一格，题岁差二十八。同一起岁首宫、十年一步、图限对应题岁三项不可兼取。[逐图检验](research/TIANWEN-R1-NANYANG-PRINTED-AGES-AND-TRANSIT-LU-20261229.py)
+
+### 2026-12-29　丁庚辛三干实图和火铃异法
+
+[南阳堂 195–202 与胜严寺](research/TIANWEN-R1-NANYANG-TN213-KUI-YUE-FIRE-BELL-WITNESSES-20261229.md)各有丁、庚、辛。丁亥酉、辛午寅相合，庚干一取丑未一取午寅。15 对南阳堂火铃合生年固定位置，改按旁年支只合 5。TN213 第 44 幅两星间距奇偶与申年起点相反，换向数时不能消除。
