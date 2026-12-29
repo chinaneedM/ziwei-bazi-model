@@ -3643,3 +3643,9 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 ### 2026-12-29｜捷览三局候选的限定附证事务
 
 固定候选 9e687ff324395aeeda5d9b6138462fb08b4bbd09；连续性run52494053669/job162399169433 PASS，查询409文件/2040条/7命中未截断；实际逐一消歧。两归档JPEG独立SHA256重算一致、73项独立JS复算及442判别配对与既有报告一致。[附证](./TIANWEN-R1-JIELAN-P16-P17-THREE-BUREAU-TABLE-COLLATION-20261229-evidence.json)只追加既有14G来源的限定范围，原字段和先前两附证保持；来源2040/408、Matrix222/222、graph819/581、69未决五P0、完整NEXT及CLOSED保持。manifest仅改该分片blob，view及query同事务绑定新manifest，发布前精确父CI须全成功；新HEAD另验。俞樾目标原页仍未取，暂不重复探测，转独立早期紫微术式及宋元日干证据。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜捷览附证已发布、日干化曜与太阴候选
+
+前轮待发树经父9e687ff324395aeeda5d9b6138462fb08b4bbd09的14/14 CI后已发布 e8d81eb06ec41050cf2f6a574c00905d9bf8ace7 / 2a5d33847ba0dad5f495ea4bccd546402d901fc7；其连续性52525754783/job162506330046 PASS，manifest 1259ba0624de1962cf58cca37440b823c5670f39，查询39ae4b72a245ddda226f73fbb5459ccee5d361f3，409文件2040记录7匹配未截断，69旧事项保留。新提交34项CI须全部验收后才推进活动分支。
+
+[星命溯源日干与太阴候选](TIANWEN-R1-XINGMING-SUYUAN-DAY-STEM-LUNAR-REFERENCE-20261229.md) · [复算](TIANWEN-R1-XINGMING-SUYUAN-DAY-STEM-LUNAR-REFERENCE-20261229.py)，报告blob458ffe7b1a3876022f8b8504f5fcde0e9e27359e，脚本950fb81390f114ab65bd546416a1bb41a68954f3，容器普通及-O实测输出一致。四库系卷四受读、Kanripo页标与《集成》575卷第468数字册第100幅实际图像局部比较；甲天元木与甲己化土赋月共存，日干弱条有局部段界差别。8配对4财4官杀及名义模型12/60同48/60异，非历史全表或效验。未获四库及明刊目标原叶，不断定郑氏元代撰述。新query tianwen-xingming-suyuan-day-stem-lunar-reference-20261229待承载HEAD；不改六权威、2040/408、69未决五P0、完整NEXT及CLOSED。停止重复探测受阻叶，转独立早期紫微及宋元实际日干。TRANSMISSION_IMPACT=NONE。

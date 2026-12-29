@@ -1839,3 +1839,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　李仝注所见非单一三命语境与九宫、翻卦
 
 [李注行年两例](research/TIANWEN-R1-LUOLUZI-NINE-PALACE-34-AGE-ANCHOR-20261229.md) · [复算](research/TIANWEN-R1-LUOLUZI-NINE-PALACE-34-AGE-ANCHOR-20261229.py)：34岁两个例所需同一模9位移，常规起岁无解；第三例待原字。[八卦立成变法与三元男宫](research/TIANWEN-R1-LUOLUZI-YAOLUE-TRIGRAM-FLIP-AND-ERA-ANCHOR-20261229.md) · [复算](research/TIANWEN-R1-LUOLUZI-YAOLUE-TRIGRAM-FLIP-AND-ERA-ANCHOR-20261229.py)：李注震卦逐爻循环与《选择要略》配对表相容，64表项有两重两缺。单注序受读区分三命与宅、修营、行方等语境，清书另明确旧男宫起点改正。均为后传文本范围研究，不据之宣布宋代日干中心体系或古术有效。
+
+### 2026-12-29　日干取用在五星术语中的后传参照
+
+[观星要诀／谈星奥论的有限对照](research/TIANWEN-R1-XINGMING-SUYUAN-DAY-STEM-LUNAR-REFERENCE-20261229.md) · [复算](research/TIANWEN-R1-XINGMING-SUYUAN-DAY-STEM-LUNAR-REFERENCE-20261229.py)：四库系004-2a日干弱庚辛条与3b/4a日干化曜分开；《集成》575卷第468数字册第100幅直接显示甲己化土赋月与甲天元属木，局部段界缺日干弱整条。现代丙丁与甲乙各见庚辛分财及官杀，不能把古杀字无条件转成同一十神；不据后出书影裁定元代作者或子平起源。
