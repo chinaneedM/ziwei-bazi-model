@@ -1811,3 +1811,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　韩魏公日支、秦太师月日与同支食神
 
 [韩琦与秦桧](research/TIANWEN-R1-HAN-QI-QIN-HUI-SAME-FOLIO-AND-BIRTHDAY-20261229.md)前者七月初二庚申较强，廿二庚辰为术书原读。后者腊月有《林泉野记》引文可佐。奉元原法已失，按李锐补值做[冬至双日边界检验](research/TIANWEN-R1-HAN-QI-QIN-HUI-SAME-FOLIO-AND-BIRTHDAY-20261229.py)。
+
+### 2026-12-29　京镗的月界与学堂词馆
+
+[京镗](research/TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.md)在两历均为绍兴八年六月廿七辛巳，立秋已过四日，离七月朔尚四日。原列己未合朔月，未获独立生日。以年火取支和日时自取会使学堂、词馆对调。甲辰丙寅夹注另证同类亦须核空亡。

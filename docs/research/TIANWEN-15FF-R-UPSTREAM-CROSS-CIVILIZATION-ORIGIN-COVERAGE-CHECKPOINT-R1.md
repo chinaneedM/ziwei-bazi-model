@@ -3583,3 +3583,9 @@ a3513370553735afa2808db3e7c7d70b85a9bc67 14 项已过。50ed7d86fc675ac6ed37d993
 d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 162298966157 通过。请求 224c2523bc8e771656f1d7e08702c2c4fd3f4a3b 在 409 文件 2040 条中字面命中 6 文件，无截断。按请求原序逐词命中文件数为 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 1 2 1 0 1 0 0。checkpoint、manifest、验证程序及范围与本日十三项补记相同。前两次各 14 项通过，本次 13 项通过，综合测试待回查。
 
 [丁庚辛三干与火铃](TIANWEN-R1-NANYANG-TN213-KUI-YUE-FIRE-BELL-WITNESSES-20261229.md) · [22 件定位](TIANWEN-R1-NANYANG-TN213-KUI-YUE-FIRE-BELL-WITNESSES-20261229-evidence.json) · [复算](TIANWEN-R1-NANYANG-TN213-KUI-YUE-FIRE-BELL-WITNESSES-20261229.py)。父树 42dba61d3ec1c0a7e2ece3af4c532c9625c12e34。请求 tianwen-nanyang-tn213-kui-yue-fire-bell-witnesses-20261229 待远端回执。续查京镗例的学堂词馆归属与南阳堂入限岁数。五 P0、六绑定、完整 NEXT、69 未决与 CLOSED 保留。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜京镗的月界与学堂词馆
+
+7810aba36c10c7bfcae2554c431844c1cb53cb19 连续性 run 52465178691 / job 162303323428 通过。请求 c0da4702268c0eb1a3eb9c64d54c0d78eb7d693d 在 409 文件 2040 条中字面命中 6 文件，无截断。按请求原序逐词命中文件数为 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 3 1 1 0 0 1 0 1。checkpoint、manifest、验证程序及范围与本日十三项补记相同。韩秦 14 项已齐，魁钺 13 项通过，综合测试待回查。
+
+[京镗学堂词馆](TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.md) · [影印与定位](TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229-evidence.json) · [月界图](TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.svg) · [两历复算](TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.py)。父树 358d5da04d28803b2e7883c6fa3e719223a21fdd。请求 tianwen-jing-tang-school-hall-and-two-song-calendars-20261229 待远端回执。续查南阳堂入限、终岁两种标记与《精纪》印堂在日。五 P0、六绑定、完整 NEXT、69 未决与 CLOSED 保留。TRANSMISSION_IMPACT=NONE。

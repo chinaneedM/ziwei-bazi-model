@@ -451,3 +451,7 @@ A/B随实际问题落实：本轮用“官方PDF数字图页＋版心叶序＋�
 ### 2026-12-29　丁庚辛三干实图和火铃异法
 
 [预选三干实图](research/TIANWEN-R1-NANYANG-TN213-KUI-YUE-FIRE-BELL-WITNESSES-20261229.md)使两套魁钺口诀在庚干上分开。用同一张辛巳图比较火铃次序与数时。越文材料同时记载按年定位与继续数时，抄本、命图、后出论说分别存证。
+
+### 2026-12-29　京镗的月界与学堂词馆
+
+[京镗命例](research/TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.md)与[双历复核](research/TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.py)从同铭两处计岁、两月史朔定候选日。对照三车卷二、通会卷三和卷九、精纪卷二十及《集成》同条，分别记录原书的解释与后来按日时编排的结果。

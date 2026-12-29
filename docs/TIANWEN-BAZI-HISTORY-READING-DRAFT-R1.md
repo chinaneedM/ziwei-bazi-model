@@ -711,3 +711,7 @@ console.log(a);
 ### 2026-12-29　韩魏公日支、秦太师月日与同支食神
 
 韩琦家传把出生记到辰时。七月初二和廿二隔了二十天，辰时却同是庚辰。假使认定时柱对得上就能证实日柱，便会错过这一处歧异。[同页两条小传](research/TIANWEN-R1-HAN-QI-QIN-HUI-SAME-FOLIO-AND-BIRTHDAY-20261229.md)
+
+### 2026-12-29　京镗的月界与学堂词馆
+
+要读懂「学堂有气，词馆无冲」，先看谁长生、谁临官。京镗的年柱纳音火，火长生寅，临官巳，时是堂，日是馆。若直接看辛巳金和庚寅木，金生巳，木临官寅，反倒日是堂、时是馆。连月份都值得辨，据原柱推得的六月廿七若随立秋换月，便多出一个申冲寅。见[原页与读法](research/TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.md)及[日期图](research/TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.svg)。
