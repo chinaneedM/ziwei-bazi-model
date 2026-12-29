@@ -1823,3 +1823,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　百年可达命式数与六分之四有奇
 
 [现代坐标竞争模型](research/TIANWEN-R1-WENSHAN-100-YEAR-REACHABILITY-AND-FRACTION-CONTROL-20261229.md) · [复算](research/TIANWEN-R1-WENSHAN-100-YEAR-REACHABILITY-AND-FRACTION-CONTROL-20261229.py)。名义518400与实际百年去重集合不是同一对象。60年日序约移15日，20单见年标签与40双见年标签的30/45日位近似得到345600；八个现代坐标百年窗口347399—348083，1200及1900两窗口的独立事件扫描集合相等。补充15BC线性100/120算术疑点，不裁宋代原意，不认定百二十期完整遍历，不改历史历法默认。
+
+### 2026-12-29　纳音前史：西汉音律配日与北宋受传纳音
+
+[淮南子与京房的坐标反证](research/TIANWEN-R1-HUAINAN-JINGFANG-NAYIN-COORDINATE-FIREWALL-20261229.md) · [复算](research/TIANWEN-R1-HUAINAN-JINGFANG-NAYIN-COORDINATE-FIREWALL-20261229.py)。天文训五个子日的五音配属仅2/5与旧纳音模型相合。汉书正文及旧注支持夫妇子母比拟，但本次受读未核到隔八整句。京房60律长度生成不闭合；选定12条数值的末端取整控制8同4差一。源流、原叶、音高机制仍未证，非日干十神首证。

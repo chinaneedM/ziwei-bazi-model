@@ -119,3 +119,8 @@ JS实际按年干起寅、日干起子复算：癸年寅月甲起，己日酉时
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: one bounded received-text locus for Chuogeng lu juan20 Nayin and nominal stem transformation methods; 1992 sources/393 shards upon admission, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. Same-work different chapter scope, no new independent physical copy, no Yuan original, no actual transformation success or predictive evidence. Resume independent early Ziwei and Song-Yuan day-stem operations.
+
+
+## 2026-12-29｜上游汉志与天文训的有限续研
+
+[淮南子—汉志—京房坐标控制](TIANWEN-R1-HUAINAN-JINGFANG-NAYIN-COORDINATE-FIREWALL-20261229.md)补充§6.3旧线索：天文训五个子日配音2/5与旧纳音同名，不能用共数证明早期同表；汉志原受读的夫妇子母比拟不等于已核隔八整句；京房有理数模型的60个律长与12×5类别分立。旧三法60/60与代数同构保持，不重复计入；无新原叶或正式准入。

@@ -3609,3 +3609,9 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 上一轮已存的[孙膑报告](TIANWEN-R1-NANYANG-ENTRY-AGE-SUNBIN-BOUNDARY-20261229.md)与[脚本](TIANWEN-R1-NANYANG-ENTRY-AGE-SUNBIN-BOUNDARY-20261229.py)本轮普通及-O重新复验通过，blob 2fe05bbad5d08634c77befafc0ce97faf5877470 / 9dfa5adb0b4536cbba9e73d238747d0a0ae514f8；入岁/在限岁、八条选定样本7/8、196R和198L候选、进士29/30年文本控制，不重计旧影。新增[文山百年可达数](TIANWEN-R1-WENSHAN-100-YEAR-REACHABILITY-AND-FRACTION-CONTROL-20261229.md) · [复算](TIANWEN-R1-WENSHAN-100-YEAR-REACHABILITY-AND-FRACTION-CONTROL-20261229.py)，blob a14d6f0dadcfbcb56c91f938cc36db437cc53c75 / 9edf6d0685aac332cdb8b0094167e2e38a9079bb；普通及-O一致，两个年代、两换日策略独立事件扫描集合相等。简化相移模型345600，八个100年窗口347399—348083。前向补充15BC线性算术疑点，非古历、非原叶、非作者算法证明。
 
 合并候选查询 tianwen-nanyang-entry-and-wenshan-century-reachability-20261229 待本提交回执；无正式来源或图谱改动，保留69 OPEN、五P0、六绑定、完整NEXT与CLOSED。孙膑原图只在新可得证据出现时再探；文山只在有明确期年定义、独立古代计数过程或历史历表时深裁；下一工作包回归独立早期紫微安星及宋元实际日干术式。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜汉代音律坐标与纳音前史反证
+
+父 1d60b89c5a2d6a8c5528b804ef6c72e90f9e0b55 精确连续性run52475981440/job162338712298 PASS，SHARDED 5792865 bytes/25片，上一查询8492f24cdb8604b24f14493aeca9cd938c5c0a85 409文件2040记录10匹配未截断；写前14/14 Actions success。
+
+[淮南子与京房候选](TIANWEN-R1-HUAINAN-JINGFANG-NAYIN-COORDINATE-FIREWALL-20261229.md) · [复算](TIANWEN-R1-HUAINAN-JINGFANG-NAYIN-COORDINATE-FIREWALL-20261229.py)实测普通及-O输出一致，脚本blob d57ff55981b6d41a4b5fdcb34e97e6c07d03dda1。查重识别旧纳音三算法已完整研究，本次只补上游五个子日配音、汉志引语作用域和京房前12条长度数模型。精确值末端取整8同4差一，逐次截位最大差22；不确定古法舍入。新请求 tianwen-huainan-jingfang-nayin-coordinate-20261229 待承载HEAD回执。未得PDF原页，非正式准入，不变69 OPEN、五P0、完整NEXT、六绑定、CLOSED。回独立早期紫微和宋元日干实际术式，不继续音乐史外围。TRANSMISSION_IMPACT=NONE。
