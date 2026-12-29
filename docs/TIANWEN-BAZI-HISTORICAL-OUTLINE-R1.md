@@ -1807,3 +1807,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　陈俊卿十月初七与进朔门限
 
 [循环格](research/TIANWEN-R1-CHEN-JUNQING-YUHU-AND-JIYUAN-CALENDAR-20261229.md)四个印件有总署，朱状与杨铭须合看。政和三年十月朔距进日门限约 6.21 分，六处舍入 729 组同日，极端反例异日。[复算](research/TIANWEN-R1-CHEN-JUNQING-YUHU-AND-JIYUAN-CALENDAR-20261229.py)
+
+### 2026-12-29　韩魏公日支、秦太师月日与同支食神
+
+[韩琦与秦桧](research/TIANWEN-R1-HAN-QI-QIN-HUI-SAME-FOLIO-AND-BIRTHDAY-20261229.md)前者七月初二庚申较强，廿二庚辰为术书原读。后者腊月有《林泉野记》引文可佐。奉元原法已失，按李锐补值做[冬至双日边界检验](research/TIANWEN-R1-HAN-QI-QIN-HUI-SAME-FOLIO-AND-BIRTHDAY-20261229.py)。
