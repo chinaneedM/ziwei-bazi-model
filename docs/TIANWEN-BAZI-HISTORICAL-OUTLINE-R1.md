@@ -1803,3 +1803,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　蔡襄自记生日与刘状元两见丙寅
 
 [生日诗、福星贵人与本旬](research/TIANWEN-R1-CAI-XIANG-BIRTHDAY-AND-FUXING-20261229.md) · [两例复算](research/TIANWEN-R1-CAI-XIANG-BIRTHDAY-AND-FUXING-20261229.py)。蔡例年月日相合，辰时尚缺独立文字。乾德三年刘例两处丙寅合评语，若取 924 年则己卯不在正月或寅节月。
+
+### 2026-12-29　陈俊卿十月初七与进朔门限
+
+[循环格](research/TIANWEN-R1-CHEN-JUNQING-YUHU-AND-JIYUAN-CALENDAR-20261229.md)四个印件有总署，朱状与杨铭须合看。政和三年十月朔距进日门限约 6.21 分，六处舍入 729 组同日，极端反例异日。[复算](research/TIANWEN-R1-CHEN-JUNQING-YUHU-AND-JIYUAN-CALENDAR-20261229.py)

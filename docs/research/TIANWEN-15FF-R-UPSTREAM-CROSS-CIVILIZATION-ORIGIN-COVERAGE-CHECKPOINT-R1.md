@@ -3539,3 +3539,9 @@ a3513370553735afa2808db3e7c7d70b85a9bc67 14 项已过。50ed7d86fc675ac6ed37d993
 2cbff342e4 已过 14 项。b73f2e65b8b4ef817edd6abbca3f58f13d134013 连续性 run52458960800/job162282922644 成功，805f42edaf6ce70632860d8733ca4ad28db5188a 查 409 文件、2040 条，九文件命中，无截断。13 项通过，综合测试待回查。
 
 [蔡、刘二例](TIANWEN-R1-CAI-XIANG-BIRTHDAY-AND-FUXING-20261229.md) · [九件定位](TIANWEN-R1-CAI-XIANG-BIRTHDAY-AND-FUXING-20261229-evidence.json) · [两种月界与十干逐列](TIANWEN-R1-CAI-XIANG-BIRTHDAY-AND-FUXING-20261229.py)。父树 a9f15825973ae91a1aad6145cf274492ca7cb7e2。请求 tianwen-cai-xiang-birthday-liu-and-fuxing-20261229 待远端回执。续查陈右相、纪元历、韩魏公、南阳堂及胜严寺魁钺火铃、北宋朔节跨年联动。五 P0、六绑定、完整 NEXT、69 未决与 CLOSED 保留。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜陈俊卿十月初七与进朔门限
+
+94619231871918b252964ce15c4be2b9f2400fae 连续性 run 52460009367 / job 162286363808 成功，请求 fd09b4cc4313f5327c810ed5cbe486f66ef73f37 查 409 文件 2040 条，七文件命中，未截断。13 项通过，综合测试待回查。前次 b73f2e65b8b4ef817edd6abbca3f58f13d134013 已 14/14。
+
+[陈右相](TIANWEN-R1-CHEN-JUNQING-YUHU-AND-JIYUAN-CALENDAR-20261229.md)、[影印](TIANWEN-R1-CHEN-JUNQING-YUHU-AND-JIYUAN-CALENDAR-20261229-evidence.json)、[复算](TIANWEN-R1-CHEN-JUNQING-YUHU-AND-JIYUAN-CALENDAR-20261229.py)已用普通及优化模式、固定日表与八件哈希核查。父树 91cd5bccfba24bb14c636c2d37e4dfe09aa4260e。请求 tianwen-chen-junqing-yuhu-and-jiyuan-calendar-20261229 待远端回执。续查南阳堂魁钺与火铃、韩魏公家传、邻宫起限和流禄交叠。五 P0、六绑定、完整 NEXT、69 未决与 CLOSED 保留。TRANSMISSION_IMPACT=NONE。
