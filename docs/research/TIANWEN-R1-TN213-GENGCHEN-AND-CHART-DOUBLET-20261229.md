@@ -93,3 +93,7 @@
 基线 d0d0bda821bf592d93ae2190ef53d7caa0ce9442，tree 40fdaaa9f92e315d6e0edfa01ade03bb20601114，研究树 feab1864f3425c5950d26491aec7bdef133b77bc。全树 8843 文件，研究目录 3782 文件。查双史纲、覆盖表、矩阵和研究树，复核 [15R 登记](TIANWEN-15R-VIETNAM-THANGNGHIEM-TN208-TN213-SOURCE-SHARD-R1.json)、[24、25 幅旧读](TIANWEN-R1-TNVNPF110-FOLIOS24-25-TIANGUI-DIRECTION-CONTROLS-20261219.md)、[昌曲恩贵](TIANWEN-R1-TN213-JINSI-AND-COUNTERCHECKS-20261227.md)、[壬年图](TIANWEN-R1-TN213-REN-TIANFU-ZUOFU-20261229.md)、上列坐标、名录、三种庚读和南阳堂原记录。旧对象、同输入图组及旧口诀不重复计数。此次增加两组纸面校验、跨幅题例和朱记层。请求 tianwen-tn213-geng-chen-and-chart-doublet-20261229 本地实查 409 文件、2040 条，仅 15R 一分片命中，无截断。沿用 EXT-TIANWEN-15R-VNPF-TN208-ANXINGZIWEI-57P、EXT-TIANWEN-15R-VNPF-TN213-CHARTS-90V61，2013 数字化不作抄期。目录 90 与查看器 61 口径暂不合并。无新的断代、入册、师承或效验结论。TW-OPEN-0017 等未决保留。TRANSMISSION_IMPACT=NONE。
 
 同义补查“同科相忌”等 12 词，409 文件仅命中[现代接受史分片](TIANWEN-15FF-R11-RITUAL-BIRTH-HUA-RECEPTION-CANDIDATE-SHARD-R1.json)的 EXT-TIANWEN-15FF-R11-HENGGUAN-MATURE-KE。其 G1 已把庚同科相忌与壬府科并看。本次只补图面判读。不能据一行圈点拼接运行表，也不能把现代重建计作又一旧本。
+
+### 2026-12-29　改用大图后的逐字补记
+
+[大图复核第三节](TIANWEN-R1-R293-GENG-XIN-GUI-AND-LARGE-CHART-CONTROLS-20261229.md)确认 9 辰格化科、40 申格化忌，8 亥格仍残，51 酉格有化忌而申格另有压墨。以上取代本文浏览图相应疑读。两绘不合仍留。

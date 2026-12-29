@@ -1651,3 +1651,7 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 ### 2026-12-29　胜严寺戊辰盘与安右弼顺逆
 
 [图文对勘](research/TIANWEN-R1-TN213-WUCHEN-YOUBI-AND-BAZUO-20261229.md) · [离线复算](research/TIANWEN-R1-TN213-WUCHEN-YOUBI-AND-BAZUO-20261229.py)。TN213 两组对开同输入，辨年、身宫与台座。R.293 首幅方向字，TN208 第 24 幅与 TN213 九组，Bảy 同书正文、例图及所署来源比较。未证独立流派。
+
+### 2026-12-29　R.293 的三个四化字组
+
+[庚辛癸校读](research/TIANWEN-R1-R293-GENG-XIN-GUI-AND-LARGE-CHART-CONTROLS-20261229.md) · [排列复算](research/TIANWEN-R1-R293-GENG-XIN-GUI-AND-LARGE-CHART-CONTROLS-20261229.py)。区分墨字、朱圈、摘录、实际同宫及后人配法。大图上 9 辰科、40 申忌明确，保留 8 亥格下残及 51 申格压墨。
