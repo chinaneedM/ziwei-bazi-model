@@ -3601,3 +3601,11 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 父 d318633891c4decb8d424f74b7fb6c5de49963c9 连续性 run 52470398188/job162320416126 PASS，SHARDED逻辑a53d6d3c3a82767255a93e513534fd7e9e3732bf/5792865 bytes/25片；此前京镗查询4f48692429af6c330a9bf0cfdc7b16b28f199bdc在409文件2040记录中4匹配，无截断；写前父14/14 Actions success。前批京镗脚本精确blob 66e885ec013c9dfe32676775a9f19e5e6cf660ce于本轮实际普通及-O复验通过，非回溯前轮本地执行证明。
 
 [卷六双年龄及石崇史传](TIANWEN-R1-NANYANG-LIMIT-AGE-COORDINATE-AND-SHICHONG-20261229.md) · [复算](TIANWEN-R1-NANYANG-LIMIT-AGE-COORDINATE-AND-SHICHONG-20261229.py) 本轮普通及-O通过，脚本blob d0838ad2e47d75a01e3e1f493659187ecac32241。四篇电子受读双年龄，子羔44/45条件性交集反证、旧水二三图独立偏移下界4–5年、史传石崇44/52。新请求 tianwen-nanyang-limit-age-coordinate-shichong-20261229 待承载HEAD回执。未取新原页，不正式准入，不改六绑定、69 OPEN、五P0、完整NEXT、CLOSED。下一步核196R/232R图题与运限格；原图不可得则转独立早期紫微或宋元实际术式。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜南阳堂入岁语义与文山百年可达数
+
+父 cb7718b7bc0e52552cfa1721bc8c6b1bfc2c6c7b 连续性run52472748246/job162328092324 PASS；逻辑ledger a53d6d3c3a82767255a93e513534fd7e9e3732bf /5792865 bytes/25片，石崇查询409文件2040记录1匹配、未截断。13HB run52472748282 初次job162328092540官方图像下载超时，单项重试成功；父精确HEAD全14项CI本轮已回查成功，无门禁降级。
+
+上一轮已存的[孙膑报告](TIANWEN-R1-NANYANG-ENTRY-AGE-SUNBIN-BOUNDARY-20261229.md)与[脚本](TIANWEN-R1-NANYANG-ENTRY-AGE-SUNBIN-BOUNDARY-20261229.py)本轮普通及-O重新复验通过，blob 2fe05bbad5d08634c77befafc0ce97faf5877470 / 9dfa5adb0b4536cbba9e73d238747d0a0ae514f8；入岁/在限岁、八条选定样本7/8、196R和198L候选、进士29/30年文本控制，不重计旧影。新增[文山百年可达数](TIANWEN-R1-WENSHAN-100-YEAR-REACHABILITY-AND-FRACTION-CONTROL-20261229.md) · [复算](TIANWEN-R1-WENSHAN-100-YEAR-REACHABILITY-AND-FRACTION-CONTROL-20261229.py)，blob a14d6f0dadcfbcb56c91f938cc36db437cc53c75 / 9edf6d0685aac332cdb8b0094167e2e38a9079bb；普通及-O一致，两个年代、两换日策略独立事件扫描集合相等。简化相移模型345600，八个100年窗口347399—348083。前向补充15BC线性算术疑点，非古历、非原叶、非作者算法证明。
+
+合并候选查询 tianwen-nanyang-entry-and-wenshan-century-reachability-20261229 待本提交回执；无正式来源或图谱改动，保留69 OPEN、五P0、六绑定、完整NEXT与CLOSED。孙膑原图只在新可得证据出现时再探；文山只在有明确期年定义、独立古代计数过程或历史历表时深裁；下一工作包回归独立早期紫微安星及宋元实际日干术式。TRANSMISSION_IMPACT=NONE。

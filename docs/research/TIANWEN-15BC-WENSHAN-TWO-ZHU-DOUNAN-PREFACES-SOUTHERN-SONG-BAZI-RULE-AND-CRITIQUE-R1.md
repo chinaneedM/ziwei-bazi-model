@@ -72,3 +72,8 @@
 ## 7. 前轮全库查重回执（2026-12-03）
 
 基线 ff3d14ea68e83824e24b0331fb7f0121588da1ec / tree 9ab0faa3694019587ca09b8894f109dda604005d；[continuity run47127286134](https://github.com/chinaneedM/ziwei-bazi-model/actions/runs/47127286134)/job144327085597 精确日志SHARDED bootstrap PASS、逻辑blob fbfc6c827613ce70a88f64f0835d39449a33f307 /4229906 bytes、父提交60项保留、registry/view PASS、63+21 tests通过。提交前20/21 Actions success，未见失败，未完成项不算通过。query_id=15FF-R11-wenshan-zhengyitang-folio-20261203，request 98d291dffdc066ee1220ca34452883aca1e9b550，manifest 2cb254fccc5b01c3c0f6ec1d06451d4ea5a542cb，316文件/1634记录、2命中文件、3词命中、16词零字面、truncated=false。实际读两个完整分片：15BB blob 1e195a2c9ab21d482a5c3ca62d976b2e89c66a7b 三条既登文山受读/引文；15FF-R10 blob 7098d26c6f64b24cbb9e531905a1673ce0397285 的 EXT-TIANWEN-15FF-R10-LIUYU-HY5912 明代日主归属受读。均复用，不增来源或独立物件票。正誼堂商务排印与NLC892候选ID零字面不等于语义无同件，保留上节证据等级。当前转早期紫微/朝鲜传入史，未改权威数据。
+
+
+## 2026-12-29｜原分数疑点的条件性续研（保留原判断）
+
+前文100/120=5/6是线性均匀分配名义组合的条件算术控制，不足以否定原文比例。[百年实际可达编码竞争模型](TIANWEN-R1-WENSHAN-100-YEAR-REACHABILITY-AND-FRACTION-CONTROL-20261229.md)的简化60年日相位重合计算得345600，八个现代条件回算百年窗口为347399—348083（67.0137%—67.1456%），与六分之四有奇的数量级相容。现代坐标并非宋代实际历表，且120年仍未遍历518400，因此不据此裁百二十期或130年异文，更不证明作者计算过程。原影与旧文字判断保持，TRANSMISSION_IMPACT=NONE。

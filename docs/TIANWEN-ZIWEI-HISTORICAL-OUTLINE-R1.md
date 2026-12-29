@@ -1675,3 +1675,7 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 ### 2026-12-29　大限入岁与小限终岁分离
 
 [卷六四例、石崇史传及偏移下界](research/TIANWEN-R1-NANYANG-LIMIT-AGE-COORDINATE-AND-SHICHONG-20261229.md) · [复算](research/TIANWEN-R1-NANYANG-LIMIT-AGE-COORDINATE-AND-SHICHONG-20261229.py)。保留石崇43/44、子羔44/45、端木35/41、范丹75/77，区分入限首年与当岁所在宫；水二三图统一偏移无解。石崇《晋书》52，史实与命图不可混同；196R/232R图题须核。
+
+### 2026-12-29　孙膑入岁和在限岁分层
+
+[八条受读、孙膑与匿名进士](research/TIANWEN-R1-NANYANG-ENTRY-AGE-SUNBIN-BOUNDARY-20261229.md) · [复算](research/TIANWEN-R1-NANYANG-ENTRY-AGE-SUNBIN-BOUNDARY-20261229.py)。金四75岁与金四44岁严格首年无共同起岁，但在限解释允许邻宫1—4；29、30岁同一大限而小限顺移一宫。复用198L、196R旧参数，身份和大限宫位仍需原图，不将条件推导当原图实读。
