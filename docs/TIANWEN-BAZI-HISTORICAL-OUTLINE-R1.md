@@ -1799,3 +1799,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　富郑公天厨异柱与史丞相
 
 [六份书影对读](research/TIANWEN-R1-FU-BI-TIANCHU-AND-FIRST-MONTH-TWENTIETH-20261229.md) · [复算](research/TIANWEN-R1-FU-BI-TIANCHU-AND-FIRST-MONTH-TWENTIETH-20261229.py) · [月界图](research/TIANWEN-R1-FU-BI-TIANCHU-AND-FIRST-MONTH-TWENTIETH-20261229.svg)。富彦国甲辰正月二十巳时合《精纪》乙巳日辛巳时，《三车》卷五印 58 确作辛巳日癸巳时。姓名倒置与日柱异读分列。史例另由父年、入仕、寿诏校月。
+
+### 2026-12-29　蔡襄自记生日与刘状元两见丙寅
+
+[生日诗、福星贵人与本旬](research/TIANWEN-R1-CAI-XIANG-BIRTHDAY-AND-FUXING-20261229.md) · [两例复算](research/TIANWEN-R1-CAI-XIANG-BIRTHDAY-AND-FUXING-20261229.py)。蔡例年月日相合，辰时尚缺独立文字。乾德三年刘例两处丙寅合评语，若取 924 年则己卯不在正月或寅节月。

@@ -3533,3 +3533,9 @@ a3513370553735afa2808db3e7c7d70b85a9bc67 14 项已过。50ed7d86fc675ac6ed37d993
 9e86738b65、50ed7d86fc 均已通过 14 项。2cbff342e499417693bd4c6e752cc4bb13bac4ec 连续性 run52457192720/job162277150017 成功，724cddb3aed5c2d235591fbac8e183f25171b93d 查 409 文件、2040 条，六文件命中，无截断。13 项通过，综合测试待回查。
 
 [斗君和财寿](TIANWEN-R1-NANYANG-195-202-TN213-DOUJUN-AND-TIANCAI-20261229.md) · [二十件定位](TIANWEN-R1-NANYANG-195-202-TN213-DOUJUN-AND-TIANCAI-20261229-evidence.json) · [逐图及候选全查](TIANWEN-R1-NANYANG-195-202-TN213-DOUJUN-AND-TIANCAI-20261229.py) · [同年异图](TIANWEN-R1-NANYANG-195-202-TN213-DOUJUN-AND-TIANCAI-20261229.svg)。父树 d2510d2530dc92f3d5224c64917bd60966eaf7eb。请求 tianwen-nanyang-195-202-tn213-doujun-and-tiancai-20261229 待远端回执。续查蔡君谟、陈右相、韩魏公的独立生辰材料，南阳堂与胜严寺火铃魁钺、北宋历谱跨年联动。五 P0、六绑定、完整 NEXT、69 未决与 CLOSED 保留。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜蔡襄自记生日与刘状元两见丙寅
+
+2cbff342e4 已过 14 项。b73f2e65b8b4ef817edd6abbca3f58f13d134013 连续性 run52458960800/job162282922644 成功，805f42edaf6ce70632860d8733ca4ad28db5188a 查 409 文件、2040 条，九文件命中，无截断。13 项通过，综合测试待回查。
+
+[蔡、刘二例](TIANWEN-R1-CAI-XIANG-BIRTHDAY-AND-FUXING-20261229.md) · [九件定位](TIANWEN-R1-CAI-XIANG-BIRTHDAY-AND-FUXING-20261229-evidence.json) · [两种月界与十干逐列](TIANWEN-R1-CAI-XIANG-BIRTHDAY-AND-FUXING-20261229.py)。父树 a9f15825973ae91a1aad6145cf274492ca7cb7e2。请求 tianwen-cai-xiang-birthday-liu-and-fuxing-20261229 待远端回执。续查陈右相、纪元历、韩魏公、南阳堂及胜严寺魁钺火铃、北宋朔节跨年联动。五 P0、六绑定、完整 NEXT、69 未决与 CLOSED 保留。TRANSMISSION_IMPACT=NONE。
