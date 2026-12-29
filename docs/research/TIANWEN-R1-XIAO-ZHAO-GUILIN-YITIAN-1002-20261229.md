@@ -82,3 +82,7 @@
 [脚本](TIANWEN-R1-XIAO-ZHAO-GUILIN-YITIAN-1002-20261229.py)只用标准库。正常执行与 -O、可选传入上述历表均输出相同。读外表先核 Git blob 71d363e732fed0fff2d018b30cf8a4dcaf6b8536，再按 JSON 读取数组。误传脚本本身会拒绝。relative 栏的 45 是把己酉硬排入六月会得到的越界序号，非实有日期。另列[图版和固定转录的校验值](TIANWEN-R1-XIAO-ZHAO-GUILIN-YITIAN-1002-20261229-evidence.json)。四库转录、点校文字、图像缩放件按版本层分开，不累计复刻次数。
 
 基线 8ff6a7c7063806e7c5b34a95525768c8178eb0a5，tree 01aa46741e5e622617bd5dc58f972ae608ecb023，docs 树 4561723890a77f8fc71c8c8c3e513ef9118bff57 共 4475 文件，研究树 17736c33a3407db67c99cbcc3e50e3244a08ffca 共 3786。查两史纲、覆盖表、八字第二章及研究目录的人名、地名、官名、异字和历法。前项依据与[卷十六登记](TIANWEN-15FF-R11-JINGJI-HORSE-CANDIDATE-SHARD-R1.json)继续有效。请求 tianwen-xiao-zhao-guilin-yitian-1002-20261229 本地遍查 409 文件、2040 记录，命中卷十六马格及[同册卷十八](TIANWEN-15CG-WUXING-JINGJI-18-FOOD-SPIRIT-REFERENCE-STEM-SOURCE-SHARD-R1.json)，无截断。另一组“步晷漏”等词仅命中根表 EXT-WIKISOURCE-SONGSHI-V75-DAILY-SUNRISE-LEAK-FORMULAE，卷七十五不能代卷六十九。增量限萧固候选、两朔定序、同时辰条件及异文检验。仍缺直接称引、独立生日、宋代当年历本与原书换月条文。无新增正式来源、无运行规则改动。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29　再核另一抄本
+
+[国图 2621 第三册第 71 幅](https://upload.wikimedia.org/wikipedia/commons/e/eb/NLC892-2621-209416_五行精紀_第3冊.pdf#page=71)左端末字蕭，翻到[第 72 幅](https://upload.wikimedia.org/wikipedia/commons/e/eb/NLC892-2621-209416_五行精紀_第3冊.pdf#page=72)右起首栏接昭學士、壬寅、六月丁未、乙酉、庚辰。第三栏二遭降后字左旁似黑，仍保留疑读，紧接經略廣西及小注。跨幅核字减少了把昭字独作姓氏的可能。与海虞本同属命书传文，不能加作萧固生日外证。[两文件定位和校读范围](TIANWEN-R1-DUANGONGMEN-CHEN-LU-AND-MINGTIAN-1067-20261229-evidence.json)。

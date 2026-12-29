@@ -1783,3 +1783,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　萧固与“萧昭学士”的同定候选
 
 [墓志、桂林题名、长编与咸平五年气策](research/TIANWEN-R1-XIAO-ZHAO-GUILIN-YITIAN-1002-20261229.md)。卷十六丁未在后文再被取用。若同定萧固，乙酉为六月廿一，按《仪天历》内算较合的气策，辰时已过立秋。此一例不合交节即时换月，按朔与次日换月仍不能分开。
+
+### 2026-12-29　陈宗丞和陆徽猷
+
+[四份书影、宋人称谓与十六年对照](research/TIANWEN-R1-DUANGONGMEN-CHEN-LU-AND-MINGTIAN-1067-20261229.md) · [两巳日](research/TIANWEN-R1-DUANGONGMEN-CHEN-LU-AND-MINGTIAN-1067-20261229.svg)。丑亥夹子、未巳夹午。陈贻範有宗丞直称，另见陈觉民。陆藻、陆德先同曾复徽猷阁待制。英宗谥册与欧阳修祭文合夹七月乙巳。未得本人生日。
