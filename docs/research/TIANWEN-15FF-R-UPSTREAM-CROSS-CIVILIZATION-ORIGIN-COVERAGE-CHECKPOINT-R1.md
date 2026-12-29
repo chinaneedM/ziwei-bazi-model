@@ -3615,3 +3615,9 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 父 1d60b89c5a2d6a8c5528b804ef6c72e90f9e0b55 精确连续性run52475981440/job162338712298 PASS，SHARDED 5792865 bytes/25片，上一查询8492f24cdb8604b24f14493aeca9cd938c5c0a85 409文件2040记录10匹配未截断；写前14/14 Actions success。
 
 [淮南子与京房候选](TIANWEN-R1-HUAINAN-JINGFANG-NAYIN-COORDINATE-FIREWALL-20261229.md) · [复算](TIANWEN-R1-HUAINAN-JINGFANG-NAYIN-COORDINATE-FIREWALL-20261229.py)实测普通及-O输出一致，脚本blob d57ff55981b6d41a4b5fdcb34e97e6c07d03dda1。查重识别旧纳音三算法已完整研究，本次只补上游五个子日配音、汉志引语作用域和京房前12条长度数模型。精确值末端取整8同4差一，逐次截位最大差22；不确定古法舍入。新请求 tianwen-huainan-jingfang-nayin-coordinate-20261229 待承载HEAD回执。未得PDF原页，非正式准入，不变69 OPEN、五P0、完整NEXT、六绑定、CLOSED。回独立早期紫微和宋元日干实际术式，不继续音乐史外围。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜十样锦原页参照与正官六合有向关系
+
+父 3cdc3571319ca8196d46b7b4b9508e86a26e6833 / f638ba0622952612f408c0aab66b3e9cd7082ee8，本轮复查14/14 Actions success；连续性run52479015354/job162348685365 PASS，前请求7d99ed365ef386dfe71c9fc063380d69d8da3a73在409文件2040记录中2匹配、未截断。六权威、逻辑台账a53d6d3c3a82767255a93e513534fd7e9e3732bf/5792865 bytes与五P0保持。
+
+[十样锦与蔡时](TIANWEN-R1-JINGJI-K3437-V17-TEN-BROCADE-ANCHOR-AND-CAI-HOUR-20261229.md) · [脚本](TIANWEN-R1-JINGJI-K3437-V17-TEN-BROCADE-ANCHOR-AND-CAI-HOUR-20261229.py)，本轮重新实际执行普通及-O且输出一致，已验证本地原字节blob 1f5b4be9b730f3223f4243b1164cef4e14cc85f4 / e2c0c857a4fe4d60495db11411ed1a19ad88b3f1；旧K3-437第110页图像不重复入仓。新增[通会官星六合](TIANWEN-R1-TONGHUI-V5-OFFICER-LIUHE-XUN-DIRECTED-PAIR-CONTROL-20261229.md) · [脚本](TIANWEN-R1-TONGHUI-V5-OFFICER-LIUHE-XUN-DIRECTED-PAIR-CONTROL-20261229.py)，实际普通及-O输出一致，blob 457cf1ddc7534bbf966d24a2fcb9f4eda6465ba4 / 8642bd9a73f2b33b530f8c8503e9a418e56d997c。正官六合、天地双合各60有向对交集30、同旬各12；蔡时异读均唯一年→月。旧原页、旧蔡起干不重计。一次扩大语义扫描超工具调用上限，明确保留未穷尽；新请求 tianwen-jingji-ten-brocade-tonghui-officer-liuhe-20261229 待本提交实际回执后消歧。非正式准入，不增2040来源/408分片、222/222、819/581、69 OPEN或改CLOSED。下一包回独立早期紫微或宋元实际日干术式，不无限细分本段。TRANSMISSION_IMPACT=NONE。

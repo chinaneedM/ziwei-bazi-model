@@ -1827,3 +1827,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　纳音前史：西汉音律配日与北宋受传纳音
 
 [淮南子与京房的坐标反证](research/TIANWEN-R1-HUAINAN-JINGFANG-NAYIN-COORDINATE-FIREWALL-20261229.md) · [复算](research/TIANWEN-R1-HUAINAN-JINGFANG-NAYIN-COORDINATE-FIREWALL-20261229.py)。天文训五个子日的五音配属仅2/5与旧纳音模型相合。汉书正文及旧注支持夫妇子母比拟，但本次受读未核到隔八整句。京房60律长度生成不闭合；选定12条数值的末端取整控制8同4差一。源流、原叶、音高机制仍未证，非日干十神首证。
+
+### 2026-12-29　十样锦与官星六合：原页、柱位和参照条件
+
+[十样锦目标栏复读](research/TIANWEN-R1-JINGJI-K3437-V17-TEN-BROCADE-ANCHOR-AND-CAI-HOUR-20261229.md) · [复算](research/TIANWEN-R1-JINGJI-K3437-V17-TEN-BROCADE-ANCHOR-AND-CAI-HOUR-20261229.py)：藏书阁K3-437第三册第110页十组三干与现代首干—正财—正官模型相合，不能直接解释为同一参照下正官正印；蔡例本件确读辛亥时，旧起干检验不重复计数。[官星六合受读与有向柱对](research/TIANWEN-R1-TONGHUI-V5-OFFICER-LIUHE-XUN-DIRECTED-PAIR-CONTROL-20261229.md) · [复算](research/TIANWEN-R1-TONGHUI-V5-OFFICER-LIUHE-XUN-DIRECTED-PAIR-CONTROL-20261229.py)：《通会》甲子见辛丑、丁亥见壬寅不都具干五合、且两例均不同旬；正官六合与天地双合各60有向配对，交集30。后出例不能反裁宋代引书原意，日时入格、同旬作用域及实际合化保持待证。
