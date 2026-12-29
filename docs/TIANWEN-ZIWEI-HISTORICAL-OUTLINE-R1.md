@@ -1647,3 +1647,7 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 ### 2026-12-29　庚年四化的朱记和两组新校对开图
 
 [专题及重绘图](research/TIANWEN-R1-TN213-GENGCHEN-AND-CHART-DOUBLET-20261229.md) · [影像定位](research/TIANWEN-R1-TN213-GENGCHEN-AND-CHART-DOUBLET-20261229-evidence.json)。南阳堂 76 左、77 右的庚句与甲例，TN208 第 22 幅朱圈支持日武同相。TN213 第 8、9 幅反查庚辰，木命疑点与化字未决。第 26、27 幅在主星相同的两个名录候选间，由辅、台、昌、恩光分辨。
+
+### 2026-12-29　胜严寺戊辰盘与安右弼顺逆
+
+[图文对勘](research/TIANWEN-R1-TN213-WUCHEN-YOUBI-AND-BAZUO-20261229.md) · [离线复算](research/TIANWEN-R1-TN213-WUCHEN-YOUBI-AND-BAZUO-20261229.py)。TN213 两组对开同输入，辨年、身宫与台座。R.293 首幅方向字，TN208 第 24 幅与 TN213 九组，Bảy 同书正文、例图及所署来源比较。未证独立流派。
