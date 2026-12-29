@@ -1791,3 +1791,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　曾鲁公与咸平二年乙酉朔
 
 [卷十四三本及宋人赐生日礼文](research/TIANWEN-R1-ZENG-LUGONG-BIRTHDAY-AND-QIANYUAN-SHUO-999-20261229.md) · [换月图](research/TIANWEN-R1-ZENG-LUGONG-BIRTHDAY-AND-QIANYUAN-SHUO-999-20261229.svg) · [历算](research/TIANWEN-R1-ZENG-LUGONG-BIRTHDAY-AND-QIANYUAN-SHUO-999-20261229.py)。己亥年取 999 有爵龄支持，礼文有初一、廿五冲突。保留酉亥后兩丁与丙丁异文，以及 K3-437 跨卷跳接。乾元转分以转历和另两年检验，定朔先后与按朔日换月分列。
+
+### 2026-12-29　《三命通会》如何再录曾例
+
+[卷三两印本与卷十四三个见本](research/TIANWEN-R1-ZENG-LUGONG-YOU-HOUR-MONTH-AND-FOUR-WORDS-20261229.md) · [形式与历日复算](research/TIANWEN-R1-ZENG-LUGONG-YOU-HOUR-MONTH-AND-FOUR-WORDS-20261229.py)。时与月的异文真实存在。分别检查四柱各中一字、四种齐备、逐柱交替及另计胎月。未按后书回校宋例。
