@@ -3639,3 +3639,7 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 父 3f1f6598e7dd2c8a38ff67caee92b4a9e8fc696d / f31794c9d5b7759f493dc5059b32c947610e0273，本轮写前复查14/14 Actions success；连续性run52491294557/job162389840370 PASS，前九宫、翻卦请求409文件2040记录2匹配未截断。六逻辑权威、25片台账a53d6d3c3a82767255a93e513534fd7e9e3732bf/5792865 bytes保持。上一轮两份报告与脚本已经实际存在，不重复入仓。
 
 [本次报告](TIANWEN-R1-JIELAN-P16-P17-THREE-BUREAU-TABLE-COLLATION-20261229.md) · [脚本](TIANWEN-R1-JIELAN-P16-P17-THREE-BUREAU-TABLE-COLLATION-20261229.py)，精确本地blob 2f5c74ae6def4aeff77a0967595d9f760f4e1e78 / c6c89d55dde68ace54e2449025dbd50026ae86d8；容器Python普通及-O输出一致。实际读取既存b7/b8的精确blob、临时EXIF旋转显示，不改原图；金26、木19、水28共73项皆合旧奇逆偶顺，17项折损/遮挡不补。金四20午/30亥与木三11辰/12巳提供跨表反证，仍不关闭TW-OPEN-0061、裁俞樾原刻或确认1581原叶。新请求 tianwen-jielan-p16-p17-three-bureau-20261229 待承载HEAD回执；既有来源附证不静默改权威，非正式准入。2040/408、222/222、819/581、69 OPEN、五P0、全部NEXT与core CLOSED保持。后续转独立早期紫微安星或宋元日干实证，仅有更清晰原页时补读遮挡格。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜捷览三局候选的限定附证事务
+
+固定候选 9e687ff324395aeeda5d9b6138462fb08b4bbd09；连续性run52494053669/job162399169433 PASS，查询409文件/2040条/7命中未截断；实际逐一消歧。两归档JPEG独立SHA256重算一致、73项独立JS复算及442判别配对与既有报告一致。[附证](./TIANWEN-R1-JIELAN-P16-P17-THREE-BUREAU-TABLE-COLLATION-20261229-evidence.json)只追加既有14G来源的限定范围，原字段和先前两附证保持；来源2040/408、Matrix222/222、graph819/581、69未决五P0、完整NEXT及CLOSED保持。manifest仅改该分片blob，view及query同事务绑定新manifest，发布前精确父CI须全成功；新HEAD另验。俞樾目标原页仍未取，暂不重复探测，转独立早期紫微术式及宋元日干证据。TRANSMISSION_IMPACT=NONE。
