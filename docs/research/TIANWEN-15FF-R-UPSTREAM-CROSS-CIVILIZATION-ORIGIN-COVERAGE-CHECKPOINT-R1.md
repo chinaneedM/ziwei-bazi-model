@@ -3672,3 +3672,10 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 父 289008b3b3fb502ddea7c69d9a636e05a2c8e859 / 319d9d6ebb611af22affa73e0484a99bf9b64a9c，精确14/14 Actions success，continuity52542633053/job162564096121 PASS；逻辑ledger a53d6d3c3a82767255a93e513534fd7e9e3732bf/5792865 bytes；上一请求8054ab4b071a064f844c7b3d7fbc8a67b472fbef，409文件2040记录1匹配文件。保留六绑定、69未决五P0、完整NEXT、2040/408、222/222、819/581及CLOSED。
 
 [研究候选](TIANWEN-R1-MINGHAI-1611-V5-MONTH-ANCHOR-JINGZHE-20261230.md)。实际目验哈佛DRS53263996第四册卷五数字3、4幅，假设二月初五、十二惊蛰与提纲丁卯；确认戊辰、十三岁己巳、女逆丙寅。旧12月8日复算、1611馆目、HY1442序与卷七既登，不重计。竞争现代惊蛰换月模型以丙寅为锚，顺丁卯/戊辰、逆乙丑/甲子；工具内六十干支索引断言通过。不能据孤例证明古代朔日换月、宋元机制或预测效验。原PDF直取失败，公开逐页影像已读但未整件哈希；比较本目标原页未得。新query tianwen-minghai-1611-v5-month-anchor-jingzhe-20261230待承载HEAD实查。TRANSMISSION_IMPACT=NONE。
+
+
+### 2026-12-30｜《诸书博览》与近代《哲学讲义大全》同算例传文及月锚反控制
+
+父 4548b1fae3066040f352688065433b7cb8c925e6 / cde7b99531b6e2d14abf4752e3a2630cb5323f2f；六权威绑定6/6，continuity52611807157/job162803688644 PASS，63+28测试；精确13/14成功、主CI尚运行。上一请求a9a153e476cd2b92f806abb31dd14d63aa8c9f7d查409文件2040记录5命中已消歧。69未决五P0与全部NEXT保持。
+
+[研究候选](TIANWEN-R1-BOLAN-MINGHAI-PENGYUTING-DAYUN-EXAMPLE-RECEPTION-20261230.md)。复用12月25日1604《诸书博览》目录及前次1611候选；新增卷18下栏受读对照、25/28日机器异读与余1舍余2进、1941目录所列《哲学讲义大全》NLC/SSID传录中的明确交节月柱及同起运岁数例。实际整数舍入、29/30日月长端点与干支复算通过；三个PDF截图均失败，非原叶裁字或独立传承票。不重复登记已知书目、不新增权威来源或图谱边。新query tianwen-bolan-minghai-pengyuting-dayun-example-reception-20261230 待实际回执。CLOSED不变。TRANSMISSION_IMPACT=NONE。
