@@ -3653,3 +3653,9 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 ### 2026-12-29｜七修类稿半时阴阳与时支分离
 
 父 c6b9fa14a6ec93e98197deda0ce12be2df4a6988 / 3ae4d71bb225007321e095562d4114c2465801b4，14/14 Actions success，精确连续性52529472015/job162518898389 PASS，SHARDED 5792865 bytes/25片，旧星命溯源查询409文件2040条4匹配未截断；实读四匹配，明确卷四日干参照既登，前向撤回重复传文计数。[本轮候选](TIANWEN-R1-QIXIU-ZI-HALF-POLARITY-AND-HOUR-LABEL-20261229.md) · [结构化证据](TIANWEN-R1-QIXIU-ZI-HALF-POLARITY-AND-HOUR-LABEL-20261229-evidence.json)，三识典及维基受读相互对照，不计独立明本。郎瑛子上四刻阴、下四刻阳不能裁亥重标；两竞争半时解释的12月条件枚举命身均12/12异，旧公式复用不计独立历史新发现。Commons原件、1959目标页截图及容器下载失败，不冒充原叶。新请求 tianwen-qixiu-zi-half-polarity-hour-label-20261229 待承载HEAD。六权威、2040/408、69未决五P0、全部NEXT与CLOSED保持。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜唐代定朔争议及绝对时标敏感性
+
+父 d57489c68dd1dd826f46598dc91cc17085f3b21c / 73d212768085b5320c9c46a84296815e0e9a2403 精确14/14 CI success；连续性52533716264/job162533454597 PASS，七修类稿查询e31a21c7d6c259f3fed435dcead4b69480632836 409文件2040记录0字面匹配未截断、69旧事项保留。零匹配非正式准入。
+
+[唐640年定朔日界](./TIANWEN-R1-TANG-640-SHUO-SOLSTICE-DAY-BOUNDARY-20261229.md) · [脚本](./TIANWEN-R1-TANG-640-SHUO-SOLSTICE-DAY-BOUNDARY-20261229.py)，实测普通及-O输出一致、脚本blob012888162f1470b0e4baf65cf154e8982c042aa3。618傅仁均子半起辰、640差三刻与平朔行政定日分层；旧议奏定位复用。现代TT/UT求根经Moshier专用ΔT纠正后相符，长安附近示例22:55、人为UT+8 23:40，子初日标签不同；非古代观测或实际命盘。新query tianwen-tang-640-shuo-solstice-day-boundary-20261229待精确HEAD回执。PDF截图未取，69未决及五P0、完整NEXT、六绑定、2040/408、222/222、819/581和CLOSED不变。TRANSMISSION_IMPACT=NONE。

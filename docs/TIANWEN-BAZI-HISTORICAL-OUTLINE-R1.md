@@ -1843,3 +1843,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　日干取用在五星术语中的后传参照
 
 [观星要诀／谈星奥论的有限对照](research/TIANWEN-R1-XINGMING-SUYUAN-DAY-STEM-LUNAR-REFERENCE-20261229.md) · [复算](research/TIANWEN-R1-XINGMING-SUYUAN-DAY-STEM-LUNAR-REFERENCE-20261229.py)：四库系004-2a日干弱庚辛条与3b/4a日干化曜分开；《集成》575卷第468数字册第100幅直接显示甲己化土赋月与甲天元属木，局部段界缺日干弱整条。现代丙丁与甲乙各见庚辛分财及官杀，不能把古杀字无条件转成同一十神；不据后出书影裁定元代作者或子平起源。
+
+### 2026-12-29　唐官历的定朔时刻及出生干支日期须独立
+
+[贞观十四年历法史反证](research/TIANWEN-R1-TANG-640-SHUO-SOLSTICE-DAY-BOUNDARY-20261229.md)显示傅仁均先有子半起辰主张，后与李淳风发生跨日定朔差异；平朔决定的历书月首并非实际日月合相的必然日标签。现代回算另依UT/TT、ΔT、经度及等时边界，不能以此改历史生辰或确定八字换日政策。保留与紫微的独立输入。
