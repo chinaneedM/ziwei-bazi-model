@@ -1679,3 +1679,7 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 ### 2026-12-29　孙膑入岁和在限岁分层
 
 [八条受读、孙膑与匿名进士](research/TIANWEN-R1-NANYANG-ENTRY-AGE-SUNBIN-BOUNDARY-20261229.md) · [复算](research/TIANWEN-R1-NANYANG-ENTRY-AGE-SUNBIN-BOUNDARY-20261229.py)。金四75岁与金四44岁严格首年无共同起岁，但在限解释允许邻宫1—4；29、30岁同一大限而小限顺移一宫。复用198L、196R旧参数，身份和大限宫位仍需原图，不将条件推导当原图实读。
+
+### 2026-12-29　九宫一吉二宜的跨文献参照
+
+[九名、年龄起点与行向控制](research/TIANWEN-R1-XUANSOU-SELECT-YAOLUE-NINE-PALACE-AGE-DIRECTION-20261229.md) · [可复算脚本](research/TIANWEN-R1-XUANSOU-SELECT-YAOLUE-NINE-PALACE-AGE-DIRECTION-20261229.py)。《中天》受读与李纯之题署《选择要略》均见一吉至九厄，前者明列九个男岁宫位合震三顺行，后者正文男坤逆、女艮顺与两23岁例相合；但年龄表194条反支持互换男女的候选（189同）。目标原叶未取得，不将所见传文反证裁为原刊错误或紫微直接师承。乙亥字《紫微数》与越南旧图检索重复不计新增。

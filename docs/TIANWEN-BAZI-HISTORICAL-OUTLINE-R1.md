@@ -1831,3 +1831,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　十样锦与官星六合：原页、柱位和参照条件
 
 [十样锦目标栏复读](research/TIANWEN-R1-JINGJI-K3437-V17-TEN-BROCADE-ANCHOR-AND-CAI-HOUR-20261229.md) · [复算](research/TIANWEN-R1-JINGJI-K3437-V17-TEN-BROCADE-ANCHOR-AND-CAI-HOUR-20261229.py)：藏书阁K3-437第三册第110页十组三干与现代首干—正财—正官模型相合，不能直接解释为同一参照下正官正印；蔡例本件确读辛亥时，旧起干检验不重复计数。[官星六合受读与有向柱对](research/TIANWEN-R1-TONGHUI-V5-OFFICER-LIUHE-XUN-DIRECTED-PAIR-CONTROL-20261229.md) · [复算](research/TIANWEN-R1-TONGHUI-V5-OFFICER-LIUHE-XUN-DIRECTED-PAIR-CONTROL-20261229.py)：《通会》甲子见辛丑、丁亥见壬寅不都具干五合、且两例均不同旬；正官六合与天地双合各60有向配对，交集30。后出例不能反裁宋代引书原意，日时入格、同旬作用域及实际合化保持待证。
+
+### 2026-12-29　珞琭子李仝注三元九宫的词义边界
+
+[九名跨文本比较](research/TIANWEN-R1-XUANSOU-SELECT-YAOLUE-NINE-PALACE-AGE-DIRECTION-20261229.md)：李注卷下受读列一吉至九厄，王廷光、昙莹同段对四煞、五鬼另有解释。九宫名目与《中天》《选择要略》相同，不代表日干十神、紫微安星或具体年龄行宫规则相同；上元甲子34岁五鬼暂仅搜索层线索，不以现代单位步长模型失败裁古注。此为公共前史候选互链，非新增宋元日干实际术式证据。
