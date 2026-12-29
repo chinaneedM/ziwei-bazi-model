@@ -1795,3 +1795,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　《三命通会》如何再录曾例
 
 [卷三两印本与卷十四三个见本](research/TIANWEN-R1-ZENG-LUGONG-YOU-HOUR-MONTH-AND-FOUR-WORDS-20261229.md) · [形式与历日复算](research/TIANWEN-R1-ZENG-LUGONG-YOU-HOUR-MONTH-AND-FOUR-WORDS-20261229.py)。时与月的异文真实存在。分别检查四柱各中一字、四种齐备、逐柱交替及另计胎月。未按后书回校宋例。
+
+### 2026-12-29　富郑公天厨异柱与史丞相
+
+[六份书影对读](research/TIANWEN-R1-FU-BI-TIANCHU-AND-FIRST-MONTH-TWENTIETH-20261229.md) · [复算](research/TIANWEN-R1-FU-BI-TIANCHU-AND-FIRST-MONTH-TWENTIETH-20261229.py) · [月界图](research/TIANWEN-R1-FU-BI-TIANCHU-AND-FIRST-MONTH-TWENTIETH-20261229.svg)。富彦国甲辰正月二十巳时合《精纪》乙巳日辛巳时，《三车》卷五印 58 确作辛巳日癸巳时。姓名倒置与日柱异读分列。史例另由父年、入仕、寿诏校月。
