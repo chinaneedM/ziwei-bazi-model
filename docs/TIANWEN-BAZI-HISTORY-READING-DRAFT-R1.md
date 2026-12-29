@@ -731,3 +731,7 @@ console.log(a);
 ### 2026-12-29　古官印不必等于现代官印，古合亦不只一种
 
 [原页十样锦](research/TIANWEN-R1-JINGJI-K3437-V17-TEN-BROCADE-ANCHOR-AND-CAI-HOUR-20261229.md)十组的首干在现代参照模型中取正财和正官，而非同一首干下正官正印。另据[《三命通会》官星六合例](research/TIANWEN-R1-TONGHUI-V5-OFFICER-LIUHE-XUN-DIRECTED-PAIR-CONTROL-20261229.md)，甲子见辛丑有正官及支合却无干合。两类60组的完整有向配对只重合一半。必须分别记录古文称名、参照主体、干支关系和额外条件，不能依据现代熟悉的术语替古籍改字或断定格局效验。
+
+### 2026-12-29　九宫算岁与八卦翻变不是同一套输入
+
+[李注两个同龄例](research/TIANWEN-R1-LUOLUZI-NINE-PALACE-34-AGE-ANCHOR-20261229.md)出生宫不同，行年也不同；固定男女起宫不能代替出生宫。[翻卦表与三元起点](research/TIANWEN-R1-LUOLUZI-YAOLUE-TRIGRAM-FLIP-AND-ERA-ANCHOR-20261229.md)揭示同一术书内亦有年命、行岁和爻变三个层次。李注逐爻闭合序列可用现代二进制描述，选择要略两个配对疑点待原页；旧男宫和后出改正表不同而女宫一致，不凭名称或数量归并历史体系。

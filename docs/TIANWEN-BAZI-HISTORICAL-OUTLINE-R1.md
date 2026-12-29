@@ -1835,3 +1835,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　珞琭子李仝注三元九宫的词义边界
 
 [九名跨文本比较](research/TIANWEN-R1-XUANSOU-SELECT-YAOLUE-NINE-PALACE-AGE-DIRECTION-20261229.md)：李注卷下受读列一吉至九厄，王廷光、昙莹同段对四煞、五鬼另有解释。九宫名目与《中天》《选择要略》相同，不代表日干十神、紫微安星或具体年龄行宫规则相同；上元甲子34岁五鬼暂仅搜索层线索，不以现代单位步长模型失败裁古注。此为公共前史候选互链，非新增宋元日干实际术式证据。
+
+### 2026-12-29　李仝注所见非单一三命语境与九宫、翻卦
+
+[李注行年两例](research/TIANWEN-R1-LUOLUZI-NINE-PALACE-34-AGE-ANCHOR-20261229.md) · [复算](research/TIANWEN-R1-LUOLUZI-NINE-PALACE-34-AGE-ANCHOR-20261229.py)：34岁两个例所需同一模9位移，常规起岁无解；第三例待原字。[八卦立成变法与三元男宫](research/TIANWEN-R1-LUOLUZI-YAOLUE-TRIGRAM-FLIP-AND-ERA-ANCHOR-20261229.md) · [复算](research/TIANWEN-R1-LUOLUZI-YAOLUE-TRIGRAM-FLIP-AND-ERA-ANCHOR-20261229.py)：李注震卦逐爻循环与《选择要略》配对表相容，64表项有两重两缺。单注序受读区分三命与宅、修营、行方等语境，清书另明确旧男宫起点改正。均为后传文本范围研究，不据之宣布宋代日干中心体系或古术有效。
