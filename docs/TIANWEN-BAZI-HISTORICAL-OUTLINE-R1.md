@@ -1787,3 +1787,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　陈宗丞和陆徽猷
 
 [四份书影、宋人称谓与十六年对照](research/TIANWEN-R1-DUANGONGMEN-CHEN-LU-AND-MINGTIAN-1067-20261229.md) · [两巳日](research/TIANWEN-R1-DUANGONGMEN-CHEN-LU-AND-MINGTIAN-1067-20261229.svg)。丑亥夹子、未巳夹午。陈贻範有宗丞直称，另见陈觉民。陆藻、陆德先同曾复徽猷阁待制。英宗谥册与欧阳修祭文合夹七月乙巳。未得本人生日。
+
+### 2026-12-29　曾鲁公与咸平二年乙酉朔
+
+[卷十四三本及宋人赐生日礼文](research/TIANWEN-R1-ZENG-LUGONG-BIRTHDAY-AND-QIANYUAN-SHUO-999-20261229.md) · [换月图](research/TIANWEN-R1-ZENG-LUGONG-BIRTHDAY-AND-QIANYUAN-SHUO-999-20261229.svg) · [历算](research/TIANWEN-R1-ZENG-LUGONG-BIRTHDAY-AND-QIANYUAN-SHUO-999-20261229.py)。己亥年取 999 有爵龄支持，礼文有初一、廿五冲突。保留酉亥后兩丁与丙丁异文，以及 K3-437 跨卷跳接。乾元转分以转历和另两年检验，定朔先后与按朔日换月分列。
