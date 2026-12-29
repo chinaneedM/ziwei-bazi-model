@@ -3659,3 +3659,9 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 父 d57489c68dd1dd826f46598dc91cc17085f3b21c / 73d212768085b5320c9c46a84296815e0e9a2403 精确14/14 CI success；连续性52533716264/job162533454597 PASS，七修类稿查询e31a21c7d6c259f3fed435dcead4b69480632836 409文件2040记录0字面匹配未截断、69旧事项保留。零匹配非正式准入。
 
 [唐640年定朔日界](./TIANWEN-R1-TANG-640-SHUO-SOLSTICE-DAY-BOUNDARY-20261229.md) · [脚本](./TIANWEN-R1-TANG-640-SHUO-SOLSTICE-DAY-BOUNDARY-20261229.py)，实测普通及-O输出一致、脚本blob012888162f1470b0e4baf65cf154e8982c042aa3。618傅仁均子半起辰、640差三刻与平朔行政定日分层；旧议奏定位复用。现代TT/UT求根经Moshier专用ΔT纠正后相符，长安附近示例22:55、人为UT+8 23:40，子初日标签不同；非古代观测或实际命盘。新query tianwen-tang-640-shuo-solstice-day-boundary-20261229待精确HEAD回执。PDF截图未取，69未决及五P0、完整NEXT、六绑定、2040/408、222/222、819/581和CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜辛未立春夜子引例与礼仪／时标分层
+
+父 2ad5b112f4a542a84a8e7b5d429deaf98cba8b87 / 4713b1e45d40ad2e1ce21b7c70a2dd2821094bd7；精确14/14 Actions success、连续性52539186685/job162552232414 PASS，上一query d27907573e52d9d089a4ad0ad9b549c1d2ba823d全登记409文件2040条1命中未截断，实读确认旧EXT-TIANWEN-15FF-R11-XINTANGSHU-V25-ZIBAN及TANGHUIYAO-V42-ZIBAN均已登同事件。逻辑ledger a53d6d3c3a82767255a93e513534fd7e9e3732bf/5792865 bytes；全部六绑定、69未决五P0保持。
+
+[辛未夜子立春候选](TIANWEN-R1-KANGXI-XINWEI-LICHUN-DATE-AND-HOUR-ANCHOR-20261229.md) · [复算](TIANWEN-R1-KANGXI-XINWEI-LICHUN-DATE-AND-HOUR-ANCHOR-20261229.py)，blob 5933c7f4e244bda7e18a1d7bfbe29cbca087d332 / 4f368ef22db99858d5da3ebe70c0c04cafad0f67。旧59235印41—43原页及日旧时新例查重后不再计新增；本轮实际目见同件图，新增历日锚点、丁酉进春、现代Moshier北京示例02-04 02:00:19及同夜子内交节前后年月候选。容器普通及-O实测输出一致。1722《星平大成》及1691时宪历目标叶未得，图书善本书目截图失败，馆目提取不升原证。新请求 tianwen-kangxi-xinwei-lichun-date-hour-anchor-20261229 待承载HEAD回执；不改权威、排盘核心CLOSED、完整NEXT及风险。转独立早期紫微和宋元实际日干，停止重复探测同页。TRANSMISSION_IMPACT=NONE。
