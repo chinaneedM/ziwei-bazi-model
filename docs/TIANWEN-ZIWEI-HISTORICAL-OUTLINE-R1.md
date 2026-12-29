@@ -1683,3 +1683,7 @@ JS枚舉12年支×12目標支=144個布爾格：兩種三殺有12共同落點、
 ### 2026-12-29　九宫一吉二宜的跨文献参照
 
 [九名、年龄起点与行向控制](research/TIANWEN-R1-XUANSOU-SELECT-YAOLUE-NINE-PALACE-AGE-DIRECTION-20261229.md) · [可复算脚本](research/TIANWEN-R1-XUANSOU-SELECT-YAOLUE-NINE-PALACE-AGE-DIRECTION-20261229.py)。《中天》受读与李纯之题署《选择要略》均见一吉至九厄，前者明列九个男岁宫位合震三顺行，后者正文男坤逆、女艮顺与两23岁例相合；但年龄表194条反支持互换男女的候选（189同）。目标原叶未取得，不将所见传文反证裁为原刊错误或紫微直接师承。乙亥字《紫微数》与越南旧图检索重复不计新增。
+
+### 2026-12-29　《捷览》水二、木三、金四局生日格位的影印校读
+
+[印16—17限定校读](research/TIANWEN-R1-JIELAN-P16-P17-THREE-BUREAU-TABLE-COLLATION-20261229.md) · [复算](research/TIANWEN-R1-JIELAN-P16-P17-THREE-BUREAU-TABLE-COLLATION-20261229.py)。73项与既有补数模型相合，17项折损或水印范围不录。金四20午/30亥支持越南及南阳堂工作表，木三11辰/12巳可与南阳堂重12缺11对读（TW-OPEN-0061未关闭）。限定为既存2016影印对象，不认证整部1581原刻、其余两局或传承方向。
