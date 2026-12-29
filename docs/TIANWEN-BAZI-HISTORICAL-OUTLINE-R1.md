@@ -1815,3 +1815,7 @@ NEXT：與紫微同批發25詞查重 `15ff-r11-xingping-jinsuo-wuxing-witnesses-
 ### 2026-12-29　京镗的月界与学堂词馆
 
 [京镗](research/TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.md)在两历均为绍兴八年六月廿七辛巳，立秋已过四日，离七月朔尚四日。原列己未合朔月，未获独立生日。以年火取支和日时自取会使学堂、词馆对调。甲辰丙寅夹注另证同类亦须核空亡。
+
+### 2026-12-29　印堂词馆与京镗的跨文本反证
+
+[卷22与京例](research/TIANWEN-R1-JINGJI-V22-JING-TANG-SAME-NAME-REFERENCE-CONTROL-20261229.md)：精纪词馆取生，三车词馆取临官；京例严格自阶段、本家条件和年火支位给出不同结果。卷19正印允许特定非本家印，与卷22段落作用域分别保存。旧戊甲/戊申及OCR定位不重计，候选不正式准入。

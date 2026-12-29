@@ -455,3 +455,7 @@ A/B随实际问题落实：本轮用“官方PDF数字图页＋版心叶序＋�
 ### 2026-12-29　京镗的月界与学堂词馆
 
 [京镗命例](research/TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.md)与[双历复核](research/TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.py)从同铭两处计岁、两月史朔定候选日。对照三车卷二、通会卷三和卷九、精纪卷二十及《集成》同条，分别记录原书的解释与后来按日时编排的结果。
+
+### 2026-12-29　同名术语的参照、位置与本家条件
+
+[京镗与《精纪》卷22交叉控制](research/TIANWEN-R1-JINGJI-V22-JING-TANG-SAME-NAME-REFERENCE-CONTROL-20261229.md)复用卷七/卷22旧完整集合，不重计史料。将阶段、参照柱、落位、本家及借用条件分列；同一术名、同一自墓表均不能保证跨段落的完整判定规则相同。候选待全库查询。

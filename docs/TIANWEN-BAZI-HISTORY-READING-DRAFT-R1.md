@@ -715,3 +715,7 @@ console.log(a);
 ### 2026-12-29　京镗的月界与学堂词馆
 
 要读懂「学堂有气，词馆无冲」，先看谁长生、谁临官。京镗的年柱纳音火，火长生寅，临官巳，时是堂，日是馆。若直接看辛巳金和庚寅木，金生巳，木临官寅，反倒日是堂、时是馆。连月份都值得辨，据原柱推得的六月廿七若随立秋换月，便多出一个申冲寅。见[原页与读法](research/TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.md)及[日期图](research/TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.svg)。
+
+### 2026-12-29　同一个词馆，究竟取长生还是临官？
+
+京例若以年火为准，时寅是长生；若看庚寅自身纳音木，寅却是临官。《精纪》卷22将词馆放在长生并优先取时，另有本家限制；不能把它无条件移入《三车》京例。两书同名而条件不同，是校读规则的线索，不是功名预测的证据。[跨文本控制与复算](research/TIANWEN-R1-JINGJI-V22-JING-TANG-SAME-NAME-REFERENCE-CONTROL-20261229.md)

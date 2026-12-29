@@ -3589,3 +3589,9 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 7810aba36c10c7bfcae2554c431844c1cb53cb19 连续性 run 52465178691 / job 162303323428 通过。请求 c0da4702268c0eb1a3eb9c64d54c0d78eb7d693d 在 409 文件 2040 条中字面命中 6 文件，无截断。按请求原序逐词命中文件数为 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 3 1 1 0 0 1 0 1。checkpoint、manifest、验证程序及范围与本日十三项补记相同。韩秦 14 项已齐，魁钺 13 项通过，综合测试待回查。
 
 [京镗学堂词馆](TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.md) · [影印与定位](TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229-evidence.json) · [月界图](TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.svg) · [两历复算](TIANWEN-R1-JING-TANG-SCHOOL-HALL-AND-TWO-SONG-CALENDARS-20261229.py)。父树 358d5da04d28803b2e7883c6fa3e719223a21fdd。请求 tianwen-jing-tang-school-hall-and-two-song-calendars-20261229 待远端回执。续查南阳堂入限、终岁两种标记与《精纪》印堂在日。五 P0、六绑定、完整 NEXT、69 未决与 CLOSED 保留。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-29｜卷22印堂词馆与京例参照边界
+
+36c150757a3288fd9fc4337f10fcfdb841b88cee 连续性 run 52466794612/job 162308643069 实际成功，14/14 Actions success。旧京例请求 053315de1224d0e49bcdb722f6157e3075732649 在409文件/2040条中命中7文件，未截断。SHARDED PASS 25片/5792865 bytes，父检查69/69。此次语义查重发现12月2日§9及12月26日完整集合已覆盖自生自墓、戊申及CNTS OCR；全部重复计数撤回。
+
+[京例交叉控制](TIANWEN-R1-JINGJI-V22-JING-TANG-SAME-NAME-REFERENCE-CONTROL-20261229.md) · [复算](TIANWEN-R1-JINGJI-V22-JING-TANG-SAME-NAME-REFERENCE-CONTROL-20261229.py)普通及-O模式通过。区分《精纪》卷22生位词馆/墓位印堂与《三车》生位学堂/临官词馆，再核卷19非本家印作用域。请求 tianwen-jingji-v22-jing-tang-reference-control-20261229 待承载HEAD回执；候选可能语义重叠，不新增正式来源、原叶或图谱。续查南阳堂入限、终岁标记。完整NEXT、五P0、69 OPEN、六绑定、CLOSED不变。TRANSMISSION_IMPACT=NONE。
