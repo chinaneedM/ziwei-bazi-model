@@ -3767,3 +3767,7 @@ bed40aed3已核14/14。9e0a9a75a连续性52699014873/job163093637172通过，a85
 ### 2026-12-30　沈坤两载与十名状元互校
 
 cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f13e017全409/2040命中1未截断，外图超时52707286101原提交重跑通过。[卷八九同名及明刻对读](TIANWEN-R1-SANMING-DOUBLE-SHEN-KUN-AND-TEN-NAMED-CASES-20261230.md)十二处全名，十一个本人，十人中五人四柱全合。沈坤前三柱合科录，时分甲子乙亥，星案条另差2560日。丁士美登科录初七合己未。请求 tianwen-sanming-double-shen-kun-and-ten-named-cases-20261230 待回执。原NEXT、六权威、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　卷八九日时题与钱汝京跨幅全柱
+
+2ac969fb7已核14/14。44cc5304e连续性52708932777/job163126089282通过，cc06b7b4全409/2040命中8未截断，外图超时52708932824原提交重跑通过。[两卷七百二十题](TIANWEN-R1-SANMING-720-DAY-HOUR-HEADINGS-20261230.md)转录663直合、50仅夘、7处异题牵涉36条年月小注。明17册12左至13右直书钱汝京己亥日己巳时。请求 tianwen-r1-sanming-720-day-hour-headings-20261230 待回执。原NEXT、六权威、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
