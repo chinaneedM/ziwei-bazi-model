@@ -3743,3 +3743,7 @@ c52754e98已核14/14。2aa96f546连续性52692541292/job163072481935通过，f0b
 ### 2026-12-30　韩藏四化原字与学林图诀冲突
 
 bed40aed3连续性52697500469/job163088711421通过，09ce0f34全409/2040命中2未截断。[方书四化、宫图与学林十五张对看](TIANWEN-R1-FANGSHU-TRANSFORMATIONS-AND-TWO-READINGS-20261230.md)核F10、12、85、86原流。X83庚同阴，14张题年同的图中10张单见忌，均合相不合阴。吕氏题年、题月分歧剔出。F12四不得地对A88、X100两列。请求 tianwen-fangshu-transformations-and-two-readings-20261230 待回执。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　夹命例的落宫冲突
+
+bed40aed3已核14/14。9e0a9a75a连续性52699014873/job163093637172通过，a85e3c2b全409/2040命中6，未截断。[三本对读与三盘](TIANWEN-R1-GUSUIFU-JIA-LIAN-PO-FLANK-20261230.md)核A40右、F49、X44。甲命子，廉亥则破未，破丑则廉巳。空亥借巳可作补充假说，非实坐。A244两盘同见亥未。请求 tianwen-gusuifu-jia-lian-po-flank-20261230 待回执。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
