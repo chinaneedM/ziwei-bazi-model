@@ -3747,3 +3747,7 @@ bed40aed3连续性52697500469/job163088711421通过，09ce0f34全409/2040命中2
 ### 2026-12-30　夹命例的落宫冲突
 
 bed40aed3已核14/14。9e0a9a75a连续性52699014873/job163093637172通过，a85e3c2b全409/2040命中6，未截断。[三本对读与三盘](TIANWEN-R1-GUSUIFU-JIA-LIAN-PO-FLANK-20261230.md)核A40右、F49、X44。甲命子，廉亥则破未，破丑则廉巳。空亥借巳可作补充假说，非实坐。A244两盘同见亥未。请求 tianwen-gusuifu-jia-lian-po-flank-20261230 待回执。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　日月同临、同宫与两种夹命
+
+9e0a9a75a已核14/14。8dd310071连续性52700929527/job163099880120通过，a7096cbe全409/2040命中4未截断。D14取图超时，失败项复跑成功。[问答与命图复算](TIANWEN-R1-MAO-ZHUANGYUAN-TONGLIN-AND-CHANGQU-20261230.md)核F35、55至56、62及A七幅九图。114图中日月同守命、同在对宫各一，昌曲夹11、辅弼夹3。两夹月序奇偶相斥。A237左右两图分别见加会与朝垣。请求 tianwen-mao-zhuangyuan-tonglin-and-changqu-20261230 待回执。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
