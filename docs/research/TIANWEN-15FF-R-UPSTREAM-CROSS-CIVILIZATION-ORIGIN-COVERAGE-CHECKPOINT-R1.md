@@ -3763,3 +3763,7 @@ bed40aed3已核14/14。9e0a9a75a连续性52699014873/job163093637172通过，a85
 ### 2026-12-30　状元图考四名同栏与闰十二月
 
 3ce9623e8已核14/14。cf6287944连续性52705498000/job163114843270通过，e6866234全409/2040命中7未截断。[附表及五科](TIANWEN-R1-ZHUANGYUAN-TUKAO-FOUR-NAMED-COLUMNS-20261230.md)整幅十六格，四人整格24种配对，原位差1字。林大钦壬子与壬午分列，陈谨两科书直书闰十二月十二，实录朔推丙寅。请求 tianwen-zhuangyuan-tukao-four-named-columns-20261230 待回执。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　沈坤两载与十名状元互校
+
+cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f13e017全409/2040命中1未截断，外图超时52707286101原提交重跑通过。[卷八九同名及明刻对读](TIANWEN-R1-SANMING-DOUBLE-SHEN-KUN-AND-TEN-NAMED-CASES-20261230.md)十二处全名，十一个本人，十人中五人四柱全合。沈坤前三柱合科录，时分甲子乙亥，星案条另差2560日。丁士美登科录初七合己未。请求 tianwen-sanming-double-shen-kun-and-ten-named-cases-20261230 待回执。原NEXT、六权威、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。

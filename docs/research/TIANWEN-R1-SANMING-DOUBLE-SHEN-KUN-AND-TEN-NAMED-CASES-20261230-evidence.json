@@ -1,0 +1,756 @@
+{
+  "scope": "《明狀元圖考》前考十六名逐字逐行匹配。只搜 KR3g0042 卷八、九指定转录，每格以所属小题和贴近人物的双行小字分记。asRead 依转录拼合，不把分组当单条直书。",
+  "sources": {
+    "ming.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/NLC892-411999029701-66492_三命通會_第15冊.pdf",
+      "sha256": "009396f2dfd848194d7fa73c6e02ea51c010d3a9f0d5f3eb83be35d6b6a2e777"
+    },
+    "94145.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/NLC416-13jh000156-94145_三命通會.pdf",
+      "sha256": "c6eac6fca6411e45cb801f9b771aca6dd6a6d2dfb57ecc36ea5f42ecf1ac8bf9"
+    },
+    "DK3.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Tianyige-330000-1705-0006744_嘉靖三十八年進士登科錄_明嘉靖刻本.pdf#page=3",
+      "sha256": "04162ed28bc26483eff1447d0b88f9726f1af260d02598154d40ae8cc328725e"
+    },
+    "L.djvu": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/CADAL02037160_皇明歷科狀元錄（四）.djvu",
+      "sha256": "a91b711c80c4d15c537db43ea003ee053300b29bc96ddb1a3b5ad004da67088a"
+    },
+    "h1-2-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Harvard_drs_53262215_三命通會_v.1序、卷之一、總目.pdf/page2-1920px-Harvard_drs_53262215_三命通會_v.1序、卷之一、總目.pdf.jpg",
+      "sha256": "2244a670c04ec895a360ee06ddd7ee40d97cc892c37596d9aa7624adb8ec10b2"
+    },
+    "h1-4-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Harvard_drs_53262215_三命通會_v.1序、卷之一、總目.pdf/page4-1920px-Harvard_drs_53262215_三命通會_v.1序、卷之一、總目.pdf.jpg",
+      "sha256": "1da023fa0c827503ef16593d9c30d6194b81dee6276e668de6f2b2394b0728cc"
+    },
+    "h1-6-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Harvard_drs_53262215_三命通會_v.1序、卷之一、總目.pdf/page6-1920px-Harvard_drs_53262215_三命通會_v.1序、卷之一、總目.pdf.jpg",
+      "sha256": "e454a13b4910d191ace1064e24e553d38198a0bfaa56d883f59f1ecc4638f825"
+    },
+    "h8-106-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Harvard_drs_53262215_三命通會_v.8卷之八.pdf/page106-1920px-Harvard_drs_53262215_三命通會_v.8卷之八.pdf.jpg",
+      "sha256": "ea56f020ec6ef8170ef077abd2fca8cbd85dbb4a31ae4fb53f38796c665455bf"
+    },
+    "h8-55-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Harvard_drs_53262215_三命通會_v.8卷之八.pdf/page55-1920px-Harvard_drs_53262215_三命通會_v.8卷之八.pdf.jpg",
+      "sha256": "336d397eab700c28d73698879177cd37c83fcd5791d130f81dc377500e118578"
+    },
+    "h9-11-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Harvard_drs_53262215_三命通會_v.9卷之九.pdf/page11-1920px-Harvard_drs_53262215_三命通會_v.9卷之九.pdf.jpg",
+      "sha256": "361d925cbf31df07586e091bd60b087e26d7b170d23a80933ce27e23743cc5ad"
+    },
+    "h9-123-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Harvard_drs_53262215_三命通會_v.9卷之九.pdf/page123-1920px-Harvard_drs_53262215_三命通會_v.9卷之九.pdf.jpg",
+      "sha256": "be320b063b79bb24281088f779dda94ae83f7e76f0b88c4e6577967b3101c57b"
+    },
+    "h9-2-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Harvard_drs_53262215_三命通會_v.9卷之九.pdf/page2-1920px-Harvard_drs_53262215_三命通會_v.9卷之九.pdf.jpg",
+      "sha256": "8c7465a31e23ff60368bce31406ece7895c6240d690ec891364f9f68c574ec41"
+    },
+    "h9-3-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Harvard_drs_53262215_三命通會_v.9卷之九.pdf/page3-1920px-Harvard_drs_53262215_三命通會_v.9卷之九.pdf.jpg",
+      "sha256": "a536afce5c2a9bb3b438cad307a86e8e162ee7ba17bd1d270221b602452bceab"
+    },
+    "h9-4-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Harvard_drs_53262215_三命通會_v.9卷之九.pdf/page4-1920px-Harvard_drs_53262215_三命通會_v.9卷之九.pdf.jpg",
+      "sha256": "8be670c51fd9969c493e3fb1b32a24368572a59245e0e28cea8f8dcf0b7bae9e"
+    },
+    "h9-92-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Harvard_drs_53262215_三命通會_v.9卷之九.pdf/page92-1920px-Harvard_drs_53262215_三命通會_v.9卷之九.pdf.jpg",
+      "sha256": "c9b6e8e6c3ec6dca04fae075787371165a298d003e6fc31623ae89fd998207f0"
+    },
+    "m16-45-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/NLC892-411999029701-66488_三命通會_第16冊.pdf/page45-1920px-NLC892-411999029701-66488_三命通會_第16冊.pdf.jpg",
+      "sha256": "67f8949d0f26d22fd751fd054d755f9e02c4a4a35cb9e8f9ab9ffa61d0bdd285"
+    },
+    "m17-10-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/NLC892-411999029701-66489_三命通會_第17冊.pdf/page10-1920px-NLC892-411999029701-66489_三命通會_第17冊.pdf.jpg",
+      "sha256": "eef07d9b12aac0fcd05cf5dc84fb59a861e6ac86bf5bf8caf3e6ac908f2671ea"
+    },
+    "m17-2-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/NLC892-411999029701-66489_三命通會_第17冊.pdf/page2-1920px-NLC892-411999029701-66489_三命通會_第17冊.pdf.jpg",
+      "sha256": "155973d24e77dbfd12377e56875bcb762a2f948e08c86c268d70a7e2519e2c12"
+    },
+    "m17-3-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/NLC892-411999029701-66489_三命通會_第17冊.pdf/page3-1920px-NLC892-411999029701-66489_三命通會_第17冊.pdf.jpg",
+      "sha256": "a4df18e4b4eb1ed253ae88a56c1961a9f112c033ac71b9de17cb23635330aa87"
+    },
+    "m18-30-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/NLC892-411999029701-66546_三命通會_第18冊.pdf/page30-1920px-NLC892-411999029701-66546_三命通會_第18冊.pdf.jpg",
+      "sha256": "9b0cb3b7bf793aae88c0c99c244b666d79671f93a88215fff5b4b9725aac7543"
+    },
+    "m18-31-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/NLC892-411999029701-66546_三命通會_第18冊.pdf/page31-1920px-NLC892-411999029701-66546_三命通會_第18冊.pdf.jpg",
+      "sha256": "8230a84a1b4f193e8e095c1a153d49cb41d7630dd8f55d07805c24e241d8ad95"
+    },
+    "m18-59-1920.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/NLC892-411999029701-66546_三命通會_第18冊.pdf/page59-1920px-NLC892-411999029701-66546_三命通會_第18冊.pdf.jpg",
+      "sha256": "40a2947c2c3447771529a97e1b7e8619dc3f0ead678c8ffb992d3469b9a7dc5c"
+    },
+    "n-691-1280.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NCL-06589_1_三命通會.pdf/page691-1280px-NCL-06589_1_三命通會.pdf.jpg",
+      "sha256": "06ae8d9657e01ab6fa9bb83a25570bbcf320747bfcb73699c734b5e94e32b0b1"
+    },
+    "n-692-1280.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NCL-06589_1_三命通會.pdf/page692-1280px-NCL-06589_1_三命通會.pdf.jpg",
+      "sha256": "ce22790f7fd55235ea68d968f77cda37e913c5e9a480f69101db4b158b4f4678"
+    },
+    "n-739-1280.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NCL-06589_1_三命通會.pdf/page739-1280px-NCL-06589_1_三命通會.pdf.jpg",
+      "sha256": "e56daad56783d88a04e25b9c3345c9ca8fcda6620ca1686ca716a7285f055c0e"
+    },
+    "n-762-1280.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NCL-06589_1_三命通會.pdf/page762-1280px-NCL-06589_1_三命通會.pdf.jpg",
+      "sha256": "e783287427313cd7d970335121bfa1d5ed3731b2645d77ae2c9b59241e2cfcd1"
+    },
+    "n-763-1280.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NCL-06589_1_三命通會.pdf/page763-1280px-NCL-06589_1_三命通會.pdf.jpg",
+      "sha256": "f67750ef1fb5b394149a4949a0d30f291c3662424ae7078efbb3a68dd4a7d903"
+    },
+    "n-845-1280.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NCL-06589_1_三命通會.pdf/page845-1280px-NCL-06589_1_三命通會.pdf.jpg",
+      "sha256": "17edf00b82140bcc3a90dc45e8699d4cb2af32759922e587069a8d595bc50cc6"
+    },
+    "n-846-1280.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NCL-06589_1_三命通會.pdf/page846-1280px-NCL-06589_1_三命通會.pdf.jpg",
+      "sha256": "ee1627310b954d808c24984028d8ca8857c36d6c0707dad95b60a77fece31aa9"
+    },
+    "008.txt": {
+      "url": "https://raw.githubusercontent.com/kanripo/KR3g0042/master/KR3g0042_008.txt",
+      "sha256": "dca60be6b863bc6b8839e15a294d3de069cdd078f1c011eb15686d4ee3b85825"
+    },
+    "map008.txt": {
+      "url": "https://raw.githubusercontent.com/kanripo/KR3g0042/_data/imglist/KR3g0042_008.txt",
+      "sha256": "a10050b2b10dc1c6bcb364cee51432b9b38d4006575c29c2dc7914d4bfc738d1"
+    },
+    "009.txt": {
+      "url": "https://raw.githubusercontent.com/kanripo/KR3g0042/master/KR3g0042_009.txt",
+      "sha256": "93e34c3e1af7fbe2e66722f4b9a5749df7c0f519415bf23cc47e1fb498c4eb46"
+    },
+    "map009.txt": {
+      "url": "https://raw.githubusercontent.com/kanripo/KR3g0042/_data/imglist/KR3g0042_009.txt",
+      "sha256": "c98342542575c47857a72e86c00d9bb60629a98f13648f70e27ac4b30909b96c"
+    },
+    "WYG0810-0453a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0453a.png",
+      "sha256": "8e75575cc1aca09d1dccbbb202d737029182e6fd19195a1e07c7d4d97a037507"
+    },
+    "WYG0810-0466b.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0466b.png",
+      "sha256": "acb01c36e3c7fd8fe682fe6047497aaff12d57296976a08fd95a56b5dae9b37f"
+    },
+    "WYG0810-0466c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0466c.png",
+      "sha256": "b281a06c06ff7c10af4c2d0bf51fa50c2c324e01e3616cfaac482f86f423b766"
+    },
+    "WYG0810-0423d.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0423d.png",
+      "sha256": "034fe5e69f7b9c3850065912853b3556dec2720f7d7dcec84a158d1fafaa1b33"
+    },
+    "WYG0810-0424a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0424a.png",
+      "sha256": "f6775bb2e94342a7b5def7ce14c73bd654752f8ed294bc005a7a31c2901b059f"
+    },
+    "WYG0810-0428c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0428c.png",
+      "sha256": "c9c931e7b4b3e76f4ae4f89a5dd779962cc2a2a1b3232ecd2e9d2a36c2e9ece3"
+    },
+    "WYG0810-0434d.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0434d.png",
+      "sha256": "f260fd30fbcf07a62472a9661a73ffa1b8f17b7510a184ffabf9309a39019c8e"
+    },
+    "WYG0810-0435a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0435a.png",
+      "sha256": "1c6b7c57ee40641b88b01cd0bc55f48729d3d9e4061de536d731fc3f8c0a7adb"
+    },
+    "WYG0810-0533d.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0533d.png",
+      "sha256": "4d568049741c147bea9ab43fe4cc97a1afef296ecc3b6069989f896790f00c89"
+    },
+    "WYG0810-0484a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0484a.png",
+      "sha256": "5d26ac54eee1d9ffccc415e0f3788d4b4fff9ee92d99d7f382bc8e9f18691e01"
+    },
+    "WYG0810-0552c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0552c.png",
+      "sha256": "c448064c57926132545bea048649aa37168ff1ab2f6928fc2dcd8e6451e0645a"
+    },
+    "WYG0810-0552d.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0552d.png",
+      "sha256": "57305cc5cb0432d3bd0bf550fdb880eb4c65e61280184bb25ee47470eb1f6127"
+    },
+    "WYG0810-0487b.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0487b.png",
+      "sha256": "c74b88e6308e23154b13648d7907adf3ba03d6cffe809ee820a466428d554a7c"
+    },
+    "WYG0810-0478a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0478a.png",
+      "sha256": "d1712988d192ea4437486397a7a7f7066e7dbf9694e8b2613da366c5cdd97ee4"
+    },
+    "WYG0810-0479a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0479a.png",
+      "sha256": "b5bcf3bb6986665010f30b3cb855232a3f88a139dddd0950da8acb7012744da7"
+    },
+    "WYG0810-0479b.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0479b.png",
+      "sha256": "54436e76466b7b2143317c557a502271c9142f50138c0bcd781a4dd6f7d3b4b1"
+    },
+    "WYG0810-0479c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0479c.png",
+      "sha256": "3086593b31ed759a5a3f7004af1aa65032c352b2fb2f59340fee792f5c2d24ce"
+    },
+    "WYG0810-0522b.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0522b.png",
+      "sha256": "7dda3e0c0386816d9ba115c08fc48c332faec42e3506e420ec7b5c1bfaa42e34"
+    },
+    "WYG0810-0522c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0522c.png",
+      "sha256": "316f8d565444e351000178c3188ee28ed1a959e0d0ca3449de79e92f69636b83"
+    }
+  },
+  "origins": {
+    "h1": "https://upload.wikimedia.org/wikipedia/commons/7/77/Harvard_drs_53262215_三命通會_v.1序、卷之一、總目.pdf",
+    "h8": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Harvard_drs_53262215_三命通會_v.8卷之八.pdf",
+    "h9": "https://upload.wikimedia.org/wikipedia/commons/8/83/Harvard_drs_53262215_三命通會_v.9卷之九.pdf",
+    "m16": "https://upload.wikimedia.org/wikipedia/commons/6/61/NLC892-411999029701-66488_三命通會_第16冊.pdf",
+    "m17": "https://upload.wikimedia.org/wikipedia/commons/5/59/NLC892-411999029701-66489_三命通會_第17冊.pdf",
+    "m18": "https://upload.wikimedia.org/wikipedia/commons/8/88/NLC892-411999029701-66546_三命通會_第18冊.pdf",
+    "n": "https://upload.wikimedia.org/wikipedia/commons/f/f4/NCL-06589_1_三命通會.pdf"
+  },
+  "scopeOfBytes": {
+    "DK3.jpg": "天一阁0006744 PDF第3幅，版心登科錄八。仅核该页原嵌JPEG对象9，文件起算0，字节1358615..2522422含两端。",
+    "L.djvu": "整卷，86、89、90、96至98图。",
+    "94145.pdf": [
+      306,
+      345,
+      361,
+      362,
+      368,
+      429,
+      452
+    ],
+    "ming.pdf": [
+      51
+    ],
+    "jpg": "其余jpg只校所标幅及分辨率"
+  },
+  "calendar": {
+    "table": "https://github.com/ytliu0/ChineseCalendar/blob/2900a9782910b15532440c293e748c7ba10e21cb/src/calendarData.js",
+    "sha256": "e8ca2676bc3ade543d8ba6f9f4de255b6a54c55134bbe172e474e60e34f67ee1",
+    "ChineseToGregorian": {
+      "1500": [
+        1500,
+        31,
+        60,
+        90,
+        119,
+        149,
+        178,
+        208,
+        238,
+        267,
+        297,
+        326,
+        356,
+        0,
+        0,
+        354
+      ],
+      "1507": [
+        1507,
+        13,
+        73,
+        102,
+        132,
+        161,
+        191,
+        220,
+        250,
+        279,
+        309,
+        338,
+        368,
+        43,
+        1,
+        384
+      ],
+      "1511": [
+        1511,
+        29,
+        59,
+        88,
+        117,
+        147,
+        176,
+        206,
+        235,
+        265,
+        295,
+        324,
+        354,
+        0,
+        0,
+        355
+      ],
+      "1521": [
+        1521,
+        38,
+        68,
+        97,
+        126,
+        156,
+        185,
+        214,
+        244,
+        273,
+        303,
+        333,
+        363,
+        0,
+        0,
+        355
+      ]
+    },
+    "calendricalSolarTerms": {
+      "1500": [
+        -3,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "1501": [
+        -4,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "1507": [
+        -3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "1508": [
+        -3,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "1511": [
+        -3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "1512": [
+        -3,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "1521": [
+        -4,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "1522": [
+        -4,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "previous": {
+    "file": "TIANWEN-R1-ZHUANGYUAN-TUKAO-FOUR-NAMED-COLUMNS-20261230-evidence.json",
+    "sha256": "1722b8c8c1e5e672bb39a01fc5e80931454674ddac02c137538f872fc7e387fd"
+  },
+  "WYG": {
+    "008-102a": "WYG0810-0453a.png",
+    "008-128b": "WYG0810-0466b.png",
+    "008-129a": "WYG0810-0466c.png",
+    "008-43b": "WYG0810-0423d.png",
+    "008-44a": "WYG0810-0424a.png",
+    "008-53a": "WYG0810-0428c.png",
+    "008-65b": "WYG0810-0434d.png",
+    "008-66a": "WYG0810-0435a.png",
+    "009-111b": "WYG0810-0533d.png",
+    "009-12a": "WYG0810-0484a.png",
+    "009-149a": "WYG0810-0552c.png",
+    "009-149b": "WYG0810-0552d.png",
+    "009-18b": "WYG0810-0487b.png",
+    "009-1a": "WYG0810-0478a.png",
+    "009-2a": "WYG0810-0479a.png",
+    "009-2b": "WYG0810-0479b.png",
+    "009-3a": "WYG0810-0479c.png",
+    "009-88b": "WYG0810-0522b.png",
+    "009-89a": "WYG0810-0522c.png"
+  },
+  "cases": [
+    {
+      "name": "李春芳",
+      "heading": [
+        779,
+        "008-43b",
+        "乙未日庚辰時"
+      ],
+      "label": [
+        785,
+        "008-44a",
+        "癸丑女命子李春芳/甲子  狀元大學士"
+      ],
+      "asRead": "癸丑甲子乙未庚辰",
+      "role": "mother"
+    },
+    {
+      "name": "茅瓚",
+      "heading": [
+        948,
+        "008-53a",
+        "乙未日甲申時"
+      ],
+      "label": [
+        951,
+        "008-53a",
+        "己巳茅瓚狀元/癸酉  侍郎"
+      ],
+      "asRead": "己巳癸酉乙未甲申",
+      "role": "self"
+    },
+    {
+      "name": "羅倫",
+      "heading": [
+        1173,
+        "008-65b",
+        "丙子日己丑時"
+      ],
+      "label": [
+        1174,
+        "008-65b",
+        "辛亥羅倫狀元/庚寅  名臣"
+      ],
+      "asRead": "辛亥庚寅丙子己丑",
+      "role": "self"
+    },
+    {
+      "name": "陳謹",
+      "heading": [
+        1175,
+        "008-65b",
+        "丙寅日己丑時"
+      ],
+      "label": [
+        1180,
+        "008-66a",
+        "乙酉陳謹狀元甲子/己丑  卒於亂軍"
+      ],
+      "asRead": "乙酉己丑丙寅己丑",
+      "role": "self"
+    },
+    {
+      "name": "李春芳",
+      "heading": [
+        1829,
+        "008-102a",
+        "丁酉日癸卯時"
+      ],
+      "label": [
+        1833,
+        "008-102a",
+        "庚午李春芳狀元/己丑  閣老"
+      ],
+      "asRead": "庚午己丑丁酉癸卯",
+      "role": "self"
+    },
+    {
+      "name": "韓應龍",
+      "heading": [
+        2309,
+        "008-128b",
+        "戊申日甲寅時"
+      ],
+      "label": [
+        2313,
+        "008-129a",
+        "戊午韓應龍乙未科狀元/壬戌  丁酉年卒壽夭"
+      ],
+      "asRead": "戊午壬戌戊申甲寅",
+      "role": "self"
+    },
+    {
+      "name": "沈坤",
+      "heading": [
+        29,
+        "009-2a",
+        "己巳日庚子時"
+      ],
+      "label": [
+        35,
+        "009-2b",
+        "庚申沈坤狀元終於獄/戊子      星案傳"
+      ],
+      "asRead": "庚申戊子己巳庚子",
+      "role": "星案傳"
+    },
+    {
+      "name": "沈坤",
+      "heading": [
+        40,
+        "009-2b",
+        "己酉日甲子時"
+      ],
+      "label": [
+        44,
+        "009-3a",
+        "丁卯沈坤狀元傳/壬子    原本"
+      ],
+      "asRead": "丁卯壬子己酉甲子",
+      "role": "原本傳"
+    },
+    {
+      "name": "丁士美",
+      "heading": [
+        210,
+        "009-12a",
+        "己未日戊辰時"
+      ],
+      "label": [
+        212,
+        "009-12a",
+        "辛巳丁士美狀元官止/壬辰  侍郎丁丑年卒"
+      ],
+      "asRead": "辛巳壬辰己未戊辰",
+      "role": "self"
+    },
+    {
+      "name": "商輅",
+      "heading": [
+        328,
+        "009-18b",
+        "己巳日辛未時"
+      ],
+      "label": [
+        330,
+        "009-18b",
+        "甲午商輅三元閣老/丁卯        名臣"
+      ],
+      "asRead": "甲午丁卯己巳辛未",
+      "role": "self"
+    },
+    {
+      "name": "秦鳴雷",
+      "heading": [
+        1590,
+        "009-88b",
+        "辛未日己亥時"
+      ],
+      "label": [
+        1593,
+        "009-89a",
+        "戊寅秦鳴雷狀元/乙夘"
+      ],
+      "asRead": "戊寅乙夘辛未己亥",
+      "role": "self"
+    },
+    {
+      "name": "林大欽",
+      "heading": [
+        2001,
+        "009-111b",
+        "壬午日戊申時"
+      ],
+      "label": [
+        2004,
+        "009-111b",
+        "辛未林大欽壬辰狀元/庚子  丁酉卒"
+      ],
+      "asRead": "辛未庚子壬午戊申",
+      "role": "self"
+    }
+  ],
+  "notes": {
+    "009-1a": "六己日甲子時斷。KR作六已日。",
+    "009-2b": "庚申戊子，沈坤狀元終於獄，星案傳。",
+    "009-3a": "丁卯壬子，沈坤狀元，原本傳。KR以傳屬右，圖在左。",
+    "009-149a-b": "以上諸命原本十之六增十之四間有一命而兩載者",
+    "m17-3": "己巳日甲子時下至甲午甲戌巨富，己酉日甲子時內直書沈坤狀元丁卯壬子己酉甲子",
+    "m17-10": "丁士美狀元辛巳壬辰己未戊辰",
+    "m18-59": "余博訪諸命得於傳聞者多中間恐有差誤",
+    "h9-123": "原本十之六增十之四",
+    "L97": "生于丁卯壬子己酉乙亥",
+    "L89": "林生於辛未庚子壬午戊申｜韓生于戊午壬戌戊申甲寅"
+  },
+  "Ding": {
+    "self": "丁士美",
+    "wording": "治易經字邦彥行一年三十九三月初七日生",
+    "exam": 1559,
+    "age": 39,
+    "month": 3,
+    "day": 7,
+    "first": "癸丑",
+    "text": "https://www.shidianguji.com/book/LS0026/chapter/1k6to9tg8fbii"
+  }
+}

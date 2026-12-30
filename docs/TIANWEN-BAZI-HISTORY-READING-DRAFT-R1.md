@@ -801,3 +801,7 @@ console.log(a);
 ### 2026-12-30　一栏四位状元，两个相隔三十天的对照
 
 [《状元图考》附表与科录](research/TIANWEN-R1-ZHUANGYUAN-TUKAO-FOUR-NAMED-COLUMNS-20261230.md) · [四人对照图](research/TIANWEN-R1-ZHUANGYUAN-TUKAO-FOUR-NAMED-COLUMNS-20261230.svg)。表上有茅瓒全名，前三柱合九月初六。林大钦的十二月初六是壬午，表中却写壬子，往前一个月初六确是壬子，但尚未交大雪。陈谨的闰十二月十二另有《同年便览录》写出乙酉年。若丢掉“闰”，丙寅就误排为丙申。两例各差三十日，日干都不动，按同一时支起时便无法辨错。
+
+### 2026-12-30　“一命而两载”怎样辨别
+
+[明刻、补刊与十名状元](research/TIANWEN-R1-SANMING-DOUBLE-SHEN-KUN-AND-TEN-NAMED-CASES-20261230.md) · [沈坤和丁士美](research/TIANWEN-R1-SANMING-DOUBLE-SHEN-KUN-AND-TEN-NAMED-CASES-20261230.svg)。沈坤的“星案传”说终于狱，实录有相应记载，生年却差七岁。明刻甲子时与《皇明历科状元录》乙亥时都合己酉日，科录只够核到日。丁士美更能说明起法的局限，三月初七和十七两种写法都能配上本月本时，查登科录才知写的是初七。分开记录人名、历日、时辰和事迹，可以保留每条中有凭据的部分。
