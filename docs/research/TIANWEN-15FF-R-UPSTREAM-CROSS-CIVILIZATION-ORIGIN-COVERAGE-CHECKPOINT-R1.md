@@ -3751,3 +3751,7 @@ bed40aed3已核14/14。9e0a9a75a连续性52699014873/job163093637172通过，a85
 ### 2026-12-30　日月同临、同宫与两种夹命
 
 9e0a9a75a已核14/14。8dd310071连续性52700929527/job163099880120通过，a7096cbe全409/2040命中4未截断。D14取图超时，失败项复跑成功。[问答与命图复算](TIANWEN-R1-MAO-ZHUANGYUAN-TONGLIN-AND-CHANGQU-20261230.md)核F35、55至56、62及A七幅九图。114图中日月同守命、同在对宫各一，昌曲夹11、辅弼夹3。两夹月序奇偶相斥。A237左右两图分别见加会与朝垣。请求 tianwen-mao-zhuangyuan-tonglin-and-changqu-20261230 待回执。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　茅状元图、年龄句读和十二日之差
+
+43d380775连续性52702174939/job163103975567通过，fc88c5d0全409/2040命中4未截断。[A239左反推与茅瓒日证](TIANWEN-R1-MAO-ZAN-KEJU-BIRTHDAY-AND-SIX-CELLS-20261230.md)科录8及126同叶，志文50至53核名。初六与廿三差12日同支不同干。四种闰月口径各4608日时均仅一解。姓名连接和生时未定。请求 tianwen-mao-zan-keju-birthday-and-six-cells-20261230 待回执。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
