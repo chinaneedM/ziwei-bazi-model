@@ -89,3 +89,7 @@
 - HE-RUCHENG dda8ecaea2ac9c447fcef94e739a78d3de8b7bc1：EXT-TIANWEN-15FF-R11-NTL-9900014378-YAPAISHENSHU-1925，《牙牌神數》。
 - REPUBLICAN-FU-WENSHAN 2ba8e544439df7338e75454b0434c89be83189a5：EXT-TIANWEN-15FF-R11-NLC416-99036-YUANHAI-COMPOSITE及EXT-TIANWEN-15FF-R11-NLC416-48929-SHENFENG-COMPANION，分别为《淵海子平子平真詮》与《神峰通考》。
 在此命中范围无目标物件同一性证据，非全语义唯一证明。馆目候选可待限域准入，p111原字仍未见，不裁「生日時」。主CI49231829088读取时仍运行；仅保存查重回执及已有候选，不提前登记来源、不改变权威文件或算法。后续查询钱氏与上游纳音，保留本回执，不将全库字面未命中当作传承结论。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　94145 卷二三三影像复查
+
+同一 PDF 现已读到整件，18,622,972 字节，实算 SHA1 0585bf97a47dedbcadf78e657a896bfdd20c0550 与上录一致。第111幅右起第四列作“生日為中限”，前次提取的“生日時”多一时字。年月、月日、日时三对与月、日、时三限并列，25、25、50年亦可见。此次提取定位 L1899，不以检索行号代替幅号。仅限该本，见[校读及整件 SHA256](TIANWEN-R1-JINGJI-TUPEI-RIXING-JIANFENG-20261230.md)第四、五节。保留旧查询及失败记录。

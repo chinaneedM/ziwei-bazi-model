@@ -3683,3 +3683,7 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 ### 2026-12-30　甲子年同题两节联核
 
 父 b5cbe6cd3，精确14/14通过，continuity 52613339292/job162808957484 成功，父查询409文件2040条零字面命中。[1504对照](TIANWEN-R1-HONGZHI-1504-JIAZI-PAIRED-JIE-20261230.md)新增年代筛选、两朔与恒气交验、大小月同岁反例和同支时措辞限缩。实颁历04638目标原叶和文本取材关系留待新证。接续宋题日干起例、独立安星图，不改权威来源、状态、台账或图谱，69未决含五P0与完整NEXT保持，排盘CLOSED。查询 tianwen-hongzhi-1504-jiazi-paired-jie-20261230 本地4文件命中，待远端回执。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　卷二十三计数、书影与传文
+
+父 a2350c809 的 continuity 52676246763/job163019131875 通过，父请求 3cfe2dc2 查409文件、2040记录、4文件命中，未截断，与本地相符。[徒配、日刑和剑锋](TIANWEN-R1-JINGJI-TUPEI-RIXING-JIANFENG-20261230.md)增加三种PDF及集成两幅的核读、60日与720格条件枚举，并回查旧94145卷二中限。保留原字、题名和作用域差异。请求 tianwen-v23-tupei-rixing-jianfeng-20261230 本地只有旧运行号碰撞，待远端验收。未据传本认定宋代实用或更新运行时，既有69未决、五P0、NEXT不变。TRANSMISSION_IMPACT=NONE。
