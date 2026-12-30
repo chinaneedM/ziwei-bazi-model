@@ -3779,3 +3779,7 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2026-12-30　唐皋谱载时辰与姚淶两种月时
 
 44cc5304e、7c80df9c6均已核14/14。18122225e连续性52711526971/job163134694397通过，8cf7e340全409/2040命中10未截断。[唐姚二例](TIANWEN-R1-TANG-GAO-CLAN-HOUR-AND-YAO-LAI-MONTH-20261230.md)按唐宸先行研究回查谱中午生子卒，甲戌科名与日柱分读，比较姚淶两书丁巳月乙未时与《三命》戊午月己丑时，卷八乙丑留原。请求 tianwen-r1-tang-gao-clan-hour-and-yao-lai-month-20261230 待回执。原NEXT、六权威、69未决五P0及生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　五候选月界的条件签名
+
+父8edc424精确14/14 PASS，52713518414/job163141331176 SHARDED PASS、69旧事项保留、409/2040、姚请求086f7539命中8未截断。[五候选月界](TIANWEN-R1-MONTH-BOUNDARY-FIVE-POLICY-DISCRIMINATION-20261230.md)三案签名100/000/011/011/010，四组；人工控制可分五组，两异读同时采用降至2组。只作既有证据整合与形式反证，非新原叶。新联合请求待精确CI。完整NEXT、六权威、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
