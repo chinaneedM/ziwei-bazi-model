@@ -813,3 +813,7 @@ console.log(a);
 ### 2026-12-30　为什么不能一律按“原本传”取舍
 
 [两卷七组人物对照](research/TIANWEN-R1-SANMING-SEVEN-XINGAN-PAIRS-AND-SUN-JIGAO-20261230.md) · [孙继皋和范应期的原历日期](research/TIANWEN-R1-SANMING-SEVEN-XINGAN-PAIRS-AND-SUN-JIGAO-20261230.svg)。孙继皋条题为己酉，人名下却写己卯。登科录载八月十八，嘉靖二十九年《大统历》当天是己卯，前一日已交寒露。顺推三十日的己酉已过立冬，丙戌月放不下。范应期条辛亥、花应期条辛酉同在辛亥月，两天都能排通，范的登科录只合前者。姓名异文、时柱和来源书名均留待另证。
+
+### 2026-12-30　两次甲戌，哪一天合于宗谱
+
+[唐皋与姚淶](research/TIANWEN-R1-TANG-GAO-CLAN-HOUR-AND-YAO-LAI-MONTH-20261230.md) · [两次甲戌与两种丙辰时柱](research/TIANWEN-R1-TANG-GAO-CLAN-HOUR-AND-YAO-LAI-MONTH-20261230.svg)。唐皋的宗谱写正月十九午时。那一年，闰二月十九也是甲戌，午时也能排出庚午，月柱已经从丙寅变为戊辰。姚淶的登科录写四月二十三，那天仍在农历四月，芒种却已过去五日。按月序和节气可以分别复现两书所载的丁巳月和《三命通会》的戊午月。两边还各有一套时辰记载，科录未写，暂不取舍。

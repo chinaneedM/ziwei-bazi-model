@@ -3775,3 +3775,7 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2026-12-30　七对原本传与星案传及孙范两科
 
 7c80df9c6连续性52710167647/job163130157083通过，47eccebb全409/2040命中9未截断。[七对与两旁注](TIANWEN-R1-SANMING-SEVEN-XINGAN-PAIRS-AND-SUN-JIGAO-20261230.md)八九两卷17处检词，在双行小注16处，七组候选。《集成》所查同组全合原本侧，明刻孙例却在己酉题下直列己卯。嘉靖两年原历与科录分别合孙己卯、范辛亥。请求 tianwen-r1-sanming-seven-xingan-pairs-and-sun-jigao-20261230 待回执。原NEXT、六权威、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　唐皋谱载时辰与姚淶两种月时
+
+44cc5304e、7c80df9c6均已核14/14。18122225e连续性52711526971/job163134694397通过，8cf7e340全409/2040命中10未截断。[唐姚二例](TIANWEN-R1-TANG-GAO-CLAN-HOUR-AND-YAO-LAI-MONTH-20261230.md)按唐宸先行研究回查谱中午生子卒，甲戌科名与日柱分读，比较姚淶两书丁巳月乙未时与《三命》戊午月己丑时，卷八乙丑留原。请求 tianwen-r1-tang-gao-clan-hour-and-yao-lai-month-20261230 待回执。原NEXT、六权威、69未决五P0及生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
