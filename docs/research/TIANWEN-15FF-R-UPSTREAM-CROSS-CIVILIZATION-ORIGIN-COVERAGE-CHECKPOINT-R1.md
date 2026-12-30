@@ -3691,3 +3691,7 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 ### 2026-12-30　TN208、TN213 解神与凤阁图位
 
 a2350c809 复查14/14通过。392efa14d 连续性52677481295/job163023221171成功，查询 b263e728 全登记1文件数字偶合，无截断。新[同月异年与双凤控制](TIANWEN-R1-TN208-TN213-JIESHEN-AND-DOUBLE-FENGGE-20261230.md)核13图，合并同输入后七组依年支可重现，依附凤阁与独立起星仍不可分。40双凤、51压墨及酉格天〔將？〕均不校改原录。请求 tianwen-tn208-17-tn213-jieshen-double-feng-20261230 待远端回执。两史独立，69未决、五P0、原NEXT及CLOSED保持。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　甲子例书影、甲申闰月及通法
+
+392efa14d、c5a6d0166 均已核14/14成功，后者书影超时单项重跑通过，continuity 52678149002/job163025423338、查询733b0745 全409/2040命中2文件未截断。[明刊至逢雨亭、1824白露和甲子月通法](TIANWEN-R1-JIAZI-WANJUAN-JIASHEN-BAILU-20261230.md)核16 PDF，诸书博览二十五可读，十后残字不补。两件近代版面均十二。道光四年25气固定差42分条件覆盖22，三处冲突和一处日干异字保留。甲子月与甲己生年不可同时按该页年上起月成立。请求 tianwen-jiazi-wanjuan-jiashen-bailu-20261230 待远端回执。六权威、69未决、五P0、原NEXT及CLOSED保持。TRANSMISSION_IMPACT=NONE。
