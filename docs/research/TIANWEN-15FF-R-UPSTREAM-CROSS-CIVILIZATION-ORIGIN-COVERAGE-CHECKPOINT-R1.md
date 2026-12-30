@@ -3739,3 +3739,7 @@ c52754e98已核14/14。2aa96f546连续性52692541292/job163072481935通过，f0b
 ### 2026-12-30　卷六四化全查与九幅复核
 
 4dfd311aa已核14/14。b2d873f42已核14/14，连续性52695584352/job163082463242通过，df7d7ca2全409/2040命中3未截断。[南阳堂全卷](TIANWEN-R1-NANYANG-114-FOUR-TRANSFORMATIONS-20261230.md)逐图联114题年、月时、图紫微与圈位。109完整图在十八星内分列反查四十项，去任一图、任一幅仍唯一。最少18图，整幅九幅157组。空11项、双值1项。199左宫合字异，204右未淡圈悬置。请求 tianwen-nanyang-114-four-transformations-20261230 待回执。旧庚图与外报不重计。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　韩藏四化原字与学林图诀冲突
+
+bed40aed3连续性52697500469/job163088711421通过，09ce0f34全409/2040命中2未截断。[方书四化、宫图与学林十五张对看](TIANWEN-R1-FANGSHU-TRANSFORMATIONS-AND-TWO-READINGS-20261230.md)核F10、12、85、86原流。X83庚同阴，14张题年同的图中10张单见忌，均合相不合阴。吕氏题年、题月分歧剔出。F12四不得地对A88、X100两列。请求 tianwen-fangshu-transformations-and-two-readings-20261230 待回执。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
