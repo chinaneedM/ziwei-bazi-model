@@ -3755,3 +3755,7 @@ bed40aed3已核14/14。9e0a9a75a连续性52699014873/job163093637172通过，a85
 ### 2026-12-30　茅状元图、年龄句读和十二日之差
 
 43d380775连续性52702174939/job163103975567通过，fc88c5d0全409/2040命中4未截断。[A239左反推与茅瓒日证](TIANWEN-R1-MAO-ZAN-KEJU-BIRTHDAY-AND-SIX-CELLS-20261230.md)科录8及126同叶，志文50至53核名。初六与廿三差12日同支不同干。四种闰月口径各4608日时均仅一解。姓名连接和生时未定。请求 tianwen-mao-zan-keju-birthday-and-six-cells-20261230 待回执。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　茅瓒的年月异文与日时联动
+
+43d380775已核14/14。3ce9623e8连续性52703273658/job163107591790通过，28567bd9全409/2040命中3未截断。[茅状元的两种日柱](TIANWEN-R1-MAO-ZAN-GUIWEI-YIWEI-TWO-DAY-PILLARS-20261230.md)卷八年干乙己、月支未酉四种组合分列。科录月日与部分通会本相容，南阳堂图与清钞论印相容。申时只作比较。请求 tianwen-mao-zan-guiwei-yiwei-two-day-pillars-20261230 待回执。六权威、原NEXT、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
