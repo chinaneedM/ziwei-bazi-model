@@ -3679,3 +3679,7 @@ d38baf95d3942d7ae927db820a054ad5dbf3f65c 连续性 run 52463856210 / job 1622989
 父 4548b1fae3066040f352688065433b7cb8c925e6 / cde7b99531b6e2d14abf4752e3a2630cb5323f2f；六权威绑定6/6，continuity52611807157/job162803688644 PASS，63+28测试；精确13/14成功、主CI尚运行。上一请求a9a153e476cd2b92f806abb31dd14d63aa8c9f7d查409文件2040记录5命中已消歧。69未决五P0与全部NEXT保持。
 
 [研究候选](TIANWEN-R1-BOLAN-MINGHAI-PENGYUTING-DAYUN-EXAMPLE-RECEPTION-20261230.md)。复用12月25日1604《诸书博览》目录及前次1611候选；新增卷18下栏受读对照、25/28日机器异读与余1舍余2进、1941目录所列《哲学讲义大全》NLC/SSID传录中的明确交节月柱及同起运岁数例。实际整数舍入、29/30日月长端点与干支复算通过；三个PDF截图均失败，非原叶裁字或独立传承票。不重复登记已知书目、不新增权威来源或图谱边。新query tianwen-bolan-minghai-pengyuting-dayun-example-reception-20261230 待实际回执。CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　甲子年同题两节联核
+
+父 b5cbe6cd3，精确14/14通过，continuity 52613339292/job162808957484 成功，父查询409文件2040条零字面命中。[1504对照](TIANWEN-R1-HONGZHI-1504-JIAZI-PAIRED-JIE-20261230.md)新增年代筛选、两朔与恒气交验、大小月同岁反例和同支时措辞限缩。实颁历04638目标原叶和文本取材关系留待新证。接续宋题日干起例、独立安星图，不改权威来源、状态、台账或图谱，69未决含五P0与完整NEXT保持，排盘CLOSED。查询 tianwen-hongzhi-1504-jiazi-paired-jie-20261230 本地4文件命中，待远端回执。TRANSMISSION_IMPACT=NONE。
