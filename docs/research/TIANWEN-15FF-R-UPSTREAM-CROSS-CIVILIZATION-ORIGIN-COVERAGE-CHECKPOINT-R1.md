@@ -3711,3 +3711,7 @@ d6c772b62核14/14通过。3144fe280连续性52682045749/job163038215245成功，
 ### 2026-12-30　卷三十二两处假合与时字
 
 960c29962已核14/14。69e9a6a07连续性52685129014/job163048317712通过，796caf0c全409/2040命中6文件未截断。[卷三十二三组影像及集成、袁氏](TIANWEN-R1-JINGJI-DIAOTAISUI-YIJU-HOUR-20261230.md)卷首年本日主实见，胎月日下时字在精纪内部已有两读，假合以亲属语境优先，真假合技法未裁。518400形式对照，年检随域时有21078反向差，固定排除无。请求 tianwen-jingji-diaotaisui-yiju-hour-20261230 待远端回执。两史、69未决五P0、六权威、原NEXT及CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　卷三昼夜气象五本
+
+69e9a6a07已核14/14。ef73ebc27连续性52686737731/job163053552471通过，4ef4e657全409/2040命中9文件未截断。[TW-OPEN-0068局部补证](TIANWEN-R1-JINGJI-DAYNIGHT-FIVE-COPIES-20261230.md)五PDF十二流，抄本先、敗与韩藏同式组無、故均有原字。十五项两读同合，200格有32格可分，不造古例。请求 tianwen-jingji-guishui-daynight-five-images-20261230 待远端回执。史稿前向补记，原NEXT、69未决五P0、六权威及CLOSED不变。TRANSMISSION_IMPACT=NONE。
