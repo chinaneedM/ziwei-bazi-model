@@ -1,0 +1,883 @@
+{
+  "scope": "三命通会卷八、九标记原本或星案的双行小注，组成七对，外加两条不同语义的旁例。顺序依首见人物。原字按转录，哈佛按位置接小题，保留洪例不完整、孙例异体和花范歧异。",
+  "sources": {
+    "6752o4.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Tianyige-330000-1705-0006752_嘉靖四十四年進士登科錄_明嘉靖刻本.pdf#page=4",
+      "sha256": "fdffe116e495eb11da1335579750f5be56362b8d0ada2080504e2ed7bd9c5ecd"
+    },
+    "6793o8.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tianyige-330000-1705-0006793_萬曆二年進士登科錄_明萬曆刻本.pdf#page=8",
+      "sha256": "d37f390aa1906a79bd8b09bbd188b13b2842ac1afeb5b1709a802b0059bd5a44"
+    },
+    "gj471.djvu": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Gujin_Tushu_Jicheng,_Volume_471_(1700-1725).djvu",
+      "sha256": "6357fe44be98f4b168b481ae1a6c9f65f4dffeb5f27bb9a0729c116895fec097"
+    },
+    "gj472.djvu": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Gujin_Tushu_Jicheng,_Volume_472_(1700-1725).djvu",
+      "sha256": "be4df89c53764fb0acf26224a47ddc445b403569dde104d283e1fb85768940f7"
+    },
+    "dal1.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/NLC892-411999022158-217483_大明嘉靖二十九年歲次庚戌大統曆.pdf",
+      "sha256": "2c5ea5703eb246581246423301836f30cd333f7ff20b14e6ecd6d6de1c561623"
+    },
+    "dal2.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/NLC892-411999022155-217480_大明嘉靖六年歲次丁亥大統曆.pdf",
+      "sha256": "69ae35fc378879d2abb3ec72c51440f47d83d03bcb386b0c59554947fe2a8c88"
+    },
+    "dal3.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Shanghai_大明嘉靖二十九年歲次庚戌大統曆一卷.pdf",
+      "sha256": "c80ac1663c12b485bbf5cd90a920a8b3d2cf0116ba5c22453981e071b77b6d14"
+    },
+    "m77.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/NLC016-HWRB201817024-2393_明史_三百三十二卷目錄四卷_第77冊.pdf",
+      "sha256": "bfb918501fc01d21b082ade0ea311832a0f1722b5e0081699f49f84526f363d8"
+    },
+    "g69.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/NCL-01928_69_國榷.pdf",
+      "sha256": "8b1da66c10abce5448e01dfb51145349a7bc759e8a684b504bcb1dbd23473165"
+    },
+    "008.txt": {
+      "url": "https://raw.githubusercontent.com/kanripo/KR3g0042/master/KR3g0042_008.txt",
+      "sha256": "dca60be6b863bc6b8839e15a294d3de069cdd078f1c011eb15686d4ee3b85825"
+    },
+    "009.txt": {
+      "url": "https://raw.githubusercontent.com/kanripo/KR3g0042/master/KR3g0042_009.txt",
+      "sha256": "93e34c3e1af7fbe2e66722f4b9a5749df7c0f519415bf23cc47e1fb498c4eb46"
+    },
+    "map008.txt": {
+      "url": "https://raw.githubusercontent.com/kanripo/KR3g0042/_data/imglist/KR3g0042_008.txt",
+      "sha256": "a10050b2b10dc1c6bcb364cee51432b9b38d4006575c29c2dc7914d4bfc738d1"
+    },
+    "map009.txt": {
+      "url": "https://raw.githubusercontent.com/kanripo/KR3g0042/_data/imglist/KR3g0042_009.txt",
+      "sha256": "c98342542575c47857a72e86c00d9bb60629a98f13648f70e27ac4b30909b96c"
+    },
+    "h8.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Harvard_drs_53262215_三命通會_v.8卷之八.pdf",
+      "sha256": "0f1059aa5612b9b07fee1e628fc6c8e1fbea222310eae922333a478f0574da6e"
+    },
+    "h9.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Harvard_drs_53262215_三命通會_v.9卷之九.pdf",
+      "sha256": "456141b27ea797b1f7ff8bc75d46f0234f1b7ee53777bbf1c69d0e6eba4c2816"
+    },
+    "m15.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/NLC892-411999029701-66492_三命通會_第15冊.pdf",
+      "sha256": "009396f2dfd848194d7fa73c6e02ea51c010d3a9f0d5f3eb83be35d6b6a2e777"
+    },
+    "m16.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/NLC892-411999029701-66488_三命通會_第16冊.pdf",
+      "sha256": "027e4cb29f8df86e89204d081fc43ee14a347e7a5a5f22000f095244c400497d"
+    },
+    "m17.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/NLC892-411999029701-66489_三命通會_第17冊.pdf",
+      "sha256": "f18372ef79f42950b33a548fe142a27386687dd46531a7bf44e5a3cbbee1bf10"
+    },
+    "m18.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/NLC892-411999029701-66546_三命通會_第18冊.pdf",
+      "sha256": "ddc6c4b70ccb099f18cb0a49671b0c2b4e7e75584b9e84124aef632e4b2759d2"
+    },
+    "c0.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/NLC892-411999023248-41511_明狀元圖考_第5冊.pdf",
+      "sha256": "9ea146be6ce14f99a54c88099e0c5824a729ad826d216fd4a9ce0974b7a19641"
+    },
+    "c2.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/NLC892-411999026604-73883_狀元圖考_第6冊.pdf",
+      "sha256": "c20245a03d01c107fb53521ce107370d5e4d33235cb418dfa16ed586b967fbd0"
+    },
+    "nj4.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/NJlib-0118567-0004_明狀元圖考五卷.pdf",
+      "sha256": "bb1889e035cd0cd22577d49a069ef180a86bb12cea1bb9e50b380a29c5d7ec81"
+    },
+    "ncl.pdf": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/NCL-02454_狀元圖考.pdf",
+      "sha256": "403bfd84f179a41d9b944287e9a50e912a209755420106e4cb9ae10dd3dbe384"
+    },
+    "n-765-1280.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NCL-06589_1_三命通會.pdf/page765-1280px-NCL-06589_1_三命通會.pdf.jpg",
+      "sha256": "79d9e3b207c9c16c806b0e19dcb5c04f94069c5288cdda9cb16a5efc29edd5c1"
+    },
+    "n-814-1280.jpg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NCL-06589_1_三命通會.pdf/page814-1280px-NCL-06589_1_三命通會.pdf.jpg",
+      "sha256": "f3b8394cc5e7d08fd1540044870a5d5d24f0ebf82486a85a861cc67154112fd8"
+    },
+    "WYG0810-0423d.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0423d.png",
+      "sha256": "034fe5e69f7b9c3850065912853b3556dec2720f7d7dcec84a158d1fafaa1b33"
+    },
+    "WYG0810-0424a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0424a.png",
+      "sha256": "f6775bb2e94342a7b5def7ce14c73bd654752f8ed294bc005a7a31c2901b059f"
+    },
+    "WYG0810-0461a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0461a.png",
+      "sha256": "1385af614c32e8bc62dace42f4993b0c24ae982e9cf47d5b0627245b96aff30f"
+    },
+    "WYG0810-0461c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0461c.png",
+      "sha256": "7833d6ceb65db1cff90377f457afbbe48cd45668a5d73599e2178820ac2e73d6"
+    },
+    "WYG0810-0461d.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0461d.png",
+      "sha256": "bf69d60fd992fa57e2a0a12fe79f036c1333138ba0775345345215c7c8af0cc5"
+    },
+    "WYG0810-0462b.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0462b.png",
+      "sha256": "ee6b9470c204d53eb647e7c293bdc3ec140e8ded5194285eaf38e533018e9843"
+    },
+    "WYG0810-0463a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0463a.png",
+      "sha256": "02263ef43c8049798758542ee436ba656153004e7161f14d559df78f5c51c855"
+    },
+    "WYG0810-0463b.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0463b.png",
+      "sha256": "961a9be9c83bcf6a493b5f66bc732b0ed03cd267098af2fa31b7336724db83e8"
+    },
+    "WYG0810-0479a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0479a.png",
+      "sha256": "b5bcf3bb6986665010f30b3cb855232a3f88a139dddd0950da8acb7012744da7"
+    },
+    "WYG0810-0479b.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0479b.png",
+      "sha256": "54436e76466b7b2143317c557a502271c9142f50138c0bcd781a4dd6f7d3b4b1"
+    },
+    "WYG0810-0479c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0479c.png",
+      "sha256": "3086593b31ed759a5a3f7004af1aa65032c352b2fb2f59340fee792f5c2d24ce"
+    },
+    "WYG0810-0480b.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0480b.png",
+      "sha256": "57a4df2420dabbe220f42b964367410b0c4fb699bcebe88ab34a2d5053b6e46e"
+    },
+    "WYG0810-0480c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0480c.png",
+      "sha256": "1c96e82ac9d7b5ec6c10b9265f41bb3280f4b115a8bce6760af80f2beb2d67b9"
+    },
+    "WYG0810-0480d.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0480d.png",
+      "sha256": "059d6b8dd504a04a64144bfd0bcf292ed4de0d4068f76684b7939982e759c37b"
+    },
+    "WYG0810-0482c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0482c.png",
+      "sha256": "9630abc680a2cfd14e93d491eeb28f49ebed382c6542ab28d5a02e83325662da"
+    },
+    "WYG0810-0482d.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0482d.png",
+      "sha256": "ecf435e9306c961f8fcb5cb161716f828988569d4caf8eaa766fb09f01289d1d"
+    },
+    "WYG0810-0500a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0500a.png",
+      "sha256": "aeaf7d5eff1d1eed7b10b451695935ad35fdd519a4a2d6011227908177bad759"
+    },
+    "WYG0810-0501b.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0501b.png",
+      "sha256": "fe4d179d4a1058c6e71cb4834b59d44f49617a8f798f611dca1556cdd3473b33"
+    },
+    "WYG0810-0513b.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0513b.png",
+      "sha256": "95f186e56dd72ec6a9f13e3cbc2dcc1a361051375260fe3bf1b9881bb899ae9a"
+    },
+    "WYG0810-0513c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0513c.png",
+      "sha256": "c2c80b765c3202294aafc492e8741fca41a029cd4afe94723ae165707e39ee67"
+    },
+    "WYG0810-0523c.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0523c.png",
+      "sha256": "405a0e7b419c0f5a3283228f16ff3a5c130c27ef1e274dc2838cad305ab1432b"
+    },
+    "WYG0810-0523d.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0523d.png",
+      "sha256": "822106eefc316d421eb24675dd9839ce44aaffa194530a04bb708d09719f14af"
+    },
+    "WYG0810-0525a.png": {
+      "url": "https://img.kanripo.org/general/skqs/wyg/WYG0810/WYG0810-0525a.png",
+      "sha256": "0edfdbd8421a273e0914cd9342202e963a9f3f9266e3898cd88cce4a86a91621"
+    }
+  },
+  "previous": {
+    "file": "TIANWEN-R1-SANMING-720-DAY-HOUR-HEADINGS-20261230-evidence.json",
+    "sha256": "c8f35ab09400a63aa7704f3a1d3f8846128eca3bc3f5b0cce8429e734dd94553"
+  },
+  "calendar": {
+    "table": "https://github.com/ytliu0/ChineseCalendar/blob/2900a9782910b15532440c293e748c7ba10e21cb/src/calendarData.js",
+    "sha256": "e8ca2676bc3ade543d8ba6f9f4de255b6a54c55134bbe172e474e60e34f67ee1",
+    "ChineseToGregorian": {
+      "1527": [
+        1527,
+        32,
+        61,
+        91,
+        120,
+        150,
+        179,
+        209,
+        239,
+        268,
+        298,
+        328,
+        357,
+        0,
+        0,
+        355
+      ],
+      "1549": [
+        1549,
+        29,
+        58,
+        88,
+        117,
+        147,
+        176,
+        205,
+        235,
+        264,
+        294,
+        323,
+        353,
+        0,
+        0,
+        354
+      ],
+      "1550": [
+        1550,
+        18,
+        48,
+        77,
+        107,
+        136,
+        166,
+        224,
+        254,
+        283,
+        313,
+        342,
+        372,
+        195,
+        6,
+        383
+      ]
+    },
+    "calendricalSolarTerms": {
+      "1527": [
+        -4,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "1528": [
+        -3,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "1549": [
+        -4,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "1550": [
+        -4,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "1551": [
+        -4,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "limits": {
+    "6752o4.jpg": [
+      2080112,
+      3199211
+    ],
+    "6793o8.jpg": [
+      10967697,
+      12005528
+    ],
+    "domain": "两份登科录只核所示PDF页内的原JPEG，以上为从0起两端含的字节号。06589只核两个1280像素页图。CADAL等其他物件不混入。"
+  },
+  "pairs": [
+    {
+      "key": "008:2117",
+      "role": "xing",
+      "head": [
+        2114,
+        "0461a",
+        "丁酉日庚戌時"
+      ],
+      "caption": [
+        "0461a",
+        "丁亥隂武卿尚書/庚戌    星案傳"
+      ],
+      "harvard": [
+        "丁酉日庚戌時",
+        "8p97左倒2→p98右2",
+        "丁亥陰武卿尚書／庚戌星案傳"
+      ],
+      "ming": [
+        "16p37左",
+        "張震侍郎、鄭鋼知府後丁亥日，未見陰"
+      ]
+    },
+    {
+      "key": "008:2163",
+      "role": "original",
+      "head": [
+        2159,
+        "0462b",
+        "丁酉日辛亥時"
+      ],
+      "caption": [
+        "0462b",
+        "丁亥隂武卿都憲/庚戌    原本傳"
+      ],
+      "harvard": [
+        "丁酉日辛亥時",
+        "8p99左倒2→p100右3",
+        "丁亥陰武卿都憲／庚戌原本傳"
+      ],
+      "ming": [
+        "16p39右倒2→左3",
+        "陰武卿都憲丁亥庚戌"
+      ]
+    },
+    {
+      "key": "008:2141",
+      "role": "xing",
+      "head": [
+        2137,
+        "0461c",
+        "丁丑日辛亥時"
+      ],
+      "caption": [
+        "0461d",
+        "丙子洪朝選侍郎卒於/丁酉  獄  星案傳"
+      ],
+      "harvard": [
+        "丁丑日辛亥時",
+        "8p98左末→p99右3",
+        "丙子洪朝選侍郎卒於／丁酉獄星案傳"
+      ],
+      "ming": [
+        "16p38左",
+        "郭惟賢進士後丁卯日，未見洪"
+      ]
+    },
+    {
+      "key": "008:2195",
+      "role": "original",
+      "head": [
+        2192,
+        "0463a",
+        "戊寅日壬子時"
+      ],
+      "caption": [
+        "0463b",
+        "選侍郎/原本傳"
+      ],
+      "harvard": [
+        "戊寅日壬子時",
+        "8p101右倒2→左1",
+        "丙子洪朝選侍郎／丁酉原本傳"
+      ],
+      "ming": [
+        "16p40左6題、7-8",
+        "洪朝選侍郎丙子丁〔酉戊殘〕寅壬子"
+      ]
+    },
+    {
+      "key": "009:35",
+      "role": "xing",
+      "head": [
+        29,
+        "0479a",
+        "己巳日庚子時"
+      ],
+      "caption": [
+        "0479b",
+        "庚申沈坤狀元終於獄/戊子      星案傳"
+      ],
+      "harvard": [
+        "己巳日庚子時",
+        "9p3右倒2→左4",
+        "庚申沈坤狀元終於獄／戊子星案傳"
+      ],
+      "ming": [
+        "17p3右倒3→左",
+        "明題己巳日甲子時，丙寅辛丑小貴，甲午甲戌巨富接己未日，未見沈"
+      ]
+    },
+    {
+      "key": "009:44",
+      "role": "original",
+      "head": [
+        40,
+        "0479b",
+        "己酉日甲子時"
+      ],
+      "caption": [
+        "0479c",
+        "丁卯沈坤狀元傳/壬子    原本"
+      ],
+      "harvard": [
+        "己酉日甲子時",
+        "9p3左倒2→p4右2",
+        "丁卯沈坤狀元／壬子原本傳"
+      ],
+      "ming": [
+        "17p3左倒3→末",
+        "沈坤狀元丁卯壬子己酉甲子"
+      ]
+    },
+    {
+      "key": "009:74",
+      "role": "xing",
+      "head": [
+        71,
+        "0480b",
+        "己卯日乙丑時"
+      ],
+      "caption": [
+        "0480b",
+        "庚戌孫繼皋狀元尚書/丙戌      星案傳"
+      ],
+      "harvard": [
+        "己卯日乙丑時",
+        "9p5右倒2",
+        "庚戌孫繼皋狀元尚書／丙戌星案傳"
+      ],
+      "ming": [
+        "17p5右",
+        "史侍郎、劉侍郎等後己巳日，未見孫繼皋"
+      ]
+    },
+    {
+      "key": "009:89",
+      "role": "original",
+      "head": [
+        85,
+        "0480c",
+        "己酉日乙丑時"
+      ],
+      "caption": [
+        "0480d",
+        "庚戌孫繼臯狀元/丙戌  原本傳"
+      ],
+      "harvard": [
+        "己酉日乙丑時",
+        "9p5左倒2→p6右2",
+        "庚戌孫繼皐狀元／丙戌原本傳"
+      ],
+      "ming": [
+        "17p5左2題、5",
+        "孫繼皐狀元庚戌丙戌己卯（下一雙小行周良賓副使）"
+      ]
+    },
+    {
+      "key": "009:786",
+      "role": "original",
+      "head": [
+        783,
+        "0500a",
+        "庚辰日辛巳時"
+      ],
+      "caption": [
+        "0500a",
+        "甲申張學顔尚書/丙子    原本傳"
+      ],
+      "harvard": [
+        "庚辰日辛巳時",
+        "9p37右→左1",
+        "甲申張學顏尚書／丙子原本傳"
+      ],
+      "ming": [
+        "17p34左末",
+        "張學顏尚書甲申丙子"
+      ]
+    },
+    {
+      "key": "009:830",
+      "role": "xing",
+      "head": [
+        829,
+        "0501b",
+        "庚辰日壬午時"
+      ],
+      "caption": [
+        "0501b",
+        "甲申張學顔尚書/丙子    星案傳"
+      ],
+      "harvard": [
+        "庚辰日壬午時",
+        "9p39右倒2→末",
+        "甲申張學顏尚書／丙子星案傳"
+      ],
+      "ming": [
+        "17p36左",
+        "劉誠意伯後庚午日，未見張"
+      ]
+    },
+    {
+      "key": "009:1264",
+      "role": "xing",
+      "head": [
+        1260,
+        "0513b",
+        "辛酉日辛夘時"
+      ],
+      "caption": [
+        "0513b",
+        "丁亥花應期狀元侍郎/辛亥  縊死  星案傳"
+      ],
+      "harvard": [
+        "辛酉日辛卯時",
+        "9p58左倒3→p59右2",
+        "丁亥花應期狀元侍郎／辛亥縊死星案傳"
+      ],
+      "ming": [
+        "17p54左1-4",
+        "國圖重影。另查06589第814幅左首至四欄，張居正等後接辛亥，該處未見花或范。"
+      ]
+    },
+    {
+      "key": "009:1271",
+      "role": "original",
+      "head": [
+        1268,
+        "0513c",
+        "辛亥日辛夘時"
+      ],
+      "caption": [
+        "0513c",
+        "丁亥范應期狀元侍郎/辛亥  縊死  原本傳"
+      ],
+      "harvard": [
+        "辛亥日辛卯時",
+        "9p59右5題、9",
+        "丁亥范應期狀元侍郎／辛亥縊死原本傳"
+      ],
+      "ming": [
+        "17p54左5題、末",
+        "范應期狀元丁亥辛亥"
+      ]
+    },
+    {
+      "key": "009:1637",
+      "role": "original",
+      "head": [
+        1632,
+        "0523c",
+        "壬寅日庚子時"
+      ],
+      "caption": [
+        "0523d",
+        "壬辰孫丕揚冡宰/甲辰    原本傳"
+      ],
+      "harvard": [
+        "壬寅日庚子時",
+        "9p75左倒3→p76右2",
+        "壬辰孫丕揚冢宰／甲辰原本傳"
+      ],
+      "ming": [
+        "18p15右末",
+        "孫丕揚都堂壬辰甲辰"
+      ]
+    },
+    {
+      "key": "009:1688",
+      "role": "xing",
+      "head": [
+        1685,
+        "0525a",
+        "壬寅日辛丑時"
+      ],
+      "caption": [
+        "0525a",
+        "壬辰孫丕揚冡宰無子/甲辰      星案傳"
+      ],
+      "harvard": [
+        "壬寅日辛丑時",
+        "9p78右倒2",
+        "壬辰孫丕揚冢宰無子／甲辰無子星案傳"
+      ],
+      "ming": [
+        "18p17左1-3",
+        "徐浦給事、符佑知縣、王基仁等後壬辰日，未見孫"
+      ]
+    },
+    {
+      "key": "008:784",
+      "role": "aside",
+      "head": [
+        779,
+        "0423d",
+        "乙未日庚辰時"
+      ],
+      "caption": [
+        "0424a",
+        "丁卯唐順之㑹元都憲/辛亥  據星案乙亥日"
+      ],
+      "harvard": [
+        "乙未日庚辰時",
+        "8p37右→左2",
+        "丁卯唐順之會元都憲／辛亥據星案乙亥日"
+      ],
+      "ming": [
+        "15p34左倒2→末",
+        "唐順之會元丁卯辛亥（雙小官止都憲／有文名）"
+      ]
+    },
+    {
+      "key": "009:162",
+      "role": "aside",
+      "head": [
+        156,
+        "0482c",
+        "己卯日丁卯時"
+      ],
+      "caption": [
+        "0482d",
+        "丙申宋開春户部郎中平原人余得三/辛卯  命通㑹原本即此公所惠者"
+      ],
+      "harvard": [
+        "己卯日丁卯時",
+        "9p9右7",
+        "丙申宋開春戶部郎中平原人余得三／辛卯命通會原本即此公所惠者"
+      ],
+      "ming": [
+        "17p8左",
+        "袁福徽進士後乙卯戊子大貴接己巳日，未見宋"
+      ]
+    }
+  ],
+  "jicheng": [
+    [
+      "471/108下",
+      "陰武卿",
+      "丁亥庚戌丁酉辛亥"
+    ],
+    [
+      "471/109上",
+      "洪朝選",
+      "丙子丁酉戊寅壬子"
+    ],
+    [
+      "471/116中",
+      "沈坤",
+      "丁卯壬子己酉甲子"
+    ],
+    [
+      "471/117上",
+      "孫繼皋",
+      "庚戌丙戌己酉乙丑"
+    ],
+    [
+      "472/4下接5上",
+      "張學顏",
+      "甲申丙子庚辰辛巳"
+    ],
+    [
+      "472/10中",
+      "范應期",
+      "丁亥辛亥辛亥辛卯"
+    ],
+    [
+      "472/15中",
+      "孫丕揚",
+      "壬辰甲辰壬寅庚子"
+    ]
+  ],
+  "jichengNote": "题与各人所列干支合读，按位置规范。非逐条八字直书。唐顺之另见471/92中。",
+  "registers": {
+    "孫繼皋": [
+      "6793o8.jpg",
+      "以德",
+      1574,
+      25,
+      8,
+      18,
+      "壬戌"
+    ],
+    "范應期": [
+      "6752o4.jpg",
+      "伯楨",
+      1565,
+      39,
+      10,
+      7,
+      "乙巳"
+    ]
+  },
+  "plates": {
+    "c0.pdf": 38,
+    "nj4.pdf": 74,
+    "c2.pdf": 41,
+    "ncl.pdf": 254
+  },
+  "additional": {
+    "孫繼皋": [
+      "孫繼皐狀元庚戌丙戌己卯",
+      "己酉壬申丁亥庚戌"
+    ],
+    "范應期": [
+      "范應期狀元丁亥辛亥",
+      "丁亥辛亥辛亥辛卯"
+    ]
+  },
+  "terms": [
+    [
+      1550,
+      8,
+      17,
+      "戊寅",
+      "寒露",
+      "巳正二刻"
+    ],
+    [
+      1550,
+      9,
+      18,
+      "戊申",
+      "立冬",
+      "亥初初刻"
+    ],
+    [
+      1527,
+      10,
+      4,
+      "戊申",
+      "立冬",
+      "辰初刻（14左）"
+    ]
+  ],
+  "plates2": {
+    "dal3.pdf": [
+      3,
+      12,
+      13,
+      14
+    ],
+    "dal1.pdf": [
+      4,
+      13,
+      14,
+      15
+    ],
+    "dal2.pdf": [
+      4,
+      14,
+      15
+    ],
+    "m77.pdf": [
+      65
+    ],
+    "g69.pdf": [
+      15
+    ]
+  }
+}

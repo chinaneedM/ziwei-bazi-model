@@ -3771,3 +3771,7 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2026-12-30　卷八九日时题与钱汝京跨幅全柱
 
 2ac969fb7已核14/14。44cc5304e连续性52708932777/job163126089282通过，cc06b7b4全409/2040命中8未截断，外图超时52708932824原提交重跑通过。[两卷七百二十题](TIANWEN-R1-SANMING-720-DAY-HOUR-HEADINGS-20261230.md)转录663直合、50仅夘、7处异题牵涉36条年月小注。明17册12左至13右直书钱汝京己亥日己巳时。请求 tianwen-r1-sanming-720-day-hour-headings-20261230 待回执。原NEXT、六权威、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+### 2026-12-30　七对原本传与星案传及孙范两科
+
+7c80df9c6连续性52710167647/job163130157083通过，47eccebb全409/2040命中9未截断。[七对与两旁注](TIANWEN-R1-SANMING-SEVEN-XINGAN-PAIRS-AND-SUN-JIGAO-20261230.md)八九两卷17处检词，在双行小注16处，七组候选。《集成》所查同组全合原本侧，明刻孙例却在己酉题下直列己卯。嘉靖两年原历与科录分别合孙己卯、范辛亥。请求 tianwen-r1-sanming-seven-xingan-pairs-and-sun-jigao-20261230 待回执。原NEXT、六权威、69未决五P0、生产CLOSED不变。TRANSMISSION_IMPACT=NONE。
