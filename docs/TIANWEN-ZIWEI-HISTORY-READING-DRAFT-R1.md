@@ -663,3 +663,8 @@
 ### 2026-12-31　只核八座为什么可能看不出右弼的顺逆
 
 [俞樾右弼、文昌、八座三处受读与联动方向](research/TIANWEN-R1-YUYUE-FUBI-CHANGQU-BAZUO-JOINT-DIRECTION-CONTROL-20261231.md) · [复算](research/TIANWEN-R1-YUYUE-FUBI-CHANGQU-BAZUO-JOINT-DIRECTION-CONTROL-20261231.js)。俞文电子层三处皆顺，《全書》受读三处逆，邱文有巳亥月辅弼同舍的独立条件证言。两端点八座相同60/360，其中50组右弼不同；同时读右弼、八座、文昌，可在2500/4320抽象标签组区分全部八种人工方向组合。台辅封诰虽换表述，依文曲±2与固定时支起点12/12一致。清代传文补证，原叶未见，不断定早期流派或改变生产。
+
+
+### 2026-12-31　同题飞星书中的两组十四主星实际位置
+
+[《斗数观测录》朱子桥、吕祖两例](research/TIANWEN-R1-GUANCELU-ZHUZIQIAO-LUZU-FOURTEEN-STAR-AND-LIMIT-CONTROL-20261231.md) · [复算](research/TIANWEN-R1-GUANCELU-ZHUZIQIAO-LUZU-FOURTEEN-STAR-AND-LIMIT-CONTROL-20261231.js)。复用国图48693既登记物件，实际看零基15、17（印页十、十二）。甲戌正月廿三卯时可复现亥命天同、巳身天梁、卯官禄羊刃、辰紫相及顺限46–55卯、56–65辰。三奇在申、戌、子，俱入辰三方四正，非同宫。另一例明为相传吕祖生辰，复演太阳子守命、天同戌守身、巨门辰对宫；不认证真实生辰。仅近代文本实践和机械坐标证据，不据飞星外题判流派或替代早期原页，旧TW-OPEN-0026保持。
