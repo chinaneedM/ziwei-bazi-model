@@ -833,3 +833,7 @@ console.log(a);
 ### 2026-12-31　“外财”的长生到底取哪一层
 
 [卷十九外财五候选参照](research/TIANWEN-R1-JINGJI-WAICAI-CHANGSHENG-FIVE-MODEL-CONTROL-20261231.md) · [形式复算](research/TIANWEN-R1-JINGJI-WAICAI-CHANGSHENG-FIVE-MODEL-CONTROL-20261231.js)。清四库0810册262幅实际图读长生财戊申、丙寅；旧《精纪》电子两例相同。五种形式候选分别以正体财干、阳式五行长生、逐干阴阳长生及纳音条件组合，600抽象组合命中10/12/10/6/10。戊申排除现代戊寄丙的逐干长生直接解释，余四模型两例同合；甲见己亥、戊见壬申、庚见己亥等只作人工辨别对照。原页、输入参照及完整古法尚未裁定，不据此改产品。
+
+### 2026-12-31　名位马与驮宝不能互代
+
+[卷十六名位马及驮宝参照层](research/TIANWEN-R1-JINGJI-TUOBAO-MINGWEI-HORSE-REFERENCE-CONTROL-20261231.md) · [复算](research/TIANWEN-R1-JINGJI-TUOBAO-MINGWEI-HORSE-REFERENCE-CONTROL-20261231.js)。精纪甲寅、甲午、甲戌见丙申均为名位马；甲寅、甲申两条驮宝例均兼纳音水克火和甲生丙食神。通会另列甲子见戊寅为干财支路，纳音却是土生金。3600形式组合中，马位加食神与马位加纳音财各60、交集8；两个并列候选68及106项，三例不足以择一。甲子见庚寅仅为人工辨别。日时异读、四专亥位及原叶均未裁；不能由格名决定全书参照字段，亦不改产品。
