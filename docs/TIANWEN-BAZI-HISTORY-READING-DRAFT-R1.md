@@ -833,3 +833,7 @@ console.log(a);
 ### 2026-12-31　“外财”的长生到底取哪一层
 
 [卷十九外财五候选参照](research/TIANWEN-R1-JINGJI-WAICAI-CHANGSHENG-FIVE-MODEL-CONTROL-20261231.md) · [形式复算](research/TIANWEN-R1-JINGJI-WAICAI-CHANGSHENG-FIVE-MODEL-CONTROL-20261231.js)。清四库0810册262幅实际图读长生财戊申、丙寅；旧《精纪》电子两例相同。五种形式候选分别以正体财干、阳式五行长生、逐干阴阳长生及纳音条件组合，600抽象组合命中10/12/10/6/10。戊申排除现代戊寄丙的逐干长生直接解释，余四模型两例同合；甲见己亥、戊见壬申、庚见己亥等只作人工辨别对照。原页、输入参照及完整古法尚未裁定，不据此改产品。
+
+### 2026-12-31　生成财、自生自旺财与名位财的不同参照
+
+[卷19与卷7交叉核读](research/TIANWEN-R1-JINGJI-GENERATED-SELF-PHASE-MINGWEI-WEALTH-REFERENCE-20261231.md) · [复算](research/TIANWEN-R1-JINGJI-GENERATED-SELF-PHASE-MINGWEI-WEALTH-REFERENCE-20261231.js)。生成财用正体财干及财行生旺库的条件模型30项，自生自旺财用正体财干加目标纳音自阶段20项，交6；戊午火旺、己亥木生区别于土财申子辰。名位财戊子见庚戌，食神取戊庚干关系、墓及取财取戊子纳音火，庚戌正体纳音同金使目标元素未能区分。八候选仅两式合例。不将邻段移作外财实证或固定日干；未取得新原叶。
