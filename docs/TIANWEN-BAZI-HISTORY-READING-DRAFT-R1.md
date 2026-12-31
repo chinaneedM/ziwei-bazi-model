@@ -907,3 +907,8 @@ console.log(a);
 ### 2026-12-31　1482小满夜子初二刻：历书标签与大小刻
 
 [历日刻名对照](research/TIANWEN-R1-SHIQIE-1482-XIAOMAN-NIGHT-ZI-KE-ORDER-CONTROL-20261231.md)与[整数复算](research/TIANWEN-R1-SHIQIE-1482-XIAOMAN-NIGHT-ZI-KE-ORDER-CONTROL-20261231.js)。实录四月己亥朔、廿六甲子；大统平气参数计算小满小余9868.75分，名义23:41:06。明史加时算法末置小刻得初二，筮篋同段初初十分的前置小刻模型得初三。具体引用与一般刻名定义须分开；06286、FB.108.12(14)、NGJ同年官历定位，目标原叶未获。不是现代交节时刻或命术用日裁决。
+
+
+### 2026-12-31　俞正己十九年章法与官方历日的差分
+
+[1481改历议与1478/1497官方纪日](research/TIANWEN-R1-YU-ZHENGJI-1481-NINETEEN-YEAR-CYCLE-AND-OFFICIAL-DATE-CONTROL-20261231.md) · [整数复算](research/TIANWEN-R1-YU-ZHENGJI-1481-NINETEEN-YEAR-CYCLE-AND-OFFICIAL-DATE-CONTROL-20261231.js)。实录载俞氏以十九年七闰提出两次冬至朔同会，实际1478冬至丁丑、1497丙辰，官历十一月20/19日；提议己丑、戊辰均晚12日。大统19岁周6939.6075、235朔策6939.689355日，相差0.081855日；现代Moshier两年冬至至后朔相隔11日以上。补1482中朝四五月朔与目录印417—448的目标定位，未得官历原叶；不能以数学周期证明实际天象或命术月界。
