@@ -658,3 +658,8 @@
 ### 2026-12-31　不用208、228两幅仍可反推全表
 
 [双幅排除及不重叠图组](research/TIANWEN-R1-NANYANG-SIHUA-DISJOINT-FOLIO-CONTROL-20261231.md) · [复算](research/TIANWEN-R1-NANYANG-SIHUA-DISJOINT-FOLIO-CONTROL-20261231.js)。105张完整图保留40项唯一归属；再删其余任一幅的56次均一致。14幅与12幅两组扫描号完全分离，28及22图分别复现40列。最弱比较仍是233/241的乙科紫府与236/238的戊禄贪廉。两组属同版同录入，非独立古本；原页再取失败，保留牵线原字未决，不重计来源或改生产。
+
+
+### 2026-12-31　只核八座为什么可能看不出右弼的顺逆
+
+[俞樾右弼、文昌、八座三处受读与联动方向](research/TIANWEN-R1-YUYUE-FUBI-CHANGQU-BAZUO-JOINT-DIRECTION-CONTROL-20261231.md) · [复算](research/TIANWEN-R1-YUYUE-FUBI-CHANGQU-BAZUO-JOINT-DIRECTION-CONTROL-20261231.js)。俞文电子层三处皆顺，《全書》受读三处逆，邱文有巳亥月辅弼同舍的独立条件证言。两端点八座相同60/360，其中50组右弼不同；同时读右弼、八座、文昌，可在2500/4320抽象标签组区分全部八种人工方向组合。台辅封诰虽换表述，依文曲±2与固定时支起点12/12一致。清代传文补证，原叶未见，不断定早期流派或改变生产。
