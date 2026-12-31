@@ -922,3 +922,8 @@ console.log(a);
 ### 2026-12-31　玉井奥诀马将的年、日复合参照
 
 [禄宾马将](research/TIANWEN-R1-YUJING-LUBIN-MAJIANG-YEAR-DAY-COMPOSITE-REFERENCE-20261231.md) · [独立复算](research/TIANWEN-R1-YUJING-LUBIN-MAJIANG-YEAR-DAY-COMPOSITE-REFERENCE-20261231.js)。固定WYG卷十69a/b与集成622保存丁巳岁丙日亥马、遁辛、以丙日解释；相邻财官依日辰、亡劫参太岁。年支定位、年干遁支及日干评价分别建模，六个丙日的纯日马均不能得亥，年马改日干遁则己亥。3600名义年日组合四模型同值180，不能按同名合并。驿马四支上同一参照干的五虎/五鼠式相等，单例不裁起遁术名。明刻电子提取残损、原叶未获；不据明清传文断宋元年代，不改生产。
+
+
+### 2027-01-01　起通法甲子月例的年／月干参照反证
+
+[起通、虚邀及相通支组](research/TIANWEN-R1-YUANHAI-QITONG-MONTH-STEM-YEAR-STEM-REFERENCE-20270101.md) · [整数复算](research/TIANWEN-R1-YUANHAI-QITONG-MONTH-STEM-YEAR-STEM-REFERENCE-20270101.js)。文明书局99036既有物件数字40幅（印33）直接目读甲子月寅时卯命、甲己之年丙首、丁卯为通；同例亦见京台与星平传文。按同一五虎遁合法月柱条件甲子月对应戊癸年干组，年遁乙卯、月遁丁卯；8640名义标签两模型同1728、异6912。保留口诀借用、传写和作用域未知，不裁唯一法。另同页丙寅起变辛亥明确虚邀，支组相通不等六合。旧安命、胎息公式不重计，明刊起通原页本次未取，无新正式来源或运行时改动。
