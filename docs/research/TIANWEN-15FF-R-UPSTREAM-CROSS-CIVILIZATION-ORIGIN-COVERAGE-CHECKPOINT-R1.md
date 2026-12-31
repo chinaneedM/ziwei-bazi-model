@@ -3865,3 +3865,8 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2026-12-31　王应麟同名排除及出生纪日控制
 
 父b222f55连续性52935607698/job163888940359 PASS，曾布query409/2040、3命中文件逐项消歧，父13/14。[王应麟同名](TIANWEN-R1-WANG-YINGLIN-HOMONYM-AND-BIRTHDATE-EXCLUSION-20261231.md)固定Kanripo卷8/118a苏抚，南宋自志与圹记的癸未七月庚午；明实录1615巡抚应天同名官，JS校1223七月29非19及1543条件反推PASS。明人确切生年、原叶和版次未核，无新宋元月界例，候选query待CI。六权威、完整NEXT、69 OPEN五P0、CLOSED保持。TRANSMISSION_IMPACT=NONE。
+
+
+### 2026-12-31　宋太谏归属候选与李锐奉元术朔节窗口
+
+父0092c40连续性52937510972/job163895228383 PASS，王应麟query409/2040、2命中已消歧（大统历裸号、困学纪闻旧史论），父12通过1运行1照片超时失败。[奉元与1092年窗口](TIANWEN-R1-SONG-TAIJIAN-FENGYUAN-1092-MONTH-BOUNDARY-WINDOWS-20261231.md)复用已登记三车旧例，核宋齐愈官称与1127事件、李锐后出补修奉元及玉海1094颁观天；JS 13转月、64完整日窗口PASS，候选1093-01-07不具辨别力。未得独立生日、目标原叶或官历，候选query待CI。六权威、69 OPEN五P0、完整NEXT、CLOSED不动。TRANSMISSION_IMPACT=NONE。
