@@ -3845,3 +3845,8 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2026-12-31　《范围数》明刊06587起例数字书影
 
 父8be86ff连续性52928484364/job163865242172 PASS，紫炁query409/2040零字面命中未截断，父13/14。[原页及编码](TIANWEN-R1-FANWEISHU-06587-QIAN-KUN-NUMERIC-ENCODING-FOLIO-20261231.md)核Commons明刊第1–4幅；先天1844、后天303、合2147重放，乾数局部模型518400名义柱标签、1182不同合数，信息压缩反例。旧韩国图式、1430书目和赵迎归属不重计；未得整PDF及本地哈希、未穷尽历史语义去重。六权威、完整NEXT、69 OPEN五P0、CLOSED保持，新query待CI。TRANSMISSION_IMPACT=NONE。
+
+
+### 2026-12-31　《太黅》地域分气及浙江传文对照
+
+父b9c02b8连续性52929782614/job163869485148 PASS；范围数query409/2040、8命中文件未截断，逐文件消歧为4书目关联及4裸号命中文件。父13/14。[地域参数候选](TIANWEN-R1-TAIJIN-REGIONAL-QI-LATITUDE-AND-TIMING-WITNESS-20261231.md)实读06596A与ZJLib第2册PDF索引（截图3次失败），补旧三/二日、83/82刻传文支持；核五方分气、气至13日、四库六经奥论归属反证及太阳几何，独立JS PASS。非新增古叶或完整地域修正规则，六权威、完整NEXT、69 OPEN五P0、CLOSED不动，候选query待CI。TRANSMISSION_IMPACT=NONE。
