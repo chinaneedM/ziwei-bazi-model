@@ -837,3 +837,8 @@ console.log(a);
 ### 2026-12-31　名位马与驮宝不能互代
 
 [卷十六名位马及驮宝参照层](research/TIANWEN-R1-JINGJI-TUOBAO-MINGWEI-HORSE-REFERENCE-CONTROL-20261231.md) · [复算](research/TIANWEN-R1-JINGJI-TUOBAO-MINGWEI-HORSE-REFERENCE-CONTROL-20261231.js)。精纪甲寅、甲午、甲戌见丙申均为名位马；甲寅、甲申两条驮宝例均兼纳音水克火和甲生丙食神。通会另列甲子见戊寅为干财支路，纳音却是土生金。3600形式组合中，马位加食神与马位加纳音财各60、交集8；两个并列候选68及106项，三例不足以择一。甲子见庚寅仅为人工辨别。日时异读、四专亥位及原叶均未裁；不能由格名决定全书参照字段，亦不改产品。
+
+
+### 2026-12-31　同一个丙辰日壬辰时，在两段文字中为何相反
+
+[卷十三天定印及真官印](research/TIANWEN-R1-JINGJI-V13-TIANDINGYIN-DAY-HOUR-REFERENCE-CONFLICT-20261231.md) · [复算](research/TIANWEN-R1-JINGJI-V13-TIANDINGYIN-DAY-HOUR-REFERENCE-CONFLICT-20261231.js)。三印名均合日柱纳音，只有庚戌同时合日干本属。真官印电子层有三／四组，按日干与时干关系均为今日所谓七杀；720名义日时中七杀72，三组或四组仅5或6。传文前忌丙辰壬辰、后列同一日时真官印；己亥乙丑／乙亥也在时柱读法下重合。另壬子、乙未若当指定日的时柱则不合法，不能静默改字。相邻四大福神还以某干人分等，乙日己卯上等有丙／癸异文。原页与引书作用域未裁，不将宋代题署或电子传文当作日干唯一中心的定论。
