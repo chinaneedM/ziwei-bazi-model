@@ -3850,3 +3850,8 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2026-12-31　《太黅》地域分气及浙江传文对照
 
 父b9c02b8连续性52929782614/job163869485148 PASS；范围数query409/2040、8命中文件未截断，逐文件消歧为4书目关联及4裸号命中文件。父13/14。[地域参数候选](TIANWEN-R1-TAIJIN-REGIONAL-QI-LATITUDE-AND-TIMING-WITNESS-20261231.md)实读06596A与ZJLib第2册PDF索引（截图3次失败），补旧三/二日、83/82刻传文支持；核五方分气、气至13日、四库六经奥论归属反证及太阳几何，独立JS PASS。非新增古叶或完整地域修正规则，六权威、完整NEXT、69 OPEN五P0、CLOSED不动，候选query待CI。TRANSMISSION_IMPACT=NONE。
+
+
+### 2026-12-31　蔡京郑氏子旧例：崇天、纪元历分支与异地负控
+
+父ea061bd连续性52931258692/job163874395579 PASS，太黅query409/2040、1命中旧郑樵通志目录分片；照片超时原run52931258561重跑恢复，父13/14。[宋历边界复核](TIANWEN-R1-CAIJING-ZHENGFEN-1047-1107-CHONGTIAN-JIYUAN-MONTH-BOUNDARY-20261231.md)复用旧同柱校历，不重计；1047气策两支、1107立春壬辰563/1080日及现代星历Python PASS，日本历表初六与宋历初五不可混用。本例不能区分朔日/交节月界，气策异文、原叶及人物出生档案未闭合，候选query待CI。六权威、完整NEXT、69 OPEN五P0、CLOSED不变。TRANSMISSION_IMPACT=NONE。
