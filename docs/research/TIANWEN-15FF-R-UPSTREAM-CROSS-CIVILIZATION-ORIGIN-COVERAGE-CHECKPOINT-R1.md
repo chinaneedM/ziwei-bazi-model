@@ -3855,3 +3855,8 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2026-12-31　蔡京郑氏子旧例：崇天、纪元历分支与异地负控
 
 父ea061bd连续性52931258692/job163874395579 PASS，太黅query409/2040、1命中旧郑樵通志目录分片；照片超时原run52931258561重跑恢复，父13/14。[宋历边界复核](TIANWEN-R1-CAIJING-ZHENGFEN-1047-1107-CHONGTIAN-JIYUAN-MONTH-BOUNDARY-20261231.md)复用旧同柱校历，不重计；1047气策两支、1107立春壬辰563/1080日及现代星历Python PASS，日本历表初六与宋历初五不可混用。本例不能区分朔日/交节月界，气策异文、原叶及人物出生档案未闭合，候选query待CI。六权威、完整NEXT、69 OPEN五P0、CLOSED不变。TRANSMISSION_IMPACT=NONE。
+
+
+### 2026-12-31　曾布四亥及崇天历五重约束
+
+父902a1c7连续性52933153240/job163880668539 PASS，蔡京query409/2040、1命中旧SONG-FOUR-PILLAR分片；照片run52933153236重跑仍超时，父13成功1失败，保留门禁。[曾布1035条件复核](TIANWEN-R1-ZENGBU-1035-CHONGTIAN-QICE-CROSSCHECK-20261231.md)复用已登记四亥，核辛亥朔、崇天5314/2314及五条算术约束，JS实际PASS；现代Swiss Ephemeris本地实际运行，立冬候选前后分支丙戌/丁亥。初一为四柱条件逆推，非独立生日；未取得新增古叶、未裁月界，新query待CI。六权威、69 OPEN五P0、完整NEXT、CLOSED不动。TRANSMISSION_IMPACT=NONE。
