@@ -912,3 +912,8 @@ console.log(a);
 ### 2026-12-31　俞正己十九年章法与官方历日的差分
 
 [1481改历议与1478/1497官方纪日](research/TIANWEN-R1-YU-ZHENGJI-1481-NINETEEN-YEAR-CYCLE-AND-OFFICIAL-DATE-CONTROL-20261231.md) · [整数复算](research/TIANWEN-R1-YU-ZHENGJI-1481-NINETEEN-YEAR-CYCLE-AND-OFFICIAL-DATE-CONTROL-20261231.js)。实录载俞氏以十九年七闰提出两次冬至朔同会，实际1478冬至丁丑、1497丙辰，官历十一月20/19日；提议己丑、戊辰均晚12日。大统19岁周6939.6075、235朔策6939.689355日，相差0.081855日；现代Moshier两年冬至至后朔相隔11日以上。补1482中朝四五月朔与目录印417—448的目标定位，未得官历原叶；不能以数学周期证明实际天象或命术月界。
+
+
+### 2026-12-31　西征庚午元历的地方时间里差
+
+[里差与历算算子](research/TIANWEN-R1-GENGWU-YELU-LICHA-LOCAL-CLOCK-AND-CALENDAR-OPERATOR-CONTROL-20261231.md) · [独立复算](research/TIANWEN-R1-GENGWU-YELU-LICHA-LOCAL-CLOCK-AND-CALENDAR-OPERATOR-CONTROL-20261231.js)。元史卷56寻斯干为准，4359退位万约为0.04359历分/里，二万里名义4时00分02秒；卷57入交另为里差/18。算外积年文字值条件经朔3340，与郭津嵩2021复算相合；东、西跨日871/872离散标签，不同于现代出生分布。现代两城经差时间约3时17分44秒，不能将历史估里等同现代经度、真太阳时或官方时区；该历未颁行，不裁日柱用日和时支。目标原叶未得，P0保留。
