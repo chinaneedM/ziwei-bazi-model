@@ -3860,3 +3860,8 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2026-12-31　曾布四亥及崇天历五重约束
 
 父902a1c7连续性52933153240/job163880668539 PASS，蔡京query409/2040、1命中旧SONG-FOUR-PILLAR分片；照片run52933153236重跑仍超时，父13成功1失败，保留门禁。[曾布1035条件复核](TIANWEN-R1-ZENGBU-1035-CHONGTIAN-QICE-CROSSCHECK-20261231.md)复用已登记四亥，核辛亥朔、崇天5314/2314及五条算术约束，JS实际PASS；现代Swiss Ephemeris本地实际运行，立冬候选前后分支丙戌/丁亥。初一为四柱条件逆推，非独立生日；未取得新增古叶、未裁月界，新query待CI。六权威、69 OPEN五P0、完整NEXT、CLOSED不动。TRANSMISSION_IMPACT=NONE。
+
+
+### 2026-12-31　王应麟同名排除及出生纪日控制
+
+父b222f55连续性52935607698/job163888940359 PASS，曾布query409/2040、3命中文件逐项消歧，父13/14。[王应麟同名](TIANWEN-R1-WANG-YINGLIN-HOMONYM-AND-BIRTHDATE-EXCLUSION-20261231.md)固定Kanripo卷8/118a苏抚，南宋自志与圹记的癸未七月庚午；明实录1615巡抚应天同名官，JS校1223七月29非19及1543条件反推PASS。明人确切生年、原叶和版次未核，无新宋元月界例，候选query待CI。六权威、完整NEXT、69 OPEN五P0、CLOSED保持。TRANSMISSION_IMPACT=NONE。
