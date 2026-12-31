@@ -668,3 +668,8 @@
 ### 2026-12-31　同题飞星书中的两组十四主星实际位置
 
 [《斗数观测录》朱子桥、吕祖两例](research/TIANWEN-R1-GUANCELU-ZHUZIQIAO-LUZU-FOURTEEN-STAR-AND-LIMIT-CONTROL-20261231.md) · [复算](research/TIANWEN-R1-GUANCELU-ZHUZIQIAO-LUZU-FOURTEEN-STAR-AND-LIMIT-CONTROL-20261231.js)。复用国图48693既登记物件，实际看零基15、17（印页十、十二）。甲戌正月廿三卯时可复现亥命天同、巳身天梁、卯官禄羊刃、辰紫相及顺限46–55卯、56–65辰。三奇在申、戌、子，俱入辰三方四正，非同宫。另一例明为相传吕祖生辰，复演太阳子守命、天同戌守身、巨门辰对宫；不认证真实生辰。仅近代文本实践和机械坐标证据，不据飞星外题判流派或替代早期原页，旧TW-OPEN-0026保持。
+
+
+### 2026-12-31　紫微、紫炁：名称关联与安星机制分层
+
+[紫微异名、垣局与周期反证](research/TIANWEN-R1-ZIWEI-ZIQI-NAME-PERIOD-AND-ENCLOSURE-DISCRIMINATION-20261231.md) · [复算](research/TIANWEN-R1-ZIWEI-ZIQI-NAME-PERIOD-AND-ENCLOSURE-DISCRIMINATION-20261231.js)。晋书卷十一紫宫垣15星，续道藏年支安紫微并以紫气为异名，星学大成卷十九紫炁歌明示名义联系而紫炁论定28年周天；七政算旧参数10227.1792日。理想平均年模型12/60年同符号标签不能固定对应紫炁同一等分宫，联合周期84年。星学大成卷二木炁在角娄、卷十九木土同入命宫的垣局说保留语境。名称、星官、符号、历算和格局不混成一项；受读非新独立原叶，不断直接师承。
