@@ -3870,3 +3870,8 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2026-12-31　宋太谏归属候选与李锐奉元术朔节窗口
 
 父0092c40连续性52937510972/job163895228383 PASS，王应麟query409/2040、2命中已消歧（大统历裸号、困学纪闻旧史论），父12通过1运行1照片超时失败。[奉元与1092年窗口](TIANWEN-R1-SONG-TAIJIAN-FENGYUAN-1092-MONTH-BOUNDARY-WINDOWS-20261231.md)复用已登记三车旧例，核宋齐愈官称与1127事件、李锐后出补修奉元及玉海1094颁观天；JS 13转月、64完整日窗口PASS，候选1093-01-07不具辨别力。未得独立生日、目标原叶或官历，候选query待CI。六权威、69 OPEN五P0、完整NEXT、CLOSED不动。TRANSMISSION_IMPACT=NONE。
+
+
+### 2026-12-31　沈括奉元改历与宋辽29日异标签
+
+父df507fd连续性52939855020/job163903082023 PASS，宋太谏query409/2040、1命中旧14W三车影像，父13/14。[宋辽置闰反证](TIANWEN-R1-FENGYUAN-SHENKUO-1077-1078-SONG-LIAO-INTERCALATION-CONTROL-20261231.md)以笔谈、长编、辽史与朔表核1078岁首错29日；李锐补修冬至2/2、平朔3/6，第四区间无中气；Python精确分数实际PASS，现代星历另控。非新命例或完整官历、原叶未获，未改变权威，69 OPEN五P0、完整NEXT、CLOSED保持；新query待CI。TRANSMISSION_IMPACT=NONE。
