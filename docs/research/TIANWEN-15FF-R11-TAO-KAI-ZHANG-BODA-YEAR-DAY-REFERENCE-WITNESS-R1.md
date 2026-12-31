@@ -120,3 +120,7 @@ query_id=15ff-r11-taokai-zhangboda-year-day-20261208，checkpoint TW-CHECKPOINT-
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: four scoped Tao Kai year/day reference received-text and catalogue records (two received, two metadata); 1752 sources/349 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No original glyph, exact composition date, independent ancient manuscript, direct lineage, empirical validation or algorithm change. Resume independent early Ziwei and Song-Yuan operational evidence.
+
+## 2026-12-31｜永丰地域、1349教谕建厅及另一书目题署补证
+
+参见[限定补证](TIANWEN-R1-TAOKAI-YONGFENG-1349-OFFICE-AND-YEAR-DAY-WITNESS-CONTROL-20261231.md)。嘉靖广信府志卷12记至正戊子次年陶凯建厅、宋详续成；嘉靖县志明确广信府永丰、另载宦绩；总目卷59辜君政绩书记1347授职并有中元/江都与旧中立/天台异述。43241/210347实际获取目标电子提取但截图均失败，旧古叶与准确成文年限制不变。此为前向补证，不改变旧有限准入条目、独立见证数量或权威状态。
