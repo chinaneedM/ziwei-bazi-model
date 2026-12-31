@@ -917,3 +917,8 @@ console.log(a);
 ### 2026-12-31　西征庚午元历的地方时间里差
 
 [里差与历算算子](research/TIANWEN-R1-GENGWU-YELU-LICHA-LOCAL-CLOCK-AND-CALENDAR-OPERATOR-CONTROL-20261231.md) · [独立复算](research/TIANWEN-R1-GENGWU-YELU-LICHA-LOCAL-CLOCK-AND-CALENDAR-OPERATOR-CONTROL-20261231.js)。元史卷56寻斯干为准，4359退位万约为0.04359历分/里，二万里名义4时00分02秒；卷57入交另为里差/18。算外积年文字值条件经朔3340，与郭津嵩2021复算相合；东、西跨日871/872离散标签，不同于现代出生分布。现代两城经差时间约3时17分44秒，不能将历史估里等同现代经度、真太阳时或官方时区；该历未颁行，不裁日柱用日和时支。目标原叶未得，P0保留。
+
+
+### 2026-12-31　玉井奥诀马将的年、日复合参照
+
+[禄宾马将](research/TIANWEN-R1-YUJING-LUBIN-MAJIANG-YEAR-DAY-COMPOSITE-REFERENCE-20261231.md) · [独立复算](research/TIANWEN-R1-YUJING-LUBIN-MAJIANG-YEAR-DAY-COMPOSITE-REFERENCE-20261231.js)。固定WYG卷十69a/b与集成622保存丁巳岁丙日亥马、遁辛、以丙日解释；相邻财官依日辰、亡劫参太岁。年支定位、年干遁支及日干评价分别建模，六个丙日的纯日马均不能得亥，年马改日干遁则己亥。3600名义年日组合四模型同值180，不能按同名合并。驿马四支上同一参照干的五虎/五鼠式相等，单例不裁起遁术名。明刻电子提取残损、原叶未获；不据明清传文断宋元年代，不改生产。

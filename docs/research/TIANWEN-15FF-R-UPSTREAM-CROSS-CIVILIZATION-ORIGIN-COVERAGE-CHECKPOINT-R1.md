@@ -3910,3 +3910,8 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2026-12-31　西征庚午元历里差与跨日算子控制
 
 父6428cf4连续性52953019337/job163947060708 PASS，俞氏query409/2040、1命中旧国图历日汇编；父13/14。[里差研究](TIANWEN-R1-GENGWU-YELU-LICHA-LOCAL-CLOCK-AND-CALENDAR-OPERATOR-CONTROL-20261231.md)实际核元史卷56/57、耶律进表及西游录、郭津嵩2021论文转载及北大书目；JS 5230标签进退日与里差算子位置PASS，现代经度对照约42分差。未获新目标原叶、不等同现代真太阳时或已颁官历，新query待CI；六权威、完整NEXT、69 OPEN五P0、CLOSED保持。TRANSMISSION_IMPACT=NONE。
+
+
+### 2026-12-31　玉井禄宾马将三步复合参照
+
+父d588189连续性52954930379/job163953414941 PASS，里差query409/2040、2命中已核根既有寻斯干原登记等及草木子；父13/14。[马将专题](TIANWEN-R1-YUJING-LUBIN-MAJIANG-YEAR-DAY-COMPOSITE-REFERENCE-20261231.md)核固定WYG 69a/b、集成622、明刻数字残文，丁巳岁丙日例与年马年干遁、日干评价相容；JS 3600柱对反证PASS，前一断言预期纠正后四模型同值180。未获目标原叶或新独立宋元日干证据，保留题署与术名边界。新query待CI，六权威、完整NEXT、69 OPEN五P0、CLOSED保持。TRANSMISSION_IMPACT=NONE。
