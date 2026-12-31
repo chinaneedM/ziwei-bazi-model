@@ -932,3 +932,8 @@ console.log(a);
 ### 2027-01-01　子遥巳禄禁忌、制化例外及樊继祖例
 
 [卷6/8禁忌与例证控制](research/TIANWEN-R1-TONGHUI-ZIYAO-SI-FANJIZU-BLOCKER-AND-EXCEPTION-CONTROL-20270101.md) · [复算](research/TIANWEN-R1-TONGHUI-ZIYAO-SI-FANJIZU-BLOCKER-AND-EXCEPTION-CONTROL-20270101.js)。复用12-27已核明刊遥合链，固定四库系卷6/6a、卷8/1b同见樊继祖庚子己卯甲子甲子，年庚触及所列禁忌，卷6亦保留制化例外。卷8十组可拆年月中9组合通常五虎遁，戊子己丑例字面不合；严格局部禁字过滤仅3/10、4/10通过，不能认作完整格局。天一阁正德六年登科录0006699定位未得图，现代1480二月14候选与辛亥朔+13为甲子、两种月界均卯相容，非独立生日或效验。原刻、作用域与制化规则继续待证。
+
+
+### 2027-01-01　冲合禄马：冲出与合起的作用域
+
+[卷6冲合禄马、巫宝经引文及形式反证](research/TIANWEN-R1-TONGHUI-CHONGHE-LUMA-ALTERNATIVE-OPERATOR-AND-FILLING-CONTROL-20270101.md) · [复算](research/TIANWEN-R1-TONGHUI-CHONGHE-LUMA-ALTERNATIVE-OPERATOR-AND-FILLING-CONTROL-20270101.js)。明刊电子与四库系10a–11b工作读甲酉辛、乙申庚、戊卯乙、己寅甲，冲支与合拱支关系相容；第一组断句及第四组原字保留异文。巫宝经引文明确乙例有子辰合起申庚时不必再有寅冲，不能推广所有格。51840名义乙日输入限定无申、明干无庚余30000；仅冲7020、仅合774、两者84、均无22122，局部AND/OR差7794，不是成格统计。目标虚邀不等实际填实或合化，巳刑及完整条件另证。无新原叶、独立巫宝经底本及正式登记。

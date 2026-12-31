@@ -3934,3 +3934,8 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 ### 2027-01-01　《通会》子遥巳禄的禁忌与例外
 
 父2ac5252连续性53010465220/job164138729926 PASS；起通query409/2040、7命中旧登记或传承路径逐项消歧，父13/14。[樊继祖及卷6/8例栏](TIANWEN-R1-TONGHUI-ZIYAO-SI-FANJIZU-BLOCKER-AND-EXCEPTION-CONTROL-20270101.md)复用12-27明刊遥合，固定四库文本6a/1b核年庚与禁忌、制化例外，JS十组工作标签合法9、严格禁字3/4通过，另720抽象条件对照。0006699登科录与明刊目标页受阻，1480二月十四为待原录候选、朔节均卯，不裁实际命例或古法。新query待CI，六权威、完整NEXT、69 OPEN五P0、CLOSED保持。TRANSMISSION_IMPACT=NONE。
+
+
+### 2027-01-01　冲合禄马替代路径与填实边界
+
+父3286eca连续性53012256637/job164144725405 PASS，子遥巳query409/2040零字面命中；父12成功1运行1照片超时。[冲合禄马局部条件](TIANWEN-R1-TONGHUI-CHONGHE-LUMA-ALTERNATIVE-OPERATOR-AND-FILLING-CONTROL-20270101.md)实读明刊电子及固定WYG卷6 10a–11b，乙日子辰合起申庚可不另寅冲，四组工作读及疑字保留；JS 51840名义乙日标签中无申/明庚余30000、仅冲7020仅合774两者84，形式反证PASS，不作全格。目标原页、引书底本及作用域未闭合，六权威、完整NEXT、69 OPEN五P0、CLOSED保持，新query待CI。TRANSMISSION_IMPACT=NONE。
