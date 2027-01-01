@@ -747,3 +747,7 @@
 ### 2027-01-01　每组三合必有杖异毛刃之一，怎样读三方无凶曜
 
 四星从天杖起连续逆排，恰占模四的四类。只要四星都固定算凶，连本宫查一组三合就绝无清空之例。禄在巳申的24组年月中，毛不与禄同宫有22组，本宫无七凶只有13组。子年三月与七月可验本宫和外宫是否分看。[每组三合必有杖异毛刃之一，怎样读三方无凶曜](research/TIANWEN-R1-XUDAOZANG-TIANLU-MAOTOU-AND-THREE-SIDES-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-TIANLU-MAOTOU-AND-THREE-SIDES-20270101.py)
+
+### 2027-01-01　天寿天库两组歌交错，库贯各自入庙能否同见
+
+寿题三首点库，库题四首点寿。互换歌段或互换题与散文均能解释，卷二、卷三还有天库歌重见且末句异读。按后卷庙位，库须在午、贯须在未，本命库在年支、贯退一支，二者不能同时严格入庙。放宽至旺才有午年，再取乐才增未年。[天寿天库两组歌交错，库贯各自入庙能否同见](research/TIANWEN-R1-XUDAOZANG-SHOU-KU-VERSE-AND-GUAN-MIAO-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-SHOU-KU-VERSE-AND-GUAN-MIAO-20270101.py)
