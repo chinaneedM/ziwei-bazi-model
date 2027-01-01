@@ -335,5 +335,103 @@
     ],
     "limit": 20,
     "status": "REQUEST_TO_BE_PUBLISHED"
+  },
+  "celestial_catalogue_crosswalk": {
+    "ncl04973a": {
+      "url": "https://www.shidianguji.com/book/NCL04973A/chapter/1mjyln9xg0oii",
+      "lines": "299-307"
+    },
+    "wenyuange_siku_transcription": {
+      "url": "https://zh.wikisource.org/wiki/Page:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0675%E5%86%8A.djvu/124",
+      "status": "unproofread Siku transcription, not 1441 original leaf"
+    },
+    "wenyuange_1937_reprint_transcription": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SSID-12074551_%E6%96%87%E6%B7%B5%E9%96%A3%E6%9B%B8%E7%9B%AE.pdf#page=21",
+      "status": "1937 commercial reprint transcription; contains variants 洪武五年中星 and 洪武太陰五星經犯恒星占驗"
+    },
+    "mige": {
+      "url": "https://www.shidianguji.com/book/CADAL02053257/chapter/1lcjm810sd3pv",
+      "lines": "48-50"
+    },
+    "variants": [
+      {
+        "title": "洪武七政躔度",
+        "ncl": "洪武七政躔度二六册",
+        "wenyuange": "洪武七政纒度三十六册",
+        "mige": "七政躔度",
+        "decision": "Same core title candidate; numeral unresolved."
+      },
+      {
+        "title": "洪武四年／十四年七政躔度",
+        "ncl": "洪武四年七政躔度一世",
+        "wenyuange": "洪武十四年七政躔度一册",
+        "mige": "not explicit",
+        "decision": "Year numeral and OCR suffix unresolved."
+      },
+      {
+        "title": "天象類集",
+        "ncl": "7册",
+        "wenyuange": "7册",
+        "mige": "title only",
+        "decision": "Shared received-text title."
+      },
+      {
+        "title": "天象錄",
+        "ncl": "10册",
+        "wenyuange": "10册",
+        "mige": "not explicit",
+        "decision": "NCL/Wenyuange transcriptions agree."
+      },
+      {
+        "title": "洪武大統曆",
+        "ncl": "29册",
+        "wenyuange": "29册",
+        "mige": "not explicit",
+        "decision": "NCL/Wenyuange transcriptions agree."
+      },
+      {
+        "title": "洪武五更中星",
+        "ncl": "洪武五更中星",
+        "wenyuange": "洪武五更中星",
+        "other_reprint": "洪武五年中星",
+        "decision": "更/年 variant unresolved; don't normalize."
+      },
+      {
+        "title": "洪武五更／五星凌犯",
+        "ncl": "洪武五更凌犯",
+        "wenyuange": "洪武五星凌犯",
+        "other_reprint": "洪武太陰五星經犯恒星占驗",
+        "decision": "Do not merge until original leaves and textual identity compared."
+      },
+      {
+        "title": "洪武回回大統曆",
+        "ncl": "洪武回回大統曆",
+        "wenyuange": "洪武回回大統曆",
+        "mige": "回回大統曆",
+        "decision": "Shared title stem; no direct transmission inferred."
+      },
+      {
+        "title": "永樂大統曆",
+        "ncl": "永樂大統",
+        "wenyuange": "永樂大統曆",
+        "mige": "not explicit",
+        "decision": "Possible abbreviation."
+      },
+      {
+        "title": "永樂七政躔度",
+        "ncl": "14册",
+        "wenyuange": "13册",
+        "mige": "not explicit",
+        "decision": "Same title, different recorded extent."
+      },
+      {
+        "title": "大明清類天文分野書",
+        "ncl": "大明清類天文分野書",
+        "wenyuange": "大明清類天分野書",
+        "mige": "清類天文",
+        "decision": "Short/long title relation unresolved."
+      }
+    ],
+    "interpretation": "These are book-catalogue entries for court astronomy, calendar production and omen/observation materials; they are not direct evidence for Ziwei charting methods or an 18-star Ziwei text."
   }
 }
