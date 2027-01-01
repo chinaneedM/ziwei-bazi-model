@@ -131,7 +131,8 @@
   "notes": [
     "Digital transcriptions and catalog records are not independent physical-copy votes.",
     "The 1582 exact date is not stated by the official NAJ catalogue result.",
-    "No original target folio for the three candidates was inspected in this work package."
+    "No original target folio for the three candidates was inspected in this work package.",
+    "The NA09025 Shidian digital text is already registered for the 玉照 chapter; the Anming text is not a new source, but a scope extension of the same received-text object."
   ],
   "source_reuse_adjudication": {
     "existing_source_id": "EXT-SANCAI-HARVARD-1697-V8-LUMING",
@@ -141,7 +142,15 @@
     "shidian_target_text": "https://www.shidianguji.com/book/SDZJ0165/chapter/1k4pzw8s4hz4r",
     "target_scope": "人部卷一・祿命・十二宮安命訣",
     "physical_target_page": "UNBOUND",
-    "decision": "SAME_WORK_AND_VOLUME_SCOPE_EXTENSION_CANDIDATE; reuse existing source ID; no independent source vote"
+    "decision": "SAME_WORK_AND_VOLUME_SCOPE_EXTENSION_CANDIDATE; reuse existing source ID; no independent source vote",
+    "tianji": {
+      "existing_source_id": "EXT-TIANWEN-15FF-R11-YUZHAO-NA09025",
+      "existing_source_url": "https://www.shidianguji.com/book/NA09025/chapter/1m6t71w6ec2zu",
+      "previous_scope": "楊淙《星學正傳》卷首《玉照》電子受讀",
+      "new_scope_candidate": "same NA09025 item, 起安命法 / 安命月时 procedure",
+      "new_source_id": false,
+      "physical_item_binding": "not bound to NAA 子059-0011"
+    }
   },
   "registry_query_result": {
     "query_id": "tianwen-r1-anming-anchor-variants-20270101",
@@ -162,7 +171,32 @@
       "kangxi_36": 1,
       "year_1697": 3
     },
-    "semantic_result": "Sancai is already registered; the two other year-only hits are unrelated."
+    "semantic_result": "Sancai is already registered; the two other year-only hits are unrelated.",
+    "second_query": {
+      "query_id": "tianwen-r1-anming-yuantian-gang-edition-control-20270101",
+      "request_blob_sha": "cec28f3e342ede9243d9e9c0ea8b106346998ca7",
+      "manifest_blob_sha": "1259ba0624de1962cf58cca37440b823c5670f39",
+      "status": "PASS",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 15,
+      "per_term": {
+        "exact_title": 0,
+        "cadal_id": 0,
+        "archive_id": 0,
+        "shop_name": 0,
+        "year_1657": 2,
+        "volume_4": 13,
+        "volume_14": 2,
+        "yang_cong": 1
+      },
+      "semantic_adjudication": {
+        "yang_cong_hit": "EXT-TIANWEN-15FF-R11-YUZHAO-NA09025; same NA09025 digital book object, scope extension only",
+        "year_1657_hit": "one DOI suffix in 15FF-R8 plus unrelated existing registry text; no same-title witness",
+        "volume_hits": "generic bibliographic extent terms, no same-title witness",
+        "yuan_tiangang_exact_title": "no existing registry hit"
+      }
+    }
   },
   "yuantian_gang_edition_identity": {
     "scan_identifier": "02094346.cn",

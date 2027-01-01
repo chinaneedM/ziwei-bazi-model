@@ -16,9 +16,10 @@
         "No target original folio or colophon image inspected",
         "No direct transmission edge",
         "National Archives of Japan viewer is on-site access only; metadata being public does not mean remote original-image access.",
-        "Secondary 1582 catalog record conflicts with official NAJ title, author, extent and publisher details; do not bind the date to 子059-0011."
+        "Secondary 1582 catalog record conflicts with official NAJ title, author, extent and publisher details; do not bind the date to 子059-0011.",
+        "The Shidian NA09025 item is already registered as EXT-TIANWEN-15FF-R11-YUZHAO-NA09025 for its 玉照 chapter; the 安命法 text is a scope extension of that same digital object, not a new source."
       ],
-      "status": "ORIGINAL_FOLIO_ACCESS_RESTRICTED_AND_CATALOG_IDENTITY_CONFLICT",
+      "status": "EXISTING_RECEIVED_TEXT_SCOPE_EXTENSION_PLUS_SEPARATE_CATALOG_CANDIDATE",
       "institutional_catalog_details": {
         "title": "新刊京本釐正総括天機星学正伝",
         "reference_code": "子059-0011",
@@ -44,6 +45,15 @@
         "binding_to_naaj_item": "NOT_PROVEN",
         "target_method": "子起正月、逆数至本生月、从生月宫顺数出生时遇卯安命",
         "evidence_grade": "C_RECEIVED_DIGITAL_TEXT"
+      },
+      "existing_received_text_source_id": "EXT-TIANWEN-15FF-R11-YUZHAO-NA09025",
+      "existing_received_text_scope": "same Shidian NA09025 digital book object; prior registered chapter is 玉照, this candidate extends to 起安命法",
+      "new_source_id_authorized": false,
+      "separate_catalog_candidate": {
+        "reference_code": "子059-0011",
+        "status": "BIBLIOGRAPHIC_CANDIDATE_NOT_YET_ADMITTED",
+        "image_access": "ON_SITE_ONLY",
+        "identity_relation_to_NA09025": "NOT_PROVEN"
       }
     },
     {
@@ -62,7 +72,7 @@
         "The 14-juan 袁天纲五星三命指南 and 4-juan 新刊指南臺司袁天罡先生五星三命大全 are not to be merged on a modern editor's assertion alone.",
         "The attributed Yuan Tiangang title is not proof of Tang authorship."
       ],
-      "status": "EDITION_DATE_CONFLICT_AND_TEXTUAL_SCOPE_PENDING",
+      "status": "NEW_SOURCE_CANDIDATE_PENDING_EDITION_DATE_CONFLICT_AND_TARGET_PAGE",
       "edition_date_conflict": {
         "source_library_url": "https://sourcelibrary.org/zh/book/five-stars-three-fates-complete-guide-to-astrology-vol-1-tiangang",
         "source_library_claim": "Edition 1657; 81 scanned pages; estimated composition c.1200–1500 is explicitly an estimate, not a colophon",
@@ -75,6 +85,21 @@
         "target_page_locator": "Source Library index identifies Calculating the Palace of Destiny at scan p.15",
         "target_original_page": "NOT_VISUALLY_VERIFIED",
         "decision": "Do not treat 1657 as certain; do not treat this as a pre-1600/1607 witness; keep 14-juan 指南 and 4-juan 大全 separate pending physical comparison."
+      },
+      "registry_query_adjudication": {
+        "query_id": "tianwen-r1-anming-yuantian-gang-edition-control-20270101",
+        "status": "PASS",
+        "files": 409,
+        "records": 2040,
+        "matching_files": 15,
+        "exact_title_hits": 0,
+        "identifier_hits": 0,
+        "shop_name_hits": 0,
+        "year_1657_hits": 2,
+        "volume_fourteen_hits": 2,
+        "volume_four_hits": 13,
+        "semantic_duplicates_found": false,
+        "decision": "Keep as new-source candidate; do not admit until target page and edition identity are resolved."
       }
     },
     {
@@ -105,24 +130,23 @@
     }
   ],
   "transmission_impact": "NONE",
-  "admission_gate": "First R2 query PASS. SanCai is existing-source scope extension. Tianji has an on-site access boundary and catalog identity conflict. Yuan Tiangang Daquan has a 1657-vs-Ming edition-date conflict and separate 14-juan Guide relation unresolved. Run second R2 query before any formal source admission.",
+  "admission_gate": "R2 full-registry literal queries PASS. Tianji received text reuses EXT-TIANWEN-15FF-R11-YUZHAO-NA09025; NAJ item is a separate catalog candidate with on-site-only images. SanCai reuses EXT-SANCAI-HARVARD-1697-V8-LUMING. Yuan Tiangang Daquan remains a new-source candidate but edition date conflict and target page are unresolved. No formal source IDs added.",
   "registry_query_result": {
-    "status": "PASS",
-    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
-    "files": 409,
-    "records": 2040,
-    "matching_files": 3,
-    "matching_registry_terms": [
-      "三才發秘",
-      "陳雯",
-      "德星堂",
-      "康熙三十六年",
-      "1697"
-    ],
-    "unrelated_year_hits": [
-      "docs/research/MING-DATONG-YEHUOBIAN-12TM-CINII1976-IHP-SOURCE-SHARD-R1.json",
-      "docs/research/TIANWEN-15FF-R9-ZHU-SIBEN-SOURCE-SHARD-R1.json"
-    ],
-    "result_adjudication": "Reuse EXT-SANCAI-HARVARD-1697-V8-LUMING; no new source."
+    "first_query": {
+      "query_id": "tianwen-r1-anming-anchor-variants-20270101",
+      "status": "PASS",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 3,
+      "decision": "SanCai existing-source scope extension; Tianji digital text source already registered."
+    },
+    "second_query": {
+      "query_id": "tianwen-r1-anming-yuantian-gang-edition-control-20270101",
+      "status": "PASS",
+      "files": 409,
+      "records": 2040,
+      "matching_files": 15,
+      "decision": "No exact title or accession hit for Yuan Tiangang Daquan; generic 1657/four-juan hits semantically unrelated."
+    }
   }
 }
