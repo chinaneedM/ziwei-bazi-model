@@ -1,0 +1,52 @@
+{
+  "schema": "TIANWEN-ANMING-ANCHOR-VARIANTS-CANDIDATE-SHARD-R1",
+  "status": "PRE_ADMISSION",
+  "candidates": [
+    {
+      "candidate_id": "CANDIDATE-ANMING-CHOUAN-WANLI",
+      "title": "《新刊京本釐正總括天機星學正傳》",
+      "received_text_url": "https://www.shidianguji.com/book/NA09025/chapter/1m6t72khnkx86",
+      "institutional_catalog_url": "https://www.digital.archives.go.jp/file/1079276",
+      "secondary_dating_url": "https://www.guoxuedashi.com/shumu/483034g.html",
+      "claimed_dating": "MING_WANLI; Wanli 10 / 1582 is a secondary catalogue claim only",
+      "observed_method": "子起正月；逆数至本生月；从生月宫起生时；顺数遇卯安命",
+      "evidence_grade": "B institutional catalogue + C received digital transcription",
+      "limitations": [
+        "Official NAA record says Ming Wanli but not an exact year",
+        "No target original folio or colophon image inspected",
+        "No direct transmission edge"
+      ]
+    },
+    {
+      "candidate_id": "CANDIDATE-ANMING-YUANTIAN-GANG",
+      "title": "《新刊指南臺司袁天罡先生五星三命大全》",
+      "received_text_url": "https://www.shidianguji.com/book/CADAL02094346/chapter/1laydg32mtru6",
+      "library_locator_url": "https://ctext.org/library.pl?if=gb&remap=gb&res=3214",
+      "physical_copy_locator_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999002727-116188_%E6%96%B0%E5%88%8A%E6%8C%87%E5%8D%97%E8%87%BA%E5%8F%B8%E8%A2%81%E5%A4%A9%E7%BD%A1%E5%85%88%E7%94%9F%E4%BA%94%E6%98%9F%E4%B8%89%E5%91%BD%E5%A4%A7%E5%85%A8_%E7%AC%AC1%E5%86%8A.pdf",
+      "claimed_dating": "MING_PRINT; exact year unresolved",
+      "observed_method": "子起正月逆数至本生月；顺数出生时至卯安命",
+      "evidence_grade": "B catalogue / digital object locator + C received digital transcription",
+      "limitations": [
+        "Title attribution to Yuan Tiangang is not authorship proof",
+        "Exact imprint date and target original folio not inspected",
+        "Work identity against the 14-juan Yuan Tiangang Xingming Zhinan remains unresolved"
+      ]
+    },
+    {
+      "candidate_id": "CANDIDATE-ANMING-SANCAI-1697",
+      "title": "《三才發秘》",
+      "received_text_url": "https://www.shidianguji.com/book/SDZJ0165/chapter/1k4pzw8s4hz4r",
+      "secondary_dating_url": "https://www.guoxuedashi.com/shumu/gj-474854v.html",
+      "claimed_dating": "KANGXI_36 / 1697 secondary catalogue attribution",
+      "observed_method": "戌起正月逆数至本生月；从生月宫起生时顺数遇卯安命；明确批评俗本子起",
+      "evidence_grade": "B secondary edition catalogue + C received digital transcription",
+      "limitations": [
+        "No original Kangxi 36 imprint or target folio inspected",
+        "Solar-lodge explanation requires contextual reading",
+        "Not evidence that the 子-start method was historically false"
+      ]
+    }
+  ],
+  "transmission_impact": "NONE",
+  "admission_gate": "Await exact-HEAD all-root-and-shards literal query and semantic duplicate adjudication; no formal source IDs assigned"
+}
