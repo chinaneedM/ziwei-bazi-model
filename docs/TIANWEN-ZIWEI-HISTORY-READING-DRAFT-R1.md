@@ -791,3 +791,7 @@
 ### 2027-01-01　《星学枢要》太阴行度与正月初十参宿例
 
 第108至110幅列宿度、过宫和太阴歌。初一取各起宿第一度，十二起宫都与天杖相合。危初到初十走九日，日行十三度得觜，十二度得毕，逐宿计得参，三者都可在申。初始度与起算日未核清时，不能只以宫位同答认定传承。[《星学枢要》太阴行度与正月初十参宿例](research/TIANWEN-R1-XINGXUE-SHUYAO-MOON-DEGREE-MANSION-TENTH-DAY-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-SHUYAO-MOON-DEGREE-MANSION-TENTH-DAY-20270101.py)
+
+### 2027-01-01　六月起鬼与起柳，初日同宫仍可异宿
+
+文渊阁影印809册第300–301幅明言太阴行度用于身宫。六月《大成》起柳，《枢要》起鬼。两读在起点同居未，走过十三度同在柳午，中途过宫可异。正月假定同起界，九日后两表同申却分在毕、觜，不能由同宫推出同法。[六月起鬼与起柳，初日同宫仍可异宿](research/TIANWEN-R1-XINGXUE-DACHENG-0809-TAIYIN-SHEN-LIU-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-DACHENG-0809-TAIYIN-SHEN-LIU-20270101.py)
