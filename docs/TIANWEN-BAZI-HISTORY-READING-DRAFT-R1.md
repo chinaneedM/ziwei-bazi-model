@@ -1013,3 +1013,7 @@ console.log(a);
 ### 2027-01-01　自刃之后的二十四字与日主句读
 
 国图两件与韩国两件在自刃后分作短长两读。长读并见日主损妻、时主损子，宜以主为动词。朝元段实有时干二字及带阴人限定的年干取日支，纠正只据国图短读所能推定的范围。[自刃之后的二十四字与日主句读](research/TIANWEN-R1-JINGJI-V24-ZIREN-FEIREN-RIZHU-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V24-ZIREN-FEIREN-RIZHU-20270101.py)
+
+### 2027-01-01　真禄与真羊刃的遁干起点
+
+卷十五真禄干逐格顺进一干，全合卷二十四书影真羊刃十格。卷二十八起月、起时例在壬子与癸丑处分开。两表联合限定同一映射，尚未由此独断用年或用日。[真禄与真羊刃的遁干起点](research/TIANWEN-R1-JINGJI-ZHENYANGREN-TIGER-RAT-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-ZHENYANGREN-TIGER-RAT-20270101.py)
