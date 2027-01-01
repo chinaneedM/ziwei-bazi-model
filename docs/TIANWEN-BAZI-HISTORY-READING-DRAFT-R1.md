@@ -949,3 +949,7 @@ console.log(a);
 ### 2027-01-01　四建一字的十种可排组合
 
 [四件影像、卷六异文与公历见证](research/TIANWEN-R1-JINGJI-SIJIAN-YIZI-PILLAR-FIXED-POINTS-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-SIJIAN-YIZI-PILLAR-FIXED-POINTS-20270101.py)。要求年月日时整柱皆同，年上起月与日上起时各容十二项，交集恰十种，均有远离交节的实排例。国图两件八项合七，韩藏两件十项合九，《通会》四库系录文十项合十。己酉能与土字相应，却排不成四己酉。乙酉能排，不能凭此反校真土。凤凰池人物待独立核验。
+
+### 2027-01-01　凤凰池人物与宋代月界
+
+[十年候选及史书纪日](research/TIANWEN-R1-JINGJI-FENGHUANGCHI-SONG-CANDIDATE-WINDOWS-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-FENGHUANGCHI-SONG-CANDIDATE-WINDOWS-20270101.py)。只在960–1279内试算。节月与宋历表常月都容四辛卯的为1051，容四戊午的为1198、1258。另按节有1111、1018，闰二仍取卯可加991。保庆、恭圣两位杨氏按史载岁数反推年干支均不合。人物与月界未定，1258现代朔日与史书差一天，保留两种日序。
