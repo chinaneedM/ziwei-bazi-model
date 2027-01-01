@@ -90,29 +90,60 @@
   },
   "adjudication": {
     "classification": "NEW_RECEIVED_TEXT_CANDIDATE_NOT_PHYSICAL_WITNESS",
-    "dating": "1485 is a secondary report of the preface's Chenghua 21 era date; the 2001 paper prints 1486 as Gregorian conversion, which conflicts with calendar tables. Original preface not visually checked.",
-    "authorship": "Traditional Siku attribution to Qian Pu is disputed by a 2005 article whose abstract is available; full text and original title-page evidence not reviewed.",
+    "dating": "Conflicting secondary reports: 1995 dictionary says Chenghua 22 (1486); 2001 article says Chenghua 21 (1486). Calendar mapping is certain (21=1485, 22=1486), original preface is not visually available; unresolved.",
+    "authorship": "Composite compilation hypothesis: Qian Pu main abridgement, son Qian Shan 未收书目 supplement, as later Siku collation note attributes to Li Dan 2005. Full article not directly read.",
     "relationship_to_wenyuange": "Parallel later catalogue of the same imperial library is plausible; direct copying not proven.",
     "transmission_impact": "NONE",
     "open_issue": "TW-OPEN-0012"
   },
   "date_discrepancy": {
-    "secondary_source": "Zhang Jian, 关于严羽著作几个问题的再考辨, 北京大学学报 2001年第4期, printed p.137",
-    "printed_claim": "成化二十一年（1486）序",
+    "sources": [
+      {
+        "source": "周彦文《图书馆学与信息科学大辞典》“祕阁书目”条（1995-12）",
+        "claim": "明成化22年（1486）"
+      },
+      {
+        "source": "张健《关于严羽著作几个问题的再考辨》（2001年第4期，印页137）",
+        "claim": "成化二十一年（1486）"
+      }
+    ],
     "calendar_control": {
-      "era_year": "成化二十一年",
-      "ganzhi": "乙巳",
-      "gregorian": "1485",
-      "source": "Chinese Text Project date table; Chenghua 21 = 1485, Chenghua 22 = 1486"
+      "chenghua21": {
+        "ganzhi": "乙巳",
+        "gregorian": 1485
+      },
+      "chenghua22": {
+        "ganzhi": "丙午",
+        "gregorian": 1486
+      }
     },
-    "adjudication": "Preserve the paper's printed 1486 as a secondary-source conversion error; if the quoted era year is correct, the corresponding year is 1485. Original preface not inspected.",
-    "additional_problem": "The same paragraph says the Mige and Wenyuange cataloguing dates are broadly similar despite 1441 vs Chenghua 21 (~44 years apart); this cannot be treated as contemporaneous compilation."
+    "adjudication": "Two secondary datings conflict at the era-year numeral. Do not decide whether 2001 has a numeral error or 1995 has a different source; original preface not visually inspected. Withdraw earlier claim that 1486 is simply a secondary conversion error."
   },
   "authorship_dispute": {
-    "article": "《秘阁书目作者辨正》",
-    "database_id": "GDWE200500011",
-    "access": "Abstract only; full text not reviewed in this pass.",
-    "abstract_claim": "Challenges the received attribution 钱溥撰 as potentially 名实不符.",
-    "adjudication": "Keep 钱溥 / 钱山 / compiler roles unresolved; do not infer the article's full argument from its abstract."
+    "primary_summary": "Siku summary says Qian Pu recorded the first catalogue and his son Shan added omitted books, then they were merged.",
+    "later_annotation": "Siku summary collation note cites Li Dan 2005: main section is Qian Pu's abridgement of Wenyuange; 未收书目 section is by son Qian Shan. Another note cites Zhang Sheng/Wang Jianguo: Qian Pu's 内阁书目 may be the same work as 秘阁书目; Ma Yu attribution may be mistaken.",
+    "access_limit": "Later collation note reviewed; full 2005 and Zhang/Wang papers not directly read.",
+    "adjudication": "Treat as composite authorship / compilation-layer hypothesis, not a simple Qian Pu vs other-author dispute."
+  },
+  "npm_fragment_candidate": {
+    "title": "內閣書目",
+    "identifier": "平圖010696",
+    "first_party_metadata": {
+      "institution": "National Palace Museum",
+      "edition": "明藍格鈔本",
+      "surviving_volumes": 1,
+      "contributor": "錢溥",
+      "role": "編",
+      "access": "Metadata only; original viewer not yet retrieved."
+    },
+    "secondary_description": "1995 Zhou Yanwen dictionary says a fragment titled 內閣書目 at Taipei NPM has lost Qian Pu preface.",
+    "binding_status": "STRONG_CANDIDATE_NOT_VISUALLY_BOUND",
+    "distinct_from": {
+      "title": "內閣藏書目錄",
+      "identifier": "平圖010712-010713",
+      "edition": "清虞山錢氏述古堂藍格鈔本",
+      "attribution": "張萱",
+      "reason": "Different title, accession, copy date, and compiler."
+    }
   }
 }

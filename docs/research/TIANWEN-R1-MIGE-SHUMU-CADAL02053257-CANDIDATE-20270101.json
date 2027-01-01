@@ -5,8 +5,8 @@
   "title": "《秘阁书目》",
   "received_text_url": "https://www.shidianguji.com/book/CADAL02053257/chapter/1lcjm810sd3pv",
   "digital_object_id": "CADAL02053257",
-  "attribution": "Siku summary attributes to Qian Pu; a 2005 article 《秘阁书目作者辨正》 (CNKI GDWE200500011) challenges the attribution in its abstract. Full article not reviewed; compiler/author roles remain OPEN.",
-  "dating": "The 2001 secondary paper prints Chenghua 21 (1486); calendar cross-check shows Chenghua 21 = 1485, Chenghua 22 = 1486. Preserve this as a secondary conversion error; original preface not visually checked.",
+  "attribution": "Composite compilation candidate: Siku summary says Qian Pu compiled the main list and son Shan added omitted books; later Siku collation note cites Li Dan 2005 to assign main abridgement to Qian Pu and 未收书目 to Qian Shan. Full 2005 paper not directly read.",
+  "dating": "Conflicting secondary reports: 1995 dictionary gives Chenghua 22 (1486); 2001 paper gives Chenghua 21 (1486). Era mapping: Chenghua 21=1485, Chenghua 22=1486. Original preface not visually inspected.",
   "received_text_scope": "Main 陰陽書 category includes 紫微照膽經 before the explicit 未收書目 supplement.",
   "source_role": "RECEIVED_TEXT_CATALOGUE_WITNESS",
   "physical_glyph_authority": false,
@@ -47,12 +47,34 @@
   "date_evidence": "The Chenghua 21 (1485) date is reported by a 2001 secondary paper quoting the preface; not visually read from the Shidian 卷首 chapter or an original scan.",
   "secondary_source_conflicts": [
     {
-      "source": "Zhang Jian 2001, printed p.137",
-      "issue": "Chenghua 21 is converted as 1486, but calendar tables give 1485; the same paragraph's 'dates broadly similar' claim does not fit 1441 vs ~1485."
+      "source": "Zhou Yanwen 1995 dictionary",
+      "claim": "Chenghua 22 (1486)"
     },
     {
-      "source": "《秘阁书目作者辨正》 2005, CNKI GDWE200500011",
-      "issue": "Abstract challenges 钱溥 attribution; full text not available in this review."
+      "source": "Zhang Jian 2001, p.137",
+      "claim": "Chenghua 21 (1486)",
+      "issue": "Era-year numeral and Gregorian year do not match."
+    },
+    {
+      "source": "Li Dan 2005 as cited in later Siku collation note",
+      "claim": "Main list by Qian Pu; 未收书目 supplement by Qian Shan",
+      "issue": "Full article not directly reviewed."
     }
-  ]
+  ],
+  "npm_fragment_candidate": {
+    "title": "內閣書目",
+    "identifier": "平圖010696",
+    "edition": "明藍格鈔本",
+    "surviving_volumes": 1,
+    "contributor": "錢溥（編）",
+    "source": "Digital Archives record managed by NPM; 1995 dictionary says NPM fragment lost Qian Pu preface.",
+    "binding": "metadata and secondary description match; original page images not yet retrieved"
+  },
+  "distinguish_from": {
+    "title": "內閣藏書目錄",
+    "identifier": "平圖010712-010713",
+    "edition": "清虞山錢氏述古堂藍格鈔本",
+    "compiler": "張萱",
+    "note": "A separate work; do not merge with 平圖010696."
+  }
 }
