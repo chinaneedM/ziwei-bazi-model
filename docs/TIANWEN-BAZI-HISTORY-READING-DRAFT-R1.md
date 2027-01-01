@@ -969,3 +969,7 @@ console.log(a);
 ### 2027-01-01　子初与子正的刻数分辨
 
 [三件卷首逐时](research/TIANWEN-R1-HUITIAN-1256-TERM-CLOCK-INTERVALS-20270101.md) · [分数区间](research/TIANWEN-R1-HUITIAN-1256-TERM-CLOCK-INTERVALS-20270101.py)。固定李氏补术，国图221374与宛委本各21条完整时刻均合百刻，国图111520夏至、大暑、处暑异。大雪子正四刻、立夏其夜子初二刻可同在一套标记中。放开相位则不能唯一判定全日刻数。未跨推命书日干。
+
+### 2027-01-01　四立前十八日能精确到时吗
+
+[土王与卦气逐日核对](research/TIANWEN-R1-HUITIAN-1256-TUWANG-AND-GUAQI-20270101.md) · [复算](research/TIANWEN-R1-HUITIAN-1256-TUWANG-AND-GUAQI-20270101.py)。宝祐四年四处季土日签均不能分辨两种相差约六小时十七分的算法。十一月初七侯未济内可检验卦气余分。命书司令分日须另证。
