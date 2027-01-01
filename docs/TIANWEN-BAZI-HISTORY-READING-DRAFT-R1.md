@@ -1049,3 +1049,7 @@ console.log(a);
 ### 2027-01-01　真拱、假拱及“戊辰见壬午”的柱位
 
 两国图本写坐对，戊辰见后留白，韩国两本写年对且有壬午。正例年月同亥，单看例子分不出参照。负例辰午仍夹巳，若指定年月或日时均无解，跨组则可配成。真拱的条件另存，不能移作真合的定义。[真拱、假拱及“戊辰见壬午”的柱位](research/TIANWEN-R1-JINGJI-V22-ZHENGONG-JIAGONG-SLOT-CONTROL-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V22-ZHENGONG-JIAGONG-SLOT-CONTROL-20270101.py)
+
+### 2027-01-01　阙门两例的解释异文与日时次序
+
+甲子例己巳辛未合起时，乙丑例庚午壬申倒转也不合。韩国本解释句较两国图本多出辛后“为天官乙”。按两例外推，本命后第五、第七步恒可同时符合相应干名与夹位，照列序却只有12/60合起时。[阙门两例的解释异文与日时次序](research/TIANWEN-R1-JINGJI-V22-GONGYI-QUEMEN-TWO-ORDERS-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V22-GONGYI-QUEMEN-TWO-ORDERS-20270101.py)
