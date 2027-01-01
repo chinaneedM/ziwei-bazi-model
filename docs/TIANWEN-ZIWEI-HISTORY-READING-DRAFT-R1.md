@@ -763,3 +763,7 @@
 ### 2027-01-01　时刻总论的两个中段星题
 
 辰午原叶都题天印宮。子中前的贯、未中前的虚，恰好各与首题模型上一时支相合，尚不足移题。36个时段位置仅23处明写四刻，亥上另有异文。[时刻总论的两个中段星题](research/TIANWEN-R1-XUDAOZANG-HOUR-HEADINGS-MIDDLE-TAGS-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-HOUR-HEADINGS-MIDDLE-TAGS-20270101.py)
+
+### 2027-01-01　卷末圆图的旁字与安星法
+
+前七图取35处旁字，按两侧主星记位置。以图心支作年、六月起顺推可全合，单靠相邻关系尚有三组同样合格。年、月同移六位不改星间相对位置，甲庚两图提供了原页对照。[卷末圆图的旁字与安星法](research/TIANWEN-R1-XUDAOZANG-WHEEL-YEAR-MONTH-NEIGHBORS-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-WHEEL-YEAR-MONTH-NEIGHBORS-20270101.py)
