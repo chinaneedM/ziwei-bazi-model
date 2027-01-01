@@ -1081,3 +1081,7 @@ console.log(a);
 ### 2027-01-01　《四家注》三十岁入中与两条三十四岁例
 
 台北两件及北京第二册都读三十岁命入中宫。旧电子二岁须撤出影像证据。若初宫取五，顺行年龄减三合三例，逆行年龄减二失旁例。若初宫只知属凶，逆行从六出发仍合。先定初宫含义，才谈计岁。[《四家注》三十岁入中与两条三十四岁例](research/TIANWEN-R1-LUOLUZI-NCL06580-SANYUAN-AGE-20270101.md) · [复算](research/TIANWEN-R1-LUOLUZI-NCL06580-SANYUAN-AGE-20270101.py)
+
+### 2027-01-01　起运六十三日和两次约法
+
+三件《四家注》均先写日后写时，起讫与折算只合时。《五行精纪》两抄重出约法，三件韩国藏本单出。长段任删连续26字，仍不能把三岁化成二岁。重句和岁名须分别校勘。[起运六十三日和两次约法](research/TIANWEN-R1-WANG-63-SIJIA-JINGJI-DOUBLE-20270101.md) · [复算](research/TIANWEN-R1-WANG-63-SIJIA-JINGJI-DOUBLE-20270101.py)
