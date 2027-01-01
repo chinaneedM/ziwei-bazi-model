@@ -815,3 +815,7 @@
 ### 2027-01-01　亥年太阴列火，勾列木
 
 卷三影印显示亥年火栏还有官、病，两项都合宫主。把整栏改为木反添两处问题。亥年的勾单列在木，其余七次可辨的勾也合顺三支。保留太阴原列火、按序推木两个层次。[亥年太阴列火，勾列木](research/TIANWEN-R1-XINGXUE-DACHENG-0809-ANNUAL-HAI-TAIYIN-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-DACHENG-0809-ANNUAL-HAI-TAIYIN-20270101.py)
+
+### 2027-01-01　《星学大成》的虎廉和丧廉如何分年
+
+总诀把白虎与飞廉连说，年表却有六年作丧廉。核《星历考原》两神相对位置及《协纪辨方书》图、表、按语，十二年逐一吻合。仅据曜名且各支用一次仍有32解，加入白虎与丧门二择一才唯一。未解决进入紫微的年代。[《星学大成》的虎廉和丧廉如何分年](research/TIANWEN-R1-XINGXUE-HULIAN-SANGLIAN-XIEJI-RING-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-HULIAN-SANGLIAN-XIEJI-RING-20270101.py)
