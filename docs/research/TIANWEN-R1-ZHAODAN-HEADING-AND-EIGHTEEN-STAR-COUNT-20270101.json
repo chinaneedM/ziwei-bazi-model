@@ -72,8 +72,35 @@
       "天哭"
     ],
     "arithmetic": "11 + 4 + 3 = 18",
-    "interpretation": "Possible count of 18 auxiliary stars excluding central 紫微; structurally consistent but not proven by title alone.",
-    "evidence_grade": "Mixed: page27/28 direct image headings; full 天姚/天刑/天哭 list currently received-text transcription, not fully page-by-page original-glyph collated."
+    "interpretation": "18 stars excluding central Ziwei: 11 正曜 + 7 副曜 (four-star group plus Tianyao/Tianxing/Tianku); modern Wang Tingzhi taxonomy is a secondary interpretive cross-check, not primary evidence.",
+    "evidence_grade": "Mixed: p27/p28 direct image headings and four-star group; complete 11+7 classification is cross-checked against modern secondary Wang Tingzhi text; full 1607 original-leaf collation for 天姚/天刑/天哭 and 毛头/旄头 remains incomplete.",
+    "count_classification": {
+      "ziwei_primary_star_excluded": true,
+      "eleven_zhengyao": [
+        "天虚",
+        "天贵",
+        "天印",
+        "天寿",
+        "天空",
+        "红鸾",
+        "天库",
+        "天贯",
+        "文昌",
+        "天福",
+        "天禄"
+      ],
+      "seven_fuyao": [
+        "天杖",
+        "天异",
+        "旄头/毛头",
+        "天刃",
+        "天刑",
+        "天姚",
+        "天哭"
+      ],
+      "arithmetic": "11 + 7 = 18",
+      "taxonomy_source_grade": "modern secondary interpretation; exact bibliographic witness and textual dependence not independently adjudicated"
+    }
   },
   "identity_boundary": {
     "catalogue_title": "紫微照膽經",
@@ -92,5 +119,10 @@
     "Compare 1870 eighteen-star inventory and algorithm.",
     "Trace manuscript 4757 through 1946 transfer lists and present custody."
   ],
-  "transmission_impact": "NONE"
+  "transmission_impact": "NONE",
+  "modern_secondary_crosscheck": {
+    "attribution": "王亭之《谈斗数》, chapter/section 从十八飞星到紫微斗数",
+    "claim": "紫微为主星；11正曜+7副曜=18飞星",
+    "status": "secondary interpretive cross-check only; not admitted as a new formal source; no transmission edge"
+  }
 }
