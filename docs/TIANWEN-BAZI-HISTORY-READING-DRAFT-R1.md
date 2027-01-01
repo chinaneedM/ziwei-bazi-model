@@ -1073,3 +1073,7 @@ console.log(a);
 ### 2027-01-01　文昌从年还是从日，丙丁如何分辨
 
 74216卷一原图也写戊取庚、临官申。汪琴南引斗数而按日，《协纪》年表按岁，丙丁两干即便同干仍落异支。42859、20951分别从卷四、卷三起。74216序署1931，版权页载1932年11月。[文昌从年还是从日，丙丁如何分辨](research/TIANWEN-R1-MINGLI-JICHENG-74216-WENCHANG-IMPRINT-20270101.md) · [复算](research/TIANWEN-R1-MINGLI-JICHENG-74216-WENCHANG-IMPRINT-20270101.py)
+
+### 2027-01-01　夹禄原页的日字与两处分歧
+
+台北06580第59幅、06581第61幅与北京121839第一册第56幅均见日，首例作戊寅。四库徐注首例作戊辰，第四例壬字分在前幅末，须接读。壬后字形保留，依夹亥试读戌，仍不能解释壬日何以配壬子时。[夹禄原页的日字与两处分歧](research/TIANWEN-R1-LUOLUZI-NCL06580-JIALU-FOUR-IMAGES-20270101.md) · [复算](research/TIANWEN-R1-LUOLUZI-NCL06580-JIALU-FOUR-IMAGES-20270101.py)
