@@ -795,3 +795,7 @@
 ### 2027-01-01　六月起鬼与起柳，初日同宫仍可异宿
 
 文渊阁影印809册第300–301幅明言太阴行度用于身宫。六月《大成》起柳，《枢要》起鬼。两读在起点同居未，走过十三度同在柳午，中途过宫可异。正月假定同起界，九日后两表同申却分在毕、觜，不能由同宫推出同法。[六月起鬼与起柳，初日同宫仍可异宿](research/TIANWEN-R1-XINGXUE-DACHENG-0809-TAIYIN-SHEN-LIU-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-DACHENG-0809-TAIYIN-SHEN-LIU-20270101.py)
+
+### 2027-01-01　《星学大成》卷一的三个周天数与过宫图
+
+影印809册294–295幅总数365.2050，十二宫分项和365.2550，图旁另作365.2500。只调整多一秒的宫数无法调平。逐条转读图内十二界，与同卷过宫歌整数十项相同，井、轸有差，女宿只保留可读的度和秒。[《星学大成》卷一的三个周天数与过宫图](research/TIANWEN-R1-XINGXUE-DACHENG-0809-TWELVE-PALACES-TOTAL-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-DACHENG-0809-TWELVE-PALACES-TOTAL-20270101.py)
