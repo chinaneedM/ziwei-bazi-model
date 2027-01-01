@@ -961,3 +961,7 @@ console.log(a);
 ### 2027-01-01　建除能分到哪一天
 
 [白露与寒露复核](research/TIANWEN-R1-HUITIAN-1256-JIANCHU-BAILU-20270101.md) · [逐对复算](research/TIANWEN-R1-HUITIAN-1256-JIANCHU-BAILU-20270101.py)。八月初六至初九定、执、执、破，日支扣除建除位次，得申申酉酉，初八换建。国图111520按表11节重名，221374寒露前有异，合10节。两件十二中气均顺进。白露小注仍在初七。此例能区分建除取日，不能据此规定交节日全部时辰用新月柱。
+
+### 2027-01-01　会天历的积年与候日
+
+[补术与书影](research/TIANWEN-R1-HUITIAN-1256-LIRUI-PENTAD-RECONSTRUCTION-20270101.md) · [分数复算](research/TIANWEN-R1-HUITIAN-1256-LIRUI-PENTAD-RECONSTRUCTION-20270101.py)。李氏岁实3557466、日法9740按积年推回，卷首二十四气全合，国图111520年内另46个候日全合。单留这些候日反推白露仍为初八，立夏却跨午夜。保留卷首“其夜”及逐日白露异注，未据此设换月、夜子日干默认值。
