@@ -4091,3 +4091,5 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 2027-01-01｜[缺辛取酉，缺丁己为什么取未](TIANWEN-R1-JINGJI-V4-V5-REN-LACUNA-AND-WEI-20270101.md)。五件49图选栏，壬段题水仍两句齐，短句可连续脱八字，丁己四处取未，八组异支且固定六禄仍有两解。根及408片命中12文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
 
 2027-01-01｜[上五刻若归亥，命宫相同也可能分属两种时支](TIANWEN-R1-NANYANG-HALF-ZI-PALACE-PARITY-20270101.md)。P0 0006 补证。南阳堂卷三五及明经阁卷四复读，重核 PDF、六幅公开图、两份馆方清单，馆方三原图403。144组同阴阳仅随普通月奇偶，子亥可用命身宫距辨，跨月只看命宫可重合。根及408片命中3文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
+
+2027-01-01｜[卷六一百一十四幅命图的子亥时栏](TIANWEN-R1-NANYANG-V6-ZI-HAI-114-TIME-COLUMNS-20270101.md)。卷六114个盘心出生时栏、五幅复读。子12亥5，16对命身可读，478只验命，424时字待核。根及408片命中6文件，0006保持OPEN，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
