@@ -1,0 +1,96 @@
+{
+  "schema": "TIANWEN-ZHAODAN-EIGHTEEN-STAR-COUNT-CONTROL-R1",
+  "date": "2027-01-01",
+  "scope": "Existing 1607 NLC scan and received-text transcription only",
+  "existing_source_id": "EXT-TIANWEN-14I-NLC-02608-XUDAOZANG-ZIWEI-FOLIOS",
+  "direct_image_evidence": {
+    "page27": {
+      "pdf_page": 27,
+      "sha256": "26bb90285526053fcdc6a5b411fbf99cc40ea49ede2015485a63e6c102d05b2f",
+      "reading": "照膽經四言十八飛星直指序；另见十二宮分、天貫、天空。"
+    },
+    "page28": {
+      "pdf_page": 28,
+      "sha256": "e2b20539ac9de4889cb4b0a02bbc9e5e1126b69b6ebb5fb47fed77eb0d652e52",
+      "reading": "四星分宮和天杖起布歌起首。"
+    },
+    "page29": {
+      "pdf_page": 29,
+      "sha256": "856f6cd09f32b82cdbbced519f1ff108b79484399f48647da2a577e6a4e42eb5",
+      "reading": "天杖宫随生时顺至卯安命；起紫微例，未起子顺至本人生年太岁。"
+    },
+    "page30": {
+      "pdf_page": 30,
+      "sha256": "b59ce0f375d6273be0a0a54875e18f7a2db860068daf656cb0a4b513bbbc454b",
+      "reading": "寅年数至酉；天杖从子位起正月逆数，正月杖在子、异亥、毛戌、刃酉。"
+    }
+  },
+  "received_text_star_inventory": {
+    "twelve_palace_list": [
+      "紫微",
+      "天虚",
+      "天贵",
+      "天印",
+      "天寿",
+      "天空",
+      "红鸾",
+      "天库",
+      "天贯",
+      "文昌",
+      "天福",
+      "天禄"
+    ],
+    "four_star_group": [
+      "天杖",
+      "天异",
+      "毛头",
+      "天刃"
+    ],
+    "three_additional_stars": [
+      "天姚",
+      "天刑",
+      "天哭"
+    ],
+    "auxiliary_stars_excluding_ziwei": [
+      "天虚",
+      "天贵",
+      "天印",
+      "天寿",
+      "天空",
+      "红鸾",
+      "天库",
+      "天贯",
+      "文昌",
+      "天福",
+      "天禄",
+      "天杖",
+      "天异",
+      "毛头",
+      "天刃",
+      "天姚",
+      "天刑",
+      "天哭"
+    ],
+    "arithmetic": "11 + 4 + 3 = 18",
+    "interpretation": "Possible count of 18 auxiliary stars excluding central 紫微; structurally consistent but not proven by title alone.",
+    "evidence_grade": "Mixed: page27/28 direct image headings; full 天姚/天刑/天哭 list currently received-text transcription, not fully page-by-page original-glyph collated."
+  },
+  "identity_boundary": {
+    "catalogue_title": "紫微照膽經",
+    "section_title_1607": "照膽經四言十八飛星直指序",
+    "common_lexeme": "照膽經",
+    "identity": "UNRESOLVED",
+    "reason": "Section heading includes 序 and lacks 紫微 prefix; catalog entry may denote same work, related text or distinct work."
+  },
+  "crosswalk_boundary": {
+    "1870_title": "新刻合併十八飛星策天紫微斗數全集",
+    "relation_to_1607": "Title-level lexical similarity only; star list and algorithms not yet compared sufficiently."
+  },
+  "next_checks": [
+    "Collate 1607 p27–32 against an independent edition.",
+    "Verify whether 天姚/天刑/天哭 are in the same textual section on original leaves.",
+    "Compare 1870 eighteen-star inventory and algorithm.",
+    "Trace manuscript 4757 through 1946 transfer lists and present custody."
+  ],
+  "transmission_impact": "NONE"
+}

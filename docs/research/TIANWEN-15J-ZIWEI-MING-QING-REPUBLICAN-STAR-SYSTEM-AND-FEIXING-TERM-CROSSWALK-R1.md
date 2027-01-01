@@ -50,3 +50,8 @@
 **结论等级**：作品／书目共存和局部操作有证据；四组规则机械完全同一、从明到民国单线直传、唐宋陈抟原著／最早起源均**未证**。本批没有发现/制造新原字，不新增史料来源，不增加传承节点或边；原有 969 条来源（647 根＋322 扩展，142 分片）、图谱 438 节点/356 边、矩阵222/222、遗漏14项（5 P0）、G893 5/6 定位且0/6历史终判及确定性排盘 CLOSED 均不变。
 
 transmission_impact: NONE — evidence-scoped breadth comparison of existing sources only; no new stemmatic edge, independent physical witness, original glyph, historical algorithm ruling or runtime chart change.
+
+
+### 2027-01-01｜1607“十八飞星”标题与星数口径
+
+[新增计数控制报告](./TIANWEN-R1-ZHAODAN-HEADING-AND-EIGHTEEN-STAR-COUNT-20270101.md)指出：卷一受读文本可拆为十二宫分（含紫微）、四星分宫（杖、异、毛、刃）及姚、刑、哭三项。排除紫微后为11+4+3=18颗辅助星。这为“十八飞星”提供一种内部一致的计数解释，但不证明目录书名《紫微照胆经》与篇题“照胆经四言十八飞星直指序”同书；“序”字及原页范围必须保留。
