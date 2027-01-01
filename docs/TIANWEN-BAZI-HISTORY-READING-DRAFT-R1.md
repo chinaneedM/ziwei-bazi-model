@@ -1117,3 +1117,7 @@ console.log(a);
 ### 2027-01-01　《五行精纪》卷二十九两处“合”
 
 五份影像读“四孟四季日亦同”。若以女日比夫年，同组 1200 对仍有 200 对触及后句，不能把“合嫁”一概解成五合，也未给出真假合判据。[《五行精纪》卷二十九两处“合”](research/TIANWEN-R1-JINGJI-V29-DAY-HE-SPOUSE-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V29-DAY-HE-SPOUSE-20270101.py)
+
+### 2027-01-01　《五行精纪》夫位巳命与本年尅生日
+
+三抄乙形与韩图折框分录。仅拿乙干木即可解释孤句，但相邻甲子、甲戌三例合看支持纳音，己巳为拟校。五图同见尅生日，年日所取字段仍待证。[《五行精纪》夫位巳命与本年尅生日](research/TIANWEN-R1-JINGJI-V29-SPOUSE-MUYEAR-KE-BIRTHDAY-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V29-SPOUSE-MUYEAR-KE-BIRTHDAY-20270101.py)
