@@ -1025,3 +1025,7 @@ console.log(a);
 ### 2027-01-01　巫伋、滕康的元辰与六害辨别
 
 巫例年月、日时合元辰歌而皆不合六害，交叉另见两对六合。滕例丑午重出，无法辨别两法。逐支重定阴阳与直接查常术歌诀在男例同值，旧稿已加更正。[巫伋、滕康的元辰与六害辨别](research/TIANWEN-R1-JINGJI-YUANCHEN-LIUHAI-WU-TENG-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-YUANCHEN-LIUHAI-WU-TENG-20270101.py)
+
+### 2027-01-01　巫伋的壬申与甲申，滕康的正与半
+
+九件书影按书分读。《精纪》巫伋月柱壬申，《通会》甲申。保留己卯年与申支，壬申符合配干。滕例乙丑见壬午属半仍入举证，不能用只收正的办法过滤命例。[巫伋的壬申与甲申，滕康的正与半](research/TIANWEN-R1-SANMING-WU-TENG-SHEN-YUANCHEN-20270101.md) · [复算](research/TIANWEN-R1-SANMING-WU-TENG-SHEN-YUANCHEN-20270101.py)
