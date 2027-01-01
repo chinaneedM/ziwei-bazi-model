@@ -755,3 +755,7 @@
 ### 2027-01-01　天姚条后的丑栏与哭毛二星
 
 栏头丑下小字并排“哭臨”，大字从“丑宮”起恰成四句七言。丑栏可能特指哭，尚不能给全组重题。若要求姚、毛、哭同宫则无解，放到身命两处则有112个名义时槽。[天姚条后的丑栏与哭毛二星](research/TIANWEN-R1-XUDAOZANG-YAO-KU-MAO-CHOU-BOUNDARY-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-YAO-KU-MAO-CHOU-BOUNDARY-20270101.py)
+
+### 2027-01-01　卷末十幅圆图的六十甲子
+
+每图六处干支，从图底往右逐次加十，换到下一图同方位加十一。56处能取，四处只推不改。图心星逐一对应外圈甲子至癸酉一旬，图心支与对应外圈支相差五位。年龄歌的六个甲年要反向读。[卷末十幅圆图的六十甲子](research/TIANWEN-R1-XUDAOZANG-TEN-WHEELS-SIXTY-PAIRS-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-TEN-WHEELS-SIXTY-PAIRS-20270101.py)
