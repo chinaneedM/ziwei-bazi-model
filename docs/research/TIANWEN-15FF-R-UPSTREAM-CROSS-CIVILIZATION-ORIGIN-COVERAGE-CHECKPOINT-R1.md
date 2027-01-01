@@ -4081,3 +4081,5 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 2027-01-01｜[石参政一例的跨卷异序与真合的两处用法](TIANWEN-R1-JINGJI-18-19-SHI-ZHENHE-20270101.md)。四件五册20幅复核命例与歌换卷倒序、日字、寅庚、否字和反向合字，分别复算518400种名义组合及720组日时。根及408片命中4文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
 
 2027-01-01｜[南阳堂卷三的十五岁与飞天三杀逐星次序](TIANWEN-R1-NANYANG-TONGLIMIT-THREESHA-79-80-20270101.md)。TW-OPEN-0066/0067复核同件五图，九次逐年各走正负一步也不能从官禄返命，三杀两种具名排法有24/36异位，均留待独立早本。根及408片命中2文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
+
+2027-01-01｜[十四回命，十五再看命的越南注语与三杀末行换序](TIANWEN-R1-VIETNAM-QNB-VTL-14-15-THREESHA-20270101.md)。三件16幅，V 两排本不重复计证人。复核常见短表遍十二宫、本书长表缺父田、年支参照及三名位置。根及408片命中2文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
