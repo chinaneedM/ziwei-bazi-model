@@ -965,3 +965,7 @@ console.log(a);
 ### 2027-01-01　会天历的积年与候日
 
 [补术与书影](research/TIANWEN-R1-HUITIAN-1256-LIRUI-PENTAD-RECONSTRUCTION-20270101.md) · [分数复算](research/TIANWEN-R1-HUITIAN-1256-LIRUI-PENTAD-RECONSTRUCTION-20270101.py)。李氏岁实3557466、日法9740按积年推回，卷首二十四气全合，国图111520年内另46个候日全合。单留这些候日反推白露仍为初八，立夏却跨午夜。保留卷首“其夜”及逐日白露异注，未据此设换月、夜子日干默认值。
+
+### 2027-01-01　子初与子正的刻数分辨
+
+[三件卷首逐时](research/TIANWEN-R1-HUITIAN-1256-TERM-CLOCK-INTERVALS-20270101.md) · [分数区间](research/TIANWEN-R1-HUITIAN-1256-TERM-CLOCK-INTERVALS-20270101.py)。固定李氏补术，国图221374与宛委本各21条完整时刻均合百刻，国图111520夏至、大暑、处暑异。大雪子正四刻、立夏其夜子初二刻可同在一套标记中。放开相位则不能唯一判定全日刻数。未跨推命书日干。
