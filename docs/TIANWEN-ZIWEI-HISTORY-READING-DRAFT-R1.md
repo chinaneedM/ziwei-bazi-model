@@ -807,3 +807,7 @@
 ### 2027-01-01　《星学大成》干神二十四处与午宫内距
 
 影印314–315幅支持卷二宫宽合355.5度。两本《元史》与卷一图三种界线下，二十四处都落本宫。若张一、柳十一正是午宫两侧各七度半的内端点，应相距十五度，约歌只得十一，《元史》只得9.31。保留归属举例和精确分界两解。[《星学大成》干神二十四处与午宫内距](research/TIANWEN-R1-XINGXUE-DACHENG-0809-GANSHEN-INTERNAL-ARCS-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-DACHENG-0809-GANSHEN-INTERNAL-ARCS-20270101.py)
+
+### 2027-01-01　十干变曜横图百格与偏官化囚孤例
+
+809册302幅核十行百格，干曜均按歌诀轮转。甲行壬计注偏官化囚，其他九行同列偏印。田宅前所属段重写陰，横图、303幅分题及305幅歌诀支持释作印，原文与校读分列。不能由此认定斗数四化的直接来源。[十干变曜横图百格与偏官化囚孤例](research/TIANWEN-R1-XINGXUE-DACHENG-0809-BIANYAO-YIN-HORIZONTAL-CHART-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-DACHENG-0809-BIANYAO-YIN-HORIZONTAL-CHART-20270101.py)
