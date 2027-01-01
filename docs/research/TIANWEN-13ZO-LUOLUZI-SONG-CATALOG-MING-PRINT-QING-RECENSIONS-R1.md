@@ -27,3 +27,8 @@
 - [台湾国图 06589 主文件介绍](https://commons.wikimedia.org/wiki/File:NCL-06589_1_三命通會.pdf)及[原 PDF 第 962 页](https://upload.wikimedia.org/wikipedia/commons/f/f4/NCL-06589_1_%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83.pdf#page=962)。此是既登记的同一物理副本，增加卷十一页位，见证数仍为一份。
 - [徐题辑本提要](https://zh.wikisource.org/zh-hant/珞琭子三命消息賦註_(四庫全書本))及[徐题注本传文](https://zh.wikisource.org/zh-hant/珞琭子三命消息賦注)。[曇瑩题名本提要](https://www.shidianguji.com/zh/book/SK1604/chapter/1m1fa77hoyvih)、[序文](https://www.shidianguji.com/zh/book/SK1604/chapter/1jurf2g00x0di)及[折除条](https://www.shidianguji.com/zh/mid-page/7352264381494902811)。
 - [《三命通会》四库提要](https://www.shidianguji.com/zh/book/SK1610/chapter/1m1evhxpy8u15)与[四库本卷十一接受文本](https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷11)。影像文件与逐页 SHA-256 见[证据清单](./TIANWEN-13ZO-LUOLUZI-WITNESS-EVIDENCE-R1.json)。
+
+
+## 2027-01-01增补｜王廷光注年日本主的元刊本直接页证
+
+NCL-06580的馆方元刊本著录与1123年王廷光序文此前已登记。本轮新增该同一物件PDF第6页的直接视觉核读：可辨“本主休囚者，以年为本，以日为主”，并接遁月从年、遁时从日的操作说明。该页与NGJ121839数字受读中同段相合，但不是第二件宋代独立事件；06581为影钞元刊，亦不加独立票数。1123仍是序文署年，不把它直接当成现存元刊印年或逐字成文年。此项为既有来源的页位范围扩展，非正式来源新增。详情见[原页报告](./TIANWEN-R1-LUOLUZI-NCL06580-WANG-DAY-STEM-ANCHOR-20270101.md)。
