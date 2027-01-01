@@ -132,7 +132,8 @@
     "Digital transcriptions and catalog records are not independent physical-copy votes.",
     "The 1582 exact date is not stated by the official NAJ catalogue result.",
     "No original target folio for the three candidates was inspected in this work package.",
-    "The NA09025 Shidian digital text is already registered for the 玉照 chapter; the Anming text is not a new source, but a scope extension of the same received-text object."
+    "The NA09025 Shidian digital text is already registered for the 玉照 chapter; the Anming text is not a new source, but a scope extension of the same received-text object.",
+    "The CADAL02094346 transcription has two separate Anming clues: a 子-start month-hour rule and a distinct 星辰推 route from 午 to 酉. The second route's OCR term 太陂 is unresolved; both require p.15 original-image reading."
   ],
   "source_reuse_adjudication": {
     "existing_source_id": "EXT-SANCAI-HARVARD-1697-V8-LUMING",
@@ -208,6 +209,16 @@
     "conflict": "1657 is Qing Shunzhi 14, incompatible with a literal Ming imprint classification",
     "target_page_locator": "scan page 15",
     "visual_original_reading": "NOT_DONE",
-    "guide_vs_complete_compendium": "14-juan 指南 and 4-juan 大全 remain separate until original-text and physical-copy crosswalk."
+    "guide_vs_complete_compendium": "14-juan 指南 and 4-juan 大全 remain separate until original-text and physical-copy crosswalk.",
+    "method_lines": {
+      "shidian_url": "https://www.shidianguji.com/book/CADAL02094346/chapter/1laydg32mtru6",
+      "line_range": "264-276",
+      "method_A": "month-hour 子-start, reverse month, forward birth hour to 卯; four-month 寅-hour example ends at 戌 per OCR",
+      "method_B": "separate 星辰推 route; starts at 午 and counts 子丑寅... to 酉; the term transcribed 太陂 is unverified",
+      "visual_page_locator": "https://sourcelibrary.org/zh/book/five-stars-three-fates-complete-guide-to-astrology-vol-1-tiangang/page/6992cac0d4d545ae73feea80",
+      "page_number": 15,
+      "visual_page_reading": "NOT_DONE",
+      "warning": "Do not conflate two methods or normalize 太陂 to a guessed star name."
+    }
   }
 }
