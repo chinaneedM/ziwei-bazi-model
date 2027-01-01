@@ -1,80 +1,64 @@
 {
-  "schema": "TIANWEN-MIGE-SHUMU-CANDIDATE-R1",
-  "candidate_id": "CANDIDATE-MIGE-SHUMU-CADAL02053257",
+  "schema": "TIANWEN-NEIGE-SHUMU-NCL04973A-CANDIDATE-R1",
+  "candidate_id": "CANDIDATE-NEIGE-SHUMU-NCL04973A",
   "status": "PRE_ADMISSION_RECEIVED_TEXT_ONLY",
-  "title": "《秘阁书目》",
-  "received_text_url": "https://www.shidianguji.com/book/CADAL02053257/chapter/1lcjm810sd3pv",
-  "digital_object_id": "CADAL02053257",
-  "attribution": "Composite compilation candidate: Siku summary says Qian Pu compiled the main list and son Shan added omitted books; later Siku collation note cites Li Dan 2005 to assign main abridgement to Qian Pu and 未收书目 to Qian Shan. Full 2005 paper not directly read.",
-  "dating": "Conflicting secondary reports: 1995 dictionary gives Chenghua 22 (1486); 2001 paper gives Chenghua 21 (1486). Era mapping: Chenghua 21=1485, Chenghua 22=1486. Original preface not visually inspected.",
-  "received_text_scope": "Main 陰陽書 category includes 紫微照膽經 before the explicit 未收書目 supplement.",
-  "source_role": "RECEIVED_TEXT_CATALOGUE_WITNESS",
-  "physical_glyph_authority": false,
+  "title": "《内阁书目》",
+  "digital_object_id": "NCL04973A",
+  "chapter_ids": {
+    "simplified": "1mjyln9xg0oii",
+    "traditional": "1lz8bx0ekp7vy"
+  },
+  "received_text_url": "https://www.shidianguji.com/book/NCL04973A/chapter/1mjyln9xg0oii",
+  "attribution": "Shidian heading attributes [明]钱溥编; not independently verified.",
+  "physical_source": "UNKNOWN",
+  "content_scope": "Digital received text includes catalogue headings and item records; no original page images reviewed.",
+  "key_headings": [
+    "类书",
+    "政书",
+    "刑书",
+    "本朝",
+    "性理",
+    "经济",
+    "史",
+    "史附",
+    "史杂",
+    "子书",
+    "子杂",
+    "法帖",
+    "兵法",
+    "易经类"
+  ],
+  "celestial_items": [
+    "洪武七政躔度",
+    "天象类集",
+    "洪武四年七政躔度",
+    "天象录",
+    "洪武大统历",
+    "洪武五更中星",
+    "洪武五更凌犯",
+    "永乐大统",
+    "永乐七政躔度"
+  ],
+  "divination_items": [
+    "行兵择日书",
+    "行军杂占",
+    "风角集",
+    "奇门遁甲",
+    "禽星选捧书",
+    "八门遁甲"
+  ],
+  "ziwei_zhaodan_find": "NO_MATCH_IN_CURRENT_RECEIVED_TEXT_SEARCH",
   "not_proven": [
-    "No original manuscript or earliest edition directly inspected",
-    "No proof of direct copying from Wenyuange",
-    "No proof that the catalog title is identical to the 1607 Daozang text",
-    "No proof of author attribution or exact 1485 date from original page"
+    "No proof NCL04973A is transcribed from NPM 平圖010696",
+    "No proof of a physical manuscript copy or date for NCL04973A",
+    "No proof that the received text's missing Ziwei title is absent from the physical NPM fragment",
+    "No direct copying relation to 文渊阁书目 or 秘阁书目",
+    "No original glyph authority"
   ],
-  "registry_query": {
-    "query_id": "tianwen-r1-ming-mi-ge-shumu-zhaodan-dependency-20270101",
-    "request_blob_sha": "eb8e74e5ef818d6c66b821ed967c2e3173caa1e0",
-    "manifest_blob_sha": "1259ba0624de1962cf58cca37440b823c5670f39",
-    "status": "PASS",
-    "files": 409,
-    "records": 2040,
-    "matching_files": 15,
-    "exact_hits": {
-      "CADAL02053257": 0,
-      "chapter_id": 0,
-      "title_simplified": 0,
-      "title_traditional": 0,
-      "author_qianpu": 0
-    },
-    "existing_related_title_hits": {
-      "ziwei_zhaodan_traditional": 2,
-      "ziwei_zhaodan_simplified": 1,
-      "ziwei_qianjinfu": 1,
-      "ziwei_zhenShu": 1
-    }
+  "related_objects": {
+    "mige": "CADAL02053257《秘阁书目》; separate received text; includes 紫微照胆经 in main 陰陽書 list.",
+    "npm": "平圖010696《內閣書目》; Ming blue-grid manuscript, one surviving volume; image not yet inspected.",
+    "distinct_catalog": "平圖010712-010713《內閣藏書目錄》; Qing Shutang copy attributed to Zhang Xuan; separate work."
   },
-  "admission_gate": "Do not assign formal source ID until earliest text object, attribution and bibliographic identity are bounded.",
-  "digital_object_chapters": {
-    "front_matter": "Shidian chapter label 卷首; received OCR is corrupted in reviewed surface; no direct 1485 glyph confirmation.",
-    "main_text": "Shidian chapter label 正文; contains 陰陽書 category and 紫微照膽經 entry.",
-    "afterword": "Shidian chapter label 後跋; this is the 四庫全書總目 bibliographic summary, not an original authorial postface."
-  },
-  "date_evidence": "The Chenghua 21 (1485) date is reported by a 2001 secondary paper quoting the preface; not visually read from the Shidian 卷首 chapter or an original scan.",
-  "secondary_source_conflicts": [
-    {
-      "source": "Zhou Yanwen 1995 dictionary",
-      "claim": "Chenghua 22 (1486)"
-    },
-    {
-      "source": "Zhang Jian 2001, p.137",
-      "claim": "Chenghua 21 (1486)",
-      "issue": "Era-year numeral and Gregorian year do not match."
-    },
-    {
-      "source": "Li Dan 2005 as cited in later Siku collation note",
-      "claim": "Main list by Qian Pu; 未收书目 supplement by Qian Shan",
-      "issue": "Full article not directly reviewed."
-    }
-  ],
-  "npm_fragment_candidate": {
-    "title": "內閣書目",
-    "identifier": "平圖010696",
-    "edition": "明藍格鈔本",
-    "surviving_volumes": 1,
-    "contributor": "錢溥（編）",
-    "source": "Digital Archives record managed by NPM; 1995 dictionary says NPM fragment lost Qian Pu preface.",
-    "binding": "metadata and secondary description match; original page images not yet retrieved"
-  },
-  "distinguish_from": {
-    "title": "內閣藏書目錄",
-    "identifier": "平圖010712-010713",
-    "edition": "清虞山錢氏述古堂藍格鈔本",
-    "compiler": "張萱",
-    "note": "A separate work; do not merge with 平圖010696."
-  }
+  "registry_query_status": "PENDING_R2_FULL_REGISTRY_QUERY"
 }
