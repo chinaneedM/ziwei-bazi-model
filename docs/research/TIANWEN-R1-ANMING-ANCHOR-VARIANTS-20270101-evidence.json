@@ -161,7 +161,8 @@
     "2027-01-01 first-party IA item metadata was checked for the already-known 02094346.cn scan. It confirms the Peking University digitization and scan quality warning, but does not resolve the 1657/Ming-woodblock conflict, original author, or target-page glyphs.",
     "Exact IA PDF URL is now known from the item page, but download failed in this execution environment; do not claim file bytes/hash or page-15 visual review.",
     "Housa Bunko first-party catalogue records 萬曆十年 ... 序; its catalogue conventions distinguish imprint year from preface date. Therefore 1582 is a preface-year candidate, not a verified printing year. Housa six-volume / 21-juan-plus-preface-and-diagrams description differs from NAJ 子059-0011 eight-volume / 22-juan-plus-preface-and-diagrams record; identity and binding remain unresolved.",
-    "Housa Bunko catalogue title OCR reads 楊濬 while other records read 楊淙; do not normalize without visual inspection of the catalog page or original book."
+    "Housa Bunko catalogue title OCR reads 楊濬 while other records read 楊淙; do not normalize without visual inspection of the catalog page or original book.",
+    "NA09025 chapters 3 and 9 explicitly present 子平日干为主; chapter 20 separately presents 365.25-degree/28-mansion/11-luminary stellar astrology. These are chapters in one received digital object, not independent physical witnesses, and do not establish a Ziwei charting method."
   ],
   "source_reuse_adjudication": {
     "existing_source_id": "EXT-SANCAI-HARVARD-1697-V8-LUMING",
@@ -266,5 +267,49 @@
     "author_variant": "楊淙 in other catalogue records",
     "relation_to_naj_子059_0011": "UNRESOLVED; Housa six volumes vs NAJ eight volumes and different juan/diagram counts",
     "target_anming_folio": "NOT_OBTAINED"
+  },
+  "digital_received_text_crosswalk": {
+    "object_id": "NA09025",
+    "title": "新刊京本釐正總括天機星學正傳",
+    "chapters": [
+      {
+        "juan": 3,
+        "title": "看命綱領",
+        "url": "https://www.shidianguji.com/zh/book/NA09025/chapter/1m83vbm6ivwh6",
+        "textual_features": [
+          "子平之理，以日干为主",
+          "年为根、月为苗、日干为身、时为花实",
+          "正官、偏官、印绶、财、食神、伤官等格局"
+        ],
+        "classification": "ZI_PING_DAY_STEM_METHOD_RECEIVED_TEXT"
+      },
+      {
+        "juan": 9,
+        "title": "子平格解",
+        "url": "https://www.shidianguji.com/zh/book/NA09025/chapter/1m83vc8url54v",
+        "textual_features": [
+          "取格专以日干为主",
+          "配合月令",
+          "财官印伤食杀",
+          "四柱刑冲破害"
+        ],
+        "classification": "ZI_PING_DAY_STEM_METHOD_RECEIVED_TEXT_SAME_DIGITAL_OBJECT"
+      },
+      {
+        "juan": 20,
+        "title": "应天总谕",
+        "url": "https://www.shidianguji.com/zh/book/NA09025/chapter/1m6t73uqg4sa2",
+        "textual_features": [
+          "周天365度又四分之一",
+          "二十八宿",
+          "十一曜",
+          "星辰经纬、各宫主祸福",
+          "五星在天成象、五行在地成形"
+        ],
+        "classification": "FIVE_STAR_NATAL_ASTROLOGY_RECEIVED_TEXT_NOT_IDENTIFIED_AS_ZIWEI"
+      }
+    ],
+    "adjudication": "One multi-juan received-text compilation contains distinct Zi Ping day-stem and five-star/eleven-luminary astrology layers. Co-location and shared birth data do not prove one algorithm or a Ziwei identity. The 11曜 and 各宫 terms require original-leaf collation; no transmission edge is created.",
+    "evidence_grade": "RECEIVED_TEXT_CANDIDATE_ONLY; physical witness and exact imprint year not bound"
   }
 }
