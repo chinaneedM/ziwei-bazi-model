@@ -1057,3 +1057,7 @@ console.log(a);
 ### 2027-01-01　《三命通会》拱揖阙门的日字与丙字
 
 国图67238第42幅、台北06589第515幅均有在日時，亦均写辛以丙为天官。辛以丙为官可通，壬作辛的正印却不通。两支隔一位时，两干阴阳天然相同，同五行和同字在600对中又逐项等价，不能据计数裁同类的本义。[《三命通会》拱揖阙门的日字与丙字](research/TIANWEN-R1-SANMING-V6-QUEMEN-TIME-AND-OFFICER-20270101.md) · [复算](research/TIANWEN-R1-SANMING-V6-QUEMEN-TIME-AND-OFFICER-20270101.py)
+
+### 2027-01-01　水印与本家印的两道条件
+
+卷十九五行正印比《通会》拱印四项多丙辰土印，水土同在辰。卷二十二六丙皆能遁出壬辰，但加本命纳音水只余丙子、丙午。两法试算五种印柱，乙丑一项能分开年与日，是下一步最值得寻找的例证。[水印与本家印的两道条件](research/TIANWEN-R1-JINGJI-SANMING-GONGYIN-HOME-SEAL-SCOPE-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-SANMING-GONGYIN-HOME-SEAL-SCOPE-20270101.py)
