@@ -14,9 +14,37 @@
       "limitations": [
         "Official NAA record says Ming Wanli but not an exact year",
         "No target original folio or colophon image inspected",
-        "No direct transmission edge"
+        "No direct transmission edge",
+        "National Archives of Japan viewer is on-site access only; metadata being public does not mean remote original-image access.",
+        "Secondary 1582 catalog record conflicts with official NAJ title, author, extent and publisher details; do not bind the date to 子059-0011."
       ],
-      "status": "NEW_SOURCE_CANDIDATE_PENDING_ORIGINAL_FOLIO_AND_IMPRINT"
+      "status": "ORIGINAL_FOLIO_ACCESS_RESTRICTED_AND_CATALOG_IDENTITY_CONFLICT",
+      "institutional_catalog_details": {
+        "title": "新刊京本釐正総括天機星学正伝",
+        "reference_code": "子059-0011",
+        "author": "楊淙（明）",
+        "imprint": "明万暦; 饒錦渓",
+        "extent": "8冊; 22巻首2巻図説3巻",
+        "image_access": "ON_SITE_ONLY",
+        "source_url": "https://www.digital.archives.go.jp/file/1079276"
+      },
+      "secondary_catalog_conflict": {
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/SSID-13990657_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_3.pdf#page=42",
+        "catalog_title_ocr": "新刊京本蠻正總括天機星學正傳",
+        "author": "楊淑輝",
+        "date_claim": "萬曆十年 / 1582",
+        "extent": "21卷",
+        "imprint": "鏤錦溪刻本",
+        "status": "UNRESOLVED_SAME_WORK_OR_RECENSION"
+      },
+      "received_text_binding": {
+        "url": "https://www.shidianguji.com/book/NA09025/chapter/1m6t72khnkx86",
+        "title": "新刊京本厘正总括天机星学正传",
+        "attributed_author": "[明]楊淙",
+        "binding_to_naaj_item": "NOT_PROVEN",
+        "target_method": "子起正月、逆数至本生月、从生月宫顺数出生时遇卯安命",
+        "evidence_grade": "C_RECEIVED_DIGITAL_TEXT"
+      }
     },
     {
       "candidate_id": "CANDIDATE-ANMING-YUANTIAN-GANG",
@@ -24,15 +52,30 @@
       "received_text_url": "https://www.shidianguji.com/book/CADAL02094346/chapter/1laydg32mtru6",
       "library_locator_url": "https://ctext.org/library.pl?if=gb&remap=gb&res=3214",
       "physical_copy_locator_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999002727-116188_%E6%96%B0%E5%88%8A%E6%8C%87%E5%8D%97%E8%87%BA%E5%8F%B8%E8%A2%81%E5%A4%A9%E7%BD%A1%E5%85%88%E7%94%9F%E4%BA%94%E6%98%9F%E4%B8%89%E5%91%BD%E5%A4%A7%E5%85%A8_%E7%AC%AC1%E5%86%8A.pdf",
-      "claimed_dating": "MING_PRINT; exact year unresolved",
+      "claimed_dating": "Conflicting: Source Library reports 1657 from catalogue; Chinese rare-book catalog describes a Ming Shulindetang Xiong Chongyu four-juan imprint without exact year.",
       "observed_method": "子起正月逆数至本生月；顺数出生时至卯安命",
       "evidence_grade": "B catalogue / digital object locator + C received digital transcription",
       "limitations": [
-        "Title attribution to Yuan Tiangang is not authorship proof",
-        "Exact imprint date and target original folio not inspected",
-        "Work identity against the 14-juan Yuan Tiangang Xingming Zhinan remains unresolved"
+        "The 1657 date claim conflicts with the Ming woodblock classification in the Chinese rare-book catalogue.",
+        "The Archive.org scan has 81 pages and notes some unclear or missing pages.",
+        "The Shidian transcription is not direct original-glyph evidence; the Source Library p.15 index is a locator, not a page-image reading.",
+        "The 14-juan 袁天纲五星三命指南 and 4-juan 新刊指南臺司袁天罡先生五星三命大全 are not to be merged on a modern editor's assertion alone.",
+        "The attributed Yuan Tiangang title is not proof of Tang authorship."
       ],
-      "status": "NEW_SOURCE_CANDIDATE_PENDING_ORIGINAL_FOLIO_AND_IMPRINT"
+      "status": "EDITION_DATE_CONFLICT_AND_TEXTUAL_SCOPE_PENDING",
+      "edition_date_conflict": {
+        "source_library_url": "https://sourcelibrary.org/zh/book/five-stars-three-fates-complete-guide-to-astrology-vol-1-tiangang",
+        "source_library_claim": "Edition 1657; 81 scanned pages; estimated composition c.1200–1500 is explicitly an estimate, not a colophon",
+        "internet_archive_url": "https://archive.org/details/02094346.cn",
+        "archive_metadata": "81 pages; Peking University Library; original text has unclear and missing pages; item record says author unknown",
+        "chinese_rare_book_catalog_url": "https://www.guoxuedashi.com/shumu/gj-483122e.html",
+        "chinese_rare_book_claim": "Ming Shulindetang Xiong Chongyu woodblock, four juan; no exact year",
+        "modern_editor_claim_url": "https://www.xinyi.hk/goods-9076.html?from=rss",
+        "modern_editor_claim": "14-juan 袁天纲五星三命指南 and 4-juan 大全 are described as one book with two titles, but volume count and chapter order differ; not independently established",
+        "target_page_locator": "Source Library index identifies Calculating the Palace of Destiny at scan p.15",
+        "target_original_page": "NOT_VISUALLY_VERIFIED",
+        "decision": "Do not treat 1657 as certain; do not treat this as a pre-1600/1607 witness; keep 14-juan 指南 and 4-juan 大全 separate pending physical comparison."
+      }
     },
     {
       "candidate_id": "SCOPE-EXTENSION-ANMING-SANCAI-1697-V8",
@@ -62,7 +105,7 @@
     }
   ],
   "transmission_impact": "NONE",
-  "admission_gate": "R2 literal query PASS; semantic duplicate adjudication complete for SanCai as existing-source scope extension. Tianji and Yuan Tiangang candidates remain pending physical folio/imprint review; no formal IDs assigned.",
+  "admission_gate": "First R2 query PASS. SanCai is existing-source scope extension. Tianji has an on-site access boundary and catalog identity conflict. Yuan Tiangang Daquan has a 1657-vs-Ming edition-date conflict and separate 14-juan Guide relation unresolved. Run second R2 query before any formal source admission.",
   "registry_query_result": {
     "status": "PASS",
     "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",

@@ -66,6 +66,54 @@
       "url": "https://www.shidianguji.com/book/SDZJ0165/chapter/1k4pzw8s4hz4r",
       "role": "received text locator",
       "supports": "戌起正月、逆月、顺时遇卯 and explicit objection to 子-start俗本; not glyph authority"
+    },
+    {
+      "id": "CANDIDATE-ANMING-CHOUAN-WANLI",
+      "url": "https://www.digital.archives.go.jp/file/1079276",
+      "role": "official National Archives of Japan catalogue",
+      "supports": "Ming Wanli; Yang Cong; 8 volumes; 22 juan plus 2 preface juan and 3 diagram juan; viewer images on-site access only"
+    },
+    {
+      "id": "CANDIDATE-ANMING-CHOUAN-WANLI",
+      "url": "https://www.digital.archives.go.jp/img/en/1079276",
+      "role": "official archive viewer metadata",
+      "supports": "viewer explicitly says on-site access only despite open catalogue metadata"
+    },
+    {
+      "id": "CANDIDATE-ANMING-CHOUAN-WANLI",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/SSID-13990657_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_3.pdf#page=42",
+      "role": "secondary rare-book bibliography scan",
+      "supports": "Wanli 10 / 1582, 21 juan, alternate author/publisher/title OCR; not a primary colophon"
+    },
+    {
+      "id": "CANDIDATE-ANMING-CHOUAN-WANLI",
+      "url": "https://www.shidianguji.com/book/NA09025/chapter/1m6t72khnkx86",
+      "role": "received digital transcription",
+      "supports": "子-start 安命 rule; not bound to the NAJ physical item"
+    },
+    {
+      "id": "CANDIDATE-ANMING-YUANTIAN-GANG",
+      "url": "https://sourcelibrary.org/zh/book/five-stars-three-fates-complete-guide-to-astrology-vol-1-tiangang",
+      "role": "catalog and scanned-page index",
+      "supports": "1657 edition claim; 81 pages; page 15 indexed as Calculating the Palace of Destiny; composition c.1200–1500 is only an estimate"
+    },
+    {
+      "id": "CANDIDATE-ANMING-YUANTIAN-GANG",
+      "url": "https://archive.org/details/02094346.cn",
+      "role": "Internet Archive item metadata",
+      "supports": "Peking University Library scan, 81 pages, some original text unclear or pages missing; item author unknown"
+    },
+    {
+      "id": "CANDIDATE-ANMING-YUANTIAN-GANG",
+      "url": "https://www.guoxuedashi.com/shumu/gj-483122e.html",
+      "role": "secondary rare-book catalogue",
+      "supports": "Ming Shulindetang Xiong Chongyu four-juan woodblock; no exact year"
+    },
+    {
+      "id": "CANDIDATE-ANMING-YUANTIAN-GANG",
+      "url": "https://www.xinyi.hk/goods-9076.html?from=rss",
+      "role": "modern publisher/editorial statement",
+      "supports": "modern claim that 14-juan 指南 and 4-juan 大全 are one book under two titles; not a transmission proof"
     }
   ],
   "controls": [
@@ -115,5 +163,17 @@
       "year_1697": 3
     },
     "semantic_result": "Sancai is already registered; the two other year-only hits are unrelated."
+  },
+  "yuantian_gang_edition_identity": {
+    "scan_identifier": "02094346.cn",
+    "library": "Peking University Library",
+    "pages": 81,
+    "archive_notice": "some glyphs unclear and some pages missing",
+    "source_library_edition_claim": 1657,
+    "chinese_rare_book_classification": "Ming woodblock, four juan, no exact year",
+    "conflict": "1657 is Qing Shunzhi 14, incompatible with a literal Ming imprint classification",
+    "target_page_locator": "scan page 15",
+    "visual_original_reading": "NOT_DONE",
+    "guide_vs_complete_compendium": "14-juan 指南 and 4-juan 大全 remain separate until original-text and physical-copy crosswalk."
   }
 }
