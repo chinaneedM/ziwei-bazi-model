@@ -867,3 +867,7 @@ TN213第44、55＋56幅各读内缘十二支，遮午未和疑形再反推，各
 ### 2027-01-01　太岁卯与小限午的同年检验
 
 按四组起宫，太岁和小限同年必隔偶数步。11图中杨图独差三步，改题龄或换性别均不能独解。羊陀分同名和异名重叠，保留歧义。[太岁卯与小限午的同年检验](research/TIANWEN-R1-NANYANG-YANG-TAISUI-MINOR-PARITY-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-YANG-TAISUI-MINOR-PARITY-20270101.py)
+
+### 2027-01-01　杨图癸卯与马嵬纪日
+
+《旧唐书》本纪影印作丙辰，按癸未朔已到第三十四日。校勘记与通鉴支持丙申，新书另系丁酉。两日之差均不能解释图记癸卯九月、四十岁和史传丙申六月、三十八岁的冲突。[杨图癸卯与马嵬纪日](research/TIANWEN-R1-NANYANG-YANG-MAWEI-DAY-AND-YEAR-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-YANG-MAWEI-DAY-AND-YEAR-20270101.py)
