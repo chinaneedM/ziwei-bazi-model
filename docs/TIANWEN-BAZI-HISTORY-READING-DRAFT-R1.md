@@ -973,3 +973,7 @@ console.log(a);
 ### 2027-01-01　四立前十八日能精确到时吗
 
 [土王与卦气逐日核对](research/TIANWEN-R1-HUITIAN-1256-TUWANG-AND-GUAQI-20270101.md) · [复算](research/TIANWEN-R1-HUITIAN-1256-TUWANG-AND-GUAQI-20270101.py)。宝祐四年四处季土日签均不能分辨两种相差约六小时十七分的算法。十一月初七侯未济内可检验卦气余分。命书司令分日须另证。
+
+### 2027-01-01　人元分日不能只读一表
+
+[万历本第26至29幅](research/TIANWEN-R1-SANMING-67186-YUJING-AND-QINGMING-20270101.md) · [逐格复算](research/TIANWEN-R1-SANMING-67186-YUJING-AND-QINGMING-20270101.py)。前段合360，玉井总说按字面380，实表356。四仲各多前一仲月的阴干三日，四季墓库项成组换阴阳。表后还有质疑硬定天数的评论。清明后十二日若推四季，宝祐四年六月差一日。明刊未据以倒推宋元。
