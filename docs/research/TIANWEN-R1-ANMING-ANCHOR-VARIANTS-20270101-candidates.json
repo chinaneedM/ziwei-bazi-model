@@ -59,21 +59,29 @@
         "institution": "名古屋市蓬左文庫",
         "catalogue_url": "https://housa.city.nagoya.jp/archive/deta/zosyo02.pdf#page=89",
         "pdf_printed_page": 89,
-        "extracted_text_line": 10580,
-        "raw_extracted_line": "新刊京本叢正總括天機星學正傳二十一卷卷三卷圖說三卷即星學綱目正傳六冊明。楊濬撰 舒守清校閱 萬曆十年清江楊氏序 一零一。",
-        "fields": {
-          "title": "OCR近釐正; raw extracted string reads 叢正",
-          "alias": "即星學綱目正傳",
-          "extent": "六冊",
-          "author": "楊濬 (OCR)",
-          "editor": "舒守清校閱",
-          "date_phrase": "萬曆十年清江楊氏序",
-          "ambiguous_volume_sequence": "二十一卷卷三卷圖說三卷"
-        },
-        "date_adjudication": "Wanli 10 is a preface year candidate, not verified imprint year; Housa catalogue conventions distinguish colophon imprint dates from preface dates.",
-        "volume_adjudication": "Do not parse the linear OCR volume sequence until the page image is visually collated.",
-        "relation_to_naj": "UNRESOLVED; six-volume Housa catalogue entry and eight-volume NAJ entry may reflect different copies, editions, bindings, or OCR/cataloguing differences.",
-        "evidence_grade": "FIRST_PARTY_CATALOGUE_TEXT_LAYER_ONLY; no page-image visual review; not a physical ancient folio",
+        "pdf_page_count": 330,
+        "source_bytes": 29646925,
+        "source_pdf_sha256": "12afb0bacea9619eed28b3c4a3d67413f4ce35143a2cdb7b9be32f02dd3c6a60",
+        "page_image_sha256": "9c054ecc32f9b4a7ccb8b378670c3433d2f32a9a36b2359ee86db235d6dc979d",
+        "page_image_dimensions": [
+          1290,
+          1825
+        ],
+        "acquisition_run": 53166509644,
+        "artifact_id": 18413775364,
+        "direct_visual_transcription": "新刊京本釐正總括天機星學正傳 二十一卷 卷首二卷 圖說三卷 即星學綱目正傳 六冊 明。楊淙撰 舒守清校閱 萬曆十年清江楊氏序",
+        "title": "新刊京本釐正總括天機星學正傳",
+        "alias": "星學綱目正傳",
+        "main_juan": 21,
+        "preface_juan": 2,
+        "diagram_juan": 3,
+        "volumes": 6,
+        "author": "楊淙",
+        "editor": "舒守清",
+        "preface_year": 1582,
+        "imprint_year": null,
+        "evidence_grade": "FIRST_PARTY_CATALOGUE_PAGE_IMAGE_HASHED_AND_VISUALLY_REVIEWED; NOT_ANCIENT_BOOK_FOLIO",
+        "relation_to_naj": "Title, author, editor and Wanli 10 preface fields agree with NAJ 子059-0011; Housa reports 6 volumes and 21 main juan, NAJ reports 8 volumes and 22 main juan. Same bibliographic work-family strongly supported; physical copy, edition identity and discrepancy cause unresolved.",
         "source_registry_admission": false
       }
     },
@@ -164,7 +172,7 @@
     }
   ],
   "transmission_impact": "NONE",
-  "admission_gate": "R2 full-registry literal queries PASS. Tianji received text reuses EXT-TIANWEN-15FF-R11-YUZHAO-NA09025; NAJ item is a separate catalog candidate with on-site-only images. SanCai reuses EXT-SANCAI-HARVARD-1697-V8-LUMING. Yuan Tiangang Daquan remains a new-source candidate but edition date conflict and target page are unresolved. No formal source IDs added.",
+  "admission_gate": "R2 full-registry query for Housa catalogue candidate is still pending a valid run at the current checkpoint; previous run 53162926595 returned STALE_CHECKPOINT. No formal source ID or transmission edge until valid R2 receipt.",
   "registry_query_result": {
     "first_query": {
       "query_id": "tianwen-r1-anming-anchor-variants-20270101",
