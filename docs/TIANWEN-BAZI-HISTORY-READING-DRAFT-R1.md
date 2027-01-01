@@ -1001,3 +1001,7 @@ console.log(a);
 ### 2027-01-01　“火不死”为什么有两种读法
 
 五件书影的“火不生”都是甲寅。“火不死”三件作丁酉，两件作辛酉。若遮住整列火，按其余四列恢复，酉位要取生火的木柱，才会得到辛酉。丁酉却是相邻自死表的原有答案。读法可以比较，异文必须留下。[“火不死”为什么有两种读法](research/TIANWEN-R1-JINGJI-V7-HUO-BUSHENG-BUSI-MANUSCRIPTS-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V7-HUO-BUSHENG-BUSI-MANUSCRIPTS-20270101.py)
+
+### 2027-01-01　同卷为什么既见丁亥又见丁巳
+
+《五行精纪》卷七先列丁巳土自绝，所引《广信集》却在绝组写丁亥。五件书影都如此。土若从寅生，确能取到丁亥，却会错开同条的死、生、墓三项。保留丁亥的录文，再把同一套规则推得的丁巳单列。[同卷为什么既见丁亥又见丁巳](research/TIANWEN-R1-JINGJI-V7-GUANGXIN-DINGHAI-DINGSI-EARTH-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V7-GUANGXIN-DINGHAI-DINGSI-EARTH-20270101.py)
