@@ -783,3 +783,7 @@
 ### 2027-01-01　垣城取日干，帝座取时柱纳音
 
 《星学枢要》88幅明写日上天干与甲日生人。邻条甲子时取帝座在酉，取时支得子、时干旺位得卯，都不能代替。反过来，《精纪》乙酉时对卯的原例也不能改用纳音旺位。[垣城取日干，帝座取时柱纳音](research/TIANWEN-R1-XINGXUE-SHUYAO-DAY-STEM-DIZUO-COORDINATES-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-SHUYAO-DAY-STEM-DIZUO-COORDINATES-20270101.py)
+
+### 2027-01-01　《星学枢要》安命的月将夹注与两个寅时例
+
+第77幅四月寅时命戌，原例后接太阳先过月将当以太阳为准。第78幅起通甲子月寅时命卯。两例对月逆行有辨别力，对时序系数无独立辨别力，须合读顺数遇卯。夹注没有给出可执行的换界时刻。[《星学枢要》安命的月将夹注与两个寅时例](research/TIANWEN-R1-XINGXUE-SHUYAO-ANMING-SOLAR-MONTH-GENERAL-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-SHUYAO-ANMING-SOLAR-MONTH-GENERAL-20270101.py)
