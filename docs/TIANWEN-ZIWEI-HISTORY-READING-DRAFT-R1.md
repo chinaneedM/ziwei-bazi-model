@@ -739,3 +739,7 @@
 ### 2027-01-01　万历壬寅序能否给斗数六卷定年
 
 序署1602年。六卷题名同叶《奇门秘奥》栏另有1621年款，卷七冯梦龙履历还写到寿宁知县。书目有后增文字，不能把前序或邻条年代移给斗数。序称七卷、校钞所据六册、现存四册内见七卷题，与斗数著录六卷分开记录。[万历壬寅序能否给斗数六卷定年](research/TIANWEN-R1-XUSHI-1602-TIANQI-SAME-LEAF-LAYERS-20270101.md) · [复算](research/TIANWEN-R1-XUSHI-1602-TIANQI-SAME-LEAF-LAYERS-20270101.py)
+
+### 2027-01-01　天哭与天库恒合，田宅歌还要不要天贯
+
+卯年正月初六身在戌，天哭同宫，库卯六合，贯寅三合。只看同宫、三合与对宫，库贯不能同见。另许六合且指定哭在中心可得八个年支。原页哭下小注与歌句各有省略，单凭可算通不能判定和合的词义。[天哭与天库恒合，田宅歌还要不要天贯](research/TIANWEN-R1-XUDAOZANG-TIANZHAI-KU-GUAN-LIUHE-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-TIANZHAI-KU-GUAN-LIUHE-20270101.py)
