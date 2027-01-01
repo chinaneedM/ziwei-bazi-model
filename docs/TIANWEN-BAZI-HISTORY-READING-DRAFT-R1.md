@@ -1085,3 +1085,7 @@ console.log(a);
 ### 2027-01-01　起运六十三日和两次约法
 
 三件《四家注》均先写日后写时，起讫与折算只合时。《五行精纪》两抄重出约法，三件韩国藏本单出。长段任删连续26字，仍不能把三岁化成二岁。重句和岁名须分别校勘。[起运六十三日和两次约法](research/TIANWEN-R1-WANG-63-SIJIA-JINGJI-DOUBLE-20270101.md) · [复算](research/TIANWEN-R1-WANG-63-SIJIA-JINGJI-DOUBLE-20270101.py)
+
+### 2027-01-01　三奇甲戊庚与两处义居假合
+
+韩国国图六册本第65幅原记近寅，今与同幅戊寅对形，纠为庚。韩国国图残本及藏书阁同见庚，两抄仍作寅。若三干依序，乙丙丁遇寅时只能取年月日，卯时可取年月时。义居假合在此仍属亲属和立身语境。[三奇甲戊庚与两处义居假合](research/TIANWEN-R1-JINGJI-V32-JIAWUGENG-YIJU-FIVE-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V32-JIAWUGENG-YIJU-FIVE-20270101.py)
