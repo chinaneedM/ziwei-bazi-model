@@ -993,3 +993,7 @@ console.log(a);
 ### 2027-01-01　“万派流东”能不能有四柱纳音水
 
 《兰台妙选》上篇一处直说寅辰拱卯，另一处以巳未说明日时虚拱。沿这两条线索复算，甲寅日辰时只能得戊辰，壬辰日寅时只能得壬寅，两头都取不到另一根水柱。三水有解，四纳音水无解。换数天干则有四水，不能据可算便断为原意。[“万派流东”能不能有四柱纳音水](research/TIANWEN-R1-LEIMEN-LANTAI-DAY-HOUR-AND-DAOFA-20270101.md) · [复算](research/TIANWEN-R1-LEIMEN-LANTAI-DAY-HOUR-AND-DAOFA-20270101.py)
+
+### 2027-01-01　“脱体化神”列了五十八柱
+
+同篇明说乙酉属水，也以甲申为水自生。可是两处书影的“脱体化神”都缺甲申乙酉。按列长该补在“得”后，按另外四种自生柱的位置又该补在“得”前。这里保留原来短列。“子归母腹”的乙酉与癸酉同支相反，说明只看酉金会丢掉原文的区别。[“脱体化神”列了五十八柱](research/TIANWEN-R1-LANTAI-TUOTI-58-JIASHEN-YIYOU-20270101.md) · [复算](research/TIANWEN-R1-LANTAI-TUOTI-58-JIASHEN-YIYOU-20270101.py)
