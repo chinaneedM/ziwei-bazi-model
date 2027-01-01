@@ -1045,3 +1045,7 @@ console.log(a);
 ### 2027-01-01　徐注五例与起月、起时两种循环
 
 墨海本夹禄五例正合年上起月所得集合。两表只差子丑，故起月表添壬戌壬子时也去掉癸亥癸丑。但同段甲寅日甲子时取贵，起月法却配成丙子，不能把全段改读。四家注戊寅戊午又另失夹位。[徐注五例与起月、起时两种循环](research/TIANWEN-R1-LUOLUZI-XU-JIALU-TWO-CYCLE-TEST-20270101.md) · [复算](research/TIANWEN-R1-LUOLUZI-XU-JIALU-TWO-CYCLE-TEST-20270101.py)
+
+### 2027-01-01　真拱、假拱及“戊辰见壬午”的柱位
+
+两国图本写坐对，戊辰见后留白，韩国两本写年对且有壬午。正例年月同亥，单看例子分不出参照。负例辰午仍夹巳，若指定年月或日时均无解，跨组则可配成。真拱的条件另存，不能移作真合的定义。[真拱、假拱及“戊辰见壬午”的柱位](research/TIANWEN-R1-JINGJI-V22-ZHENGONG-JIAGONG-SLOT-CONTROL-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V22-ZHENGONG-JIAGONG-SLOT-CONTROL-20270101.py)
