@@ -767,3 +767,7 @@
 ### 2027-01-01　卷末圆图的旁字与安星法
 
 前七图取35处旁字，按两侧主星记位置。以图心支作年、六月起顺推可全合，单靠相邻关系尚有三组同样合格。年、月同移六位不改星间相对位置，甲庚两图提供了原页对照。[卷末圆图的旁字与安星法](research/TIANWEN-R1-XUDAOZANG-WHEEL-YEAR-MONTH-NEIGHBORS-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-WHEEL-YEAR-MONTH-NEIGHBORS-20270101.py)
+
+### 2027-01-01　术天机方图的生支与起宫
+
+卯生格旁注明写正月起戌。把子生格对准未宫顺排，十二星与六个月星分开都能独立定向，台座龙凤另外四个起点也全合。原图可校起点，生日顺逆仍未决。[术天机方图的生支与起宫](research/TIANWEN-R1-XUDAOZANG-SQUARE-TWENTY-TWO-ANCHORS-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-SQUARE-TWENTY-TWO-ANCHORS-20270101.py)
