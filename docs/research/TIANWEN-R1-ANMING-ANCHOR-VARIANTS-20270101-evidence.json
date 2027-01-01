@@ -162,7 +162,8 @@
     "Exact IA PDF URL is now known from the item page, but download failed in this execution environment; do not claim file bytes/hash or page-15 visual review.",
     "Housa Bunko first-party catalogue records 萬曆十年 ... 序; its catalogue conventions distinguish imprint year from preface date. Therefore 1582 is a preface-year candidate, not a verified printing year. Housa six-volume / 21-juan-plus-preface-and-diagrams description differs from NAJ 子059-0011 eight-volume / 22-juan-plus-preface-and-diagrams record; identity and binding remain unresolved.",
     "Housa Bunko catalogue title OCR reads 楊濬 while other records read 楊淙; do not normalize without visual inspection of the catalog page or original book.",
-    "NA09025 chapters 3 and 9 explicitly present 子平日干为主; chapter 20 separately presents 365.25-degree/28-mansion/11-luminary stellar astrology. These are chapters in one received digital object, not independent physical witnesses, and do not establish a Ziwei charting method."
+    "NA09025 chapters 3 and 9 explicitly present 子平日干为主; chapter 20 separately presents 365.25-degree/28-mansion/11-luminary stellar astrology. These are chapters in one received digital object, not independent physical witnesses, and do not establish a Ziwei charting method.",
+    "Housa official catalogue text layer at PDF printed p.89 / extracted line 10580 is now directly opened and read. Preserve the literal OCR string; do not segment the ambiguous 21-juan/diagram phrase or treat Wanli 10 as an imprint year. The official catalogue's own conventions distinguish colophon imprint dates from preface dates."
   ],
   "source_reuse_adjudication": {
     "existing_source_id": "EXT-SANCAI-HARVARD-1697-V8-LUMING",
@@ -256,17 +257,24 @@
     "pdf_printed_page": 89,
     "extracted_text_line": 10580,
     "visible_catalogue_fields": [
-      "title close to 新刊京本釐正總括天機星學正傳",
+      "title OCR near 新刊京本釐正總括天機星學正傳; extracted form 叢正 differs from other catalogue forms 釐正",
       "alias 即星學綱目正傳",
-      "six volumes",
-      "Ming attribution",
-      "萬曆十年清江楊氏序"
+      "six volumes 六冊",
+      "Ming period marker 明",
+      "author OCR 楊濬",
+      "editor 校閱 舒守清",
+      "preface phrase 萬曆十年清江楊氏序"
     ],
     "date_scope": "WANLI_10_PREFACE_YEAR_CANDIDATE_NOT_VERIFIED_IMPRINT_YEAR",
     "author_ocr": "楊濬",
-    "author_variant": "楊淙 in other catalogue records",
-    "relation_to_naj_子059_0011": "UNRESOLVED; Housa six volumes vs NAJ eight volumes and different juan/diagram counts",
-    "target_anming_folio": "NOT_OBTAINED"
+    "author_variant": "楊濬 in Housa OCR vs 楊淙 in NAJ and other catalogues; not normalized",
+    "relation_to_naj_子059_0011": "UNRESOLVED; Housa catalogue shows six volumes and different OCR fields; NAJ shows eight volumes, 22 juan plus preface/diagram fields. Could be variant edition, binding, cataloging, or OCR discrepancy.",
+    "target_anming_folio": "NOT_OBTAINED",
+    "raw_extracted_line": "新刊京本叢正總括天機星學正傳二十一卷卷三卷圖說三卷即星學綱目正傳六冊明。楊濬撰 舒守清校閱 萬曆十年清江楊氏序 一零一。",
+    "volume_text_segmentation": "UNRESOLVED: linear OCR string 二十一卷卷三卷圖說三卷 has no verified column segmentation; do not normalize to 21 juan + preface/diagram juan until image review",
+    "catalogue_convention": "The catalogue's own preface/rules section says imprint year is based on colophon, while preface dates are separately recorded. The Wanli 10 phrase is followed by 序 and must be treated as a preface date, not an imprint year.",
+    "evidence_grade": "FIRST_PARTY_INSTITUTIONAL_CATALOGUE_TEXT_LAYER; no page-image visual collation in this turn",
+    "no_physical_copy_vote": true
   },
   "digital_received_text_crosswalk": {
     "object_id": "NA09025",
