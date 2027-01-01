@@ -161,6 +161,152 @@
         "extent": "存一冊",
         "primary_image_binding": "NOT_YET_OPENED"
       }
+    },
+    "category_crosswalk": {
+      "1995_dictionary_categories": [
+        "類書",
+        "政書",
+        "刑書",
+        "本朝",
+        "易經",
+        "書經",
+        "詩經",
+        "春秋",
+        "三禮",
+        "儀禮",
+        "禮記",
+        "禮書",
+        "樂書",
+        "諸經總錄",
+        "四書",
+        "性理",
+        "經濟",
+        "史",
+        "史附",
+        "史雜",
+        "子書",
+        "手雜",
+        "雜附",
+        "法帖",
+        "兵法"
+      ],
+      "ncl04973a_headings": [
+        {
+          "name": "類書",
+          "line": "L7"
+        },
+        {
+          "name": "政書",
+          "line": "L143"
+        },
+        {
+          "name": "刑書",
+          "line": "L188"
+        },
+        {
+          "name": "本朝",
+          "line": "L209"
+        },
+        {
+          "name": "書經",
+          "line": "L405"
+        },
+        {
+          "name": "詩經",
+          "line": "L450"
+        },
+        {
+          "name": "春秋",
+          "line": "L477"
+        },
+        {
+          "name": "三禮",
+          "line": "L541"
+        },
+        {
+          "name": "儀禮",
+          "line": "L563"
+        },
+        {
+          "name": "禮記",
+          "line": "around L568"
+        },
+        {
+          "name": "禮書",
+          "line": "L584"
+        },
+        {
+          "name": "樂書",
+          "line": "L623"
+        },
+        {
+          "name": "諸經總錄",
+          "line": "L633"
+        },
+        {
+          "name": "四書",
+          "line": "L672"
+        },
+        {
+          "name": "性理",
+          "line": "around L756"
+        },
+        {
+          "name": "經濟",
+          "line": "around L828"
+        },
+        {
+          "name": "史",
+          "line": "around L890"
+        },
+        {
+          "name": "史附",
+          "line": "around L976"
+        },
+        {
+          "name": "史雜",
+          "line": "L1066"
+        },
+        {
+          "name": "子書",
+          "line": "L1136"
+        },
+        {
+          "name": "內閣書",
+          "line": "L1182"
+        },
+        {
+          "name": "子雜",
+          "line": "L1184"
+        },
+        {
+          "name": "雜附",
+          "line": "L1318"
+        },
+        {
+          "name": "法帖",
+          "line": "L1328"
+        },
+        {
+          "name": "兵法",
+          "line": "L1510"
+        },
+        {
+          "name": "易經類",
+          "line": "L1608"
+        }
+      ],
+      "exact_find_results": {
+        "手雜": "NO_MATCH",
+        "雜附": "MATCH_L1318",
+        "諸經總錄": "MATCH_L633",
+        "三禮": "MATCH_L541"
+      },
+      "differences": [
+        "NCL has 内阁书 and 子杂 headings; 1995 dictionary has 手杂.",
+        "NCL has an appended 古今书目补 section at L1571 and 易经类 at L1608, unlike the dictionary's listed order.",
+        "Category title matches do not bind NCL digital text to NPM physical manuscript."
+      ]
     }
   },
   "neige_shumu_received_text": {
@@ -433,5 +579,88 @@
       }
     ],
     "interpretation": "These are book-catalogue entries for court astronomy, calendar production and omen/observation materials; they are not direct evidence for Ziwei charting methods or an 18-star Ziwei text."
+  },
+  "mige_copy_map": {
+    "copies": [
+      {
+        "copy_id": "NPM-PINGTU-010696",
+        "title": "內閣書目",
+        "institution": "國立故宮博物院",
+        "edition": "明藍格鈔本",
+        "extent": "存一冊",
+        "record_url": "https://catalog.digitalarchives.tw/item/00/12/86/e9.html",
+        "status": "METADATA_CONFIRMED_IMAGE_NOT_OPENED"
+      },
+      {
+        "copy_id": "CAS-SIKU-SHI277",
+        "title": "秘閣書目不分卷",
+        "institution": "中國科學院圖書館",
+        "edition": "清鈔本",
+        "reproduction": "四庫全書存目叢書史部277",
+        "record_url": "https://zh.wikisource.org/zh-hans/%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E5%AD%98%E7%9B%AE%E5%8F%A2%E6%9B%B8",
+        "status": "BIBLIOGRAPHIC_COPY_RECORDED_IMAGE_NOT_REVIEWED"
+      },
+      {
+        "copy_id": "ZJLIB-QING-MANUSCRIPT",
+        "title": "秘閣書目",
+        "institution": "浙江圖書館",
+        "edition": "清鈔本",
+        "source": "Wang Jing 2017 article footnote",
+        "status": "SECONDARY_BIBLIOGRAPHIC_REPORT"
+      },
+      {
+        "copy_id": "NCL-MINGDAI-SHUMU-REPRINT",
+        "title": "秘閣書目",
+        "institution": "國家圖書館",
+        "edition": "民國刊本",
+        "reprint_basis": "明代書目題跋叢刊 (1994) reportedly based on this copy",
+        "source": "Wang Jing 2017 article footnote",
+        "status": "SECONDARY_BIBLIOGRAPHIC_REPORT"
+      },
+      {
+        "copy_id": "TIANJIN-GJ-778537VB",
+        "title": "秘閣書目六卷",
+        "institution": "天津圖書館",
+        "edition": "清鈔本",
+        "extent": "六冊",
+        "record_url": "https://www.guoxuedashi.com/shumu/gj-778537vb.html",
+        "status": "CATALOGUE_LEAD_NOT_PHYSICALLY_REVIEWED"
+      },
+      {
+        "copy_id": "DENG-ZHICHENG-POSTSCRIPT-GJ-161019V",
+        "title": "祕閣書目不分卷",
+        "institution": "UNKNOWN_IN_THIS_PASS",
+        "edition": "清鈔本（鄧之誠跋）",
+        "record_url": "https://www.guoxuedashi.com/shumu/161019v.html",
+        "status": "CATALOGUE_LEAD_NOT_PHYSICALLY_REVIEWED"
+      }
+    ],
+    "identity_constraints": [
+      "Do not bind CADAL02053257 to any one physical copy until page layout, text errors, pagination and colophon are cross-compared.",
+      "Do not count the same manuscript as separate witnesses through a printed facsimile, digital transcription and catalogue record.",
+      "Do not merge NPM 平圖010696 明藍格《內閣書目》 with 《秘閣書目》 without textual and object-level evidence."
+    ],
+    "sources": [
+      {
+        "url": "https://wfjy.cbpt.cnki.net/portal/journal/portal/client/paper/aa0d1d4d1b69dd4aff524fbe51a86872",
+        "role": "2017 Wang Jing paper page",
+        "supports": "National Library Minguo print, CAS Qing manuscript reproduced in Siku Congshu, and Zhejiang Library Qing manuscript are all reported as distinct copy sources."
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E5%AD%98%E7%9B%AE%E5%8F%A2%E6%9B%B8",
+        "role": "Siku Cunmu Congshu volume list",
+        "supports": "Shibu 277 lists CAS Library Qing manuscript for 秘阁书目不分卷."
+      },
+      {
+        "url": "https://www.guoxuedashi.com/shumu/gj-778537vb.html",
+        "role": "secondary catalogue locator",
+        "supports": "Tianjin Library Qing manuscript titled 秘阁书目六卷, six volumes."
+      },
+      {
+        "url": "https://www.guoxuedashi.com/shumu/161019v.html",
+        "role": "secondary catalogue locator",
+        "supports": "Qing manuscript copy of 祕閣書目不分卷 with Deng Zhicheng postscript."
+      }
+    ]
   }
 }
