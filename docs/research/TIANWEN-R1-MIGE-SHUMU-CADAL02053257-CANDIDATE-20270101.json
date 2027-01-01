@@ -5,8 +5,8 @@
   "title": "《秘阁书目》",
   "received_text_url": "https://www.shidianguji.com/book/CADAL02053257/chapter/1lcjm810sd3pv",
   "digital_object_id": "CADAL02053257",
-  "attribution": "Traditionally attributed to Ming Qian Pu in Siku bibliographic summary; attribution disputed, with Ma Yu attribution also recorded.",
-  "dating": "Post-retirement compilation; 2001 secondary article reports a Chenghua 21 (1485) preface. Original preface not visually checked.",
+  "attribution": "Siku summary attributes to Qian Pu; a 2005 article 《秘阁书目作者辨正》 (CNKI GDWE200500011) challenges the attribution in its abstract. Full article not reviewed; compiler/author roles remain OPEN.",
+  "dating": "The 2001 secondary paper prints Chenghua 21 (1486); calendar cross-check shows Chenghua 21 = 1485, Chenghua 22 = 1486. Preserve this as a secondary conversion error; original preface not visually checked.",
   "received_text_scope": "Main 陰陽書 category includes 紫微照膽經 before the explicit 未收書目 supplement.",
   "source_role": "RECEIVED_TEXT_CATALOGUE_WITNESS",
   "physical_glyph_authority": false,
@@ -44,5 +44,15 @@
     "main_text": "Shidian chapter label 正文; contains 陰陽書 category and 紫微照膽經 entry.",
     "afterword": "Shidian chapter label 後跋; this is the 四庫全書總目 bibliographic summary, not an original authorial postface."
   },
-  "date_evidence": "The Chenghua 21 (1485) date is reported by a 2001 secondary paper quoting the preface; not visually read from the Shidian 卷首 chapter or an original scan."
+  "date_evidence": "The Chenghua 21 (1485) date is reported by a 2001 secondary paper quoting the preface; not visually read from the Shidian 卷首 chapter or an original scan.",
+  "secondary_source_conflicts": [
+    {
+      "source": "Zhang Jian 2001, printed p.137",
+      "issue": "Chenghua 21 is converted as 1486, but calendar tables give 1485; the same paragraph's 'dates broadly similar' claim does not fit 1441 vs ~1485."
+    },
+    {
+      "source": "《秘阁书目作者辨正》 2005, CNKI GDWE200500011",
+      "issue": "Abstract challenges 钱溥 attribution; full text not available in this review."
+    }
+  ]
 }
