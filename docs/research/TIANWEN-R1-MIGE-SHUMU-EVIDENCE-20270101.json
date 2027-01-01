@@ -150,7 +150,17 @@
       "union_catalog_item": "https://catalog.digitalarchives.tw/item/00/12/86/e9.html",
       "union_catalog_record_id": "1214185",
       "official_site_notice": "Online browsing of archive records and digital images without account announced 2024-06-30.",
-      "current_review_status": "The search system landing page is reachable; the specific 平圖010696 item and its image viewer have not yet been opened."
+      "current_review_status": "NPM system landing page is reachable and explicitly says online images can be viewed without account; specific record 平圖010696 still not opened in the NPM viewer.",
+      "verified_union_catalog_record": {
+        "url": "https://catalog.digitalarchives.tw/item/00/12/86/e9.html",
+        "record_id": "1214185",
+        "accession": "平圖010696",
+        "title": "內閣書目",
+        "contributor": "錢溥（明）編",
+        "edition": "明藍格鈔本",
+        "extent": "存一冊",
+        "primary_image_binding": "NOT_YET_OPENED"
+      }
     }
   },
   "neige_shumu_received_text": {
@@ -224,7 +234,7 @@
       "mige_url": "https://www.shidianguji.com/book/CADAL02053257/chapter/1lcjm810sd3pv",
       "ncl_selected_titles": 45,
       "mige_selected_titles": 53,
-      "exact_lcs": 28,
+      "exact_lcs": 27,
       "shared_sequence": [
         "皇明祖训",
         "祖训条章",
@@ -243,7 +253,6 @@
         "新编类书",
         "新编会要",
         "新编礼书",
-        "历代故事",
         "历代君臣事实",
         "新编相鉴",
         "劝世嘉言",
@@ -258,9 +267,47 @@
       "method": "Exact LCS over manually selected received-text 本朝 title subsequences; not a full-book alignment.",
       "limitation": "Selected ranges, OCR corruption, segmentation and manual title normalization affect the score. No transmission direction or physical witness independence inferred.",
       "script": "scripts/compare-neige-mige-ben-chao-sequences-20270101.py",
-      "test": "tests/test_neige_mige_benchaosequences_20270101.py"
+      "test": "tests/test_neige_mige_benchaosequences_20270101.py",
+      "conditional_normalized_lcs": 28,
+      "normalization_rule": "Treat NCL 新编历代故事 and MIGE 历代故事 as the same title only for a clearly marked sensitivity test; exact-title LCS remains 27.",
+      "correction": "Prior 28 exact-LCS was invalid because the manually selected NCL sequence misplaced 御制诗 relative to 大明宗系/大明帝纪. Sequence corrected to source order.",
+      "ncl_sequence_anchor": "NCL L211 has 御制诗 before L213 大明宗系 and L215 大明帝纪."
     },
-    "relation_to_mige": "HIGH_OVERLAP_IN_RECEIVED_BENCHAO_TEXT; WORK/VERSION RELATION UNRESOLVED"
+    "relation_to_mige": "HIGH_OVERLAP_IN_RECEIVED_BENCHAO_TEXT; WORK/VERSION RELATION UNRESOLVED",
+    "line_anchors": {
+      "ben_chao_start": "L209",
+      "celestial_titles": "L299-L307",
+      "zi_shu_heading": "L1136",
+      "neigesh_heading": "L1182",
+      "zi_za_heading": "L1184",
+      "bingfa_heading": "L1510",
+      "military_divination_titles": "L1557-L1569",
+      "appended_heading": "L1571: 古今书目补经书总集",
+      "yijing_category": "L1608: 易经类",
+      "warning": "HTML/text line breaks are not manuscript folio boundaries; the heading 内阁书 and trailing 古今书目补 require original-copy collation."
+    },
+    "citations": [
+      {
+        "url": "https://www.shidianguji.com/book/NCL04973A/chapter/1mjyln9xg0oii",
+        "lines": "209-307",
+        "supports": "本朝 start and celestial titles"
+      },
+      {
+        "url": "https://www.shidianguji.com/book/NCL04973A/chapter/1mjyln9xg0oii",
+        "lines": "1136-1184",
+        "supports": "子书、内阁书、子杂 headings"
+      },
+      {
+        "url": "https://www.shidianguji.com/book/NCL04973A/chapter/1mjyln9xg0oii",
+        "lines": "1510-1571",
+        "supports": "兵法, military divination titles, and 古今书目补 boundary"
+      },
+      {
+        "url": "https://www.shidianguji.com/book/CADAL02053257/chapter/1lcjm810sd3pv",
+        "lines": "8-50",
+        "supports": "MIGE 本朝 sequence received text"
+      }
+    ]
   },
   "r2_next_query": {
     "query_id": "tianwen-r1-neige-shumu-ncl-object-and-star-catalog-20270101",

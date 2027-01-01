@@ -5,11 +5,10 @@ direct borrowing, or transmission direction.
 """
 
 NCL_NEIGE = [
-    "皇明祖训", "祖训条章", "大明宗谱", "大明宗系", "大明帝纪",
-    "御制诗", "御注道德经", "大诰武臣", "资世通训", "玉音",
+    "皇明祖训", "祖训条章", "大明宗谱", "御制诗", "大明宗系", "大明帝纪", "御注道德经", "大诰武臣", "资世通训", "玉音",
     "戒酒文", "圣学心法", "为善阴骘", "孝顺事实", "历代臣鉴",
     "五经四书性理大全", "新编类书", "新编会要", "新编礼书",
-    "历代故事", "历代君臣事实", "新编相鉴", "新编琴书集成",
+    "新编历代故事", "历代君臣事实", "新编相鉴", "新编琴书集成",
     "劝世嘉言", "贞烈事实", "存心录", "精诚录", "忠义录",
     "翊运录", "诸王事要", "历代公主录", "外家积庆图录",
     "外戚事鉴", "功臣铁券", "大明礼制", "大明集礼",
@@ -62,9 +61,13 @@ def run():
     score, sequence = lcs(NCL_NEIGE, MIGE)
     assert len(NCL_NEIGE) == 45
     assert len(MIGE) == 53
-    assert score == 28
+    assert score == 27
+    normalized_ncl = ["历代故事" if x == "新编历代故事" else x for x in NCL_NEIGE]
+    normalized_score, normalized_sequence = lcs(normalized_ncl, MIGE)
+    assert normalized_score == 28
     assert sequence[-1] == "天象类集"
-    print("NCL04973A / CADAL02053257 本朝 selected LCS:", score)
+    print("NCL04973A / CADAL02053257 exact 本朝 selected LCS:", score)
+    print("Conditional normalized LCS (新编历代故事 = 历代故事):", normalized_score)
     print("Matched sequence:", "、".join(sequence))
     print("WARNING: selected received-text ranges only; no stemmatic inference.")
 
