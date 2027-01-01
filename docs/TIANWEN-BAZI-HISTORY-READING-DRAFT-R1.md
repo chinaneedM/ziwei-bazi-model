@@ -937,3 +937,7 @@ console.log(a);
 ### 2027-01-01　冲合禄马：冲出与合起的作用域
 
 [卷6冲合禄马、巫宝经引文及形式反证](research/TIANWEN-R1-TONGHUI-CHONGHE-LUMA-ALTERNATIVE-OPERATOR-AND-FILLING-CONTROL-20270101.md) · [复算](research/TIANWEN-R1-TONGHUI-CHONGHE-LUMA-ALTERNATIVE-OPERATOR-AND-FILLING-CONTROL-20270101.js)。明刊电子与四库系10a–11b工作读甲酉辛、乙申庚、戊卯乙、己寅甲，冲支与合拱支关系相容；第一组断句及第四组原字保留异文。巫宝经引文明确乙例有子辰合起申庚时不必再有寅冲，不能推广所有格。51840名义乙日输入限定无申、明干无庚余30000；仅冲7020、仅合774、两者84、均无22122，局部AND/OR差7794，不是成格统计。目标虚邀不等实际填实或合化，巳刑及完整条件另证。无新原叶、独立巫宝经底本及正式登记。
+
+### 2027-01-01　天定印与真官印的影像校勘
+
+[卷十三四件影像及异文表](research/TIANWEN-R1-JINGJI-V13-TIANDINGYIN-FOUR-WITNESS-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V13-TIANDINGYIN-FOUR-WITNESS-20270101.js)。国图2621、06857及韩国K3-437、CNTS第三册均有乙某日见辛时一组，暂规范乙巳。丙辰日小注忌壬辰，后段真官印取壬时或壬辰时，四件相交，2621两处时支均明。己亥小注的己亥、乙亥及“一時”另有分歧。旧稿所述七例合五、相交三仅适用于部分读法。字形、日时作用域及引书关系未定，四件不按独立传本计票。
