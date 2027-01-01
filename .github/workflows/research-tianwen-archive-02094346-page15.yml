@@ -1,0 +1,111 @@
+name: research-tianwen-archive-02094346-page15
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - agent/fusion-chart-core-r1-20260822
+    paths:
+      - .github/workflows/research-tianwen-archive-02094346-page15.yml
+
+permissions:
+  contents: read
+
+jobs:
+  acquire-and-render-bounded-pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PDF tooling
+        run: python -m pip install --disable-pip-version-check pymupdf pillow
+      - name: Verify Internet Archive metadata and acquire exact PDF
+        shell: python
+        run: |
+          import hashlib, json, urllib.request
+          from pathlib import Path
+          import fitz
+
+          identifier = "02094346.cn"
+          metadata_url = f"https://archive.org/metadata/{identifier}"
+          pdf_url = f"https://archive.org/download/{identifier}/{identifier}.pdf"
+          out = Path("archive-02094346-page15")
+          out.mkdir(exist_ok=True)
+
+          def get(url, timeout=180, cap=60*1024*1024):
+              req = urllib.request.Request(url, headers={"User-Agent": "Tianwen historical bibliography research"})
+              with urllib.request.urlopen(req, timeout=timeout) as response:
+                  data = response.read(cap + 1)
+                  return response.status, response.geturl(), response.headers.get("Content-Type"), data
+
+          ms, mf, mt, mb = get(metadata_url, timeout=90, cap=8*1024*1024)
+          if ms != 200:
+              raise SystemExit(f"Archive metadata HTTP {ms}")
+          meta = json.loads(mb)
+          files = meta.get("files", [])
+          pdf_meta = next((x for x in files if x.get("name") == f"{identifier}.pdf"), None)
+          if not pdf_meta:
+              raise SystemExit("Archive metadata does not list the expected PDF")
+          if pdf_meta.get("size") and int(pdf_meta["size"]) > 60*1024*1024:
+              raise SystemExit("PDF exceeds bounded acquisition cap")
+
+          ps, pf, pt, data = get(pdf_url, timeout=240)
+          if ps != 200 or len(data) > 60*1024*1024 or not data.startswith(b"%PDF"):
+              raise SystemExit(f"PDF acquisition boundary: status={ps}, bytes={len(data)}, type={pt}, final={pf}")
+          pdf_sha256 = hashlib.sha256(data).hexdigest()
+          pdf_sha1 = hashlib.sha1(data).hexdigest()
+          expected_sha1 = pdf_meta.get("sha1")
+          expected_size = int(pdf_meta.get("size", len(data)))
+          if len(data) != expected_size or (expected_sha1 and pdf_sha1 != expected_sha1):
+              raise SystemExit(f"Archive source mismatch: bytes {len(data)}/{expected_size}, sha1 {pdf_sha1}/{expected_sha1}")
+
+          doc = fitz.open(stream=data, filetype="pdf")
+          if len(doc) != 81:
+              raise SystemExit(f"Expected 81 pages from prior catalog locator, got {len(doc)}")
+
+          rendered = []
+          for page_no in (14, 15, 16):
+              page = doc[page_no - 1]
+              pix = page.get_pixmap(matrix=fitz.Matrix(2.0, 2.0), alpha=False)
+              name = f"page-{page_no:03d}.png"
+              target = out / name
+              pix.save(target)
+              rendered.append({
+                  "pdf_page_one_based": page_no,
+                  "file": name,
+                  "width": pix.width,
+                  "height": pix.height,
+                  "sha256": hashlib.sha256(target.read_bytes()).hexdigest()
+              })
+
+          receipt = {
+              "schema": "TIANWEN-ARCHIVE-02094346-PAGE15-ACQUISITION-R1",
+              "identifier": identifier,
+              "metadata_url": metadata_url,
+              "metadata_http_status": ms,
+              "metadata_sha256": hashlib.sha256(mb).hexdigest(),
+              "metadata_pdf_record": {k: pdf_meta.get(k) for k in ("name", "size", "sha1", "mtime", "source")},
+              "pdf_url": pdf_url,
+              "pdf_final_url": pf,
+              "pdf_http_status": ps,
+              "pdf_content_type": pt,
+              "pdf_bytes": len(data),
+              "pdf_sha1": pdf_sha1,
+              "pdf_sha256": pdf_sha256,
+              "page_count": len(doc),
+              "rendered_pages": rendered,
+              "target_scope": "Page 15 is the Source Library locator for 命宫法; pages 14 and 16 are context controls.",
+              "ocr_generated": False,
+              "manual_visual_review_required": True,
+              "catalogue_and_IA_metadata_not_equivalent_to_print_colophon": True,
+              "book_identity_not_assumed_equal_to_NA09025": True,
+              "no_historical_source_registry_mutation": True
+          }
+          (out / "receipt.json").write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(json.dumps(receipt, ensure_ascii=False, separators=(",", ":")))
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tianwen-archive-02094346-page15-source-hash
+          path: archive-02094346-page15/
+          retention-days: 90
+          if-no-files-found: error
