@@ -953,3 +953,7 @@ console.log(a);
 ### 2027-01-01　凤凰池人物与宋代月界
 
 [十年候选及史书纪日](research/TIANWEN-R1-JINGJI-FENGHUANGCHI-SONG-CANDIDATE-WINDOWS-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-FENGHUANGCHI-SONG-CANDIDATE-WINDOWS-20270101.py)。只在960–1279内试算。节月与宋历表常月都容四辛卯的为1051，容四戊午的为1198、1258。另按节有1111、1018，闰二仍取卯可加991。保庆、恭圣两位杨氏按史载岁数反推年干支均不合。人物与月界未定，1258现代朔日与史书差一天，保留两种日序。
+
+### 2027-01-01　宝祐四年立夏与白露
+
+[卷首与逐日栏](research/TIANWEN-R1-HUITIAN-1256-TERM-AND-DAILY-COLUMNS-20270101.md) · [复算](research/TIANWEN-R1-HUITIAN-1256-TERM-AND-DAILY-COLUMNS-20270101.py)。国图111520第5页与221374第3页立夏均见“其夜子初二刻”，两件初三甲子栏均见立夏。白露卷首列初八丙寅，逐日注列初七乙丑。两天干支都对，不能单靠六十日循环校勘月界。按试设等距法留出白露可推回初八，留出立夏却跨午夜。日柱与时干起算仍待命书本身作证。
