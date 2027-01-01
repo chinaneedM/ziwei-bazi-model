@@ -57,3 +57,8 @@
 - 14项遗漏（其中5项P0）保留，G893六组终裁仍0/6；产品CLOSED、不启用预测与AI解盘。
 
 transmission_impact: none; this is a cross-source, cross-period evidence index. No graph edge created/revised/rejected; unproven lineage remains explicitly listed.
+
+
+## 2027-01-01前向补证｜宋元日干机制的本主语义分层
+
+NCL-06580元刊本PDF第6页新增直接视觉页证，王廷光注可辨“以年为本、以日为主”，并明确遁月从年、遁时从日；该书1123为序文署年，现存印本馆目判断为元刊、约元末明初，不将序年等同刊年。与《五行精纪》王氏注的同文同例关系未裁；方氏《三车一览》1261序年文本却写“年为主、日为本”，其起月、起时表仍分别以年干、日干为锚点。故术语标签不能直接等同现代“日主中心论”，须把“年干推月干／日干推时干”的函数与论命中心语义分开。见[本主术语专题](./TIANWEN-R1-BENZHU-YEAR-DAY-ANCHOR-SEMANTICS-20270101.md)与[NCL-06580原页报告](./TIANWEN-R1-LUOLUZI-NCL06580-WANG-DAY-STEM-ANCHOR-20270101.md)。此为既有物件目标页范围补证，不新增独立宋代事件、正式来源或传承边。
