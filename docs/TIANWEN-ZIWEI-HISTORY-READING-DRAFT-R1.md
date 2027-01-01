@@ -843,3 +843,7 @@ Quách Ngọc Bội 注明确列十四、十五均看命，另列十二岁法，
 ### 2027-01-01　裴应章四月廿九与三岁之差
 
 卷六 p474 月日与登科录合。三甲倒数为第251名，另有会试144。1568年二十九与不晚于1609年卒七十三，即便混用虚周岁也不相容。保留丁酉及年龄冲突，不据此定亥时来源。[裴应章四月廿九与三岁之差](research/TIANWEN-R1-NANYANG-PEI-YINGZHANG-AGE-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-PEI-YINGZHANG-AGE-20270101.py)
+
+### 2027-01-01　裴应章图内可逆字段
+
+遮题字后禄存午、水局与龙池丑可回得丁酉。午命辰身还容十月巳，辅弼、昌曲再定四月亥。水二局紫微卯仍有四个生日候选。仅证图内采用何值。[裴应章图内可逆字段](research/TIANWEN-R1-NANYANG-PEI-BLIND-FIELD-RECOVERY-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-PEI-BLIND-FIELD-RECOVERY-20270101.py)
