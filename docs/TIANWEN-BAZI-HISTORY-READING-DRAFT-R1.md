@@ -1005,3 +1005,7 @@ console.log(a);
 ### 2027-01-01　同卷为什么既见丁亥又见丁巳
 
 《五行精纪》卷七先列丁巳土自绝，所引《广信集》却在绝组写丁亥。五件书影都如此。土若从寅生，确能取到丁亥，却会错开同条的死、生、墓三项。保留丁亥的录文，再把同一套规则推得的丁巳单列。[同卷为什么既见丁亥又见丁巳](research/TIANWEN-R1-JINGJI-V7-GUANGXIN-DINGHAI-DINGSI-EARTH-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V7-GUANGXIN-DINGHAI-DINGSI-EARTH-20270101.py)
+
+### 2027-01-01　丁巳的一土与二火
+
+《五行精纪》说丁巳土自绝，紧接着又说不为绝。同篇甲寅乙卯点明干支两木，据此把丁和巳各取一火，整柱纳音取土。六十柱中壬子也有干支共同生纳音，却另说自败。相生不自动改掉阶段名。[丁巳的一土与二火](research/TIANWEN-R1-JINGJI-SANMING-DINGSI-TWO-FIRES-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-SANMING-DINGSI-TWO-FIRES-20270101.py)
