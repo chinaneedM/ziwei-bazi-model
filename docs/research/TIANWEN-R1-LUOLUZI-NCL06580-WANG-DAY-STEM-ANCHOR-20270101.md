@@ -70,3 +70,8 @@
 - 与《五行精纪》卷三十三的“三日为年”及四柱语汇并列，仍不据相似术语建立直接抄传边。
 
 SOURCE_REGISTRY_DELTA=0；PHYSICAL_WITNESS_DELTA=0；TRANSMISSION_IMPACT=NONE。不改 Matrix、P0、图谱、排盘核心 CLOSED 或预测范围。下一步优先取得06580第6页的原始文件字节／图像流校验，并对读06581、北京121839影元抄本及文渊阁本同一段的字形、注家题署和缺文。
+
+
+## 2027-01-01补充｜NCL-06581同页低分辨率预览的限制
+
+另打开NCL-06581影钞元刊本Commons PDF第6页预览：[PDF第6页330px预览](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/NCL-06581_%E6%96%B0%E7%B7%A8%E5%9B%9B%E5%AE%B6%E8%A8%BB%E8%A7%A3%E7%B6%93%E9%80%B2%E7%8F%9E%E7%90%AD%E5%AD%90%E6%B6%88%E6%81%AF%E8%B3%A6.pdf/page6-330px-NCL-06581_%E6%96%B0%E7%B7%A8%E5%9B%9B%E5%AE%B6%E8%A8%BB%E8%A7%A3%E7%B6%93%E9%80%B2%E7%8F%9E%E7%90%AD%E5%AD%90%E6%B6%88%E6%81%AF%E8%B3%A6.pdf.jpg)。可见相应卷首页面布局及同一段落所在区域，但330px图像不足以逐字确认“以年为本、以日为主”，故不将其列为第二次直接文字核读，也不作为独立文本证据。06581仍按影钞元刊本处理；待取得高分辨率目标图后再做异文校勘。
