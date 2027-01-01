@@ -1037,3 +1037,7 @@ console.log(a);
 ### 2027-01-01　六十日贵格的重支与异文
 
 藏书阁本逐行对读，248组中242组合通行起时。癸丑日两个寅时、癸卯日两个丑时，单改时干都复制已有整柱。保干换支虽可排顺，11行原来已有逆序或同支。乙丑、丙申两处所见合式读法分属不同本，不能整本择优。[六十日贵格的重支与异文](research/TIANWEN-R1-JINGJI-V10-SIXTY-DAY-HOUR-COLLATION-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V10-SIXTY-DAY-HOUR-COLLATION-20270101.py)
+
+### 2027-01-01　禄乡十行如何交叉成四窠
+
+把十干各自夹禄的两支反查回来，丑辰未戌恰是两邻各有禄的四支。若只数干，巳会因丁己、午会因丙戊误入。又一段辛卯辛丑只夹贵，合起月而不合起时，未明柱位须留白。[禄乡十行如何交叉成四窠](research/TIANWEN-R1-JINGJI-V21-JIALU-XIANG-KE-INVERSION-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V21-JIALU-XIANG-KE-INVERSION-20270101.py)
