@@ -4085,3 +4085,5 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 2027-01-01｜[十四回命，十五再看命的越南注语与三杀末行换序](TIANWEN-R1-VIETNAM-QNB-VTL-14-15-THREESHA-20270101.md)。三件16幅，V 两排本不重复计证人。复核常见短表遍十二宫、本书长表缺父田、年支参照及三名位置。根及408片命中2文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
 
 2027-01-01｜[子巳壬丁与干禄寄位的分读](TIANWEN-R1-LIXUZHONG-ZISI-REN-DING-POLARITY-20270101.md)。复核三件九幅，区分同体、干禄与本气，穷举4096种条件配法，七对内留戌亥为推演。根及408片命中1文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
+
+2027-01-01｜[同是子巳，何以一取戊癸、一取壬丁](TIANWEN-R1-JINGJI-V6-V15-LU-ZISI-TWELVE-20270101.md)。九文件30幅，五份影像分辨往来、相合禄与专位，庚申所遇干字乙，未支专位干字己乙分本。根及408片命中13文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
