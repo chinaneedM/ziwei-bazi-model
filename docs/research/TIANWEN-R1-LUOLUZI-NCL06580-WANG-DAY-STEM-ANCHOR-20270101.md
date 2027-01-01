@@ -75,3 +75,8 @@ SOURCE_REGISTRY_DELTA=0；PHYSICAL_WITNESS_DELTA=0；TRANSMISSION_IMPACT=NONE。
 ## 2027-01-01补充｜NCL-06581同页低分辨率预览的限制
 
 另打开NCL-06581影钞元刊本Commons PDF第6页预览：[PDF第6页330px预览](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/NCL-06581_%E6%96%B0%E7%B7%A8%E5%9B%9B%E5%AE%B6%E8%A8%BB%E8%A7%A3%E7%B6%93%E9%80%B2%E7%8F%9E%E7%90%AD%E5%AD%90%E6%B6%88%E6%81%AF%E8%B3%A6.pdf/page6-330px-NCL-06581_%E6%96%B0%E7%B7%A8%E5%9B%9B%E5%AE%B6%E8%A8%BB%E8%A7%A3%E7%B6%93%E9%80%B2%E7%8F%9E%E7%90%AD%E5%AD%90%E6%B6%88%E6%81%AF%E8%B3%A6.pdf.jpg)。可见相应卷首页面布局及同一段落所在区域，但330px图像不足以逐字确认“以年为本、以日为主”，故不将其列为第二次直接文字核读，也不作为独立文本证据。06581仍按影钞元刊本处理；待取得高分辨率目标图后再做异文校勘。
+
+
+## 六、来源身份前向勘误｜馆目记录与Commons数字载体分开
+
+本报告前文“复用既有来源ID”仅指复用物理馆藏身份的既有目录记录 `EXT-TIANWEN-15FF-R11-LUOLUZI-NCL-06580`；该source ID的URL仍是NCL官方馆目，角色为 `SIX_JUAN_HOLDING_CATALOGUE`，其本身不包含图像。Commons上的NCL-06580 PDF是同一馆藏实物的数字载体，属于另一个数字对象／访问入口。本轮用其第6页预览作直接视觉核读，但**尚未为该Commons数字载体完成R2查重或正式source登记**。因此正确计数为：无新物理见证；本研究报告记录了一次新的数字页访问；正式source registry delta仍为0，待后续决定是否将Commons载体作为同物件的数字替身范围扩展正式登记。不得把馆目source ID直接等同于图像文件source ID。
