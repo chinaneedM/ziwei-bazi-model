@@ -1033,3 +1033,7 @@ console.log(a);
 ### 2027-01-01　夹禄两支、日时同干与表中小注
 
 按日禄左右两支筛出十二个日时组合，卷十贵格表列四。再限同干，表中仅见丁巳丁未、癸丑癸亥，唯前者明注夹禄。同干时无法由结果区别用日干或用时干。[夹禄两支、日时同干与表中小注](research/TIANWEN-R1-JINGJI-V10-JIALU-FIVE-PAIRS-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V10-JIALU-FIVE-PAIRS-20270101.py)
+
+### 2027-01-01　六十日贵格的重支与异文
+
+藏书阁本逐行对读，248组中242组合通行起时。癸丑日两个寅时、癸卯日两个丑时，单改时干都复制已有整柱。保干换支虽可排顺，11行原来已有逆序或同支。乙丑、丙申两处所见合式读法分属不同本，不能整本择优。[六十日贵格的重支与异文](research/TIANWEN-R1-JINGJI-V10-SIXTY-DAY-HOUR-COLLATION-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V10-SIXTY-DAY-HOUR-COLLATION-20270101.py)
