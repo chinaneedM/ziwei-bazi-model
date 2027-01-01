@@ -787,3 +787,7 @@
 ### 2027-01-01　《星学枢要》安命的月将夹注与两个寅时例
 
 第77幅四月寅时命戌，原例后接太阳先过月将当以太阳为准。第78幅起通甲子月寅时命卯。两例对月逆行有辨别力，对时序系数无独立辨别力，须合读顺数遇卯。夹注没有给出可执行的换界时刻。[《星学枢要》安命的月将夹注与两个寅时例](research/TIANWEN-R1-XINGXUE-SHUYAO-ANMING-SOLAR-MONTH-GENERAL-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-SHUYAO-ANMING-SOLAR-MONTH-GENERAL-20270101.py)
+
+### 2027-01-01　《星学枢要》太阴行度与正月初十参宿例
+
+第108至110幅列宿度、过宫和太阴歌。初一取各起宿第一度，十二起宫都与天杖相合。危初到初十走九日，日行十三度得觜，十二度得毕，逐宿计得参，三者都可在申。初始度与起算日未核清时，不能只以宫位同答认定传承。[《星学枢要》太阴行度与正月初十参宿例](research/TIANWEN-R1-XINGXUE-SHUYAO-MOON-DEGREE-MANSION-TENTH-DAY-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-SHUYAO-MOON-DEGREE-MANSION-TENTH-DAY-20270101.py)
