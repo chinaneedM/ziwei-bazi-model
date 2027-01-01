@@ -573,5 +573,55 @@
       "29": "鄧太史喬拗經",
       "30": "定光矞論"
     }
+  },
+  "version_identity_recheck": {
+    "as_of": "2027-01-01",
+    "status": "REUSE_EXISTING_REGISTRATIONS; NO_NEW_HISTORICAL_SOURCE",
+    "findings": [
+      {
+        "record": "NCL/NPM rb0010178; Palace Museum 故庫018020-018041; 30 juan/22 volumes; Qianlong Wenyuan Ge Siku manuscript",
+        "source_id": "EXT-TIANWEN-15BZ-NCL-RB0010178-XINGXUE-SIKU-22",
+        "shard": "docs/research/TIANWEN-15BZ-XINGXUE-GUJIN-NCL-SOURCE-SHARD-R1.json",
+        "decision": "same previously registered first-party union-catalog record; reread only; not Ming print"
+      },
+      {
+        "record": "Siku General Catalogue juan109, ten juan",
+        "source_id": "EXT-TIANWEN-15CA-SIKU-ZONGMU-V109-XINGXUE-TEN-JUAN",
+        "shard": "docs/research/TIANWEN-15CA-XINGXUE-SIKU-BIBLIOGRAPHY-SOURCE-SHARD-R1.json",
+        "decision": "reuse; bibliographic entry, not original work folio"
+      },
+      {
+        "record": "Shao Yichen Siku Jianming Mulu annotation, ten juan / Ming print / Danshengtang catalogue 18 juan",
+        "source_id": "EXT-TIANWEN-15CB-SHAO-SIKU-JIANMING-DANSHENG-18",
+        "shard": "docs/research/TIANWEN-15CB-XINGXUE-RUSSIA-MINGQING-VARIANTS-SOURCE-SHARD-R1.json",
+        "decision": "reuse; Qing annotated catalogue reception, not physical Ming print evidence"
+      },
+      {
+        "record": "Mingshi 18 juan and Qianqingtang Lu Wei/Wan Minying attribution-position variants",
+        "source_ids": [
+          "EXT-TIANWEN-15CB-MINGSHI-V98-XINGXUE-18-WAN",
+          "EXT-TIANWEN-15CB-QIANQINGTANG-JUAN13-XINGXUE-18-LU"
+        ],
+        "decision": "reuse existing received-text controls; do not merge competing author positions"
+      }
+    ],
+    "modern_facsimile_locator": {
+      "id": "NDL-BA61816139",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1971430859862965700",
+      "description": "National Diet Library catalogue records a [19--?] Shōgyō Shokan publication, 30-juan photoreproduction associated with Siku Quanshu Zhenben. Modern reproduction only, not a Ming impression or independent ancient witness.",
+      "formal_source_id_added": false
+    },
+    "count_effect": {
+      "formal_source_delta": 0,
+      "physical_witness_delta": 0,
+      "graph_edge_delta": 0,
+      "risk_closure_delta": 0,
+      "runtime_delta": 0
+    },
+    "limits": [
+      "2022 DOI 10.20204/j.cnki.zgjd.2022.010 remains a locator only; full text and cited Ming physical item not obtained",
+      "Ming print item, colophon, volume 7 target folio and child/wealth variant glyphs remain unbound",
+      "18/10/30 juan differences not interpreted as a proven expansion or splitting history"
+    ]
   }
 }
