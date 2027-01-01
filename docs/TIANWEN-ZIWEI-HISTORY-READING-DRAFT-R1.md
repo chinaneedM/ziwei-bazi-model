@@ -751,3 +751,7 @@
 ### 2027-01-01　天寿天库两组歌交错，库贯各自入庙能否同见
 
 寿题三首点库，库题四首点寿。互换歌段或互换题与散文均能解释，卷二、卷三还有天库歌重见且末句异读。按后卷庙位，库须在午、贯须在未，本命库在年支、贯退一支，二者不能同时严格入庙。放宽至旺才有午年，再取乐才增未年。[天寿天库两组歌交错，库贯各自入庙能否同见](research/TIANWEN-R1-XUDAOZANG-SHOU-KU-VERSE-AND-GUAN-MIAO-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-SHOU-KU-VERSE-AND-GUAN-MIAO-20270101.py)
+
+### 2027-01-01　天姚条后的丑栏与哭毛二星
+
+栏头丑下小字并排“哭臨”，大字从“丑宮”起恰成四句七言。丑栏可能特指哭，尚不能给全组重题。若要求姚、毛、哭同宫则无解，放到身命两处则有112个名义时槽。[天姚条后的丑栏与哭毛二星](research/TIANWEN-R1-XUDAOZANG-YAO-KU-MAO-CHOU-BOUNDARY-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-YAO-KU-MAO-CHOU-BOUNDARY-20270101.py)
