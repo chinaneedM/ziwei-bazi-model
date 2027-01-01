@@ -114,6 +114,24 @@
       "url": "https://www.xinyi.hk/goods-9076.html?from=rss",
       "role": "modern publisher/editorial statement",
       "supports": "modern claim that 14-juan 指南 and 4-juan 大全 are one book under two titles; not a transmission proof"
+    },
+    {
+      "id": "EXISTING-IA-02094346-CN-SCAN-METADATA",
+      "url": "https://archive.org/details/02094346.cn",
+      "role": "first-party digital-object metadata for existing Peking University Library scan",
+      "supports": "Title 新刊指南臺司袁天罡先生五星三命大全(一); creator field 不著撰者; contributor 北京大學圖書館; identifier 02094346.cn / ark:/13960/t04x60t1v; 81 pages; 600 ppi; 21.9 MB; added 2010-06-13; explicit warning some glyphs unclear and some pages missing; OCR Tesseract 5.3.0. Same existing digital object, not a new physical witness."
+    },
+    {
+      "id": "EXISTING-IA-02094346-CN-PDF",
+      "url": "https://archive.org/download/02094346.cn/02094346.cn.pdf",
+      "role": "first-party full-scan download locator",
+      "supports": "Exact PDF download link displayed by the Internet Archive item page; download attempt from current execution environment failed, so no file bytes, checksum, or visual target-page review claimed."
+    },
+    {
+      "id": "SOURCE-LIBRARY-02094346-PAGE15",
+      "url": "https://sourcelibrary.org/zh/book/five-stars-three-fates-complete-guide-to-astrology-vol-1-tiangang",
+      "role": "secondary scan index and transcription platform",
+      "supports": "Lists Calculating the Palace of Destiny at scan page 15 and displays publication year 1657 as based on catalogue metadata; composition c.1200-1500 is explicitly an estimate. Page-15 route is indexed but current browser could not open the image. Platform reports sampled OCR pages with serious errors; not glyph authority."
     }
   ],
   "controls": [
@@ -133,7 +151,9 @@
     "The 1582 exact date is not stated by the official NAJ catalogue result.",
     "No original target folio for the three candidates was inspected in this work package.",
     "The NA09025 Shidian digital text is already registered for the 玉照 chapter; the Anming text is not a new source, but a scope extension of the same received-text object.",
-    "The CADAL02094346 transcription has two separate Anming clues: a 子-start month-hour rule and a distinct 星辰推 route from 午 to 酉. The second route's OCR term 太陂 is unresolved; both require p.15 original-image reading."
+    "The CADAL02094346 transcription has two separate Anming clues: a 子-start month-hour rule and a distinct 星辰推 route from 午 to 酉. The second route's OCR term 太陂 is unresolved; both require p.15 original-image reading.",
+    "2027-01-01 first-party IA item metadata was checked for the already-known 02094346.cn scan. It confirms the Peking University digitization and scan quality warning, but does not resolve the 1657/Ming-woodblock conflict, original author, or target-page glyphs.",
+    "Exact IA PDF URL is now known from the item page, but download failed in this execution environment; do not claim file bytes/hash or page-15 visual review."
   ],
   "source_reuse_adjudication": {
     "existing_source_id": "EXT-SANCAI-HARVARD-1697-V8-LUMING",
