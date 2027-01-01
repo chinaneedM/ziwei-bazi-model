@@ -977,3 +977,7 @@ console.log(a);
 ### 2027-01-01　人元分日不能只读一表
 
 [万历本第26至29幅](research/TIANWEN-R1-SANMING-67186-YUJING-AND-QINGMING-20270101.md) · [逐格复算](research/TIANWEN-R1-SANMING-67186-YUJING-AND-QINGMING-20270101.py)。前段合360，玉井总说按字面380，实表356。四仲各多前一仲月的阴干三日，四季墓库项成组换阴阳。表后还有质疑硬定天数的评论。清明后十二日若推四季，宝祐四年六月差一日。明刊未据以倒推宋元。
+
+### 2027-01-01　酉丁异文与年日时句读
+
+[两藏本与四库系两份卷二影像](research/TIANWEN-R1-SANMING-NCL06589-CADAL-RENYUAN-20270101.md) · [37项比对](research/TIANWEN-R1-SANMING-NCL06589-CADAL-RENYUAN-20270101.py)。酉丁三与五都有图证，子壬均五。台湾藏06589第128幅圈点支持年日时不论连读。圈者未定，只约束月令语境。
