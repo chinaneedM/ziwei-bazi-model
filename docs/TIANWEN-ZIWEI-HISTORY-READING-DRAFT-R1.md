@@ -863,3 +863,7 @@ TN213第44、55＋56幅各读内缘十二支，遮午未和疑形再反推，各
 ### 2027-01-01　子年小限的同书男命对照
 
 八男合戌顺，甲子两男即能锁定戌起。统一按生日前后移动不能与四十岁杨图并合。无第二幅子年女图，不以男证代女证。[子年小限的同书男命对照](research/TIANWEN-R1-NANYANG-ZI-YEAR-MINOR-START-CONTROLS-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-ZI-YEAR-MINOR-START-CONTROLS-20270101.py)
+
+### 2027-01-01　太岁卯与小限午的同年检验
+
+按四组起宫，太岁和小限同年必隔偶数步。11图中杨图独差三步，改题龄或换性别均不能独解。羊陀分同名和异名重叠，保留歧义。[太岁卯与小限午的同年检验](research/TIANWEN-R1-NANYANG-YANG-TAISUI-MINOR-PARITY-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-YANG-TAISUI-MINOR-PARITY-20270101.py)
