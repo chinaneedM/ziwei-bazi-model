@@ -1121,3 +1121,7 @@ console.log(a);
 ### 2027-01-01　《五行精纪》夫位巳命与本年尅生日
 
 三抄乙形与韩图折框分录。仅拿乙干木即可解释孤句，但相邻甲子、甲戌三例合看支持纳音，己巳为拟校。五图同见尅生日，年日所取字段仍待证。[《五行精纪》夫位巳命与本年尅生日](research/TIANWEN-R1-JINGJI-V29-SPOUSE-MUYEAR-KE-BIRTHDAY-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V29-SPOUSE-MUYEAR-KE-BIRTHDAY-20270101.py)
+
+### 2027-01-01　朝元羊刃的辰日乙干例
+
+国图卷七下作“辰日而干見乙”，哈佛及四库有時字。不存在乙辰日，时干乙有六例可排。卯酉时虽不可能有甲时，辰日例仍能容纳两组，首例的甲日甲时是否须兼见未决。[朝元羊刃的辰日乙干例](research/TIANWEN-R1-SANMING-V7-CHAOYUAN-CHEN-DAY-YI-HOUR-20270101.md) · [复算](research/TIANWEN-R1-SANMING-V7-CHAOYUAN-CHEN-DAY-YI-HOUR-20270101.py)
