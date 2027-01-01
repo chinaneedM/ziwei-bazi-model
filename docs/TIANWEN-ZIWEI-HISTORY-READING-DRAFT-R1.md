@@ -859,3 +859,7 @@ Quách Ngọc Bội 注明确列十四、十五均看命，另列十二岁法，
 ### 2027-01-01　两张申辰女盘的午未格对照
 
 TN213第44、55＋56幅各读内缘十二支，遮午未和疑形再反推，各仅余戌起逆行。两盘四十岁位置均为未，子年仍是同组外推，不以此改杨图。[两张申辰女盘的午未格对照](research/TIANWEN-R1-TN213-FEMALE-SHEN-CHEN-RINGS-AND-NANYANG-WU-WEI-20270101.md) · [复算](research/TIANWEN-R1-TN213-FEMALE-SHEN-CHEN-RINGS-AND-NANYANG-WU-WEI-20270101.py)
+
+### 2027-01-01　子年小限的同书男命对照
+
+八男合戌顺，甲子两男即能锁定戌起。统一按生日前后移动不能与四十岁杨图并合。无第二幅子年女图，不以男证代女证。[子年小限的同书男命对照](research/TIANWEN-R1-NANYANG-ZI-YEAR-MINOR-START-CONTROLS-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-ZI-YEAR-MINOR-START-CONTROLS-20270101.py)
