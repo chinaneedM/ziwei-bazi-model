@@ -4089,3 +4089,5 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 2027-01-01｜[同是子巳，何以一取戊癸、一取壬丁](TIANWEN-R1-JINGJI-V6-V15-LU-ZISI-TWELVE-20270101.md)。九文件30幅，五份影像分辨往来、相合禄与专位，庚申所遇干字乙，未支专位干字己乙分本。根及408片命中13文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
 
 2027-01-01｜[缺辛取酉，缺丁己为什么取未](TIANWEN-R1-JINGJI-V4-V5-REN-LACUNA-AND-WEI-20270101.md)。五件49图选栏，壬段题水仍两句齐，短句可连续脱八字，丁己四处取未，八组异支且固定六禄仍有两解。根及408片命中12文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
+
+2027-01-01｜[上五刻若归亥，命宫相同也可能分属两种时支](TIANWEN-R1-NANYANG-HALF-ZI-PALACE-PARITY-20270101.md)。P0 0006 补证。南阳堂卷三五及明经阁卷四复读，重核 PDF、六幅公开图、两份馆方清单，馆方三原图403。144组同阴阳仅随普通月奇偶，子亥可用命身宫距辨，跨月只看命宫可重合。根及408片命中3文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
