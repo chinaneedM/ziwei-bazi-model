@@ -743,3 +743,7 @@
 ### 2027-01-01　天哭与天库恒合，田宅歌还要不要天贯
 
 卯年正月初六身在戌，天哭同宫，库卯六合，贯寅三合。只看同宫、三合与对宫，库贯不能同见。另许六合且指定哭在中心可得八个年支。原页哭下小注与歌句各有省略，单凭可算通不能判定和合的词义。[天哭与天库恒合，田宅歌还要不要天贯](research/TIANWEN-R1-XUDAOZANG-TIANZHAI-KU-GUAN-LIUHE-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-TIANZHAI-KU-GUAN-LIUHE-20270101.py)
+
+### 2027-01-01　每组三合必有杖异毛刃之一，怎样读三方无凶曜
+
+四星从天杖起连续逆排，恰占模四的四类。只要四星都固定算凶，连本宫查一组三合就绝无清空之例。禄在巳申的24组年月中，毛不与禄同宫有22组，本宫无七凶只有13组。子年三月与七月可验本宫和外宫是否分看。[每组三合必有杖异毛刃之一，怎样读三方无凶曜](research/TIANWEN-R1-XUDAOZANG-TIANLU-MAOTOU-AND-THREE-SIDES-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-TIANLU-MAOTOU-AND-THREE-SIDES-20270101.py)
