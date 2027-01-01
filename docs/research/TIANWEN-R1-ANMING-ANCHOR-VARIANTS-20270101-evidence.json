@@ -48,6 +48,24 @@
       "url": "https://www.guoxuedashi.com/shumu/gj-474854v.html",
       "role": "secondary catalogue",
       "supports": "Kangxi 36 / 1697 edition claim"
+    },
+    {
+      "id": "EXISTING-EXT-SANCAI-HARVARD-1697-V8-LUMING",
+      "url": "https://commons.wikimedia.org/wiki/File:Harvard_drs_52822721_%E4%B8%89%E6%89%8D%E7%99%BC%E7%A7%98%E5%A4%A9%E9%83%A8%E4%BA%8C%E5%8D%B7_v.8.pdf",
+      "role": "already-registered physical witness",
+      "supports": "Harvard V8 internal title directly read as 三才發秘人部卷一・祿命; existing direct review 12AV; target 十二宮安命訣 page not yet bound"
+    },
+    {
+      "id": "EXISTING-EXT-SANCAI-HARVARD-1697-V8-LUMING",
+      "url": "https://www.shidianguji.com/zh/book/SDZJ0165/chapter/1k4pzw8s4fimz",
+      "role": "received table-of-contents locator",
+      "supports": "十二宮安命訣 is listed in 人部卷一"
+    },
+    {
+      "id": "EXISTING-EXT-SANCAI-HARVARD-1697-V8-LUMING",
+      "url": "https://www.shidianguji.com/book/SDZJ0165/chapter/1k4pzw8s4hz4r",
+      "role": "received text locator",
+      "supports": "戌起正月、逆月、顺时遇卯 and explicit objection to 子-start俗本; not glyph authority"
     }
   ],
   "controls": [
@@ -66,5 +84,36 @@
     "Digital transcriptions and catalog records are not independent physical-copy votes.",
     "The 1582 exact date is not stated by the official NAJ catalogue result.",
     "No original target folio for the three candidates was inspected in this work package."
-  ]
+  ],
+  "source_reuse_adjudication": {
+    "existing_source_id": "EXT-SANCAI-HARVARD-1697-V8-LUMING",
+    "existing_physical_file": "https://commons.wikimedia.org/wiki/File:Harvard_drs_52822721_%E4%B8%89%E6%89%8D%E7%99%BC%E7%A7%98%E5%A4%A9%E9%83%A8%E4%BA%8C%E5%8D%B7_v.8.pdf",
+    "existing_batch": "BATCH-12-ZIWEI-SANCAI-1697-LUMING-NIGHT-ZI-HAI-ERROR-AV",
+    "shidian_toc": "https://www.shidianguji.com/zh/book/SDZJ0165/chapter/1k4pzw8s4fimz",
+    "shidian_target_text": "https://www.shidianguji.com/book/SDZJ0165/chapter/1k4pzw8s4hz4r",
+    "target_scope": "人部卷一・祿命・十二宮安命訣",
+    "physical_target_page": "UNBOUND",
+    "decision": "SAME_WORK_AND_VOLUME_SCOPE_EXTENSION_CANDIDATE; reuse existing source ID; no independent source vote"
+  },
+  "registry_query_result": {
+    "query_id": "tianwen-r1-anming-anchor-variants-20270101",
+    "request_blob_sha": "78cbdc41c159cf3fc6c85ad10d2c25f807f93c0f",
+    "manifest_blob_sha": "1259ba0624de1962cf58cca37440b823c5670f39",
+    "status": "PASS",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 3,
+    "specific_title_hits": {
+      "tianji_title": 0,
+      "tianji_catalog_id": 0,
+      "yuan_tiangang_title": 0,
+      "cadal_id": 0,
+      "sancai_title": 1,
+      "chen_wen": 1,
+      "dexingtang": 1,
+      "kangxi_36": 1,
+      "year_1697": 3
+    },
+    "semantic_result": "Sancai is already registered; the two other year-only hits are unrelated."
+  }
 }
