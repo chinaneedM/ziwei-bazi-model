@@ -779,3 +779,7 @@
 ### 2027-01-01　《星学枢要》原页的生年与太岁
 
 日本藏《百家名书》27第69幅卷首与序末均可读胡文煥。第89幅起紫微明言生年，龙池明言流年太岁，凤沼只写太岁。若按邻栏作流年，卯、酉年出现五名同宫，两种年支组合再与紫微相合。[《星学枢要》原页的生年与太岁](research/TIANWEN-R1-XINGXUE-SHUYAO-SEVEN-STARS-ORIGINAL-FOLIO-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-SHUYAO-SEVEN-STARS-ORIGINAL-FOLIO-20270101.py)
+
+### 2027-01-01　垣城取日干，帝座取时柱纳音
+
+《星学枢要》88幅明写日上天干与甲日生人。邻条甲子时取帝座在酉，取时支得子、时干旺位得卯，都不能代替。反过来，《精纪》乙酉时对卯的原例也不能改用纳音旺位。[垣城取日干，帝座取时柱纳音](research/TIANWEN-R1-XINGXUE-SHUYAO-DAY-STEM-DIZUO-COORDINATES-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-SHUYAO-DAY-STEM-DIZUO-COORDINATES-20270101.py)
