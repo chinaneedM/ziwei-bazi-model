@@ -1089,3 +1089,7 @@ console.log(a);
 ### 2027-01-01　三奇甲戊庚与两处义居假合
 
 韩国国图六册本第65幅原记近寅，今与同幅戊寅对形，纠为庚。韩国国图残本及藏书阁同见庚，两抄仍作寅。若三干依序，乙丙丁遇寅时只能取年月日，卯时可取年月时。义居假合在此仍属亲属和立身语境。[三奇甲戊庚与两处义居假合](research/TIANWEN-R1-JINGJI-V32-JIAWUGENG-YIJU-FIVE-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V32-JIAWUGENG-YIJU-FIVE-20270101.py)
+
+### 2027-01-01　《子平真诠》甲己隔庚与真合假合的出处
+
+文明合刊与世界图书馆本均以庚隔甲己为阻。网络续章另说助合，并以远近深浅分真假，两印本对应篇未见这一对定义。高太尉例两乙合庚仍可无争，丙年甲日月时两辛的寅卯例只容辛卯月辛未时。[《子平真诠》甲己隔庚与真合假合的出处](research/TIANWEN-R1-ZHENQUAN-JIAGENGJI-GAO-TAIWEI-20270101.md) · [复算](research/TIANWEN-R1-ZHENQUAN-JIAGENGJI-GAO-TAIWEI-20270101.py)
