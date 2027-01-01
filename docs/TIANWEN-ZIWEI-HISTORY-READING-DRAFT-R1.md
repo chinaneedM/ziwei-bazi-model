@@ -775,3 +775,7 @@
 ### 2027-01-01　庙乐旺图与十五条星文怎样互校
 
 卷一相邻两图的地支用途不同。庙乐旺图按本支查，56处正文中43处同宫同级，8处异级，5处图上未列。辰年、巳年能区分库贯三等宽读的两种出处，严格双庙在两套表中都排不出。[庙乐旺图与十五条星文怎样互校](research/TIANWEN-R1-XUDAOZANG-TWELVE-SIGNS-RANK-CHART-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-TWELVE-SIGNS-RANK-CHART-20270101.py)
+
+### 2027-01-01　《星学枢要》原页的生年与太岁
+
+日本藏《百家名书》27第69幅卷首与序末均可读胡文煥。第89幅起紫微明言生年，龙池明言流年太岁，凤沼只写太岁。若按邻栏作流年，卯、酉年出现五名同宫，两种年支组合再与紫微相合。[《星学枢要》原页的生年与太岁](research/TIANWEN-R1-XINGXUE-SHUYAO-SEVEN-STARS-ORIGINAL-FOLIO-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-SHUYAO-SEVEN-STARS-ORIGINAL-FOLIO-20270101.py)
