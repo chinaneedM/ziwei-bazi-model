@@ -1,0 +1,131 @@
+{
+  "schema": "TIANWEN-CADAL02094346-MINGONG-PAGE-EVIDENCE-R1",
+  "review_date": "2027-01-02",
+  "existing_candidate_id": "CANDIDATE-ANMING-CHOUAN-WANLI",
+  "holding": {
+    "title": "新刊指南臺司袁天罡先生五星三命大全（一）",
+    "institution": "北京大学图书馆",
+    "archive_identifier": "02094346.cn",
+    "ark": "ark:/13960/t04x60t1v",
+    "source_library_url": "https://sourcelibrary.org/zh/book/five-stars-three-fates-complete-guide-to-astrology-vol-1-tiangang",
+    "ctext_catalog_url": "https://ctext.org/library.pl?if=gb&remap=gb&res=3214",
+    "shidianguji_volume1": "https://www.shidianguji.com/zh/book/CADAL02094346/chapter/1laydg32mtru6",
+    "catalogue_limits": [
+      "IA creator field 不著撰者",
+      "CTEXT reports some glyphs unclear and some pages missing",
+      "Source Library 1657 is a catalogue-based publication label, not a directly read colophon",
+      "composition c.1200-1500 is a platform estimate only"
+    ]
+  },
+  "digital_carrier": {
+    "type": "Internet Archive derivative PDF of CADAL/Peking University scan",
+    "url": "https://archive.org/download/02094346.cn/02094346.cn.pdf",
+    "metadata_url": "https://archive.org/metadata/02094346.cn",
+    "metadata_sha256": "a967459fa3b5fac697cb55192fc76bf78837c96b16fe093828ceeefa553a56c1",
+    "metadata_pdf_record": {
+      "name": "02094346.cn.pdf",
+      "size": 2121936,
+      "sha1": "fbf242a2d4a59344e31bda133ea711a46f6be480",
+      "source": "derivative"
+    },
+    "pdf_bytes": 2121936,
+    "pdf_sha1": "fbf242a2d4a59344e31bda133ea711a46f6be480",
+    "pdf_sha256": "27536baa940303e0a39c5b7df34c8dcfed12db5ab9b5b0c87f75aee2d5ed2799",
+    "page_count": 81,
+    "acquisition_run": 53169274947,
+    "artifact_id": 18413224613,
+    "source_identity_grade": "PDF_BYTES_AND_PAGE_RENDER_HASHED; IA DERIVATIVE NOT ORIGINAL MASTER FILE"
+  },
+  "pages": {
+    "14": {
+      "sha256": "1aa56766907d3bbf27d86d234f6229b2202803a2ca9445d1a0c5f9db851db592",
+      "dimensions": [
+        960,
+        1440
+      ],
+      "scope": "preceding calendar/seasonal material; contextual page"
+    },
+    "15": {
+      "sha256": "317a3c454efebc4899b02ce4fbfdc9b6f67093a01dac3b542f57ae9e5095049b",
+      "dimensions": [
+        960,
+        1440
+      ],
+      "scope": "命宫 target page; directly visually reviewed"
+    },
+    "16": {
+      "sha256": "48876c82d9fcbf0341a1461c39abcafcd5c1e55275b8c18b74674e9d732adf4f",
+      "dimensions": [
+        960,
+        1440
+      ],
+      "scope": "continuation; alternate 太阴/百中经 route; directly visually reviewed"
+    }
+  },
+  "readings": {
+    "page15_primary_mingong": {
+      "transcription": "每從子上起正月逆數至本生月便住，卻從本生月上起子時順數至卯上，是命宮也。",
+      "normalized_steps": [
+        "子位起正月",
+        "逆数至本生月，停于该月位",
+        "从本生月位起子时",
+        "顺数至卯",
+        "卯位定命宫"
+      ],
+      "evidence_grade": "DIRECT_RENDERED_FOLIO_READING",
+      "confidence": "HIGH_FOR_CORE_CHARACTERS",
+      "notes": [
+        "Modern punctuation is editorial; original page has no modern punctuation.",
+        "The Source Library page-15 catalogue locator corresponds to this PDF p15 target passage."
+      ]
+    },
+    "page16_star_position_route": {
+      "transcription_candidate": "其法不論年家日干支，論月分時上取〔二至三字未定〕星辰推之，用看《百中經》，太陰在何宮，即從午上起子丑寅卯至酉上，即是坐命宮也，依此推之，萬無一失。",
+      "normalized_steps": [
+        "以月分/时及星辰位置作为输入（原句部分字未定）",
+        "查《百中经》所载太阴所在宫",
+        "从午位起子、丑、寅、卯……至酉",
+        "酉位定坐命宫"
+      ],
+      "evidence_grade": "DIRECT_RENDERED_FOLIO_READING_WITH_LOCAL_UNCERTAIN_GLYPHS",
+      "confidence": "MEDIUM_FOR_STRUCTURE; LOW_FOR_2-3_GLYPHS",
+      "notes": [
+        "Do not fill the unreadable two/three glyphs from OCR.",
+        "This is distinct from the page-15 month-hour count and must not be merged into one algorithm."
+      ]
+    },
+    "page16_other_candidate": {
+      "raw_visual_candidate": "不改四月寅時到轉順數至年上交絡再於未上起子丑寅卯至戌即坐命宮也",
+      "evidence_grade": "UNRESOLVED_VISUAL_CANDIDATE",
+      "confidence": "LOW",
+      "notes": [
+        "Several characters are damaged or ambiguous; no algorithmic interpretation is admitted."
+      ]
+    }
+  },
+  "adjudication": {
+    "comparison_to_1600": "Page-15 sequence matches the already-reviewed 1600 Yuanhai 子起正月→逆数生月→从生月位起子时顺数至卯安命 sequence. Same operation is confirmed in a later 1657 catalogue-labelled compilation, but no direct copying or lineage is proved.",
+    "comparison_to_1607": "1607 Xu Daozang has a separate 天杖-mediated route; do not conflate with this month-hour rule.",
+    "classification": "FIVE_STAR_THREE_FATES/禄命 compendium contains a month-hour 命宫 rule and a separate star-position route; neither is automatically a Ziwei twelve-palace star-placement method.",
+    "earliest_physical_witness": "1600《刻京臺增補淵海子平大全》 remains the earlier dated physical print witness for the 子起月时 sequence. The 1657 label here does not move that date earlier.",
+    "composition_date": "1200-1500 estimate is not accepted as an attested date.",
+    "imprint_date": "1657 catalogue label; no target-page colophon read in this work package.",
+    "source_registry_delta": 0,
+    "physical_witness_delta": 0,
+    "graph_edge_delta": 0,
+    "transmission_impact": "NONE",
+    "runtime_delta": 0,
+    "tw_open_0013": "OPEN"
+  },
+  "pending": {
+    "current_r2_query_id": "tianwen-r1-cadal02094346-five-stars-three-fates-mingong-20270102",
+    "r2_status": "PENDING_VALID_CURRENT_HEAD_RUN",
+    "source_admission": "NOT_PERFORMED",
+    "remaining_tasks": [
+      "full R2 receipt for current CADAL query",
+      "obtain the two/three uncertain p16 glyphs at higher resolution if possible",
+      "locate the cited 百中经 witness or independent edition",
+      "collate the page-15 text against the 1600 Yuanhai page at character and operation level"
+    ]
+  }
+}
