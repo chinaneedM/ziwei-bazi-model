@@ -1009,3 +1009,7 @@ console.log(a);
 ### 2027-01-01　丁巳的一土与二火
 
 《五行精纪》说丁巳土自绝，紧接着又说不为绝。同篇甲寅乙卯点明干支两木，据此把丁和巳各取一火，整柱纳音取土。六十柱中壬子也有干支共同生纳音，却另说自败。相生不自动改掉阶段名。[丁巳的一土与二火](research/TIANWEN-R1-JINGJI-SANMING-DINGSI-TWO-FIRES-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-SANMING-DINGSI-TWO-FIRES-20270101.py)
+
+### 2027-01-01　自刃之后的二十四字与日主句读
+
+国图两件与韩国两件在自刃后分作短长两读。长读并见日主损妻、时主损子，宜以主为动词。朝元段实有时干二字及带阴人限定的年干取日支，纠正只据国图短读所能推定的范围。[自刃之后的二十四字与日主句读](research/TIANWEN-R1-JINGJI-V24-ZIREN-FEIREN-RIZHU-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V24-ZIREN-FEIREN-RIZHU-20270101.py)
