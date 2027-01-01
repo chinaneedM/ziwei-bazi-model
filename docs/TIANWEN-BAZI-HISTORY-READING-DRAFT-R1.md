@@ -981,3 +981,7 @@ console.log(a);
 ### 2027-01-01　酉丁异文与年日时句读
 
 [两藏本与四库系两份卷二影像](research/TIANWEN-R1-SANMING-NCL06589-CADAL-RENYUAN-20270101.md) · [37项比对](research/TIANWEN-R1-SANMING-NCL06589-CADAL-RENYUAN-20270101.py)。酉丁三与五都有图证，子壬均五。台湾藏06589第128幅圈点支持年日时不论连读。圈者未定，只约束月令语境。
+
+### 2027-01-01　大运进六日、退一月
+
+[万历两藏本、四库系书影与弘治十七年月朔](research/TIANWEN-R1-SANMING-DAYUN-WANLI-63-AND-LEAP-20270101.md) · [复算](research/TIANWEN-R1-SANMING-DAYUN-WANLI-63-AND-LEAP-20270101.py)。1504闰四月小，十二月大。十二月初七恰过360日，按闰四月天数硬减则多一天。两次立春排除把相邻三段并成同一历年。原例未定年。
