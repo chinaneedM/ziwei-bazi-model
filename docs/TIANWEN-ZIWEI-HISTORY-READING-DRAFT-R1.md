@@ -847,3 +847,7 @@ Quách Ngọc Bội 注明确列十四、十五均看命，另列十二岁法，
 ### 2027-01-01　裴应章图内可逆字段
 
 遮题字后禄存午、水局与龙池丑可回得丁酉。午命辰身还容十月巳，辅弼、昌曲再定四月亥。水二局紫微卯仍有四个生日候选。仅证图内采用何值。[裴应章图内可逆字段](research/TIANWEN-R1-NANYANG-PEI-BLIND-FIELD-RECOVERY-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-PEI-BLIND-FIELD-RECOVERY-20270101.py)
+
+### 2027-01-01　赵普原图两限与闻讣日
+
+卷六 p451 直接见寅大限、卯小限，父母二岁起模型在完整联合周期无同年解。卷三 p159 小注有男顺女逆。宋相卒与闻讣差四日，不把史书日名充作题年。[赵普原图两限与闻讣日](research/TIANWEN-R1-NANYANG-ZHAO-PU-LIMIT-OBITUARY-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-ZHAO-PU-LIMIT-OBITUARY-20270101.py)
