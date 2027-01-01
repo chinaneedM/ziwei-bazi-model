@@ -1017,3 +1017,7 @@ console.log(a);
 ### 2027-01-01　真禄与真羊刃的遁干起点
 
 卷十五真禄干逐格顺进一干，全合卷二十四书影真羊刃十格。卷二十八起月、起时例在壬子与癸丑处分开。两表联合限定同一映射，尚未由此独断用年或用日。[真禄与真羊刃的遁干起点](research/TIANWEN-R1-JINGJI-ZHENYANGREN-TIGER-RAT-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-ZHENYANGREN-TIGER-RAT-20270101.py)
+
+### 2027-01-01　刃头财鬼与连珠刃的金紧木慢
+
+刃头财鬼按克向和刃支配干，整柱合19/20，四本己人癸亥保留。连珠刃若保留五组各自两支可还原十柱。金木按干或按时方仍同值。六甲遇乙卯，两书真偏分类有别。[刃头财鬼与连珠刃的金紧木慢](research/TIANWEN-R1-JINGJI-BLADE-WEALTH-GHOST-LIANZHU-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-BLADE-WEALTH-GHOST-LIANZHU-20270101.py)
