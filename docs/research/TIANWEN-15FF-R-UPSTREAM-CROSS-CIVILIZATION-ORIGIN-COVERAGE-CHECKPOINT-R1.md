@@ -3973,3 +3973,5 @@ cf6287944已核14/14。2ac969fb7连续性52707286068/job163120683180通过，7f1
 2027-01-01｜[卷一刑异并行与身命二宫](TIANWEN-R1-XUDAOZANG-XING-YI-AND-TWO-PALACES-20270101.md)。两件各13幅，毛哭明说同宫。刑异同支限二、八月，五名至少三处。财帛两对在本宫与三合下同进同出，迁移三名加对宫仍不全收。待明注或可区分例盘。根及408片命中4文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
 
 2027-01-01｜[天虚与九吉、天福酉位刑异](TIANWEN-R1-XUDAOZANG-XU-FU-BINGXING-20270101.md)。四件44幅。年圈九吉无一与虚同支，异虚在寅年四月可同申。天福在酉见刑异，宽式限七、九月。续查戌位庙旺的作用义。根及408片命中4文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
+
+2027-01-01｜[四言歌、两张十七名表与天虚在戌](TIANWEN-R1-XUDAOZANG-RUGU-LISTS-AND-XU-AT-XU-20270101.md)。64幅，前后表共16名、合18名。十吉仍无同虚者，得所试验24种年月。复核鸾与双鱼。下查富门、雷门条件。根及408片命中3文件，远端CI另核。六权威、NEXT、69 OPEN五P0、CLOSED不动。TRANSMISSION_IMPACT=NONE。
