@@ -79,3 +79,11 @@ H3：该书卷一同时收录五行、干支、河图洛书、十二时辰、节
 - 识典古籍卷三转录入口：https://www.shidianguji.com/zh/book/CADAL02094346/chapter/1laydg61sn02u
 - 识典古籍卷四转录入口：https://www.shidianguji.com/zh/book/CADAL02094346/chapter/1laydg9mji436
 - CADAL重复上传编号对照（列出02094346与02094347两册）：https://commons.wikimedia.org/wiki/User:PacmanD/CADAL_duplicate_uploads/full/9
+
+
+
+## 8. Internet Archive馆藏元数据复核
+
+直接打开Internet Archive项目页后，可确认其正式题名为“新刊指南臺司袁天罡先生五星三命大全(一)”，责任者字段为“不著撰者”，馆藏贡献者为北京大学图书馆，Identifier为02094346.cn，ARK为ark:/13960/t04x60t1v；页面记录81页、600 PPI、扫描中心北京大学图书馆，并明示“原书有些字迹不清、有些页残”。PDF下载项的目标地址为https://archive.org/download/02094346.cn/02094346.cn.pdf。
+
+这与Source Library的81张扫描图及北京大学图书馆来源相互吻合。故本次目标页工作流的PDF页数检查以81页为准，且将第15页作为PDF页定位；仍需通过PDF页图与Source Library第15页条目、原书版心叶码三方交叉定位。IA的“81 pages”及600 PPI是数字化载体元数据，不等于原书印刷页码，也不证明版本刊年。
