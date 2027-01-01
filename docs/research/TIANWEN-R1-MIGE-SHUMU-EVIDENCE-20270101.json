@@ -1,0 +1,89 @@
+{
+  "schema": "TIANWEN-MIGE-SHUMU-EVIDENCE-R1",
+  "received_text": {
+    "url": "https://www.shidianguji.com/book/CADAL02053257/chapter/1lcjm810sd3pv",
+    "digital_object_id": "CADAL02053257",
+    "relevant_section": "陰陽書",
+    "entry": "紫微照膽經一",
+    "location": "Appears in main 陰陽書 sequence before the explicit 未收書目 heading in the received transcription.",
+    "evidence_grade": "C_RECEIVED_TEXT_ONLY"
+  },
+  "bibliography": [
+    {
+      "url": "https://zh.wikisource.org/zh-hans/欽定四庫全書總目_(浙本)/卷087",
+      "role": "Siku bibliographic summary",
+      "supports": "Ming Qian Pu attribution; post-retirement compilation; son adds 未收書目; overlap with 文淵閣書目; attached 正統六年 memorial; alternate Ma Yu attribution noted and rejected by Siku editors."
+    },
+    {
+      "url": "https://ccj.pku.edu.cn/Article/DownLoad?id=271013358&type=ArticleFile",
+      "role": "2001 Beijing University Journal article",
+      "supports": "Quotes the MIGE preface as Chenghua 21 (1485) and discusses common 中秘书 holdings in MIGE and Wenyuange; secondary citation, not original-page verification."
+    },
+    {
+      "url": "https://www.shidianguji.com/book/CADAL02053257/chapter/1lcjm810sd3pv",
+      "role": "received text locator",
+      "supports": "紫微照膽經 in the main 陰陽書 list; no original glyph authority."
+    },
+    {
+      "url": "https://nclfile.ncl.edu.tw/files/201802/72e1d820-42f0-42a3-a684-d617ea85e245.pdf",
+      "role": "2018 National Central Library research report",
+      "supports": "Three-way distinction of unfinished six-volume Lüzhu register, Shanghai 1471-preface full catalogue, and later Wenyuange-derived unnumbered false list."
+    },
+    {
+      "url": "https://www.loc.gov/resource/lcnclscd.2001530411.1A003/",
+      "role": "Library of Congress catalogue record for Daming Yitong Fu Bu",
+      "supports": "Catalog note says volume-three title list is based on Wenyuange list rather than Lüzhu Tang; bibliographic hypothesis, not direct glyph proof."
+    },
+    {
+      "url": "https://www.shidianguji.com/book/NA09025/chapter/1m6t72khnkx86",
+      "role": "existing received text locator",
+      "supports": "Tianji Xingxue Zhengzhuan title and 子-start Anming rule; not a source for MIGE."
+    }
+  ],
+  "sequence_control": {
+    "script": "scripts/compare-ming-catalog-ziwei-title-sequences-20270101.py",
+    "scope": "Selected title subsequences only; descriptive sequence comparison, not stemmatic proof.",
+    "exact_lcs": {
+      "wenyuange_vs_mige": 7,
+      "luzhutang2970072_vs_mige": 8,
+      "wenyuange_vs_luzhutang2970072": 6
+    },
+    "conditional_variant_lcs": {
+      "wenyuange_vs_mige_if_qizheng_variant_collapsed": 8
+    },
+    "variant": "文淵閣 七政續論 vs 秘閣書目 七政緒餘; not normalized in exact comparison."
+  },
+  "r2": {
+    "query_id": "tianwen-r1-ming-mi-ge-shumu-zhaodan-dependency-20270101",
+    "request_blob_sha": "eb8e74e5ef818d6c66b821ed967c2e3173caa1e0",
+    "manifest_blob_sha": "1259ba0624de1962cf58cca37440b823c5670f39",
+    "status": "PASS",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 15,
+    "truncated": false,
+    "exact_query_hits": {
+      "CADAL02053257": 0,
+      "chapter_id": 0,
+      "秘閣書目": 0,
+      "秘阁书目": 0,
+      "錢溥": 0,
+      "钱溥": 0
+    },
+    "related_title_hits": {
+      "紫微照膽經": 2,
+      "紫微照胆经": 1,
+      "紫微千金賦": 1,
+      "紫微真數": 1,
+      "紫微數": 11
+    }
+  },
+  "adjudication": {
+    "classification": "NEW_RECEIVED_TEXT_CANDIDATE_NOT_PHYSICAL_WITNESS",
+    "dating": "1485 is a secondary report of the preface date; not directly verified.",
+    "authorship": "Qian Pu is conventional Siku attribution; Ma Yu alternative and modern authorship study remain open.",
+    "relationship_to_wenyuange": "Parallel later catalogue of the same imperial library is plausible; direct copying not proven.",
+    "transmission_impact": "NONE",
+    "open_issue": "TW-OPEN-0012"
+  }
+}
