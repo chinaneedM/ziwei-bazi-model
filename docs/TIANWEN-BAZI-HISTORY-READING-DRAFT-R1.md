@@ -997,3 +997,7 @@ console.log(a);
 ### 2027-01-01　“脱体化神”列了五十八柱
 
 同篇明说乙酉属水，也以甲申为水自生。可是两处书影的“脱体化神”都缺甲申乙酉。按列长该补在“得”后，按另外四种自生柱的位置又该补在“得”前。这里保留原来短列。“子归母腹”的乙酉与癸酉同支相反，说明只看酉金会丢掉原文的区别。[“脱体化神”列了五十八柱](research/TIANWEN-R1-LANTAI-TUOTI-58-JIASHEN-YIYOU-20270101.md) · [复算](research/TIANWEN-R1-LANTAI-TUOTI-58-JIASHEN-YIYOU-20270101.py)
+
+### 2027-01-01　“火不死”为什么有两种读法
+
+五件书影的“火不生”都是甲寅。“火不死”三件作丁酉，两件作辛酉。若遮住整列火，按其余四列恢复，酉位要取生火的木柱，才会得到辛酉。丁酉却是相邻自死表的原有答案。读法可以比较，异文必须留下。[“火不死”为什么有两种读法](research/TIANWEN-R1-JINGJI-V7-HUO-BUSHENG-BUSI-MANUSCRIPTS-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V7-HUO-BUSHENG-BUSI-MANUSCRIPTS-20270101.py)
