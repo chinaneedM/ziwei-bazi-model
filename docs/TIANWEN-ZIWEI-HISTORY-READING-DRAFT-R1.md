@@ -811,3 +811,7 @@
 ### 2027-01-01　十干变曜横图百格与偏官化囚孤例
 
 809册302幅核十行百格，干曜均按歌诀轮转。甲行壬计注偏官化囚，其他九行同列偏印。田宅前所属段重写陰，横图、303幅分题及305幅歌诀支持释作印，原文与校读分列。不能由此认定斗数四化的直接来源。[十干变曜横图百格与偏官化囚孤例](research/TIANWEN-R1-XINGXUE-DACHENG-0809-BIANYAO-YIN-HORIZONTAL-CHART-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-DACHENG-0809-BIANYAO-YIN-HORIZONTAL-CHART-20270101.py)
+
+### 2027-01-01　亥年太阴列火，勾列木
+
+卷三影印显示亥年火栏还有官、病，两项都合宫主。把整栏改为木反添两处问题。亥年的勾单列在木，其余七次可辨的勾也合顺三支。保留太阴原列火、按序推木两个层次。[亥年太阴列火，勾列木](research/TIANWEN-R1-XINGXUE-DACHENG-0809-ANNUAL-HAI-TAIYIN-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-DACHENG-0809-ANNUAL-HAI-TAIYIN-20270101.py)
