@@ -9,3 +9,14 @@
 ## 正式有限准入
 
 13CU CURRENT ACTION 15FF-R11: four bounded Luzhutang catalogue/received-text records, NAJ297-0077, DPM Japanese manuscript, Zhang Lei critique and CADAL preface. Reuse NAJ297-0072 existing source; original folio coverage candidate remains separate, no issue closure. 1781 sources/356 shards, 63 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No new independent early technical witness, direct transmission, predictive validation or algorithm change. Resume early Ziwei and Song-Yuan operational evidence.
+
+
+## 2027-01-01｜297-0077 萃古斋六册本范围扩展（未升级来源等级）
+
+R2 全库查询 tianwen-r1-luzhutang-cuiguzhai-six-volume-copy-20270101 已 PASS（409文件／2040记录）。既有 source shard 已登记 297-0077 第一册 4254533；本轮确认其余五册分别对应 4221482、4222375、4254535、4222377、4222379，六件数字对象属于同一套萃古斋清抄本，不拆为六个 source ID。
+
+对六册封面及代表性内页作有限视觉抽样：第一册题名页读“菉竹堂书目／昆山叶文庄公盛编”，第一册序页未完整校录、未锁1471纪年；第一册p5、第二至第五册样页的目录计数可见“册”；第六册封面题“附录”。未通检全册，未定位《紫微照胆经》目标叶，未取得逐页SHA-256。Commons文件级SHA-1仅按页面元数据登记。
+
+2018年国家图书馆研究报告将版本至少分为：未定稿六卷藏书簿录、带1471自序及1570/1623后跋的上海图书馆本、以及后世据《文渊阁书目》抄撮的无卷伪本。297-0077萃古斋本在现有物理结构上较符合未定稿簿录候选，但与上海完整本及伪本的具体谱系尚未证明。不得把“六个物理PDF”当成原书六卷，也不得单凭“册”计数判伪。
+
+现有正式来源ID EXT-TIANWEN-15FF-R11-LUZHUTANG-NAJ2970077-4254533 保持；本轮是同件套书范围扩展候选，原grade仍为BIBLIOGRAPHIC_METADATA_ONLY。TW-OPEN-0012保持OPEN，无新增传承边或风险关闭。

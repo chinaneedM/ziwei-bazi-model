@@ -1,0 +1,154 @@
+{
+  "schema": "TIANWEN-LUZHUTANG-2970077-CUIGUZHAI-SIX-VOLUME-EVIDENCE-R1",
+  "date": "2027-01-01",
+  "status": "SAME_EXISTING_SOURCE_SCOPE_EXTENSION_CANDIDATE_NOT_NEW_SOURCE",
+  "existing_source_id": "EXT-TIANWEN-15FF-R11-LUZHUTANG-NAJ2970077-4254533",
+  "existing_registry_shard": "docs/research/TIANWEN-15FF-R11-LUZHUTANG-COPY-CATALOGUE-SOURCE-SHARD-R1.json",
+  "r2_query": {
+    "query_id": "tianwen-r1-luzhutang-cuiguzhai-six-volume-copy-20270101",
+    "request_blob_sha": "003c5b438ab5058cad5b96ed82df5e60c7c8ed13",
+    "manifest_blob_sha": "1259ba0624de1962cf58cca37440b823c5670f39",
+    "status": "PASS",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 7,
+    "truncated": false,
+    "matched_terms": {
+      "1471": 4,
+      "4221482": 0,
+      "4222375": 0,
+      "4222377": 0,
+      "4222379": 0,
+      "4254533": 1,
+      "4254535": 0,
+      "297-0077": 1,
+      "紫微照膽經": 2,
+      "紫微照胆经": 1
+    },
+    "semantic_result": "297-0077 and 4254533 match the existing source shard; five further NAJ item IDs are new digital-object scope within the same six-volume set, not six separate source IDs."
+  },
+  "volumes": [
+    {
+      "volume": 1,
+      "naj_item_id": "4254533",
+      "commons_file": "https://commons.wikimedia.org/wiki/File:NAJDA-297-0077_%E8%8F%89%E7%AB%B9%E5%A0%82%E6%9B%B8%E7%9B%AE1.pdf",
+      "page_count": 38,
+      "commons_sha1": "5dc70aaf322f219f83a008e21fbdd4f561b124d4",
+      "reviewed_pages": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "observations": [
+        "Cover title 菉竹堂書目",
+        "PDF p4 title page reads 昆山葉文莊公盛編",
+        "PDF p5 sampled entries count 册 units",
+        "Preface-like leaves p3-p4 not fully transcribed; no date locked"
+      ]
+    },
+    {
+      "volume": 2,
+      "naj_item_id": "4221482",
+      "commons_file": "https://commons.wikimedia.org/wiki/File:NAJDA-297-0077_%E8%8F%89%E7%AB%B9%E5%A0%82%E6%9B%B8%E7%9B%AE2.pdf",
+      "page_count": 46,
+      "commons_sha1": "d85bbb6d999dcffc7369f8a87efae2ec20cdc3f0",
+      "reviewed_pages": [
+        1,
+        2
+      ],
+      "observations": [
+        "Cover title 菉竹堂書目",
+        "PDF p2 samples 張子 and 皇極經世-related titles with 册 counts"
+      ]
+    },
+    {
+      "volume": 3,
+      "naj_item_id": "4222375",
+      "commons_file": "https://commons.wikimedia.org/wiki/File:NAJDA-297-0077_%E8%8F%89%E7%AB%B9%E5%A0%82%E6%9B%B8%E7%9B%AE3.pdf",
+      "page_count": 36,
+      "commons_sha1": "33c8b27a34056264e8bdbf0b54f177959a6b6ded",
+      "reviewed_pages": [
+        1,
+        2
+      ],
+      "observations": [
+        "Cover title 菉竹堂書目",
+        "PDF p2 samples collected literary works with 册 counts"
+      ]
+    },
+    {
+      "volume": 4,
+      "naj_item_id": "4254535",
+      "commons_file": "https://commons.wikimedia.org/wiki/File:NAJDA-297-0077_%E8%8F%89%E7%AB%B9%E5%A0%82%E6%9B%B8%E7%9B%AE4.pdf",
+      "page_count": 37,
+      "commons_sha1": "d9be4afe340437eaedd378511a1f05335bcd7a49",
+      "reviewed_pages": [
+        1,
+        2
+      ],
+      "observations": [
+        "Cover title 菉竹堂書目",
+        "PDF p2 samples Song literary collections with 册 counts"
+      ]
+    },
+    {
+      "volume": 5,
+      "naj_item_id": "4222377",
+      "commons_file": "https://commons.wikimedia.org/wiki/File:NAJDA-297-0077_%E8%8F%89%E7%AB%B9%E5%A0%82%E6%9B%B8%E7%9B%AE5.pdf",
+      "page_count": 41,
+      "commons_sha1": "56824998a22b577847fd3b7647788e24c81b40f3",
+      "reviewed_pages": [
+        1,
+        2
+      ],
+      "observations": [
+        "Cover title 菉竹堂書目",
+        "PDF p2 samples family genealogies and biographies with 册 counts"
+      ]
+    },
+    {
+      "volume": 6,
+      "naj_item_id": "4222379",
+      "commons_file": "https://commons.wikimedia.org/wiki/File:NAJDA-297-0077_%E8%8F%89%E7%AB%B9%E5%A0%82%E6%9B%B8%E7%9B%AE6.pdf",
+      "page_count": 39,
+      "commons_sha1": "5b6fcb22d6fe79aa2688ace161a0da8167967a81",
+      "reviewed_pages": [
+        1
+      ],
+      "observations": [
+        "Cover explicitly labels 附錄"
+      ]
+    }
+  ],
+  "checksum_policy": "SHA-1 values are Commons page metadata for each PDF file, not independently recomputed in this run; no PDF bytes or page-level SHA-256 acquired.",
+  "ncl_2018_report": {
+    "url": "https://nclfile.ncl.edu.tw/files/201802/72e1d820-42f0-42a3-a684-d617ea85e245.pdf",
+    "relevant_pdf_pages": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "statements": {
+      "unfinished_six_volume_register": "PDF p26: existing six-volume list described as an unfinished register of Ye Sheng's holdings, without small prefaces/annotations and recording fascicle counts but not juan counts or editions.",
+      "false_unnumbered_wenyuange_copy": "PDF pp26-27: later unnumbered version described as book-dealer extraction from 文淵閣書目, with missing 制/後錄 and other differences.",
+      "version_list": "PDF pp27-28: separately lists Qing Cuigu Zhai manuscript and Shanghai Library copy with 1471 preface plus 1570/1623 postscripts."
+    },
+    "evidence_grade": "SECONDARY_BIBLIOGRAPHICAL_STUDY_NOT_ORIGINAL_FOLIO"
+  },
+  "adjudication": {
+    "current_best_fit": "297-0077 is a candidate witness to an unfinished six-volume holdings register; its exact relation to the Shanghai 1471-preface copy and the unnumbered Wenyuange-derived false list remains unresolved.",
+    "not_authorized": [
+      "Call it the complete 1471 authorial catalogue",
+      "Call it the Wenyuange-derived fake solely because entries count 册",
+      "Count its six PDF volumes as six independent witnesses",
+      "Claim 紫微照膽經 is present before the target page is located"
+    ],
+    "issue_id": "TW-OPEN-0012",
+    "issue_status": "OPEN",
+    "new_source_id": false,
+    "transmission_edges_added": 0,
+    "source_grade_upgrade": false
+  }
+}
