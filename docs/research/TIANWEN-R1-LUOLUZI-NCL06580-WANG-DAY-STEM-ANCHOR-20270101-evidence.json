@@ -18,19 +18,41 @@
     "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/NCL-06580_%E6%96%B0%E7%B7%A8%E5%9B%9B%E5%AE%B6%E8%A8%BB%E8%A7%A3%E7%B6%93%E9%80%B2%E7%8F%9E%E7%90%AD%E5%AD%90%E6%B6%88%E6%81%AF%E8%B3%A6.pdf",
     "pdf_page_one_based": 6,
     "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/NCL-06580_%E6%96%B0%E7%B7%A8%E5%9B%9B%E5%AE%B6%E8%A8%BB%E8%A7%A3%E7%B6%93%E9%80%B2%E7%8F%9E%E7%90%AD%E5%AD%90%E6%B6%88%E6%81%AF%E8%B3%A6.pdf/page6-1280px-NCL-06580_%E6%96%B0%E7%B7%A8%E5%9B%9B%E5%AE%B6%E8%A8%BB%E8%A7%A3%E7%B6%93%E9%80%B2%E7%8F%9E%E7%90%AD%E5%AD%90%E6%B6%88%E6%81%AF%E8%B3%A6.pdf.jpg",
-    "reading_grade": "DIRECT_RENDERED_FOLIO_READING",
-    "observed_text": "本主休囚者，以年为本，以日为主；遁月从年而为本，遁时从日以为主",
+    "reading_grade": "SOURCE_BYTES_AND_PAGE_IMAGE_HASHED; TARGET_TEXT_NOT_CONFIRMED_ON_PAGE_6",
+    "observed_text": "Page 6 image acquired and hash-bound; exact passage 本主休囚者，以年为本，以日为主 was not reliably located or transcribed on this page during manual reinspection.",
     "context": "The same annotation includes a four-pillar example 甲子年乙亥月戊子日庚申时 and discusses annual nayin, natal relation, five-phase strength and spirits.",
     "scope": "Selected phrase and immediate context only; no claim of complete page transcription",
-    "file_bytes_reverified": false,
-    "pdf_sha256_recomputed": false,
-    "page_image_xref_and_stream_hash": "NOT_OBTAINED",
+    "file_bytes_reverified": true,
+    "pdf_sha256_recomputed": true,
+    "page_image_xref_and_stream_hash": "VERIFIED",
     "physical_glyph_authority": false,
     "caveats": [
       "The current PDF preview is a rendered Wikimedia thumbnail; the PDF bytes and embedded image stream were not independently rehashed in this turn.",
       "1123 is the preface date, not the extant copy's printing date or an automatic date for every line of the commentary.",
-      "NCL catalogue's Yuan imprint and late-Yuan/early-Ming assessment are preserved as separate precision levels."
-    ]
+      "NCL catalogue's Yuan imprint and late-Yuan/early-Ming assessment are preserved as separate precision levels.",
+      "Page 6 is a verified image from the NCL-06580 digital carrier, but it does not currently verify the target Wang Tingguang passage. Do not cite it as direct glyph evidence for 年为本／日为主.",
+      "The exact passage is currently confirmed only in received-text controls such as NGJ121839; the corresponding NCL-06580 target folio remains unlocated."
+    ],
+    "pdf_sha256": "3ba9bb3adc238136ccae2457adbfac544292dbe2a381ce91583292b057a8cfb8",
+    "source_bytes": 18343035,
+    "pdf_page_count": 119,
+    "page_one_based": 6,
+    "embedded_image_xref": 14,
+    "embedded_image_dimensions": [
+      780,
+      595
+    ],
+    "embedded_image_encoding": "DCTDecode",
+    "embedded_image_bytes": 154595,
+    "embedded_image_stream_sha256": "ebc5c617ee1e84fd33fe7f2f088e7ef9fb4c35c2e89e722f2c676d0fc35da4e3",
+    "rendered_preview_dimensions": [
+      1560,
+      1190
+    ],
+    "rendered_preview_sha256": "94a9fd52eb6796f47ca577bf8e1a7a68e4d89bb5c15bf6a6e8e66f926849fe9a",
+    "acquisition_workflow_run": 53164075593,
+    "artifact_id": 18412532857,
+    "previous_page6_quote_claim": "RETRACTED_PENDING_TARGET_FOLIO_LOCATOR"
   },
   "crosswitnesses": [
     {
@@ -46,7 +68,7 @@
     "source_registry_delta": 0,
     "physical_witness_delta": 0,
     "graph_edge_delta": 0,
-    "historical_claim": "A surviving Yuan-catalogued print witness directly displays the year-as-root/day-as-master passage in the commentary attributed to Wang Tingguang. The 1123 preface is a valuable Song-dated attribution clue, but does not by itself prove the exact wording was fixed in 1123.",
+    "historical_claim": "The year-as-root/day-as-master passage is present in received-text versions of the Wang Tingguang commentary. The NCL-06580 physical/digital object is identified and its PDF/page-6 image bytes are now hash-bound, but page 6 has not been shown to contain that exact passage. Target folio locator remains open; do not attribute the wording to NCL-06580 original glyphs until the correct page is identified.",
     "transmission_impact": "NONE",
     "runtime_delta": 0
   },
@@ -59,5 +81,19 @@
     "physical_witness_delta": 0,
     "source_registry_delta": 0,
     "note": "The Commons PDF is a separate digital object/access carrier for the same NCL-06580 physical holding. The page-6 rendered visual reading is documented here, but the catalog source ID must not be treated as the image-file source ID. If formally admitted later, record it as a same-object digital surrogate, not an independent historical copy."
-  }
+  },
+  "received_text_controls": [
+    {
+      "url": "https://www.shidianguji.com/book/NGJ892411999013121121839/chapter/1lmyhwp2ee6ti",
+      "role": "received digital text, Juan 1",
+      "reading": "本主休囚者，以年为本，以日为主；遁月从年而为本，遁时从日而为主",
+      "grade": "C_RECEIVED_TEXT_NOT_NCL06580_FOLIO"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/CADAL08000351/chapter/1l1tgrybgcnxw",
+      "role": "another received-text presentation of the Wang Tingguang note",
+      "reading": "same passage and four-pillar example",
+      "grade": "C_RECEIVED_TEXT_NOT_NCL06580_FOLIO"
+    }
+  ]
 }
