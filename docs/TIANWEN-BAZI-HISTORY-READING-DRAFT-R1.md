@@ -1029,3 +1029,7 @@ console.log(a);
 ### 2027-01-01　巫伋的壬申与甲申，滕康的正与半
 
 九件书影按书分读。《精纪》巫伋月柱壬申，《通会》甲申。保留己卯年与申支，壬申符合配干。滕例乙丑见壬午属半仍入举证，不能用只收正的办法过滤命例。[巫伋的壬申与甲申，滕康的正与半](research/TIANWEN-R1-SANMING-WU-TENG-SHEN-YUANCHEN-20270101.md) · [复算](research/TIANWEN-R1-SANMING-WU-TENG-SHEN-YUANCHEN-20270101.py)
+
+### 2027-01-01　夹禄两支、日时同干与表中小注
+
+按日禄左右两支筛出十二个日时组合，卷十贵格表列四。再限同干，表中仅见丁巳丁未、癸丑癸亥，唯前者明注夹禄。同干时无法由结果区别用日干或用时干。[夹禄两支、日时同干与表中小注](research/TIANWEN-R1-JINGJI-V10-JIALU-FIVE-PAIRS-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V10-JIALU-FIVE-PAIRS-20270101.py)
