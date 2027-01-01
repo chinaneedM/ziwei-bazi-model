@@ -160,10 +160,8 @@
     "The CADAL02094346 transcription has two separate Anming clues: a 子-start month-hour rule and a distinct 星辰推 route from 午 to 酉. The second route's OCR term 太陂 is unresolved; both require p.15 original-image reading.",
     "2027-01-01 first-party IA item metadata was checked for the already-known 02094346.cn scan. It confirms the Peking University digitization and scan quality warning, but does not resolve the 1657/Ming-woodblock conflict, original author, or target-page glyphs.",
     "Exact IA PDF URL is now known from the item page, but download failed in this execution environment; do not claim file bytes/hash or page-15 visual review.",
-    "Housa Bunko first-party catalogue records 萬曆十年 ... 序; its catalogue conventions distinguish imprint year from preface date. Therefore 1582 is a preface-year candidate, not a verified printing year. Housa six-volume / 21-juan-plus-preface-and-diagrams description differs from NAJ 子059-0011 eight-volume / 22-juan-plus-preface-and-diagrams record; identity and binding remain unresolved.",
-    "Housa Bunko catalogue title OCR reads 楊濬 while other records read 楊淙; do not normalize without visual inspection of the catalog page or original book.",
     "NA09025 chapters 3 and 9 explicitly present 子平日干为主; chapter 20 separately presents 365.25-degree/28-mansion/11-luminary stellar astrology. These are chapters in one received digital object, not independent physical witnesses, and do not establish a Ziwei charting method.",
-    "Housa official catalogue text layer at PDF printed p.89 / extracted line 10580 is now directly opened and read. Preserve the literal OCR string; do not segment the ambiguous 21-juan/diagram phrase or treat Wanli 10 as an imprint year. The official catalogue's own conventions distinguish colophon imprint dates from preface dates."
+    "2027-01-02: Housa official catalogue PDF page 89 has now been acquired, hash-bound and visually reviewed. Correct readings: 釐正 (not OCR 叢正), 楊淙 (not OCR 楊濬), 21 main juan + 2 preface juan + 3 diagram juan, 6 volumes, alias 星學綱目正傳, preface dated Wanli 10. This is a catalogue page, not the ancient book's own folio. NAJ and Housa share title/author/editor/preface fields but differ in reported volume/juan counts; exact copy/edition relation remains unresolved."
   ],
   "source_reuse_adjudication": {
     "existing_source_id": "EXT-SANCAI-HARVARD-1697-V8-LUMING",
@@ -267,14 +265,40 @@
     ],
     "date_scope": "WANLI_10_PREFACE_YEAR_CANDIDATE_NOT_VERIFIED_IMPRINT_YEAR",
     "author_ocr": "楊濬",
-    "author_variant": "楊濬 in Housa OCR vs 楊淙 in NAJ and other catalogues; not normalized",
-    "relation_to_naj_子059_0011": "UNRESOLVED; Housa catalogue shows six volumes and different OCR fields; NAJ shows eight volumes, 22 juan plus preface/diagram fields. Could be variant edition, binding, cataloging, or OCR discrepancy.",
+    "author_variant": "The prior OCR reading 楊濬 is corrected to 楊淙 by direct page image.",
+    "relation_to_naj_子059_0011": "Same title, author 楊淙, editor 舒守清 and Wanli 10 preface fields match; Housa lists 6 volumes / 21 main juan + 2 preface juan + 3 diagram juan, NAJ lists 8 volumes / 22 main juan plus preface/diagram fields. Same bibliographic work-family is strongly supported; same physical copy, exact edition, and explanation for volume/juan discrepancy remain unresolved.",
     "target_anming_folio": "NOT_OBTAINED",
     "raw_extracted_line": "新刊京本叢正總括天機星學正傳二十一卷卷三卷圖說三卷即星學綱目正傳六冊明。楊濬撰 舒守清校閱 萬曆十年清江楊氏序 一零一。",
-    "volume_text_segmentation": "UNRESOLVED: linear OCR string 二十一卷卷三卷圖說三卷 has no verified column segmentation; do not normalize to 21 juan + preface/diagram juan until image review",
+    "volume_text_segmentation": "VISUALLY_RESOLVED: 二十一卷正文、卷首二卷、圖說三卷",
     "catalogue_convention": "The catalogue's own preface/rules section says imprint year is based on colophon, while preface dates are separately recorded. The Wanli 10 phrase is followed by 序 and must be treated as a preface date, not an imprint year.",
-    "evidence_grade": "FIRST_PARTY_INSTITUTIONAL_CATALOGUE_TEXT_LAYER; no page-image visual collation in this turn",
-    "no_physical_copy_vote": true
+    "evidence_grade": "FIRST_PARTY_CATALOGUE_PAGE_IMAGE_HASHED_AND_VISUALLY_REVIEWED; NOT_ANCIENT_BOOK_FOLIO",
+    "no_physical_copy_vote": true,
+    "pdf_page_one_based": 89,
+    "pdf_page_count": 330,
+    "source_bytes": 29646925,
+    "source_pdf_sha256": "12afb0bacea9619eed28b3c4a3d67413f4ce35143a2cdb7b9be32f02dd3c6a60",
+    "page_image_dimensions": [
+      1290,
+      1825
+    ],
+    "page_image_sha256": "9c054ecc32f9b4a7ccb8b378670c3433d2f32a9a36b2359ee86db235d6dc979d",
+    "acquisition_run": 53166509644,
+    "artifact_id": 18413775364,
+    "raw_visual_transcription": "新刊京本釐正總括天機星學正傳 二十一卷 卷首二卷 圖說三卷 即星學綱目正傳 六冊 明。楊淙撰 舒守清校閱 萬曆十年清江楊氏序",
+    "title": "新刊京本釐正總括天機星學正傳",
+    "alias": "星學綱目正傳",
+    "main_text_juan": 21,
+    "preface_juan": 2,
+    "diagram_juan": 3,
+    "physical_volumes": 6,
+    "author": "楊淙",
+    "editor": "舒守清",
+    "preface_year": 1582,
+    "preface_year_label": "萬曆十年清江楊氏序",
+    "imprint_year": null,
+    "catalogue_image_visual_review": true,
+    "title_variant": "The prior OCR reading 叢正 is corrected to 釐正 by direct page image.",
+    "source_registry_admission": false
   },
   "digital_received_text_crosswalk": {
     "object_id": "NA09025",
@@ -319,5 +343,15 @@
     ],
     "adjudication": "One multi-juan received-text compilation contains distinct Zi Ping day-stem and five-star/eleven-luminary astrology layers. Co-location and shared birth data do not prove one algorithm or a Ziwei identity. The 11曜 and 各宫 terms require original-leaf collation; no transmission edge is created.",
     "evidence_grade": "RECEIVED_TEXT_CANDIDATE_ONLY; physical witness and exact imprint year not bound"
+  },
+  "latest_registry_query": {
+    "query_id": "tianwen-r1-anming-housa-bunko-catalogue-preface-year-20270101",
+    "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
+    "term_count": 20,
+    "run_id": 53166914060,
+    "status": "QUEUED_AT_LAST_CHECK",
+    "prior_run_id": 53162926595,
+    "prior_run_status": "STALE_CHECKPOINT",
+    "admission_decision": "PENDING_VALID_R2_RECEIPT"
   }
 }
