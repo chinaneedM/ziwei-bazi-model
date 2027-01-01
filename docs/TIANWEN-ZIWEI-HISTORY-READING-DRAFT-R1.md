@@ -771,3 +771,7 @@
 ### 2027-01-01　术天机方图的生支与起宫
 
 卯生格旁注明写正月起戌。把子生格对准未宫顺排，十二星与六个月星分开都能独立定向，台座龙凤另外四个起点也全合。原图可校起点，生日顺逆仍未决。[术天机方图的生支与起宫](research/TIANWEN-R1-XUDAOZANG-SQUARE-TWENTY-TWO-ANCHORS-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-SQUARE-TWENTY-TWO-ANCHORS-20270101.py)
+
+### 2027-01-01　庙乐旺图与十五条星文怎样互校
+
+卷一相邻两图的地支用途不同。庙乐旺图按本支查，56处正文中43处同宫同级，8处异级，5处图上未列。辰年、巳年能区分库贯三等宽读的两种出处，严格双庙在两套表中都排不出。[庙乐旺图与十五条星文怎样互校](research/TIANWEN-R1-XUDAOZANG-TWELVE-SIGNS-RANK-CHART-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-TWELVE-SIGNS-RANK-CHART-20270101.py)
