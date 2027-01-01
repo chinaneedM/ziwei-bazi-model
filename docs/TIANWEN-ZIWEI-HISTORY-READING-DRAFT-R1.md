@@ -851,3 +851,7 @@ Quách Ngọc Bội 注明确列十四、十五均看命，另列十二岁法，
 ### 2027-01-01　赵普原图两限与闻讣日
 
 卷六 p451 直接见寅大限、卯小限，父母二岁起模型在完整联合周期无同年解。卷三 p159 小注有男顺女逆。宋相卒与闻讣差四日，不把史书日名充作题年。[赵普原图两限与闻讣日](research/TIANWEN-R1-NANYANG-ZHAO-PU-LIMIT-OBITUARY-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-ZHAO-PU-LIMIT-OBITUARY-20270101.py)
+
+### 2027-01-01　阴女小限方向与杨图差一宫
+
+四例女逆三合，借大限方向二合，全顺零合。辛酉阴女区分两法。杨图甲子至癸卯，四十岁应未而见午，评语另见子午相冲，保留。[阴女小限方向与杨图差一宫](research/TIANWEN-R1-NANYANG-FEMALE-MINOR-LIMIT-COUNTEREXAMPLE-20270101.md) · [复算](research/TIANWEN-R1-NANYANG-FEMALE-MINOR-LIMIT-COUNTEREXAMPLE-20270101.py)
