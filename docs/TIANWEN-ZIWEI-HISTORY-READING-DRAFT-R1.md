@@ -819,3 +819,7 @@
 ### 2027-01-01　《星学大成》的虎廉和丧廉如何分年
 
 总诀把白虎与飞廉连说，年表却有六年作丧廉。核《星历考原》两神相对位置及《协纪辨方书》图、表、按语，十二年逐一吻合。仅据曜名且各支用一次仍有32解，加入白虎与丧门二择一才唯一。未解决进入紫微的年代。[《星学大成》的虎廉和丧廉如何分年](research/TIANWEN-R1-XINGXUE-HULIAN-SANGLIAN-XIEJI-RING-20270101.md) · [复算](research/TIANWEN-R1-XINGXUE-HULIAN-SANGLIAN-XIEJI-RING-20270101.py)
+
+### 2027-01-01　男女九宫两种起点与寄宫后的二十个重合
+
+《星历考原》先述男七一四，随即质疑其上中下元归属。《协纪》男女表男一四七，女五二八与前者同。若两法都把男五寄二，三元共二十年同得二，不能凭结果倒定起法。越南合抄本可辨男诀近一四七，仍与紫微安星分开。[男女九宫两种起点与寄宫后的二十个重合](research/TIANWEN-R1-NINE-PALACES-0811-CORRECTION-AND-TNV110-20270101.md) · [复算](research/TIANWEN-R1-NINE-PALACES-0811-CORRECTION-AND-TNV110-20270101.py)
