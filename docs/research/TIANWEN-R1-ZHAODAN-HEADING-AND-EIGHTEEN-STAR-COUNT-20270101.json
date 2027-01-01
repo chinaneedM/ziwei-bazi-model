@@ -124,5 +124,64 @@
     "attribution": "王亭之《谈斗数》, chapter/section 从十八飞星到紫微斗数",
     "claim": "紫微为主星；11正曜+7副曜=18飞星",
     "status": "secondary interpretive cross-check only; not admitted as a new formal source; no transmission edge"
+  },
+  "post_catalogue_identity_hypothesis": {
+    "source": "《续修四库全书总目提要》卷1122《紫微照胆经》条",
+    "url": "https://www.shidianguji.com/book/XXSK0000/chapter/1mm17nalgqucb",
+    "claim": "禽星断要，一名紫微照胆经，当即此种",
+    "role": "later bibliographic identification hypothesis, not primary witness",
+    "eighteen_star_list": [
+      "文昌",
+      "天禄",
+      "天杖",
+      "天姚",
+      "天福",
+      "天印",
+      "天寿",
+      "天库",
+      "天贵",
+      "天异",
+      "天贯",
+      "红鸾",
+      "天哭",
+      "天刃",
+      "毛军",
+      "天虚",
+      "天空",
+      "天刑"
+    ],
+    "four_explanatory_stars": [
+      "三台",
+      "八座",
+      "龙池",
+      "凤阁"
+    ],
+    "comparison": "18-star membership closely corresponds to 1607 received-text inventory; 毛军 vs 毛头 remains an unresolved variant. The four explanatory stars must not be conflated with the 1607 four-star placement group (天杖、天异、毛头、天刃).",
+    "prior_project_report": "docs/research/TIANWEN-15FF-R11-ZHAODAN-QINXING-ANNOTATED-CATALOG-CONTROL-R1.md",
+    "prior_r2_query": {
+      "query_id": "15ff-r11-zhaodan-qinxing-annotated-catalog-20261208",
+      "status": "PASS",
+      "files": 350,
+      "records": 1752,
+      "truncated": false,
+      "specific_terms": {
+        "4757": 3,
+        "禽星斷要": 0,
+        "禽星断要": 0,
+        "紫微照膽經": 2,
+        "紫微照胆经": 0,
+        "XXSK0000": 0,
+        "1mm17nalgqucb": 0
+      },
+      "semantic_adjudication": "All hits map to previously registered 14I and 15FF-R11 catalogue/custody sources; no separate ancient witness or new source ID."
+    },
+    "decision": "REUSE_PRIOR_HYPOTHESIS; NO_NEW_SOURCE_OR_PHYSICAL_WITNESS; keep TW-OPEN-0012 OPEN",
+    "count_effect": {
+      "source_delta": 0,
+      "physical_witness_delta": 0,
+      "graph_edge_delta": 0,
+      "risk_closure_delta": 0,
+      "runtime_delta": 0
+    }
   }
 }
