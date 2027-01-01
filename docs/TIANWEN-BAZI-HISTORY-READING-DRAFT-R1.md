@@ -1053,3 +1053,7 @@ console.log(a);
 ### 2027-01-01　阙门两例的解释异文与日时次序
 
 甲子例己巳辛未合起时，乙丑例庚午壬申倒转也不合。韩国本解释句较两国图本多出辛后“为天官乙”。按两例外推，本命后第五、第七步恒可同时符合相应干名与夹位，照列序却只有12/60合起时。[阙门两例的解释异文与日时次序](research/TIANWEN-R1-JINGJI-V22-GONGYI-QUEMEN-TWO-ORDERS-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V22-GONGYI-QUEMEN-TWO-ORDERS-20270101.py)
+
+### 2027-01-01　《三命通会》拱揖阙门的日字与丙字
+
+国图67238第42幅、台北06589第515幅均有在日時，亦均写辛以丙为天官。辛以丙为官可通，壬作辛的正印却不通。两支隔一位时，两干阴阳天然相同，同五行和同字在600对中又逐项等价，不能据计数裁同类的本义。[《三命通会》拱揖阙门的日字与丙字](research/TIANWEN-R1-SANMING-V6-QUEMEN-TIME-AND-OFFICER-20270101.md) · [复算](research/TIANWEN-R1-SANMING-V6-QUEMEN-TIME-AND-OFFICER-20270101.py)
