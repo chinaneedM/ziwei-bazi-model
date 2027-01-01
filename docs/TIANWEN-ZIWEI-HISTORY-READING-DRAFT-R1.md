@@ -759,3 +759,7 @@
 ### 2027-01-01　卷末十幅圆图的六十甲子
 
 每图六处干支，从图底往右逐次加十，换到下一图同方位加十一。56处能取，四处只推不改。图心星逐一对应外圈甲子至癸酉一旬，图心支与对应外圈支相差五位。年龄歌的六个甲年要反向读。[卷末十幅圆图的六十甲子](research/TIANWEN-R1-XUDAOZANG-TEN-WHEELS-SIXTY-PAIRS-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-TEN-WHEELS-SIXTY-PAIRS-20270101.py)
+
+### 2027-01-01　时刻总论的两个中段星题
+
+辰午原叶都题天印宮。子中前的贯、未中前的虚，恰好各与首题模型上一时支相合，尚不足移题。36个时段位置仅23处明写四刻，亥上另有异文。[时刻总论的两个中段星题](research/TIANWEN-R1-XUDAOZANG-HOUR-HEADINGS-MIDDLE-TAGS-20270101.md) · [复算](research/TIANWEN-R1-XUDAOZANG-HOUR-HEADINGS-MIDDLE-TAGS-20270101.py)
