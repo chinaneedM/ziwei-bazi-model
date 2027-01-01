@@ -1021,3 +1021,7 @@ console.log(a);
 ### 2027-01-01　刃头财鬼与连珠刃的金紧木慢
 
 刃头财鬼按克向和刃支配干，整柱合19/20，四本己人癸亥保留。连珠刃若保留五组各自两支可还原十柱。金木按干或按时方仍同值。六甲遇乙卯，两书真偏分类有别。[刃头财鬼与连珠刃的金紧木慢](research/TIANWEN-R1-JINGJI-BLADE-WEALTH-GHOST-LIANZHU-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-BLADE-WEALTH-GHOST-LIANZHU-20270101.py)
+
+### 2027-01-01　巫伋、滕康的元辰与六害辨别
+
+巫例年月、日时合元辰歌而皆不合六害，交叉另见两对六合。滕例丑午重出，无法辨别两法。逐支重定阴阳与直接查常术歌诀在男例同值，旧稿已加更正。[巫伋、滕康的元辰与六害辨别](research/TIANWEN-R1-JINGJI-YUANCHEN-LIUHAI-WU-TENG-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-YUANCHEN-LIUHAI-WU-TENG-20270101.py)
