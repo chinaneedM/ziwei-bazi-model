@@ -161,7 +161,8 @@
     "2027-01-01 first-party IA item metadata was checked for the already-known 02094346.cn scan. It confirms the Peking University digitization and scan quality warning, but does not resolve the 1657/Ming-woodblock conflict, original author, or target-page glyphs.",
     "Exact IA PDF URL is now known from the item page, but download failed in this execution environment; do not claim file bytes/hash or page-15 visual review.",
     "NA09025 chapters 3 and 9 explicitly present 子平日干为主; chapter 20 separately presents 365.25-degree/28-mansion/11-luminary stellar astrology. These are chapters in one received digital object, not independent physical witnesses, and do not establish a Ziwei charting method.",
-    "2027-01-02: Housa official catalogue PDF page 89 has now been acquired, hash-bound and visually reviewed. Correct readings: 釐正 (not OCR 叢正), 楊淙 (not OCR 楊濬), 21 main juan + 2 preface juan + 3 diagram juan, 6 volumes, alias 星學綱目正傳, preface dated Wanli 10. This is a catalogue page, not the ancient book's own folio. NAJ and Housa share title/author/editor/preface fields but differ in reported volume/juan counts; exact copy/edition relation remains unresolved."
+    "2027-01-02: Housa official catalogue PDF page 89 has now been acquired, hash-bound and visually reviewed. Correct readings: 釐正 (not OCR 叢正), 楊淙 (not OCR 楊濬), 21 main juan + 2 preface juan + 3 diagram juan, 6 volumes, alias 星學綱目正傳, preface dated Wanli 10. This is a catalogue page, not the ancient book's own folio. NAJ and Housa share title/author/editor/preface fields but differ in reported volume/juan counts; exact copy/edition relation remains unresolved.",
+    "2027-01-01 valid R2 run 53166914060 completed PASS against checkpoint TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220 and manifest 1259ba0624de1962cf58cca37440b823c5670f39. 409 files / 2040 records / 20 terms / no truncation. The Housa catalogue candidate itself was not already registered; related 星學綱目正傳/楊淙 matches are in prior catalogue and received-text records. R2 PASS permits, but does not itself perform, source admission."
   ],
   "source_reuse_adjudication": {
     "existing_source_id": "EXT-SANCAI-HARVARD-1697-V8-LUMING",
@@ -349,11 +350,39 @@
   "latest_registry_query": {
     "query_id": "tianwen-r1-anming-housa-bunko-catalogue-preface-year-20270101",
     "checkpoint_id": "TW-CHECKPOINT-15FF-R11-SONGLIAN-YANQIN-BAIFAN-ADMISSION-20261220",
-    "term_count": 20,
+    "request_blob_sha": "b0615897e6273d61dcc2295c5d5f54d845708d5e",
+    "registry_manifest_blob_sha": "1259ba0624de1962cf58cca37440b823c5670f39",
     "run_id": 53166914060,
-    "status": "QUEUED_AT_LAST_CHECK",
-    "prior_run_id": 53162926595,
-    "prior_run_status": "STALE_CHECKPOINT",
-    "admission_decision": "PENDING_VALID_R2_RECEIPT"
+    "head_sha": "53c747b4e32c0e72b7c4f1afa70aa097c26ce782",
+    "status": "PASS",
+    "scope": "ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY",
+    "files": 409,
+    "records": 2040,
+    "matching_files": 9,
+    "truncated": false,
+    "per_term_matching_files": {
+      "1582": 4,
+      "1079276": 0,
+      "新刊京本釐正總括天機星學正傳": 0,
+      "星學綱目正傳": 3,
+      "萬曆十年清江楊氏序": 0,
+      "蓬左文庫": 0,
+      "housa.city.nagoya.jp": 0,
+      "zosyo02.pdf": 0,
+      "子059-0011": 0,
+      "楊濬": 0,
+      "楊淙": 1,
+      "舒守清": 0,
+      "饒錦渓": 0,
+      "饒錦溪": 0,
+      "二十一卷": 0,
+      "二十二卷": 0,
+      "三卷圖說": 0,
+      "六冊": 2,
+      "八冊": 2,
+      "萬曆十年": 0
+    },
+    "semantic_adjudication": "All matches were in the root registry and existing 15CB/15CC/15CD/15DD/15FF-R11-Yuzhao/coordinate-control/Taokai shards. No exact Housa catalogue URL, PDF name, NAJ 子059-0011 locator, or new Housa catalogue page record was found. Existing 星學綱目正傳 and 楊淙 matches are related but different pre-existing catalogue/text records; no direct same-record duplicate. Six/eight-volume terms and 1582 have unrelated or previously registered hits. This PASS is literal full-registry search, not a physical witness vote or transmission proof.",
+    "admission_decision": "R2_LITERAL_PASS; candidate may proceed to bounded bibliographic source admission if a separate prepare/preflight is completed; no source admission occurred in this run."
   }
 }
