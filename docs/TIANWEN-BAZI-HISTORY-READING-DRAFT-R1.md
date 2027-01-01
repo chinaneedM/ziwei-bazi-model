@@ -1041,3 +1041,7 @@ console.log(a);
 ### 2027-01-01　禄乡十行如何交叉成四窠
 
 把十干各自夹禄的两支反查回来，丑辰未戌恰是两邻各有禄的四支。若只数干，巳会因丁己、午会因丙戊误入。又一段辛卯辛丑只夹贵，合起月而不合起时，未明柱位须留白。[禄乡十行如何交叉成四窠](research/TIANWEN-R1-JINGJI-V21-JIALU-XIANG-KE-INVERSION-20270101.md) · [复算](research/TIANWEN-R1-JINGJI-V21-JIALU-XIANG-KE-INVERSION-20270101.py)
+
+### 2027-01-01　徐注五例与起月、起时两种循环
+
+墨海本夹禄五例正合年上起月所得集合。两表只差子丑，故起月表添壬戌壬子时也去掉癸亥癸丑。但同段甲寅日甲子时取贵，起月法却配成丙子，不能把全段改读。四家注戊寅戊午又另失夹位。[徐注五例与起月、起时两种循环](research/TIANWEN-R1-LUOLUZI-XU-JIALU-TWO-CYCLE-TEST-20270101.md) · [复算](research/TIANWEN-R1-LUOLUZI-XU-JIALU-TWO-CYCLE-TEST-20270101.py)
