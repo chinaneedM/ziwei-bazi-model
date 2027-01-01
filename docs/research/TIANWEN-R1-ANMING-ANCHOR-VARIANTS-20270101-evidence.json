@@ -132,6 +132,12 @@
       "url": "https://sourcelibrary.org/zh/book/five-stars-three-fates-complete-guide-to-astrology-vol-1-tiangang",
       "role": "secondary scan index and transcription platform",
       "supports": "Lists Calculating the Palace of Destiny at scan page 15 and displays publication year 1657 as based on catalogue metadata; composition c.1200-1500 is explicitly an estimate. Page-15 route is indexed but current browser could not open the image. Platform reports sampled OCR pages with serious errors; not glyph authority."
+    },
+    {
+      "id": "CANDIDATE-ANMING-CHOUAN-HOUSA-LIBRARY-CATALOG",
+      "url": "https://housa.city.nagoya.jp/archive/deta/zosyo02.pdf#page=89",
+      "role": "first-party Housa Bunko institutional catalogue",
+      "supports": "PDF printed page 89 / extracted text line 10580 records a title close to 新刊京本釐正總括天機星學正傳, alias 即星學綱目正傳, six volumes, Ming attribution, and 萬曆十年清江楊氏序. Treat Wanli 10 as a preface date, not proven imprint date; author OCR and volume-count fields need image-level collation."
     }
   ],
   "controls": [
@@ -153,7 +159,9 @@
     "The NA09025 Shidian digital text is already registered for the 玉照 chapter; the Anming text is not a new source, but a scope extension of the same received-text object.",
     "The CADAL02094346 transcription has two separate Anming clues: a 子-start month-hour rule and a distinct 星辰推 route from 午 to 酉. The second route's OCR term 太陂 is unresolved; both require p.15 original-image reading.",
     "2027-01-01 first-party IA item metadata was checked for the already-known 02094346.cn scan. It confirms the Peking University digitization and scan quality warning, but does not resolve the 1657/Ming-woodblock conflict, original author, or target-page glyphs.",
-    "Exact IA PDF URL is now known from the item page, but download failed in this execution environment; do not claim file bytes/hash or page-15 visual review."
+    "Exact IA PDF URL is now known from the item page, but download failed in this execution environment; do not claim file bytes/hash or page-15 visual review.",
+    "Housa Bunko first-party catalogue records 萬曆十年 ... 序; its catalogue conventions distinguish imprint year from preface date. Therefore 1582 is a preface-year candidate, not a verified printing year. Housa six-volume / 21-juan-plus-preface-and-diagrams description differs from NAJ 子059-0011 eight-volume / 22-juan-plus-preface-and-diagrams record; identity and binding remain unresolved.",
+    "Housa Bunko catalogue title OCR reads 楊濬 while other records read 楊淙; do not normalize without visual inspection of the catalog page or original book."
   ],
   "source_reuse_adjudication": {
     "existing_source_id": "EXT-SANCAI-HARVARD-1697-V8-LUMING",
@@ -217,7 +225,8 @@
         "volume_hits": "generic bibliographic extent terms, no same-title witness",
         "yuan_tiangang_exact_title": "no existing registry hit"
       }
-    }
+    },
+    "new_candidate_followup_needed": "R2 full-root-and-shards semantic duplicate check required for Housa Bunko catalogue title, alias 星學綱目正傳, six-volume binding, and Wanli 10 preface. No formal source ID or graph edge until adjudicated."
   },
   "yuantian_gang_edition_identity": {
     "scan_identifier": "02094346.cn",
@@ -240,5 +249,22 @@
       "visual_page_reading": "NOT_DONE",
       "warning": "Do not conflate two methods or normalize 太陂 to a guessed star name."
     }
+  },
+  "housa_bunko_catalogue_adjudication": {
+    "url": "https://housa.city.nagoya.jp/archive/deta/zosyo02.pdf#page=89",
+    "pdf_printed_page": 89,
+    "extracted_text_line": 10580,
+    "visible_catalogue_fields": [
+      "title close to 新刊京本釐正總括天機星學正傳",
+      "alias 即星學綱目正傳",
+      "six volumes",
+      "Ming attribution",
+      "萬曆十年清江楊氏序"
+    ],
+    "date_scope": "WANLI_10_PREFACE_YEAR_CANDIDATE_NOT_VERIFIED_IMPRINT_YEAR",
+    "author_ocr": "楊濬",
+    "author_variant": "楊淙 in other catalogue records",
+    "relation_to_naj_子059_0011": "UNRESOLVED; Housa six volumes vs NAJ eight volumes and different juan/diagram counts",
+    "target_anming_folio": "NOT_OBTAINED"
   }
 }
