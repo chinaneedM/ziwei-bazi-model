@@ -90,6 +90,60 @@ jobs:
               name = f"contact-{sheet_index + 1:02d}-pages-{sheet_index*16+1:03d}-{min((sheet_index+1)*16, len(thumbs)):03d}.jpg"
               sheet.save(out / name, "JPEG", quality=90, optimize=True)
 
+          # Export the candidate passage and adjacent pages at source resolution.
+          target_pages = [14, 15, 16]
+          target_dir = out / "target-pages"
+          target_dir.mkdir(exist_ok=True)
+          target_rows = []
+          for page_no in target_pages:
+              page = doc[page_no - 1]
+              rendered = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
+              rendered_bytes = rendered.tobytes("png")
+              rendered_name = f"target-page-{page_no:03d}-render-2x.png"
+              (target_dir / rendered_name).write_bytes(rendered_bytes)
+              image_rows = []
+              for item in page.get_images(full=True):
+                  xref = item[0]
+                  raw = doc.xref_stream_raw(xref)
+                  extracted = doc.extract_image(xref)
+                  raw_name = f"target-page-{page_no:03d}-xref-{xref:04d}-raw.bin"
+                  image_name = f"target-page-{page_no:03d}-xref-{xref:04d}-source.{extracted['ext']}"
+                  (target_dir / raw_name).write_bytes(raw)
+                  (target_dir / image_name).write_bytes(extracted["image"])
+                  image_rows.append({
+                      "xref": xref,
+                      "width": extracted["width"],
+                      "height": extracted["height"],
+                      "extension": extracted["ext"],
+                      "raw_stream_file": raw_name,
+                      "raw_stream_bytes": len(raw),
+                      "raw_stream_sha256": hashlib.sha256(raw).hexdigest(),
+                      "extracted_source_file": image_name,
+                      "extracted_source_bytes": len(extracted["image"]),
+                      "extracted_source_sha256": hashlib.sha256(extracted["image"]).hexdigest()
+                  })
+              target_rows.append({
+                  "pdf_page_one_based": page_no,
+                  "page_rect": [page.rect.width, page.rect.height],
+                  "render_scale": 2.0,
+                  "render_file": rendered_name,
+                  "render_dimensions": [rendered.width, rendered.height],
+                  "render_png_bytes": len(rendered_bytes),
+                  "render_png_sha256": hashlib.sha256(rendered_bytes).hexdigest(),
+                  "embedded_images": image_rows
+              })
+          target_manifest = {
+              "schema": "TIANWEN-NCL06580-TARGET-PAGES-014-016-R1",
+              "source_pdf_sha256": source_sha,
+              "source_pdf_bytes": len(data),
+              "target_pages": target_pages,
+              "pages": target_rows,
+              "ocr_generated": False,
+              "text_transcribed_by_workflow": False,
+              "purpose": "Source-resolution page inspection and byte binding only; human visual collation remains required."
+          }
+          (target_dir / "target-page-manifest.json").write_text(json.dumps(target_manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+
           manifest = {
               "schema": "TIANWEN-NCL06580-FULL-PDF-CONTACT-SHEETS-R1",
               "source_url": url,
@@ -99,7 +153,7 @@ jobs:
               "source_sha256": source_sha,
               "expected_source_sha256": expected_sha256,
               "pdf_page_count": len(doc),
-              "contact_sheet_count": sheet_count,
+              "contact_sheet_count": sheet_count,\n              "target_pages_exported": [14, 15, 16],
               "thumbnail_width": thumb_w,
               "pages": page_rows,
               "ocr_generated": False,
@@ -118,7 +172,7 @@ jobs:
           }, ensure_ascii=False, separators=(",", ":")))
       - uses: actions/upload-artifact@v4
         with:
-          name: tianwen-luoluzi-ncl06580-full-page-contact-sheets
+          name: tianwen-luoluzi-ncl06580-contact-sheets-and-target-pages
           path: ncl06580-contact-sheets/
           retention-days: 90
           if-no-files-found: error
