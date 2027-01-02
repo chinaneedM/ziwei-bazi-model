@@ -35,10 +35,10 @@ jobs:
               raise SystemExit(f"Not a valid PDF response: status={status}, bytes={len(data)}")
           source_sha = hashlib.sha256(data).hexdigest()
           doc = fitz.open(stream=data, filetype="pdf")
-          if len(doc) < 16:
-              raise SystemExit(f"PDF has only {len(doc)} pages; target page 15 unavailable")
+          if len(doc) < 7:
+              raise SystemExit(f"PDF has only {len(doc)} pages; target page 6 unavailable")
           pages = []
-          for page_no in [14, 15, 16]:
+          for page_no in [5, 6, 7]:
               page = doc[page_no - 1]
               pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
               render_bytes = pix.tobytes("png")
@@ -82,7 +82,7 @@ jobs:
               "source_bytes": len(data),
               "source_pdf_sha256": source_sha,
               "pdf_page_count": len(doc),
-              "target_pages": [14, 15, 16],
+              "target_pages": [5, 6, 7],
               "pages": pages,
               "ocr_generated": False,
               "text_transcribed_by_workflow": False,
@@ -95,7 +95,7 @@ jobs:
               "source_bytes": len(data),
               "source_pdf_sha256": source_sha,
               "pdf_page_count": len(doc),
-              "target_pages": [14, 15, 16],
+              "target_pages": [5, 6, 7],
               "physical_copy_scope": "NCL-06581 shadow copy"
           }, ensure_ascii=False, separators=(",", ":")))
       - uses: actions/upload-artifact@v4
