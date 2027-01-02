@@ -18,10 +18,10 @@ request = json.loads(REQUEST.read_text(encoding="utf-8"))
 expected_head = request["expected_head"]
 actual_head = git("rev-parse", "HEAD")
 branch = git("branch", "--show-current")
-if actual_head != expected_head or branch != BRANCH:
-    raise SystemExit(f"SAFE STOP: expected {expected_head} on {BRANCH}, got {actual_head} on {branch}")
+if branch != BRANCH or git("rev-parse", "HEAD^") != expected_head:
+    raise SystemExit(f"SAFE STOP: expected parent {expected_head} on {BRANCH}, got HEAD {actual_head} on {branch}")
 
-run([sys.executable, "scripts/project-context-r2.py", "bootstrap-ledger", "--head", expected_head])
+run([sys.executable, "scripts/project-context-r2.py", "bootstrap-ledger", "--head", actual_head])
 state_path = ROOT / "docs/PROJECT-CURRENT-STATE-R1.json"
 ledger_projection = ROOT / "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json"
 state = json.loads(state_path.read_text(encoding="utf-8"))
