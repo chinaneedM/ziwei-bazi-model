@@ -610,3 +610,43 @@ P.4058CV的现代释读明确报告：
 新分片：docs/research/TIANWEN-15CR-BIANHE-LUMING-TERM-SOURCE-SHARD-R1.json（5条）。来源注册表从2040增至2045条，分片从408增至409；根注册表647条不变。状态文件中的扩展来源数与总数已同步，派生R2恢复视图已重绑状态/manifest并更新计数。所有五条记录physical_glyph_authority=false，verification_status=RECEIVED_TEXT_VERIFIED；不增加古代物理见证、不画直接传承边、不改变222/222矩阵、69项未决与5项P0，不关闭任何风险，不修改排盘运行时。
 
 此次登记确认的是传世文本/书目入口可供审查，不是原刻字形裁决。湴河的隋唐算法仍未复原；杨慎的禄前/后一辰规则仍是明代后世候选；“逆河”仍仅是俞樾数字转录异文。所有术式保持历史假说状态。
+
+
+## 二十三、2027-01-02追加：BnF Pelliot chinois 4058 原始数字图像组已找到
+
+本轮在Wikimedia Commons的BnF数字图像转存中找到Pelliot chinois 4058的**原件数字化图像组**，纠正此前“尚未取得原图入口”的状态：
+
+- BnF ARK：`btv1b83025999`
+- BnF馆藏目录关联：`cc1207131`
+- Commons图像组：8个文件，均明确标注“Numérisation effectuée à partir d'un document original”。
+- 8张原件数字图像的文件规格：图1 3424×2536；图2 3356×2200；图3 3316×2200；图4 1036×2200；图5 3336×2200；图6 3532×2200；图7 3184×2200；图8 1320×2200。
+- 可直接访问的图像入口：
+  1. https://commons.wikimedia.org/wiki/File:Pelliot_chinois_4058_-_btv1b83025999_(1_of_8).jpg
+  2. https://commons.wikimedia.org/wiki/File:Pelliot_chinois_4058_-_btv1b83025999_(2_of_8).jpg
+  3. https://commons.wikimedia.org/wiki/File:Pelliot_chinois_4058_-_btv1b83025999_(3_of_8).jpg
+  4. https://commons.wikimedia.org/wiki/File:Pelliot_chinois_4058_-_btv1b83025999_(4_of_8).jpg
+  5. https://commons.wikimedia.org/wiki/File:Pelliot_chinois_4058_-_btv1b83025999_(5_of_8).jpg
+  6. https://commons.wikimedia.org/wiki/File:Pelliot_chinois_4058_-_btv1b83025999_(6_of_8).jpg
+  7. https://commons.wikimedia.org/wiki/File:Pelliot_chinois_4058_-_btv1b83025999_(7_of_8).jpg
+  8. https://commons.wikimedia.org/wiki/File:Pelliot_chinois_4058_-_btv1b83025999_(8_of_8).jpg
+
+另有一张9/9图像 `btv1b10096908h`，文件页明确标为“Numérisation effectuée à partir d'un document de substitution : R 25748”。它是替代底本的数字图像，不应与上述8张原件数字化图像混为同一图像采集来源。即使两者描绘同一P.4058馆藏对象，也需分别记录数字化源、底本身份和图像质量，不能把9/9替代图像当成原件数字像素。
+
+### 本轮直接观察的范围
+
+已在图像查看器中直接打开并目视检查原件数字化组中的图1、图2、图3、图4、图5、图6、图7、图8。确认：
+- 这些不是纯书目缩略图，而是具有纸张纹理、残损、污渍、修补/装裱边缘、墨迹浓淡及正反面痕迹的馆藏数字图像；
+- 图像3/8、4/8与5/8、6/8呈现不同的文字块/纸面布局，图7/8、8/8亦显示独立碎片或局部；
+- 图6/8上缘可见馆藏号标记“P4058”，但这只能作为馆藏图像标记，不能单独决定它是A、B、C哪一碎片或哪一面；
+- 当前尚未完成8图与馆方A/B/C碎片编号、正反面、原始叶序的逐一对应，尤其不能只凭Commons文件序号把图6/8直接指定为C verso。
+
+### 重要边界
+
+这次完成的是**原件数字化图像入口的获取与初步视觉审查**，不等于完成P.4058CV的目标原叶识别。尚未：
+1. 下载并固定全部8张原始JPEG字节、逐张SHA-256及像素尺寸；
+2. 从BnF/IDP馆目或原始图像的装裱边界，逐一标注A/B/C碎片身份；
+3. 确认P.4058C的verso究竟对应图像组中的哪一张；
+4. 对图像中“二十八宿”及1–30日表、旁注、十二相属续写逐字转录；
+5. 与周利群2017论文第152页的转录逐字校勘。
+
+因此状态从“只有目录定位、无公开原图入口”前进为“原件数字图像组已定位并完成全组初步目视，目标C verso映射与逐字校勘未完成”。来源ID仍新增0（这是对既有P.4058候选对象的图像入口补充），物理见证新增0，图谱、Matrix、风险、生产算法不变。不得把8张数字图像计为8个历史见证；它们是同一馆藏对象的图像组。
