@@ -147,7 +147,10 @@ run(["git", "add",
      "docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1",
      "docs/RESEARCH-OMISSION-RISK-LEDGER-STORAGE-R1.json",
      "docs/PROJECT-RECOVERY-VIEW-R2.json",
-     "docs/research/TIANWEN-R1-CONTINUITY-RECONCILIATION-20270102.md"])
+     "docs/research/TIANWEN-R1-CONTINUITY-RECONCILIATION-20270102.md",
+     "docs/operations/TIANWEN-CONTINUITY-REPAIR-REQUEST-20270102.json",
+     ".github/workflows/repair-tianwen-continuity-once.yml",
+     "scripts/repair_tianwen_continuity_once.py"])
 run(["git", "commit", "-m", "Repair Tianwen focus and ledger continuity binding"])
 new_head = git("rev-parse", "HEAD")
 
