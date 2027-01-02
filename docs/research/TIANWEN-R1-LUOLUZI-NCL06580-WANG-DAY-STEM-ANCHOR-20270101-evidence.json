@@ -71,7 +71,11 @@
     "historical_claim": "NCL-06580 PDF p15 directly supports the short reading: year as root, day as master, year→month and day→hour derivation. NCL-06581 PDF p17 and the 1939 received print PDF p12 preserve a longer reading adding 起节时以年日为主本也. NCL-06581 p16 shows the 王廷光曰 attribution marker in the preceding continuous annotation block. This is a real textual variant, not proof of a direct stemma. The exact semantics of 起节时 and the long/short reading's chronology remain open.",
     "transmission_impact": "TEXTUAL_VARIANT_DOCUMENTED; NO_STEMMA_EDGE_ADMITTED",
     "runtime_delta": 0,
-    "target_folio_status": "NCL-06580 PDF P15 AND NCL-06581 PDF P17 LOCATED_AND_DIRECTLY_READ; 1939 PRINT PDF P12 DIRECTLY_READ"
+    "target_folio_status": "NCL-06580 PDF P15 AND NCL-06581 PDF P17 LOCATED_AND_DIRECTLY_READ; 1939 PRINT PDF P12 DIRECTLY_READ",
+    "ncl06581_same_passage_status": "DIRECTLY_CONFIRMED_ON_PDF_PAGE_17",
+    "print_1939_parallel_status": "DIRECTLY_CONFIRMED_ON_PDF_PAGE_12",
+    "wang_attribution_status": "SUPPORTED_BY_1939_ADJACENT_ATTRIBUTION_MARKER_BUT_NOT_YET_PAGE_LOCAL_IN_NCL06580_OR_NCL06581",
+    "physical_copy_delta": 0
   },
   "digital_carrier_adjudication": {
     "physical_holding_source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NCL-06580",
@@ -282,5 +286,43 @@
     "physical_witness_delta": 0,
     "graph_edge_delta": 0,
     "runtime_delta": 0
+  },
+  "ncl06581_shadow_copy_comparison": {
+    "schema": "TIANWEN-NCL06581-TARGET-PAGE-017-R1",
+    "source_pdf_sha256": "33c134d1a4b7579fdeba4917911a3b355db6783b4cc1451b741be5ddd2aa55a6",
+    "source_pdf_bytes": 11784097,
+    "pdf_page_count": 130,
+    "target_page": 17,
+    "page_image": {
+      "xref": 63,
+      "width": 842,
+      "height": 684,
+      "raw_bytes": 96447,
+      "raw_sha256": "acef341112541f5e0e7b340ca3968108f26ecdecd84c5dc5951e61443f2ea156"
+    },
+    "render": {
+      "dimensions": [
+        405,
+        329
+      ],
+      "png_sha256": "1a8f017d3e232c7f1c653225ee6717101f3f122b868d80eef851969f95cbaa63"
+    },
+    "heading": "本主休囚行藏汨沒",
+    "passage_core": "本主休囚者，以年為本，以日為主；其謂主本者，蓋遁月從年而為本，遁時從日而為主……",
+    "visual_review": "confirmed",
+    "physical_copy_scope": "NCL-06581 shadow-copy / same-title holding; not an independent Yuan-print vote",
+    "relation_to_NCL06580": "same heading and same core passage; physical-object identity and copying direction unresolved"
+  },
+  "print_1939_control": {
+    "schema": "TIANWEN-NLC416-1939-LUOLUZI-PAGES-011-012-R1",
+    "source_pdf_sha256": "82d89ca02e2cb26aa9e5b577d667fa2d1df3d9de3f0bebbf7c3057540754e3cf",
+    "source_pdf_bytes": 2661028,
+    "pdf_page_count": 65,
+    "page11_render_sha256": "5f20acd47028abc8d568feed337500ce9b3af6714e17cda5ed79589af5ad09f1",
+    "page12_render_sha256": "ea14d74ac052cf48c636795681602cae4ef81a84392479683cf9ab04f9185399",
+    "page12_passage": "本主休囚者，以年為本，以日為主，其謂主本者，蓋遁月從年而為本，遁時從日以為主……",
+    "page11_attribution_marker": "王廷光曰",
+    "role": "later typeset received-print control; not an ancient glyph witness",
+    "attribution_scope": "page11 marker and page12 continued passage are adjacent in the 1939 layout; exact commentary span remains to be checked against any intervening attribution switch."
   }
 }
