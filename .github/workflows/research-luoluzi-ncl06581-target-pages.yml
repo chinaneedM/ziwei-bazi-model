@@ -95,7 +95,7 @@ jobs:
               "source_bytes": len(data),
               "source_pdf_sha256": source_sha,
               "pdf_page_count": len(doc),
-              "target_pages": [5, 6, 7],
+              "target_pages": list(range(8, 31)),
               "physical_copy_scope": "NCL-06581 shadow copy"
           }, ensure_ascii=False, separators=(",", ":")))
       - uses: actions/upload-artifact@v4
