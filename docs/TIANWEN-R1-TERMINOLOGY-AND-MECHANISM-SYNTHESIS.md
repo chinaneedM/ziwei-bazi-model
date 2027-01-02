@@ -139,3 +139,9 @@ NCL-06581 PDF第17页同一跨页图像中，右半叶在“本主休囚行藏�
 “起节时”仍待训诂：限域检索未发现可靠宋元同义平行用例；词典所收“节时”（韩愈墓志“节时其饮食”，时通伺）与本句不相通；《淮南鸿烈解》“是谓节时”处于太阳日行的日内时段描述，也非同构术数术语。保留H1整体操作词、H2“起节、时”并列省略、H3传抄/断句问题三项假说，等待北京NLC06856影元抄本与1844守山阁原页的SHA绑定及目验。OCR只作定位，不作原字证据。
 
 证据报告：[NCL-06580/06581/1939逐页校勘](research/TIANWEN-R1-LUOLUZI-NCL06580-WANG-DAY-STEM-ANCHOR-20270101.md)；[本主语义与长短读](research/TIANWEN-R1-BENZHU-YEAR-DAY-ANCHOR-SEMANTICS-20270101.md)；[证据JSON](research/TIANWEN-R1-LUOLUZI-NCL06580-WANG-DAY-STEM-ANCHOR-20270101-evidence.json)。
+
+### Z7 《玄藪》「局」的双重语义与行间疑注（2027-01-02）
+
+《玄藪》p57命宫段的「定局巽宫是命宫」与p58「金局四数、木局三数、水局二数、火局六数、土局五数」不能因为同用“局”字就合并。前者在命宫句法中指向巽这一固定宫位／坐标锚点；后者是由出生时柱纳音确定的五行局数，用来查生日区间起支、进而定位太极／天库。另p57行间「愚疑當看陰陽男女」具有疑问语气，应独立标记为行间注记，不能自动并入正文或视为已确定的算法条件。2015博客把它纳入连续受读文本，但尚未与原页笔迹层、书写先后绑定。
+
+建议分别建义项 `XUANSOU_XUN_FIXED_COMMAND_PALACE`、`XUANSOU_FIVE_ELEMENT_BUREAU`、`XUANSOU_INLINE_DOUBT_NOTE`。本项是文本层级和术语语义区分，不增加来源、物理见证、图谱边或运行规则。详见[《玄藪》机械分层报告](research/TIANWEN-R1-XUANSOU-MECHANICAL-SCHEMA-AND-NON-EQUIVALENCE-20270102.md)。
