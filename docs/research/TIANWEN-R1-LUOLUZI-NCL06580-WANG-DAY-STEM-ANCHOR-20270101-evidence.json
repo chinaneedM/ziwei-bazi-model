@@ -153,7 +153,28 @@
     ],
     "folio_locator_status": "LOCATED",
     "passage_attribution_status": "SUPPORTED_BY_CATALOGUE_AND_RECEIVED_TEXT_ALIGNMENT; PAGE_LOCAL_EXPLICIT_ATTRIBUTION_NOT_YET_CONFIRMED",
-    "exact_impression_or_composition_date": "NOT_ESTABLISHED"
+    "exact_impression_or_composition_date": "NOT_ESTABLISHED",
+    "mechanical_replay": {
+      "input": "甲子年、乙亥月、戊子日、庚申时",
+      "method_scope": "independent replay using the conventional Five Tigers month-stem and Five Rats hour-stem formulas; not claimed as a quotation of the extant page",
+      "year_to_month": {
+        "anchor": "甲年",
+        "start": "丙寅",
+        "target_branch": "亥",
+        "result": "乙亥",
+        "matches_received_example": true
+      },
+      "day_to_hour": {
+        "anchor": "戊日",
+        "start": "壬子",
+        "target_branch": "申",
+        "result": "庚申",
+        "matches_received_example": true
+      },
+      "matches": 2,
+      "tested": 2,
+      "conclusion": "The example is internally compatible with year-stem month derivation and day-stem hour derivation; one example does not establish universal or exclusive historical use."
+    }
   },
   "caveats": [
     "PDF page 15 is now directly verified and hash-bound; PDF page 6 remains a separate, irrelevant page and its former target-text attribution is retracted.",
