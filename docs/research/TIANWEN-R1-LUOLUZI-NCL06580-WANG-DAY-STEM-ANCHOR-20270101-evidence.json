@@ -68,10 +68,10 @@
     "source_registry_delta": 0,
     "physical_witness_delta": 0,
     "graph_edge_delta": 0,
-    "historical_claim": "NCL-06580 PDF page 15, whose embedded source image is hash-bound to the verified 119-page PDF, directly shows 本主休囚者，以年為本，以日為主 and the operational explanation 遁月從年而為本、遁時從日而為主本也. This establishes the passage in the extant NCL-06580 transmission-stage witness. The specific Wang Tingguang attribution is supported by catalogue-level author metadata, received-text attribution, and the 1939 print's adjacent signed passage, but page-local attribution still requires collation. The 1123 preface date is not the date of the extant impression or automatically of every commentary line.",
-    "transmission_impact": "NONE",
+    "historical_claim": "NCL-06580 PDF p15 directly supports the short reading: year as root, day as master, year→month and day→hour derivation. NCL-06581 PDF p17 and the 1939 received print PDF p12 preserve a longer reading adding 起节时以年日为主本也. NCL-06581 p16 shows the 王廷光曰 attribution marker in the preceding continuous annotation block. This is a real textual variant, not proof of a direct stemma. The exact semantics of 起节时 and the long/short reading's chronology remain open.",
+    "transmission_impact": "TEXTUAL_VARIANT_DOCUMENTED; NO_STEMMA_EDGE_ADMITTED",
     "runtime_delta": 0,
-    "target_folio_status": "PDF_PAGE_15_LOCATED_AND_DIRECTLY_READ"
+    "target_folio_status": "NCL-06580 PDF P15 AND NCL-06581 PDF P17 LOCATED_AND_DIRECTLY_READ; 1939 PRINT PDF P12 DIRECTLY_READ"
   },
   "digital_carrier_adjudication": {
     "physical_holding_source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NCL-06580",
@@ -181,5 +181,106 @@
     "The exact paragraph is directly visible on page 15, but a page-local explicit Wang Tingguang attribution marker has not yet been confirmed; compare pages 14-16 with the 1939 print and other witnesses before upgrading attribution.",
     "1123 is only the preface date; the extant impression is catalogued Yuan and assessed approximately late Yuan/early Ming."
   ],
-  "previous_page6_quote_claim": "RETAINED_AS_RETRACTION; TARGET_PASSAGE_NOW_LOCATED_ON_PAGE_15"
+  "previous_page6_quote_claim": "RETAINED_AS_RETRACTION; TARGET_PASSAGE_NOW_LOCATED_ON_PAGE_15",
+  "ncl06581_shadow_copy_collation": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/NCL-06581_%E6%96%B0%E7%B7%A8%E5%9B%9B%E5%AE%B6%E8%A8%BB%E8%A7%A3%E7%B6%93%E9%80%B2%E7%8F%9E%E7%90%AD%E5%AD%90%E6%B6%88%E6%81%AF%E8%B3%A6.pdf",
+    "source_pdf_sha256": "33c134d1a4b7579fdeba4917911a3b355db6783b4cc1451b741be5ddd2aa55a6",
+    "source_pdf_bytes": 11784097,
+    "pdf_page_count": 130,
+    "workflow_run": 53284900826,
+    "artifact_id": 18460775976,
+    "physical_copy_scope": "NCL-06581 shadow-copy holding; not an independent Yuan-print vote",
+    "page16": {
+      "pdf_page_one_based": 16,
+      "xref": 59,
+      "width": 842,
+      "height": 682,
+      "raw_bytes": 94965,
+      "raw_sha256": "a930039fef7a937960db2003d5ac0f7bcf34fae6bbabfbc6e594ec411c102cae",
+      "visual_reading": "王廷光曰 attribution marker visible in the preceding continuous annotation block"
+    },
+    "page17": {
+      "pdf_page_one_based": 17,
+      "xref": 63,
+      "width": 842,
+      "height": 684,
+      "raw_bytes": 96447,
+      "raw_sha256": "acef341112541f5e0e7b340ca3968108f26ecdecd84c5dc5951e61443f2ea156",
+      "render_sha256": "1a8f017d3e232c7f1c653225ee6717101f3f122b868d80eef851969f95cbaa63",
+      "heading": "本主休囚行藏汨没",
+      "reading_grade": "HASH_BOUND_NATIVE_PAGE_IMAGE + DIRECT_RENDERED_FOLIO_READING",
+      "target_passage": "本主休囚者，以年为本，以日为主。其谓主本者，盖遁月从年而为本，遁时从日以为主，起节时以年日为主本也。人生主本在乎五行旺相之处。"
+    },
+    "variant": "LONG_READING_WITH_起节时以年日为主本也",
+    "attribution": "Page 16 shows 王廷光曰 immediately in the continuous annotation sequence preceding the target passage on page 17; attribution strongly supported by page continuity and 1939 signed control, subject to Beijing shadow-copy collation."
+  },
+  "received_1939_print_control": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/NLC416-06jh007403-20674_%E7%8F%9E%E7%90%AD%E5%AD%90%E8%B3%A6%E6%B3%A8.pdf",
+    "source_pdf_sha256": "82d89ca02e2cb26aa9e5b577d667fa2d1df3d9de3f0bebbf7c3057540754e3cf",
+    "source_pdf_bytes": 2661028,
+    "pdf_page_count": 65,
+    "bibliographic_printed_pages": 57,
+    "workflow_run": 53284828378,
+    "artifact_id": 18460198612,
+    "source_role": "1939 typeset received-print control; not an ancient glyph witness",
+    "page11": {
+      "pdf_page_one_based": 11,
+      "xref": 46,
+      "width": 1435,
+      "height": 2098,
+      "raw_bytes": 46920,
+      "raw_sha256": "5d287e68675be5f13244f663424f831eddbd42e6de948f8db0bb93c76ca01bff",
+      "render_sha256": "5f20acd47028abc8d568feed337500ce9b3af6714e17cda5ed79589af5ad09f1"
+    },
+    "page12": {
+      "pdf_page_one_based": 12,
+      "xref": 50,
+      "width": 1370,
+      "height": 2085,
+      "raw_bytes": 47910,
+      "raw_sha256": "c599323f72a9e51caf650b3c2578d14ae834d8fafa2d0e9a18dc51d3db1fd457",
+      "render_sha256": "ea14d74ac052cf48c636795681602cae4ef81a84392479683cf9ab04f9185399",
+      "reading": "本主休囚者，以年为本，以日为主。其谓主本者，盖遁月从年而为本，遁时从日以为主，起节时以年日为主本也。",
+      "variant": "LONG_READING_WITH_起节时以年日为主本也"
+    },
+    "editor_base_note": "1939 publisher note says both 墨海金壶 and 守山阁丛书 contain the same version and it printed from 墨海金壶 because it precedes; this is an editor's base-selection statement, not proof of a specific physical copy or direct stemma."
+  },
+  "collation_adjudication": {
+    "witnesses": [
+      {
+        "id": "NCL-06580",
+        "pdf_page": 15,
+        "reading": "SHORT",
+        "after": "遁时从日以为主本也",
+        "next": "人生主本在乎五行旺相之处",
+        "authority": "direct page evidence of the catalogue-described Yuan-print holding"
+      },
+      {
+        "id": "NCL-06581",
+        "pdf_page": 17,
+        "reading": "LONG",
+        "after": "遁时从日以为主，起节时以年日为主本也",
+        "next": "人生主本在乎五行旺相之处",
+        "authority": "direct page evidence of the catalogue-described shadow copy; not a separate Yuan-print vote"
+      },
+      {
+        "id": "NLC416-1939",
+        "pdf_page": 12,
+        "reading": "LONG",
+        "after": "遁时从日以为主，起节时以年日为主本也",
+        "next": "人生主本在乎五行旺相之处",
+        "authority": "direct page evidence of later typeset received text"
+      }
+    ],
+    "common_mechanical_claims": [
+      "年干推月干",
+      "日干推时干"
+    ],
+    "long_reading_only_claim": "起节时以年日为主本也",
+    "stemma": "UNRESOLVED; no direct copying edge admitted",
+    "source_registry_delta": 0,
+    "physical_witness_delta": 0,
+    "graph_edge_delta": 0,
+    "runtime_delta": 0
+  }
 }
