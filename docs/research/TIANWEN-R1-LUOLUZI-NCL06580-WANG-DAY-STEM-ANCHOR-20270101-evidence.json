@@ -76,7 +76,9 @@
     "print_1939_parallel_status": "DIRECTLY_CONFIRMED_ON_PDF_PAGE_12",
     "wang_attribution_status": "STRONGLY_SUPPORTED_BY_NCL06581_PAGE16_EXPLICIT_WANG_TINGGUANG_YUE_MARKER_PRECEDING_PAGE17_TARGET_AND_1939_PARALLEL; final span boundary pending full p16-p18 check; NCL06580 p15 has no page-local marker",
     "physical_copy_delta": 0,
-    "ncl06581_page16_to_page17_continuity": "VISUALLY_SUPPORTED; confirm no intervening attribution switch across full columns and p18"
+    "ncl06581_page16_to_page17_continuity": "VISUALLY_SUPPORTED; confirm no intervening attribution switch across full columns and p18",
+    "long_short_variant_status": "DIRECTLY_CONFIRMED: NCL06580 P15 SHORT; NCL06581 P17 AND 1939 P12 LONG",
+    "transmission_direction": "UNRESOLVED"
   },
   "digital_carrier_adjudication": {
     "physical_holding_source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NCL-06580",
@@ -341,5 +343,22 @@
     "page11_attribution_marker": "王廷光曰",
     "role": "later typeset received-print control; not an ancient glyph witness",
     "attribution_scope": "page11 marker and page12 continued passage are adjacent in the 1939 layout; exact commentary span remains to be checked against any intervening attribution switch."
+  },
+  "textual_variants": {
+    "schema": "TIANWEN-LUOLUZI-BENZHU-LONG-SHORT-READING-COLLATION-R1",
+    "ncl06580_pdf_page15": {
+      "reading": "遁月從年而為本，遁時從日以為主本也。",
+      "variant": "SHORT"
+    },
+    "ncl06581_pdf_page17": {
+      "reading": "遁月從年而為本，遁時從日以為主，起節時以年日為主本也。",
+      "variant": "LONG"
+    },
+    "print_1939_pdf_page12": {
+      "reading": "遁月從年而為本，遁時從日以為主，起節時以年日為主本也。",
+      "variant": "LONG"
+    },
+    "adjudication": "The long/short difference is directly observed. No stemma direction, omission mechanism, or original reading is adjudicated.",
+    "unresolved_semantics": "起節時"
   }
 }
