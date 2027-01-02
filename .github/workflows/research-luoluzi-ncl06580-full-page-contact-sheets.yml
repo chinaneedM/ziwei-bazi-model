@@ -142,7 +142,7 @@ jobs:
               "text_transcribed_by_workflow": False,
               "purpose": "Source-resolution page inspection and byte binding only; human visual collation remains required."
           }
-          (target_dir / "target-page-manifest.json").write_text(json.dumps(target_manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          (target_dir / "target-page-manifest.json").write_text(json.dumps(target_manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
           manifest = {
               "schema": "TIANWEN-NCL06580-FULL-PDF-CONTACT-SHEETS-R1",
