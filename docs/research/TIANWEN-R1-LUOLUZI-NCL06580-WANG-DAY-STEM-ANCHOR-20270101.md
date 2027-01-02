@@ -396,3 +396,8 @@ Commons馆藏元数据确认《守山阁丛书》第50册为1844年金山钱氏�
 上一轮精确查询（旧manifest b69ae…）PASS：410文件、2045记录、3个命中文件；“起节时／起節時／以年日为主本”等精确词均为0命中；“遁月从年”“遁时从日”命中既有来源分片。三个命中分片均为既有《珞琭子》相关登记，不是新来源。由于本轮更新既有来源分片的证据状态，须以新manifest重发R2查询；新请求已排队，不把旧manifest的PASS冒充新manifest回执。
 
 本轮：source ID增量0；独立物理见证增量0；图谱节点/边0；Matrix 222/222不变；69 OPEN、五P0不变；排盘核心仍CLOSED，生产算法及运行时0变化。1844年守山阁第50册扫描工作流run 53309943230在完整扫描/上传前被取消，未产生artifact，不能当作已完成；下一轮将优化为全卷联系表＋前30页定向OCR后重跑。
+
+
+### G. 连续性校验的前向修复：独立页级attestation
+
+首次将06856 source record升级为`physical_glyph_authority=true`时，连续性验证正确拒绝了缺少`direct_image_attestation`的记录（run 53313617049：`physical glyph authority requires page-level attestation`）。现已新增独立文件`docs/research/TIANWEN-R1-LUOLUZI-NLC06856-P14-DIRECT-IMAGE-ATTESTATION-20270102.json`，固定原PDF SHA、来源URL、p14页图SHA和逐页转录，并在source shard中加入`direct_image_attestation`，与证据文件的`witness.manually_collated_pages[14]`严格绑定。该attestation只覆盖影元抄本p14，不将其提升为元刊原件，也不新增物理见证计数。新manifest与R2请求已前向更新，须以新HEAD的连续性及全库查重回执重新验收；旧失败回执保留，不抹除。
