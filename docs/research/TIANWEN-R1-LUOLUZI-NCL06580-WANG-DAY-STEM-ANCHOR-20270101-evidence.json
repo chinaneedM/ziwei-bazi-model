@@ -1,6 +1,6 @@
 {
   "schema": "TIANWEN-R1-LUOLUZI-NCL06580-WANG-DAY-STEM-ANCHOR-EVIDENCE-R1",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "existing_source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NCL-06580",
   "catalogue": {
     "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=e9a18d58e12744db9ac263855fce6c9dfDcyODA30.8qp6rMEEKiogz5s9l10I88eue3v18YFnDjfUK7Qni4s_&page=",
@@ -68,19 +68,20 @@
     "source_registry_delta": 0,
     "physical_witness_delta": 0,
     "graph_edge_delta": 0,
-    "historical_claim": "The year-as-root/day-as-master passage is present in received-text versions of the Wang Tingguang commentary. The NCL-06580 physical/digital object is identified and its PDF/page-6 image bytes are now hash-bound, but page 6 has not been shown to contain that exact passage. Target folio locator remains open; do not attribute the wording to NCL-06580 original glyphs until the correct page is identified.",
+    "historical_claim": "NCL-06580 PDF page 15, whose embedded source image is hash-bound to the verified 119-page PDF, directly shows 本主休囚者，以年為本，以日為主 and the operational explanation 遁月從年而為本、遁時從日而為主本也. This establishes the passage in the extant NCL-06580 transmission-stage witness. The specific Wang Tingguang attribution is supported by catalogue-level author metadata, received-text attribution, and the 1939 print's adjacent signed passage, but page-local attribution still requires collation. The 1123 preface date is not the date of the extant impression or automatically of every commentary line.",
     "transmission_impact": "NONE",
-    "runtime_delta": 0
+    "runtime_delta": 0,
+    "target_folio_status": "PDF_PAGE_15_LOCATED_AND_DIRECTLY_READ"
   },
   "digital_carrier_adjudication": {
     "physical_holding_source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NCL-06580",
     "physical_holding_source_role": "SIX_JUAN_HOLDING_CATALOGUE; URL is the NCL catalogue record, not the Commons scan",
     "commons_scan_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/NCL-06580_%E6%96%B0%E7%B7%A8%E5%9B%9B%E5%AE%B6%E8%A8%BB%E8%A7%A3%E7%B6%93%E9%80%B2%E7%8F%9E%E7%90%AD%E5%AD%90%E6%B6%88%E6%81%AF%E8%B3%A6.pdf",
     "commons_scan_formal_source_id": null,
-    "formal_admission_status": "NOT_ADMITTED; R2 query not yet run for this digital carrier",
+    "formal_admission_status": "NOT_ADMITTED; no new source registration requested; same-object digital surrogate remains separately identified",
     "physical_witness_delta": 0,
     "source_registry_delta": 0,
-    "note": "The Commons PDF is a separate digital object/access carrier for the same NCL-06580 physical holding. The page-6 rendered visual reading is documented here, but the catalog source ID must not be treated as the image-file source ID. If formally admitted later, record it as a same-object digital surrogate, not an independent historical copy."
+    "note": "The Commons PDF remains a distinct digital carrier for the already registered NCL-06580 physical holding. This update adds hash-bound page 14-16 evidence to the research report; it does not create a second physical witness or silently convert the catalogue source ID into an image-file source ID."
   },
   "received_text_controls": [
     {
@@ -95,5 +96,69 @@
       "reading": "same passage and four-pillar example",
       "grade": "C_RECEIVED_TEXT_NOT_NCL06580_FOLIO"
     }
-  ]
+  ],
+  "target_folio_reinspection": {
+    "schema": "TIANWEN-NCL06580-TARGET-PAGES-014-016-R1",
+    "source_pdf_sha256": "3ba9bb3adc238136ccae2457adbfac544292dbe2a381ce91583392b057a8cfb8",
+    "source_pdf_bytes": 18343035,
+    "pdf_page_count": 119,
+    "acquisition_workflow_run": 53279905001,
+    "artifact_id": 18459161066,
+    "workflow_conclusion": "success",
+    "ocr_generated": false,
+    "transcription_method": "manual visual reading of source-resolution 2x rendered page and embedded original JPEG",
+    "pages": [
+      {
+        "pdf_page_one_based": 14,
+        "xref": 38,
+        "width": 804,
+        "height": 595,
+        "raw_stream_bytes": 159105,
+        "raw_stream_sha256": "809e74581371758a318ae4a7dca7e24cf83b5e898490074ec5cbb94c4e16baf8",
+        "render_dimensions": [
+          1608,
+          1190
+        ],
+        "render_png_sha256": "6169ec634946d0baaf130b4e256405ab4f52efd02fe7f564bed80f29f497d1c6"
+      },
+      {
+        "pdf_page_one_based": 15,
+        "xref": 41,
+        "width": 760,
+        "height": 595,
+        "raw_stream_bytes": 150702,
+        "raw_stream_sha256": "56d51bda5c480439315cc9fea439e3826034a2325ba4a56107f7b210ec3b1a99",
+        "render_dimensions": [
+          1520,
+          1190
+        ],
+        "render_png_sha256": "144a4004231a2e1eb5562c4bdbfb275d163fd231830ec1130eb7092b41970c87",
+        "target_passage": "本主休囚者，以年為本，以日為主。其謂主本者，蓋遁月從年而為本，遁時從日以為主本也。",
+        "reading_grade": "HASH_BOUND_NATIVE_PAGE_IMAGE + DIRECT_RENDERED_FOLIO_READING",
+        "visual_review": "confirmed"
+      },
+      {
+        "pdf_page_one_based": 16,
+        "xref": 44,
+        "width": 775,
+        "height": 595,
+        "raw_stream_bytes": 158618,
+        "raw_stream_sha256": "0ffa7f575377224ee20632e74456189a43ab9462b52a371a29195594f348ae07",
+        "render_dimensions": [
+          1550,
+          1190
+        ],
+        "render_png_sha256": "609a8485f6ac0e03e7eeed35c5560eadded999cbc2e39bde26b7f3ad06e815b3"
+      }
+    ],
+    "folio_locator_status": "LOCATED",
+    "passage_attribution_status": "SUPPORTED_BY_CATALOGUE_AND_RECEIVED_TEXT_ALIGNMENT; PAGE_LOCAL_EXPLICIT_ATTRIBUTION_NOT_YET_CONFIRMED",
+    "exact_impression_or_composition_date": "NOT_ESTABLISHED"
+  },
+  "caveats": [
+    "PDF page 15 is now directly verified and hash-bound; PDF page 6 remains a separate, irrelevant page and its former target-text attribution is retracted.",
+    "The exact paragraph is directly visible on page 15, but a page-local explicit Wang Tingguang attribution marker has not yet been confirmed; compare pages 14-16 with the 1939 print and other witnesses before upgrading attribution.",
+    "1123 is only the preface date; the extant impression is catalogued Yuan and assessed approximately late Yuan/early Ming."
+  ],
+  "previous_page6_quote_claim": "RETAINED_AS_RETRACTION; TARGET_PASSAGE_NOW_LOCATED_ON_PAGE_15"
 }
