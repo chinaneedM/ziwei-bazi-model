@@ -151,6 +151,8 @@ run(["git", "add",
      "docs/operations/TIANWEN-CONTINUITY-REPAIR-REQUEST-20270102.json",
      ".github/workflows/repair-tianwen-continuity-once.yml",
      "scripts/repair_tianwen_continuity_once.py"])
+run(["git", "config", "user.name", "github-actions[bot]"])
+run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"])
 run(["git", "commit", "-m", "Repair Tianwen focus and ledger continuity binding"])
 new_head = git("rev-parse", "HEAD")
 
