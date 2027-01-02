@@ -74,11 +74,12 @@
     "target_folio_status": "NCL-06580 PDF P15 AND NCL-06581 PDF P17 LOCATED_AND_DIRECTLY_READ; 1939 PRINT PDF P12 DIRECTLY_READ",
     "ncl06581_same_passage_status": "DIRECTLY_CONFIRMED_ON_PDF_PAGE_17",
     "print_1939_parallel_status": "DIRECTLY_CONFIRMED_ON_PDF_PAGE_12",
-    "wang_attribution_status": "STRONGLY_SUPPORTED_BY_NCL06581_PAGE16_EXPLICIT_WANG_TINGGUANG_YUE_MARKER_PRECEDING_PAGE17_TARGET_AND_1939_PARALLEL; final span boundary pending full p16-p18 check; NCL06580 p15 has no page-local marker",
+    "wang_attribution_status": "DIRECT_PAGE_LOCAL_ATTRIBUTION_CONFIRMED_FOR_NCL06581_PDF_PAGE_17: boxed 王廷光曰 appears on the same page immediately before 本主休囚行藏汨沒 and target passage. NCL06580 PDF page 15 has no same-page attribution marker; its Wang attribution is supported by same-passage collation to the directly attributed NCL06581 witness.",
     "physical_copy_delta": 0,
     "ncl06581_page16_to_page17_continuity": "VISUALLY_SUPPORTED; confirm no intervening attribution switch across full columns and p18",
     "long_short_variant_status": "DIRECTLY_CONFIRMED: NCL06580 P15 SHORT; NCL06581 P17 AND 1939 P12 LONG",
-    "transmission_direction": "UNRESOLVED"
+    "transmission_direction": "UNRESOLVED",
+    "prior_page16_marker_note": "Page-16 王廷光曰 marker is retained as an earlier occurrence/continuity cue, but direct attribution of the target on NCL06581 is established by the separate page-17 same-page boxed marker."
   },
   "digital_carrier_adjudication": {
     "physical_holding_source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NCL-06580",
@@ -330,6 +331,18 @@
       "marker": "王廷光曰",
       "relation": "marker precedes the page-17 target heading and passage in the same NCL-06581 scan; cross-page continuity supports attribution scope",
       "status": "STRONG_SUPPORT_PENDING_FULL_P16_P18_BOUNDARY_CHECK"
+    },
+    "page17_attribution_marker": {
+      "pdf_page_one_based": 17,
+      "same_page_as_target": true,
+      "marker": "王廷光曰",
+      "marker_position": "boxed vertical attribution immediately preceding the target heading 本主休囚行藏汨沒 and its commentary text in the same page layout",
+      "source_pdf_sha256": "33c134d1a4b7579fdeba4917911a3b355db6783b4cc1451b741be5ddd2aa55a6",
+      "page_image_xref": 63,
+      "page_image_raw_sha256": "acef341112541f5e0e7b340ca3968108f26ecdecd84c5dc5951e61443f2ea156",
+      "page_render_sha256": "1a8f017d3e232c7f1c653225ee6717101f3f122b868d80eef851969f95cbaa63",
+      "inspection": "manual visual inspection of full page and 4x crop derived from same page image",
+      "status": "DIRECT_PAGE_LOCAL_ATTRIBUTION_CONFIRMED"
     }
   },
   "print_1939_control": {
