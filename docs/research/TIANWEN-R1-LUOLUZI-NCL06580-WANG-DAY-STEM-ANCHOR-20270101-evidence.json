@@ -80,7 +80,8 @@
     "long_short_variant_status": "DIRECTLY_CONFIRMED: NCL06580 P15 SHORT; NCL06581 P17 AND 1939 P12 LONG",
     "transmission_direction": "UNRESOLVED",
     "prior_page16_marker_note": "Page-16 王廷光曰 marker is retained as an earlier occurrence/continuity cue, but direct attribution of the target on NCL06581 is established by the separate page-17 same-page boxed marker.",
-    "benzhu_polysemy_status": "DIRECTLY_SUPPORTED_AS_COMMENTATOR_SPECIFIC_DISTINCT_USES; not a single fixed algorithmic referent"
+    "benzhu_polysemy_status": "DIRECTLY_SUPPORTED_AS_COMMENTATOR_SPECIFIC_DISTINCT_USES; not a single fixed algorithmic referent",
+    "ncl06581_page17_wang_section_scope": "The Wang marker immediately precedes the target heading; the later same-page 李同曰 marker marks the next commentary section, directly bounding the target Wang commentary unit on the page."
   },
   "digital_carrier_adjudication": {
     "physical_holding_source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NCL-06580",
@@ -344,6 +345,18 @@
       "page_render_sha256": "1a8f017d3e232c7f1c653225ee6717101f3f122b868d80eef851969f95cbaa63",
       "inspection": "manual visual inspection of full page and 4x crop derived from same page image",
       "status": "DIRECT_PAGE_LOCAL_ATTRIBUTION_CONFIRMED"
+    },
+    "page17_commentator_transition": {
+      "source_pdf_sha256": "33c134d1a4b7579fdeba4917911a3b355db6783b4cc1451b741be5ddd2aa55a6",
+      "pdf_page_one_based": 17,
+      "page_image_xref": 63,
+      "page_image_raw_sha256": "acef341112541f5e0e7b340ca3968108f26ecdecd84c5dc5951e61443f2ea156",
+      "first_marker": "王廷光曰",
+      "first_marker_relation": "same-page boxed heading immediately before 本主休囚行藏汨沒 and target Wang commentary",
+      "later_marker": "李同曰",
+      "later_marker_relation": "same PDF scan page, later in left half after Wang commentary, marks next commentator section",
+      "reading_order": "right-to-left across the two facing page halves",
+      "status": "DIRECT_VISUAL_SAME_PAGE_COMMENTATOR_BOUNDARY"
     }
   },
   "print_1939_control": {
