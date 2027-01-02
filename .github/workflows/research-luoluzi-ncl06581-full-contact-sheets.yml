@@ -15,12 +15,15 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Install PDF tools
-        run: python -m pip install --disable-pip-version-check pymupdf pillow
+      - name: Install PDF and OCR tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-chi-tra
+          python -m pip install --disable-pip-version-check pymupdf pillow
       - name: Verify and render complete NCL-06581 scan
         shell: python
         run: |
-          import hashlib, json, urllib.request
+          import hashlib, json, urllib.request, subprocess
           from pathlib import Path
           from PIL import Image, ImageDraw, ImageFont
           import fitz
@@ -39,6 +42,9 @@ jobs:
           font = ImageFont.load_default()
           thumbs = []
           page_rows = []
+          ocr_dir = out / "ocr"
+          ocr_dir.mkdir(exist_ok=True)
+          ocr_hits = []
           thumb_w = 320
           for i, page in enumerate(doc, start=1):
               pix = page.get_pixmap(matrix=fitz.Matrix(0.6, 0.6), alpha=False)
@@ -50,6 +56,18 @@ jobs:
               ImageDraw.Draw(canvas).text((6, 5), f"PDF page {i:03d}", fill="black", font=font)
               thumbs.append(canvas)
               page_rows.append({"pdf_page_one_based": i, "page_rect": [page.rect.width, page.rect.height], "thumbnail_dimensions": list(canvas.size)})
+              # OCR is a locator aid only. It is never admitted as a transcription or glyph witness.
+              hi = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
+              img_path = ocr_dir / f"page-{i:03d}.png"
+              img_path.write_bytes(hi.tobytes("png"))
+              for lang in ["chi_tra_vert", "chi_tra"]:
+                  result = subprocess.run(["tesseract", str(img_path), "stdout", "-l", lang, "--psm", "5"], capture_output=True, text=True)
+                  text = result.stdout if result.returncode == 0 else ""
+                  if text:
+                      (ocr_dir / f"page-{i:03d}-{lang}.txt").write_text(text, encoding="utf-8")
+                      compact = "".join(text.split())
+                      if any(term in compact for term in ["本主休囚", "以年為本", "以日為主", "遁月從年", "遁時從日"]):
+                          ocr_hits.append({"pdf_page_one_based":i,"language":lang,"matched_terms":[term for term in ["本主休囚","以年為本","以日為主","遁月從年","遁時從日"] if term in compact]})
           sheets = []
           for start in range(0, len(thumbs), 20):
               group = thumbs[start:start+20]
@@ -67,12 +85,12 @@ jobs:
               "source_url":url,"final_url":final_url,"http_status":status,
               "source_bytes":len(data),"source_pdf_sha256":source_sha,
               "pdf_page_count":len(doc),"contact_sheets":sheets,"pages":page_rows,
-              "ocr_generated":False,"text_transcribed_by_workflow":False,
+              "ocr_generated":True,"ocr_role":"LOCATOR_ONLY_NOT_A_TRANSCRIPTION_OR_GLYPH_WITNESS","ocr_languages":["chi_tra_vert","chi_tra"],"ocr_hits":ocr_hits,"text_transcribed_by_workflow":False,
               "physical_copy_scope":"NCL-06581 shadow-copy holding; not an independent Yuan-print vote",
               "purpose":"Full-document page locator for human visual collation only."
           }
           (out/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-          print(json.dumps({"status":"PASS","source_bytes":len(data),"source_pdf_sha256":source_sha,"pdf_page_count":len(doc),"contact_sheets":len(sheets),"ocr_generated":False},ensure_ascii=False,separators=(",",":")))
+          print(json.dumps({"status":"PASS","source_bytes":len(data),"source_pdf_sha256":source_sha,"pdf_page_count":len(doc),"contact_sheets":len(sheets),"ocr_generated":True,"ocr_hit_pages":sorted(set(x["pdf_page_one_based"] for x in ocr_hits))},ensure_ascii=False,separators=(",",":")))
       - uses: actions/upload-artifact@v4
         with:
           name: tianwen-luoluzi-ncl06581-full-contact-sheets
