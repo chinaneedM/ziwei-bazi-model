@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "82f48d757ba38e54dbdc608c856a13df865fa624",
-    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "295a5ec2f3d2ee2cf081be3bd8a9f721b9138657",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "56f41d34335129b8ae029dc05dcc4c35cdc7d5aa",
+    "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "f9561ed1dbf254cf8b3945bcba595af4c06e8aa0",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "973a7439514bb45db9322ab000514838a5f1a1db",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1724.0",
+  "state_version": "1.1725.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -47,16 +47,18 @@
   "latest_matrix_batch": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-BAZI-MING-DATONG-YEHUOBIAN-SHLIB-FIRSTPARTY-AND-OLD20-ATLAS-QD.md",
   "latest_breadth_batch": "docs/research/TIANWEN-15FF-R-UPSTREAM-CROSS-CIVILIZATION-ORIGIN-COVERAGE-CHECKPOINT-R1.md",
   "checkpoint": {
-    "id": "TW-CHECKPOINT-CONTINUITY-FOCUS-LEDGER-REVIEW-20270102",
+    "id": "TW-CHECKPOINT-CONTINUITY-FOCUS-PREFIX-REPAIR-20270102",
     "evidence_refs": [
       "docs/PROJECT-CURRENT-STATE-R1.json",
       "docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/manifest.json",
-      "docs/PROJECT-RECOVERY-VIEW-R2.json"
+      "docs/PROJECT-RECOVERY-VIEW-R2.json",
+      "docs/research/TIANWEN-R1-CONTINUITY-RECONCILIATION-20270102.md"
     ]
   },
   "focus": {
-    "index": 3419,
-    "text": "2027-01-02 continuation: Beijing NLC06856/NGJ121839 61-page shadow-copy scan completed (PDF SHA256 0178cd148efcfd3f69741b6b45024f13b9e1aeb845cbb2a471f35adb59699c1a); PDF p14 directly confirms the long reading ending 起节时以年日为主本也. OCR returned zero hits but manual page image is legible; OCR remains locator-only. Existing source upgraded to direct page evidence for this shadow copy, no source/physical-witness count delta. Four-Ku text rechecked: it also reads 主本, not 本主; previous chat wording is corrected. Same-text context gives a testable H1a: 起节时 may refer to the sexagenary month/hour coordinates of the exact solar-term boundary used in 起运折除, derived from year/day anchors; this remains unresolved against H2/H3. 1844 ShoushanGe scan run 53309943230 was cancelled before artifact creation; rerun with full-volume contact sheets and first-30-page OCR. No graph, Matrix, risk, or runtime change."
+    "index": 3420,
+    "text": "13CU CURRENT ACTION 15FF-R11: reconcile continuity ledger after the 2027-01-02 Beijing Luoluzi p14 review; canonical current_focus reviewed at 3421 entries, 69 OPEN and five P0 preserved; no source admission, physical-witness increase, graph edge, or runtime change. Continue independent early Ziwei actual placement and Song-Yuan day-stem operations.",
+    "truncated": false
   },
   "p0": [
     {
