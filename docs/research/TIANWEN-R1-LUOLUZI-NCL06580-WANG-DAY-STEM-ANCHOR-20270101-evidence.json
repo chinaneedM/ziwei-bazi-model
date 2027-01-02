@@ -74,8 +74,9 @@
     "target_folio_status": "NCL-06580 PDF P15 AND NCL-06581 PDF P17 LOCATED_AND_DIRECTLY_READ; 1939 PRINT PDF P12 DIRECTLY_READ",
     "ncl06581_same_passage_status": "DIRECTLY_CONFIRMED_ON_PDF_PAGE_17",
     "print_1939_parallel_status": "DIRECTLY_CONFIRMED_ON_PDF_PAGE_12",
-    "wang_attribution_status": "SUPPORTED_BY_1939_ADJACENT_ATTRIBUTION_MARKER_BUT_NOT_YET_PAGE_LOCAL_IN_NCL06580_OR_NCL06581",
-    "physical_copy_delta": 0
+    "wang_attribution_status": "STRONGLY_SUPPORTED_BY_NCL06581_PAGE16_EXPLICIT_WANG_TINGGUANG_YUE_MARKER_PRECEDING_PAGE17_TARGET_AND_1939_PARALLEL; final span boundary pending full p16-p18 check; NCL06580 p15 has no page-local marker",
+    "physical_copy_delta": 0,
+    "ncl06581_page16_to_page17_continuity": "VISUALLY_SUPPORTED; confirm no intervening attribution switch across full columns and p18"
   },
   "digital_carrier_adjudication": {
     "physical_holding_source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NCL-06580",
@@ -311,7 +312,23 @@
     "passage_core": "本主休囚者，以年為本，以日為主；其謂主本者，蓋遁月從年而為本，遁時從日而為主……",
     "visual_review": "confirmed",
     "physical_copy_scope": "NCL-06581 shadow-copy / same-title holding; not an independent Yuan-print vote",
-    "relation_to_NCL06580": "same heading and same core passage; physical-object identity and copying direction unresolved"
+    "relation_to_NCL06580": "same heading and same core passage; physical-object identity and copying direction unresolved",
+    "page16_attribution_marker": {
+      "pdf_page_one_based": 16,
+      "xref": 59,
+      "width": 842,
+      "height": 682,
+      "raw_bytes": 94965,
+      "raw_sha256": "a930039fef7a937960db2003d5ac0f7bcf34fae6bbabfbc6e594ec411c102cae",
+      "render_dimensions": [
+        405,
+        328
+      ],
+      "render_png_sha256": "7cccfe61de3c26efde37d5e8971cf394afde078c617f3eec773f27b68560aed5",
+      "marker": "王廷光曰",
+      "relation": "marker precedes the page-17 target heading and passage in the same NCL-06581 scan; cross-page continuity supports attribution scope",
+      "status": "STRONG_SUPPORT_PENDING_FULL_P16_P18_BOUNDARY_CHECK"
+    }
   },
   "print_1939_control": {
     "schema": "TIANWEN-NLC416-1939-LUOLUZI-PAGES-011-012-R1",
