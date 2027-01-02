@@ -1,0 +1,81 @@
+name: research-luoluzi-ncl06581-full-contact-sheets
+# Full-scan visual locator for NCL-06581 shadow-copy. Not an independent Yuan-print vote.
+on:
+  push:
+    branches:
+      - agent/fusion-chart-core-r1-20260822
+    paths:
+      - .github/workflows/research-luoluzi-ncl06581-full-contact-sheets.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire-and-render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PDF tools
+        run: python -m pip install --disable-pip-version-check pymupdf pillow
+      - name: Verify and render complete NCL-06581 scan
+        shell: python
+        run: |
+          import hashlib, json, urllib.request
+          from pathlib import Path
+          from PIL import Image, ImageDraw
+          import fitz
+
+          url = "https://upload.wikimedia.org/wikipedia/commons/5/5f/NCL-06581_%E6%96%B0%E7%B7%A8%E5%9B%9B%E5%AE%B6%E8%A8%BB%E8%A7%A3%E7%B6%93%E9%80%B2%E7%8F%9E%E7%90%AD%E5%AD%90%E6%B6%88%E6%81%AF%E8%B3%A6.pdf"
+          out = Path("ncl06581-full-contact-sheets")
+          out.mkdir(exist_ok=True)
+          req = urllib.request.Request(url, headers={"User-Agent": "Tianwen historical textual collation research"})
+          with urllib.request.urlopen(req, timeout=180) as response:
+              data = response.read()
+              status, final_url = response.status, response.geturl()
+          if status != 200 or not data.startswith(b"%PDF-"):
+              raise SystemExit(f"Invalid PDF response: status={status}, bytes={len(data)}")
+          source_sha = hashlib.sha256(data).hexdigest()
+          doc = fitz.open(stream=data, filetype="pdf")
+          font = ImageFont.load_default()
+          thumbs = []
+          page_rows = []
+          thumb_w = 320
+          for i, page in enumerate(doc, start=1):
+              pix = page.get_pixmap(matrix=fitz.Matrix(0.6, 0.6), alpha=False)
+              im = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
+              ratio = thumb_w / im.width
+              im = im.resize((thumb_w, round(im.height * ratio)), Image.Resampling.LANCZOS)
+              canvas = Image.new("RGB", (thumb_w, im.height + 24), "white")
+              canvas.paste(im, (0, 24))
+              ImageDraw.Draw(canvas).text((6, 5), f"PDF page {i:03d}", fill="black", font=font)
+              thumbs.append(canvas)
+              page_rows.append({"pdf_page_one_based": i, "page_rect": [page.rect.width, page.rect.height], "thumbnail_dimensions": list(canvas.size)})
+          sheets = []
+          for start in range(0, len(thumbs), 20):
+              group = thumbs[start:start+20]
+              cols, rows = 4, 5
+              cell_h = max(im.height for im in group)
+              sheet = Image.new("RGB", (cols*thumb_w, rows*cell_h), "#dddddd")
+              for k, im in enumerate(group):
+                  sheet.paste(im, ((k%cols)*thumb_w, (k//cols)*cell_h))
+              first, last = start+1, start+len(group)
+              name = f"contact-{first:03d}-{last:03d}.jpg"
+              sheet.save(out/name, "JPEG", quality=88, optimize=True)
+              sheets.append({"file":name,"first_page":first,"last_page":last,"sha256":hashlib.sha256((out/name).read_bytes()).hexdigest()})
+          manifest = {
+              "schema":"TIANWEN-NCL06581-FULL-CONTACT-SHEETS-R1",
+              "source_url":url,"final_url":final_url,"http_status":status,
+              "source_bytes":len(data),"source_pdf_sha256":source_sha,
+              "pdf_page_count":len(doc),"contact_sheets":sheets,"pages":page_rows,
+              "ocr_generated":False,"text_transcribed_by_workflow":False,
+              "physical_copy_scope":"NCL-06581 shadow-copy holding; not an independent Yuan-print vote",
+              "purpose":"Full-document page locator for human visual collation only."
+          }
+          (out/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(json.dumps({"status":"PASS","source_bytes":len(data),"source_pdf_sha256":source_sha,"pdf_page_count":len(doc),"contact_sheets":len(sheets),"ocr_generated":False},ensure_ascii=False,separators=(",",":")))
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tianwen-luoluzi-ncl06581-full-contact-sheets
+          path: ncl06581-full-contact-sheets/
+          retention-days: 90
+          if-no-files-found: error
