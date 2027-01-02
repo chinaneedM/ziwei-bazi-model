@@ -113,3 +113,31 @@ https://www.shidianguji.com/zh/book/XXSK0000/chapter/1mm17nalgqucb
 4. 若获得独立文本，优先比较“又从未上顺数子，遇着生年便布紫”“天杖逆数生月”“生年合处哭星傍”等有辨识度的操作句及其异文，而不是仅比较十八星名。
 
 本轮不新增正式来源ID、物理见证、传承图边、Matrix行或风险关闭；属于既有14I与后出提要来源的跨文本结构对照。TRANSMISSION_IMPACT=NONE；RUNTIME_DELTA=0。
+
+
+## 八、2027-01-02续核：全库查重回执及命中来源人工去重
+
+精确R2请求：
+- query_id：`tianwen-r1-1607-zhaodanjing-18-feixing-vs-siku-qinxing-18-jixiong-star-set-20270102-r2`
+- request blob：`8b11e81f15cdffd743f886ce01637bf9ae997bd4`
+- manifest：`b69ae220fd13762276e5d5a831f89568f8738eca`
+- CI结果：PASS；`ALL_REGISTERED_ROOT_AND_SHARDS_LITERAL_ONLY`
+- 扫描410个文件（根注册表＋409分片）、2045条记录；matching_files=4；truncated=false。
+
+命中4个既有分片，逐条人工复核如下：
+1. `TIANWEN-14I-XUDAOZANG-ZIWEI-SOURCE-SHARD-R1.json`：命中《北京人文科学研究所藏书简目》4757《紫微照膽經》钞本目录记录，source ID `EXT-TIANWEN-14I-NLK-CNTS-47978965-ZHAODAN-P59`；仅为1938–1939目录定位，无4757正文原页。
+2. `TIANWEN-15DT-SINGAPORE-1994-ZIWEI-COLUMN-LECTURE-SOURCE-SHARD-R1.json`：命中1994报纸题名中的“海阔天空”，与古代星名“天空”无关，属于字面同形误命中，排除为本专题证据。
+3. `TIANWEN-15FF-R11-MINGSHU-ZHAODAN-CUSTODY-SOURCE-SHARD-R1.json`：命中傅维鳞《明书》卷七十七后出商务印书馆本中《紫微照胆经》《紫微数》等书目序列，source ID `EXT-TIANWEN-15FF-R11-MINGSHU-32918-J77`；属于清初编纂、后出印本的目录回溯材料，不是1441原藏本或1607十八飞星原文。
+4. `TIANWEN-15FF-R11-XINGMING-HAJAE-ZHAODAN-COMBINED-CANDIDATE-SHARD-R1.json`：命中既有source ID `EXT-TIANWEN-15FF-R11-ZHAODAN-XXSK1122`，即《续修四库全书总目提要》卷1122《紫微照胆经》条；其记录已明确将“禽星断要，一名紫微照胆经，当即此种”限定为编者后出推测，并保留毛军／毛头未裁。
+
+所以本轮没有发现新来源或漏登的同一对象；全库字面命中中只有3项与本专题相关的既有书目/提要记录，另1项为“天空”通用词误命中。**本轮正式来源新增0、物理见证新增0、图谱边新增0、Matrix行及风险关闭0。**
+
+### 九、对18星对应结论的最终限定
+
+结合全库查重和已有来源身份，当前可把结论写为：
+- 1607《续道藏》卷一原页证据（14I p27–32，尤其p29–30）保存“紫微”单独按年支起布、另有十八飞星歌诀与各星安置法；
+- 《续修四库全书总目提要》卷1122是后出目录解释层，明确把《禽星断要》与《紫微照胆经》联系，并列出18吉凶曜；
+- 两份受读文本的十八星集合完全对应，毛军／毛头是唯一待校字形；
+- 1441《文渊阁书目》所记《紫微照胆经》、清初《明书》卷77的后出目录回溯、1607《续道藏》正文及民国《续修四库全书总目提要》四层证据不可合并为同一件书或同一物理见证。
+
+这一结论比原第3节“多数星名相似”更精确；但因为后出提要的原始底本尚未找到、1441书目所指原书尚无正文，仍只支持“同一技术家族的强对应候选”，不支持直接抄传或同一作品终裁。
