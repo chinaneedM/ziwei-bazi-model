@@ -114,3 +114,16 @@ SOURCE_REGISTRY_DELTA=0；PHYSICAL_WITNESS_DELTA=0；GRAPH_EDGE_DELTA=0；TW-OPE
 - 既有双星对称轴推导与146项条件复算：[专题](./TIANWEN-15FF-R11-XUANSOU-DYNAMIC-REFLECTION-AXIS-R1.md)、[只读脚本](../../scripts/replay-tianwen-xuansou-reflection-axis-r1.py)。
 - 既有十干变曜受读条件比较：[专题](./TIANWEN-15FF-R11-XUANSOU-SIX-LABELS-TEN-STEM-YAO-CROSSWALK-R1.md)、[只读脚本](../../scripts/replay-tianwen-xuansou-transformation-crosswalk-r1.py)。
 - 2015博客受读：[《中天太極紫微數秘訣》](https://ekachai.pixnet.net/blog/posts/11365237316)，仅作现代接收文本。
+
+## 七、术语控制补充：「巽宫／巽局」与「五局」不可因同字合并
+
+2015受读文本在命宫段先称「定局巽宫是命宫」，在太极法另列金四、木三、水二、火六、土五五种局数，并说依本生时纳音定安。两处「局」的语义角色不同：前者在当前句法中指向巽这一固定宫位／坐标锚点；后者是由出生时柱纳音选择的五行局数及日序起支表。不能把“巽局”直接当作“木三局／火六局”中的一种，也不能因同称“局”就认定命宫固定坐标由五行局推导。
+
+此区分也提示p57的行间「愚疑當看陰陽男女」应作为带疑问语气的行间注记独立记录。博客把这句纳入连续受读正文，并不能证明它原属正文或由同一抄手写入。当前只确认14W原页报告记载p57有此小字，具体笔迹层、书写先后及注记作者未裁。
+
+建议术语记录至少区分：
+- `XUANSOU_XUN_FIXED_COMMAND_PALACE`：命宫段的巽宫固定坐标；
+- `XUANSOU_FIVE_ELEMENT_BUREAU`：时柱纳音所定水二／木三／金四／土五／火六局数；
+- `XUANSOU_INLINE_DOUBT_NOTE`：p57行间「愚疑當看陰陽男女」注记，非当然的正文算法规则。
+
+此为术语和文本层级拆分，不新增来源或规则，不改变TW-OPEN-0013及生产排盘。
