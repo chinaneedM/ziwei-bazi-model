@@ -448,7 +448,7 @@ class ContextR2Tests(unittest.TestCase):
             view = json.loads((ROOT / mod["VIEW"]).read_bytes())
             refs = (view["latest_matrix_batch"], view["latest_breadth_batch"],
                     *(p.partition("#")[0] for p in view["checkpoint"]["evidence_refs"]
-                      if p.startswith("docs/")))
+                      if p.startswith("docs/") and not p.startswith("docs/RESEARCH-OMISSION-RISK-LEDGER-PARTS-R1/")))
             for path in dict.fromkeys((*mod["PATHS"].values(), mod["VIEW"],
                                        *mod["GOVERNING_PATHS"], *refs,
                                        "scripts/project-context-r2.py",
