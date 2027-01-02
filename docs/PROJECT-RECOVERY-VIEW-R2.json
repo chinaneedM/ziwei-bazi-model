@@ -2,14 +2,14 @@
   "schema": "TIANWEN-CONTEXT-RECOVERY-VIEW-R2",
   "authority": "DERIVED_ONLY",
   "bindings": {
-    "docs/PROJECT-CURRENT-STATE-R1.json": "5658fbdff129da59c8add76ad03668815a13b90b",
+    "docs/PROJECT-CURRENT-STATE-R1.json": "7ae7826cfd79a24459ce7ea3caa0c173c4b2bb81",
     "docs/RESEARCH-OMISSION-RISK-LEDGER-R1.json": "a53d6d3c3a82767255a93e513534fd7e9e3732bf",
-    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "b69ae220fd13762276e5d5a831f89568f8738eca",
+    "docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json": "122701decab3791c10686b171bbb7fe88019dabf",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json": "ea2ab50479450c39ce3fc7a00ea91cd713bf4a60",
     "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-MATRIX-R1.json": "bb703a0fb3b1db7f92b90782eba7ae741f3cd108",
     "docs/TRANSMISSION-GENEALOGY-GRAPH-R1.json": "5ef9ca3e5507df6ea4250453cf7f663b3d2137cc"
   },
-  "state_version": "1.1723.0",
+  "state_version": "1.1724.0",
   "stage": "FUSION_CHART_HISTORICAL_PROVENANCE_AND_SCHOOL_AUDIT_R1",
   "invariants": {
     "deterministic_fusion_chart_product_r1": "CLOSED",
@@ -55,9 +55,8 @@
     ]
   },
   "focus": {
-    "index": 3418,
-    "text": "13CU CURRENT ACTION 15FF-R11: five bounded Song Lian numeral variants, Yanqin catalogue/dating counterargument and Qing Baifan attribution records only upon admission; 2040 sources/408 shards, 69 OPEN five P0, Matrix222/222, graph819/581, core CLOSED. No ancient glyph authority, independent lineage or new historical algorithm. Preserve all NEXT. NCL-06580 PDF p15 now directly read and hash-bound (xref41, raw SHA256 56d51bda5c480439315cc9fea439e3826034a2325ba4a56107f7b210ec3b1a99); year-root/day-master plus year→month and day→hour explanation confirmed. NCL-06581 PDF p17 has same-page boxed 王廷光曰 immediately before 本主休囚 heading and target passage (direct page-local attribution confirmed); p16 marker retained as continuity evidence. NCL-06580 p15 lacks local marker, but same-passage collation supports Wang-commentary affiliation. Long/short reading stemma, 1939 span boundary and Beijing-copy collation remain open.; no source, physical witness, graph, runtime delta. NCL-06580 p15 short reading and NCL-06581 p17/1939 p12 long reading now directly collated: long reading adds 起节时以年日为主本也; NCL-06581 p17 same-page 王廷光曰 marker precedes target; later same-page 李同曰 marks commentator transition; p16 marker retained as continuity cue. Beijing shadow-copy page, long/short stemma, and semantics of 起节时 remain open. No source registration, independent physical witness, graph edge, or runtime delta. “本主” terminology now explicitly split into Wang 年本／日主, Li 胎月主／生月本, and Tanying 胎月为本主之乡; no single algorithmic merge. Beijing NLC06856/NGJ121839 61-page scan locator and 1844 ShoushanGe NLC 7940/794",
-    "truncated": true
+    "index": 3419,
+    "text": "2027-01-02 continuation: Beijing NLC06856/NGJ121839 61-page shadow-copy scan completed (PDF SHA256 0178cd148efcfd3f69741b6b45024f13b9e1aeb845cbb2a471f35adb59699c1a); PDF p14 directly confirms the long reading ending 起节时以年日为主本也. OCR returned zero hits but manual page image is legible; OCR remains locator-only. Existing source upgraded to direct page evidence for this shadow copy, no source/physical-witness count delta. Four-Ku text rechecked: it also reads 主本, not 本主; previous chat wording is corrected. Same-text context gives a testable H1a: 起节时 may refer to the sexagenary month/hour coordinates of the exact solar-term boundary used in 起运折除, derived from year/day anchors; this remains unresolved against H2/H3. 1844 ShoushanGe scan run 53309943230 was cancelled before artifact creation; rerun with full-volume contact sheets and first-30-page OCR. No graph, Matrix, risk, or runtime change."
   },
   "p0": [
     {
