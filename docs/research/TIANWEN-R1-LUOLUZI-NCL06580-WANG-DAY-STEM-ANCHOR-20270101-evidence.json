@@ -79,7 +79,8 @@
     "ncl06581_page16_to_page17_continuity": "VISUALLY_SUPPORTED; confirm no intervening attribution switch across full columns and p18",
     "long_short_variant_status": "DIRECTLY_CONFIRMED: NCL06580 P15 SHORT; NCL06581 P17 AND 1939 P12 LONG",
     "transmission_direction": "UNRESOLVED",
-    "prior_page16_marker_note": "Page-16 王廷光曰 marker is retained as an earlier occurrence/continuity cue, but direct attribution of the target on NCL06581 is established by the separate page-17 same-page boxed marker."
+    "prior_page16_marker_note": "Page-16 王廷光曰 marker is retained as an earlier occurrence/continuity cue, but direct attribution of the target on NCL06581 is established by the separate page-17 same-page boxed marker.",
+    "benzhu_polysemy_status": "DIRECTLY_SUPPORTED_AS_COMMENTATOR_SPECIFIC_DISTINCT_USES; not a single fixed algorithmic referent"
   },
   "digital_carrier_adjudication": {
     "physical_holding_source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NCL-06580",
@@ -373,5 +374,49 @@
     },
     "adjudication": "The long/short difference is directly observed. No stemma direction, omission mechanism, or original reading is adjudicated.",
     "unresolved_semantics": "起節時"
+  },
+  "commentator_layering": {
+    "schema": "TIANWEN-LUOLUZI-BENZHU-COMMENTATOR-LAYERING-R1",
+    "ncl06581_pdf_page17": {
+      "wang_marker": "王廷光曰",
+      "wang_marker_same_page_as_target": true,
+      "li_marker": "李同曰",
+      "li_marker_same_page_later_on_same_page": true,
+      "target_scope": "Wang section begins at same-page Wang marker and ends before later Li marker",
+      "status": "DIRECT_VISUAL_PAGE_LAYOUT_CONFIRMED"
+    },
+    "term_senses": [
+      {
+        "commentator": "王廷光",
+        "term": "本主",
+        "pair": "年为本／日为主",
+        "operation": "遁月从年、遁时从日；长读另有起节时以年日为主本",
+        "status": "direct NCL06580/06581 folio evidence"
+      },
+      {
+        "commentator": "李同",
+        "term": "本主",
+        "pair": "胎月为主／生月为本",
+        "operation": "胎月、生月命例解释",
+        "status": "received-text verified; Beijing shadow-copy image verification pending"
+      },
+      {
+        "commentator": "释昙莹",
+        "term": "本主",
+        "pair": "胎月为本主之乡",
+        "operation": "以胎月说明本主之乡及取月",
+        "status": "Siku received-text parallel; not same as Li's exact wording"
+      }
+    ],
+    "adjudication": "Do not collapse these commentator-specific uses into one algorithm or one dictionary sense."
+  },
+  "beijing_ngj121839_scan_locator": {
+    "source_id": "EXT-TIANWEN-15FF-R11-LUOLUZI-NLC-411999013121-LOCATOR",
+    "catalogue_identifier": "NLC善本书号06856 / NLC892-411999013121-121839",
+    "commons_file": "NLC892-411999013121-121839 新編四家注解經進珞琭子消息賦 第1冊.pdf",
+    "commons_metadata": "影元抄本; 61 pages; first volume includes preface and juan 1-3",
+    "scan_acquisition_status": "WORKFLOW_CREATED_PENDING_ACTIONS",
+    "source_admission_delta": 0,
+    "physical_witness_delta": 0
   }
 }
